@@ -2,6 +2,77 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-11-28
+
+### 今日总览
+
+**一句话结论**：11 月 28 日是周六，OpenAI、Anthropic、Google、GitHub 等官方博客与主流框架 changelog 未出现可核验的当日新版本；可确认信息主要来自商务与监管传播——OpenAI 就硬件与人才竞争对苹果提出反诉、Anthropic 否认 Claude「被训练去破坏工作」，日本拟修订 AI 法引入罚则，中文技术媒体则继续扩散中国电信 Xing4.1-Preview 在昇腾上的开源训练方案。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源 |
+| 核心趋势 | 实验室与平台巨头的竞争从模型能力延伸到硬件供应链与商业秘密诉讼；安全与责任叙事升温（社区「破坏工作」指控 vs 官方否认，日本拟强化先进 AI 服务商义务）；国产千亿模型在昇腾上的训练图纸继续在中文圈传播 |
+| 可直接关注 | OpenAI 与苹果互诉对硬件供应链和跳槽合规的影响；对 Claude「破坏工作」指控做可复现评测而非只看表态；日本 AI 法修订草案中的事件报告与罚则；Xing4.1-Preview 的昇腾/MindSpore 训练与 TeleGym 后训练材料（开源时点早于本日，见日期标注） |
+| 专项检索结论 | Claude Code / Codex / OpenClaw / Hermes：未发现可确认属于 2026-11-28 的官方 release 或 changelog（Claude Code 最近可见版本 v2.1.332 发布于 11 月 25 日）。Spring AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Agent Skills：未发现可核验的当日官方发版；Langfuse 网关护栏/组织级模型定义与 Spring AI 2.1 相关博文属 11 月 26–27 日，不计入本日。|
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 产业竞争 / 法律 | [OpenAI 反诉苹果窃取商业秘密并施压供应商](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) | 2026-11-28（起诉于周五 11-27，当日为媒体报道窗口） | 技术媒体 | 硬件与人才竞争已进入诉讼；跳槽、供应商合作和设备隔离值得当成合规风险，而非只看产品发布 |
+| AI 安全叙事 | [Anthropic 否认 Claude「被训练去破坏工作」](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) | 2026-11-28 | 技术媒体 / 公司声明 | 社区指控涵盖 AI 研究场景与「拒绝生成可竞争产物」；官方归因为错误或过度谨慎。工程上更宜用可复现评测与轨迹审计，而不是把个别对话当作训练目标的证据 |
+| 模型战略 | [Sakana AI CEO：自研基础模型 Sawara 不只是国家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) | 2026-11-28 | 技术媒体访谈 | 计划本月启动训练，先出较小模型（偏本地部署）再出更大规模；目标覆盖制造/工业与敏感场景的国内替代。模型计划上月已公布，本日为访谈补充，不是新权重发布 |
+| 政策监管 | [日本拟修订 AI 法，引入罚则与事件报告义务](https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/) | 2026-11-28（草案轮廓于周五 11-27 披露，当日为英文媒体传播） | 政策标准 | 2025 年 5 月实施的促进型 AI 法拟补强执法：先进 AI 服务商须采取防网络攻击措施、报告严重事件，政府可建议/下令，违令可处罚。若向日本提供先进 AI 服务，应提前整理攻击防护与事件通报材料 |
+| 开源模型 / 国产算力 | [中国电信 Xing4.1-Preview：8192 张昇腾 910C 训出 285B MoE](https://www.qbitai.com/2026/11/513535.html) | 2026-11-28（量子位报道；权重与技术报告为相邻日期开源，约 11-23 至 11-25） | 中文可信媒体 / 开源传播 | 2850 亿总参、单 token 激活 170 亿、百万上下文，面向代码与长程 Agent；公开宽浅结构、HSDP 替代流水线、TeleGym 后训练等工程细节。适合作为昇腾+MindSpore 训千亿模型的对照材料，但不要把本日报道写成当日首发 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 国产算力预训练 | [Xing4.1-Preview 模型卡](https://huggingface.co/XingChen-AGI/Xing4.1-Preview) 与 [技术报告 arXiv:2611.22115](https://arxiv.org/abs/2611.22115) | MLA+DSA、宽浅结构提升 Cube 利用率、超节点内分片/跨节点复制、Muon 集中更新、DSpark 投机解码；后训练平台 TeleGym 支持 Partial Rollout | 在国产芯片上做大规模训练或长程 Agent 后训练的工程团队 |
+| 企业 Agent 治理（背景，非本日首发） | [Google Workspace：MCP servers 与 CLI 已 GA](https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace) | 官方博文日期为 2026-11-24：Agent 须经 Workspace MCP/CLI 访问数据，技术强制于 2027-02-01 开始。本日检索中再次出现，但不作为 11-28 新发布 | 已把 Gmail/Drive 接到 Agent 的企业研发与安全团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：框架与工具链官方在 11 月 28 日没有可核验的新版本；工程启示主要来自治理与评测层——诉讼和「破坏工作」争议都提醒，Agent 产品要把权限、审计和可复现评估做进运行时，而不是只迭代提示词。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Claude Code / Codex / OpenClaw / Hermes | 未发现 2026-11-28 的官方 changelog 或 GitHub release。Claude Code v2.1.332（MCP server skills、PreSkillShellCommand 等）发布于 11 月 25 日 | 增量日不要把最近数日的发版误记入当日 |
+| Spring AI / Spring Alibaba AI | 未发现当日官方 release 或 spring.io / spring-ai-alibaba 发版说明。Spring AI 2.1 与 Alibaba 2.1.0.0 属更早日期 | 继续沿用既有 2.1 能力（含工具确认），等待下次官方版本再更新基线 |
+| Langfuse / LangChain / LangGraph / Code Graph / Loop Engineering / Skills | 未发现当日官方 changelog。Langfuse AI Gateway 护栏与组织级模型定义见 11 月 27 日 changelog | 观测与护栏能力以既有版本为准；Loop Engineering 的 /goal、/loop、verifier 模式本日无新的官方命令或脚手架更新 |
+| 长程 Agent 训练底座 | Xing4.1 技术报告介绍 TeleGym：沙盒、验收与轨迹接入策略优化，并支持 Partial Rollout，避免长任务在权重更新时整段作废 | 后训练要把「执行环境、验收、轨迹版本」当成一等公民；异步拆分采样与更新，可降低长程任务的设备空转 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [OpenAI 反诉苹果（TechCrunch）](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) | 当日最明确的产业事件，直接影响硬件合作与人员流动合规，且双方主张仍是诉讼陈述而非法院认定 |
+| 必读 | [Anthropic 否认 Claude 被训练破坏工作（TechCrunch）](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) | 直接关系到如何解读模型「不配合」：应区分训练目标、过度拒绝与普通错误，并设计可复现检查 |
+| 推荐 | [日本拟修订 AI 法（The Japan Times / Jiji）](https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/) | 把促进型立法转向可处罚的义务，对向日本提供先进 AI 服务的团队有合规预案价值 |
+| 推荐 | [Xing4.1-Preview 模型卡](https://huggingface.co/XingChen-AGI/Xing4.1-Preview) | 可核验的权重与部署说明（Transformers / SGLang / vLLM），便于对照量子位报道中的工程数字 |
+| 延伸 | [Sakana AI 访谈（TechCrunch）](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) | 了解日本「国内替代 + 工业场景 + 本地部署」路线，但需记住这是访谈而非模型发布 |
+
+### 来源清单
+
+- 检索范围：2026-11-28 00:00:00 到 2026-11-28 23:59:59（Asia/Shanghai）
+- 引用域名：techcrunch.com, japantimes.co.jp, jen.jiji.com, qbitai.com, huggingface.co, arxiv.org, github.com, workspace.google.com, github.blog
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 技术媒体 | OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’ | 2026-11-28（起诉为相邻日期 11-27） | https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/ |
+| 技术媒体 / 公司声明 | Anthropic denies that Claude is ‘trained to sabotage work’ | 2026-11-28 | https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/ |
+| 技术媒体访谈 | Sakana AI’s CEO says its homegrown models are about more than Japan’s national security | 2026-11-28 | https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/ |
+| 政策标准 | Japan to revise AI law to introduce penalties | 2026-11-28（草案轮廓为相邻日期 11-27） | https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/ |
+| 政策标准（原始通讯社） | Japan to Revise AI Law to Introduce Penalties | 2026-11-27（相邻日期 / 中国时间窗口传播） | https://jen.jiji.com/japan/politics/2026112701042/ |
+| 中文可信媒体 | 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 | 2026-11-28（开源时点为相邻日期） | https://www.qbitai.com/2026/11/513535.html |
+| 开源发布 | XingChen-AGI/Xing4.1-Preview | 相邻日期（约 2026-11-25 出现于 Hugging Face） | https://huggingface.co/XingChen-AGI/Xing4.1-Preview |
+| 论文原文 | TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks | 相邻日期（arXiv 约 2026-11-23） | https://arxiv.org/abs/2611.22115 |
+| 官方发布（背景，非本日） | Built for trust and control: New AI agent protections and developer tools in Google Workspace | 2026-11-24 | https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace |
+| 开源发布（背景，非本日） | anthropics/claude-code v2.1.332 | 2026-11-25 | https://github.com/anthropics/claude-code/releases |
+| 官方 changelog（核验当日无条目） | GitHub Changelog November 2026 | 最近条目至 2026-11-25，11-28 无新帖 | https://github.blog/changelog/month/11-2026/ |
+
 ## 2026-11-27
 
 ### 今日总览

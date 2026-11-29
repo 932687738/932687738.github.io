@@ -2,6 +2,75 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-11-28
+
+### 今日总览
+
+**一句话结论**：固定来源在 11 月 28 日（周六）的可核验增量，几乎全部来自掘金社区长文，主线是把 Agent 的规划、运行边界、工具审批和取数可信度写成可执行约束；阿里、腾讯、字节、美团等官方技术博客未发现可确认属于该日的原文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里巴巴、腾讯、字节跳动、百度、美团、京东、滴滴、网易、360、有赞等固定来源，以及掘金；并在固定来源内专项检索 Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering |
+| 核心趋势 | Agent 工程从「能调模型」转向控制平面（任务图、停止条件、权限分级）；数据 Agent 用「禁止手写 SQL」把语义层和可审计管道当作可信前提；LangChain 被讨论为能力中间件，Spring AI 2.1 的工具确认被对照到插件平台授权 |
+| 可直接关注 | Plan-and-Execute 的 Planner / Evaluator / Checkpoint 拆分；Agent 与 Workflow 的边界及四道刹车；数据取数的语义层红线；Spring AI 2.1 Tool Call Confirmation 对高危工具的统一拦截 |
+| 专项检索结论 | LangChain/LangGraph：掘金有中间件架构与复杂任务规划实践文。Spring Alibaba AI：未发现固定来源内当日新文；有一篇针对 Spring AI 2.1（Spring 官方，非 Alibaba）工具确认的掘金解读。Langfuse、Code Graph：未发现可核验的当日新文。Loop Engineering：未发现以 /goal、/loop、Ralph loop 为题的新文；《什么是真正的 Agent》讨论了 Agent loop 与停止条件，属相邻主题的实践讨论 |
+| 未发现更新 | 阿里技术（102.alibaba.com）、阿里云开发者社区当日原文、阿里中间件、语雀·阿里技术干货、腾讯技术工程、AlloyTeam、腾讯大讲堂、字节跳动技术团队博客、百度 FEX/EFE/开发者中心、美团技术团队、京东科技开发者、凹凸实验室、滴滴技术博客、网易传媒技术、360 核心安全、有赞技术。腾讯云+社区当日多为产业新闻转载（如 OpenAI 反诉苹果、MAGI-2、Claude Ship），按规则不作为固定来源原文收录 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 编排 | [Plan-and-Execute：面向复杂任务的 Agent 规划与任务拆解](https://juejin.cn/post/7712790740095844387) | 2026-11-28 | 掘金 | 把长程任务拆成 Planner、State Store、Executor、Evaluator、Checkpoint，避免 ReAct 单环同时承担目标记忆、调度和纠错 |
+| LangChain | [LangChain_AI能力中间件三层设计](https://juejin.cn/post/7712799939273572415) | 2026-11-28 | 掘金 | 将 LangChain 定位为屏蔽模型/向量库差异的中间件（Components / Chains / Agents&RAG），强调「会用」与「会设计」的差别 |
+| Agent 运行时 | [什么是真正的 Agent：从核心循环到运行边界](https://juejin.cn/post/7713002886972735526) | 2026-11-28 | 掘金 | 用「谁决定下一步」区分 Workflow 与 Agent，并给出轮次、费用、耗时、打转检测四道刹车，以及副作用超时先对账再重试 |
+| Spring AI | [Spring AI 2.1 把「暂停键」做进了框架：模型调工具前先问一句](https://juejin.cn/post/7712907962880786475) | 2026-11-28 | 掘金 | 解读 Spring AI 2.1 的 Tool Call Confirmation，并类比插件平台应在宿主侧统一做执行授权。框架发版本身早于本日，本文是固定来源内的当日实践解读 |
+| 数据 Agent | [让 Agent 别猜：一条禁止手写 SQL 的红线，撑起 23 万次可信取数](https://juejin.cn/post/7713184448233160744) | 2026-11-28 | 掘金（解读淘天直播技术团队实践） | 以禁止手写 SQL、语义层核验、DSL2SQL 和只读执行器保证可审计取数；强调把能强制的规则从提示词迁到代码。非淘天官方博客原文，已标注转述来源 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 复杂任务控制平面 | [Plan-and-Execute](https://juejin.cn/post/7712790740095844387) | 目标契约、任务图依赖、中断恢复、接受/重试/重规划/人工介入 | 要上线多步 Agent 的后端与平台工程 |
+| Agent 生产约束 | [什么是真正的 Agent](https://juejin.cn/post/7713002886972735526) | 模型只提议、程序来执行；权限按风险逐步放开，避免审批疲劳 | 负责 Agent 运行时、评测和安全边界的同学 |
+| 可信取数 | [禁止手写 SQL 的数据 Agent](https://juejin.cn/post/7713184448233160744) | 语义层、DSL2SQL、失败挂账与规则晋升/降级 | 做企业数据分析 Agent 或语义指标平台的同学 |
+| 工具治理 | [Spring AI 2.1 工具确认](https://juejin.cn/post/7712907962880786475) | `ToolCallingManager` 前置拦截，拒绝结果回传模型 | Java / Spring AI 与插件化平台开发者 |
+
+### 工程实践归纳
+
+**总体判断**：本日固定来源的有效信号集中在 Agent 工程约束，而非新框架发版；LangChain 与 Spring AI 有社区实践文，Langfuse、Code Graph、Spring Alibaba AI、Loop Engineering 官方向主题未发现可核验更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| LangChain / LangGraph | 掘金文章把 LangChain 解释为三层中间件，并用 Plan-and-Execute 讨论任务图与检查点 | 先统一模型与检索适配，再把不可靠的长程决策放到带状态和验收的控制平面 |
+| Spring AI / 工具确认 | 社区对照 Spring AI 2.1 的确认策略，提出插件平台也应由宿主集中判定权限与套餐 | 高危工具不要散落在各业务包里自行确认，闸门应放在统一执行入口 |
+| 数据 Agent 可信度 | 淘天直播相关实践经掘金转述：禁止手写 SQL，缺口挂账并反哺语义层 | 可靠性来自「不许做什么」和可回放产物链，而不是模型把 SQL 写得更漂亮 |
+| Langfuse / Code Graph / Spring Alibaba AI / Loop Engineering | 固定来源内未发现可确认属于该日的专项新文 | 在总结中显式记为未发现，避免用旧文或转载新闻填补专项空缺 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [让 Agent 别猜：禁止手写 SQL](https://juejin.cn/post/7713184448233160744) | 把「取到数」和「取对数」分开，并给出规则从提示词迁到代码的路径，对生产数据 Agent 直接可借鉴 |
+| 必读 | [什么是真正的 Agent](https://juejin.cn/post/7713002886972735526) | 用较短篇幅把 Workflow/Agent 边界、四道刹车和副作用超时处理讲清楚 |
+| 推荐 | [Plan-and-Execute](https://juejin.cn/post/7712790740095844387) | 适合对照自己是否把规划、执行和评价搅在同一个循环里 |
+| 推荐 | [Spring AI 2.1 工具确认解读](https://juejin.cn/post/7712907962880786475) | 把框架能力和插件平台授权模型对齐，避免只在提示词里写「先问一句」 |
+| 延伸 | [LangChain 三层中间件](https://juejin.cn/post/7712799939273572415) | 适合向团队解释「为什么不直接打模型 API」，但需结合官方文档核对应版本 API |
+
+### 来源清单
+
+- 检索范围：2026-11-28 00:00:00 到 2026-11-28 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里巴巴、腾讯、字节跳动、百度、美团、京东、滴滴、网易、360、有赞，以及掘金；专项覆盖 Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| （社区） | 掘金 | 技术文章 | Plan-and-Execute：面向复杂任务的 Agent 规划与任务拆解 | 2026-11-28 | https://juejin.cn/post/7712790740095844387 |
+| （社区） | 掘金 | 技术文章 | LangChain_AI能力中间件三层设计 | 2026-11-28 | https://juejin.cn/post/7712799939273572415 |
+| （社区） | 掘金 | 技术文章 | 什么是真正的 Agent：从核心循环到运行边界 | 2026-11-28 | https://juejin.cn/post/7713002886972735526 |
+| （社区） | 掘金 | 技术文章 | Spring AI 2.1 把「暂停键」做进了框架 | 2026-11-28 | https://juejin.cn/post/7712907962880786475 |
+| （社区 / 转述淘天实践） | 掘金 | 技术文章 | 让 Agent 别猜：一条禁止手写 SQL 的红线 | 2026-11-28 | https://juejin.cn/post/7713184448233160744 |
+| 阿里巴巴 / 腾讯 / 字节 / 百度 / 美团 / 京东 / 滴滴 / 网易 / 360 / 有赞 | 各官方技术博客与开发者社区 | 无新增 | 未发现可确认属于该日且具备技术细节的官方原文 | - | - |
+
 ## 2026-11-27
 
 ### 今日总览
