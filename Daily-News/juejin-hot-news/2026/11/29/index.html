@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-11-29 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-11-29</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/11/">2026-11</a>
+          <span class="post-date">2026-11-29</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：11 月 29 日快照的新热文集中在文章热榜，主线是把运行时故障、Agent&#x2F;Skill 维护成本和工具链边界写清楚：Go 连接池、CSP 与金额精度等工程坑，以及 Prompt&#x2F;Skill 如何避免「越补越伤、写了却不用」。收藏热榜本轮没有未见于 <code>seen_urls</code> 的新链接。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 22；跳过已见 98；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>后端与前端仍在复盘「看起来像容量问题、其实是持有或策略问题」的线上故障；Agent 工程把 Prompt 补丁、Skill 存活率和加载断点当成可维护对象；开发工具侧出现 Claude Code Code Mode 账单实测、OpenManus 内核拆解和浏览器调试协议辨析</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711930770411356169">Go 连接池 waiting for connection</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7712008429045547042">Prompt 越补越伤旧功能</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7712307777096007720">Skill 三个月后的存活盘点</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7711915892027883535">货拉拉大数据运维 Agent</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722765355">Claude Code Code Mode 实测</a></td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711930770411356169">sql: waiting for connection 踩坑：不要一味调大 MaxOpenConns</a></td>
+<td>Sailing</td>
+<td>赞 5 &#x2F; 藏 7 &#x2F; 阅 227</td>
+<td>线上大量 <code>sql: waiting for connection</code> 且接口超时，但 MySQL CPU 低、单条 SQL 约 20ms。把 <code>MaxOpenConns</code> 从 40 调到 200 后短暂缓解又再次打满。文章指出连接持有时间不等于 SQL 执行时间：rows 未关闭、事务未提交或在持有连接时做下游 HTTP，都会让连接无法归还。适合 Go + database&#x2F;sql &#x2F; GORM 排障；先查泄漏再谈扩容，盲目加大连接上限可能压垮数据库。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711930770411356169">https://juejin.cn/post/7711930770411356169</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722732587">别再死背八股了：读完 Spring 7.0.8 源码，我学会了「改」框架</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 190</td>
+<td>以 Spring Framework 7.0.8 为基线，说明三级缓存不只是循环依赖背诵题，关键在 AOP 场景下提前暴露代理对象。并演示用 <code>BeanPostProcessor</code> 插入埋点、按环境动态注册 Bean。适合想从「会用」走到「能改」的 Java 工程师；类名需按 7.0.8 核对，不要拿旧版地图套新版本。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722732587">https://juejin.cn/post/7712334617722732587</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658839486709779">JDK27结构化并发</a></td>
+<td>考虑考虑</td>
+<td>赞 1 &#x2F; 藏 3 &#x2F; 阅 267</td>
+<td>介绍 JDK 27 预览特性 StructuredTaskScope（文中指向 JEP 533）：用 <code>open</code> 配置超时与快速失败，<code>fork</code> 并行子任务后 <code>join</code>。示例里 2 秒超时会打断睡眠 5 秒的任务。适合想跟进结构化并发语法的 Java 开发者；需注意这是预览特性，API 仍可能变化。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658839486709779">https://juejin.cn/post/7711658839486709779</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710552727353409545">处理一批 PDF，怎么算真的处理完了</a></td>
+<td>databook</td>
+<td>赞 3 &#x2F; 藏 3 &#x2F; 阅 212</td>
+<td>批量拆页、抽表、遮盖作者&#x2F;答案时，脚本无报错、输出文件齐全都不算完成，必须用第二次抽取的数字复核。先按「错了能不能重来」区分可逆步骤与不可逆脱敏，并用 <code>%PDF-</code> &#x2F; <code>%%EOF</code> 拦截不完整文件。适合做文档归档或脱敏流水线的同学；不可逆步骤必须先验完再分发。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710552727353409545">https://juejin.cn/post/7710552727353409545</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710529903347138560">一个 Android 老兵的十年开源路：从 167 star 的滑动控件，到本地优先的 AI Agent</a></td>
+<td>Wellijohn</td>
+<td>赞 1 &#x2F; 藏 2 &#x2F; 阅 273</td>
+<td>作者从 StickScrollView 的开源经历谈「该不该存在」：官方组件能覆盖时主动在 README 劝退。后半部分转向本地优先的桌面 AI Agent，并提到为此删掉自有产品的后端。更像方法论与个人路径复盘，对移动端转向 AI 产品的读者有启发，但不是一份可直接复现的架构手册。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710529903347138560">https://juejin.cn/post/7710529903347138560</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712008429045547042">Agent Prompt 越写越多：怎么改，才不伤旧功能？</a></td>
+<td>Sailing</td>
+<td>赞 7 &#x2F; 藏 8 &#x2F; 阅 450</td>
+<td>针对「日志查询支持什么」被误判为生产查询的案例，说明在 Prompt 末尾叠加「必须&#x2F;禁止」很容易误伤真正的查询请求。主张先分清知识问答与执行工具（如 <code>search_docs</code> vs <code>query_logs</code>），再改规则并回归旧用例。适合已经靠补丁堆规则的 Agent 团队；核心是修好当前问题且不破坏原本正确的路径。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712008429045547042">https://juejin.cn/post/7712008429045547042</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712307777096007720">我写的 12 个 AI Skill，三个月后 8 个在吃空饷</a></td>
+<td>kyriewen</td>
+<td>赞 1 &#x2F; 藏 3 &#x2F; 阅 483</td>
+<td>作者盘点自写的 12 个 Skill，超过 30 天未改动即视为停用，最终只剩缺陷闭环、像素还原、代码纪律、活动页开发 4 个在岗。死因归纳为没有真值、触发靠人记、维护成本高于收益；提交次数最多的反而死得最早，并附盘点脚本和裁撤标准。适合已经堆了一批 Skill 却很少复盘的团队。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712307777096007720">https://juejin.cn/post/7712307777096007720</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712074988284002355">运维加了个参数，我们的网页挂掉了</a></td>
+<td>谢小飞</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 414</td>
+<td>运维在 Nginx 增加 <code>Content-Security-Policy: default-src &#39;self&#39;</code> 后，前端未发版但接口与 Vite 内联图片同时失败，服务端却收不到请求。根因是 CSP 拦截了页面依赖的外部接口和资源。适合前后端与运维协作排障；上 CSP 前应在预发验证 API 域名、内联资源与第三方脚本，而不是只在生产加一条默认策略。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712074988284002355">https://juejin.cn/post/7712074988284002355</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711320056622170162">金额计算：为什么前端不该用浮点数存钱</a></td>
+<td>htzyl206</td>
+<td>赞 3 &#x2F; 藏 9 &#x2F; 阅 410</td>
+<td>用 Node 与 Chrome 实测指出 <code>toFixed</code> 舍入的是二进制真值，<code>(1.005).toFixed(2)</code> 会得到 <code>&quot;1.00&quot;</code>。结论是金额在系统内应以最小单位整数流动，只在展示时变成十进制字符串。适合购物车、优惠分摊、红包等场景；不要把 <code>Number</code> 加法当成对账依据。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711320056622170162">https://juejin.cn/post/7711320056622170162</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710865418698522666">Day 21｜前端转全栈第 21 天：不用写 XML 了，配置只剩一个 yml</a></td>
+<td>一只程序布</td>
+<td>赞 1 &#x2F; 藏 8 &#x2F; 阅 409</td>
+<td>面向前端转全栈读者，解释 Spring Boot 为何几乎不写配置也能启动：自动配置、YAML 与内嵌 Tomcat 如何接上路由和 JSON。适合入门扫盲；深度有限，已熟悉 Spring Boot 的读者可略读。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710865418698522666">https://juejin.cn/post/7710865418698522666</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337687871514">给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮</a></td>
+<td>蔓越莓曲奇</td>
+<td>赞 4 &#x2F; 藏 1 &#x2F; 阅 351</td>
+<td>介绍给 DeepSeek Harness 做的 GTA VI 主题插件：用通缉星级表示 Agent 状态，并带会话仪表盘和桌面宠物，MIT 开源。偏展示与交互设计，对要给 Agent 工作台做状态可视化的人有参考，不是一篇协议或评测文。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337687871514">https://juejin.cn/post/7712756337687871514</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712759106054668324">没有AI，我根本不知道同事有多苦</a></td>
+<td>橙序员小站</td>
+<td>赞 10 &#x2F; 藏 3 &#x2F; 阅 441</td>
+<td>Java 后端作者借助 AI 体验视觉、动画和音效等工作量后，反思自己过去把前端「润色」估得过轻。文章偏工作体感与协作反思，技术细节不多，但对跨职能估时和需求拆分有提醒作用。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712759106054668324">https://juejin.cn/post/7712759106054668324</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711915892027883535">货拉拉大数据智能运维AI Agent探索实践</a></td>
+<td>货拉拉技术</td>
+<td>赞 2 &#x2F; 藏 5 &#x2F; 阅 361</td>
+<td>货拉拉技术团队介绍面向大规模大数据集群的智能运维 Agent，把集群管理、告警自愈和成本洞察纳入同一底座，推动运维从纯人工转向自动化加智能化。适合做平台稳定性和成本治理的同学；阅读时注意区分已落地能力和规划中的方向。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711915892027883535">https://juejin.cn/post/7711915892027883535</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711983801211322404">AI 做的小工具，怎样交给同事用？</a></td>
+<td>ServBay</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 333</td>
+<td>介绍 Anthropic 于 2026-11-24 推出的 Claude 桌面端 Install as app 测试版：把可交互 artifact 装成独立桌面应用并自动同步，但打开仍需联网。作者为 ServBay，文中可能夹带产品语境，建议当「分发路径盘点」略读，并以 Anthropic 官方说明为准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711983801211322404">https://juejin.cn/post/7711983801211322404</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711905943093559315">Chrome 扩展如何操作浏览器：chrome.debugger 与 CDP 的区别</a></td>
+<td>小小小小宇</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 126</td>
+<td>说明 <code>chrome.debugger</code> 是扩展侧调试入口，CDP 是命令与事件协议，并用 Manifest V3 截图示例梳理会话流程和权限边界。适合写浏览器自动化或 Computer Use 相关扩展的人；不要把「能 attach 调试器」理解成已经拥有任意页面权限。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711905943093559315">https://juejin.cn/post/7711905943093559315</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711798594780643379">一张 3000×2000 的 PSD 为什么 86MB：从体积构成到上传墙</a></td>
+<td>用户4542845106281</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 124</td>
+<td>记录用 Python 生成分层 PSD 后面积不大却有 86MB、网页端传不上去的排查：体积来自图层、通道与未压缩像素，而不是分辨率本身。适合做素材生成或投稿工具的人；压缩前先弄清体积构成，避免无效反复导出。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711798594780643379">https://juejin.cn/post/7711798594780643379</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711305356506021942">能 ping 通 IP 却打不开网页：DNSSEC 排障与安全绕过</a></td>
+<td>晋语手记</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 135</td>
+<td>公司调整 DNS 后出现「网络已连接、公网 IP 能 ping、浏览器打不开网页」的案例，已建立连接的软件仍可能可用。文章从 DNSSEC 校验失败角度排障。适合桌面与网络排障；修改公司 DNS 或关闭校验前要评估安全风险，不能把「能打开网页」当成唯一成功标准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711305356506021942">https://juejin.cn/post/7711305356506021942</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712411886143504422">Agent 用不了 Skill，卡在 5 个断点</a></td>
+<td>秋千易</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 102</td>
+<td>作者发现技能列表往往只有名称和描述，显式调用后才把上万字符正文送进请求，而且 references 与 scripts 两次都没有进入上下文。把「Agent 调不起来 Skill」拆成发现、加载、引用、脚本和执行五段链排查。适合做 Agent Skills 加载器或调试「装了却不生效」的人。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712411886143504422">https://juejin.cn/post/7712411886143504422</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722765355">Claude Code 实验性 Code Mode 实测：号称最高省 77%，我跑了六轮真实账单省了 13%</a></td>
+<td>孟健AI编程</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 118</td>
+<td>用六轮真实代码重构和单测对比 Claude Code 实验性 Code Mode 的账单与耗时，并讨论开启方式与上下文缓存。作者实测节省约 13%，低于「最高省 77%」的宣传口径。适合关心 Agent 编码成本的人；把官方上限数字当上限，不要当自己任务的预期收益。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722765355">https://juejin.cn/post/7712334617722765355</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337688035354">Replit 项目本地跑：一份实测过的改造清单</a></td>
+<td>ssshooter</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 81</td>
+<td>把 Replit 项目迁到本地时，常见卡点是平台注入的环境变量、只保留 linux-x64 二进制、部署期 <code>/api</code> 分流，以及 bash 启动脚本在 Windows 下报错。给出 <code>.env</code> 显式化、gitignore、pnpm overrides 等改造项。适合要离平台开发或自建部署的人；密钥不要继续依赖平台隐式注入。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337688035354">https://juejin.cn/post/7712756337688035354</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712381923054141449">开源突破 10 万+ Star：Archify v3.3.2 深度拆解</a></td>
+<td>也无风雨也雾晴</td>
+<td>赞 0 &#x2F; 藏 2 &#x2F; 阅 98</td>
+<td>项目维护者介绍 Archify v3.3.2：让 Agent 输出类型化 JSON IR，由本地引擎做布局、校验和离线 HTML&#x2F;视频&#x2F;PR 变更可视化，从而避免大模型直接写复杂 Mermaid。文中「10 万+ Star」由维护者自述，未在本轮独立核验。对架构图和代码诊断工具有兴趣的读者可看能力边界；请自行核对仓库数据与许可证。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712381923054141449">https://juejin.cn/post/7712381923054141449</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712564916964442131">OpenManus 的架构解析：另一个通用 Agent 的最小内核与扩展边界</a></td>
+<td>HarmonSir</td>
+<td>赞 0 &#x2F; 藏 2 &#x2F; 阅 75</td>
+<td>以 OpenManus v0.1.0 源码为对象，把系统拆成状态循环、工具执行面、MCP 扩展面、沙箱副作用边界，以及可选的 PlanningFlow。强调本地工具与 MCP 工具应对 Agent 呈现为同一类执行体。适合想理解通用 Agent 内核而不是只堆工具列表的读者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712564916964442131">https://juejin.cn/post/7712564916964442131</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：22</li>
+<li>因 <code>seen_urls</code> 跳过：98</li>
+<li>同文多标签&#x2F;双榜出现：无。22 条新 URL 均只出现在各自标签的文章热榜</li>
+<li>详情失败：0</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-11-29（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>sql: waiting for connection 踩坑：不要一味调大 MaxOpenConns</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711930770411356169">https://juejin.cn/post/7711930770411356169</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>别再死背八股了：读完 Spring 7.0.8 源码，我学会了「改」框架</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722732587">https://juejin.cn/post/7712334617722732587</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>JDK27结构化并发</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658839486709779">https://juejin.cn/post/7711658839486709779</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>处理一批 PDF，怎么算真的处理完了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710552727353409545">https://juejin.cn/post/7710552727353409545</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>一个 Android 老兵的十年开源路：从 167 star 的滑动控件，到本地优先的 AI Agent</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710529903347138560">https://juejin.cn/post/7710529903347138560</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Agent Prompt 越写越多：怎么改，才不伤旧功能？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712008429045547042">https://juejin.cn/post/7712008429045547042</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我写的 12 个 AI Skill，三个月后 8 个在吃空饷</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712307777096007720">https://juejin.cn/post/7712307777096007720</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>运维加了个参数，我们的网页挂掉了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712074988284002355">https://juejin.cn/post/7712074988284002355</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>金额计算：为什么前端不该用浮点数存钱</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711320056622170162">https://juejin.cn/post/7711320056622170162</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Day 21｜前端转全栈第 21 天：不用写 XML 了，配置只剩一个 yml</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710865418698522666">https://juejin.cn/post/7710865418698522666</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>给 DeepSeek Harness 换上 GTA 6 皮肤：Agent 一干活，通缉星级就亮</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337687871514">https://juejin.cn/post/7712756337687871514</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>没有AI，我根本不知道同事有多苦</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712759106054668324">https://juejin.cn/post/7712759106054668324</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>货拉拉大数据智能运维AI Agent探索实践</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711915892027883535">https://juejin.cn/post/7711915892027883535</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>AI 做的小工具，怎样交给同事用？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711983801211322404">https://juejin.cn/post/7711983801211322404</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Chrome 扩展如何操作浏览器：chrome.debugger 与 CDP 的区别</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711905943093559315">https://juejin.cn/post/7711905943093559315</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>一张 3000×2000 的 PSD 为什么 86MB：从体积构成到上传墙</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711798594780643379">https://juejin.cn/post/7711798594780643379</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>能 ping 通 IP 却打不开网页：DNSSEC 排障与安全绕过</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711305356506021942">https://juejin.cn/post/7711305356506021942</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Agent 用不了 Skill，卡在 5 个断点</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712411886143504422">https://juejin.cn/post/7712411886143504422</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Claude Code 实验性 Code Mode 实测：号称最高省 77%，我跑了六轮真实账单省了 13%</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712334617722765355">https://juejin.cn/post/7712334617722765355</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Replit 项目本地跑：一份实测过的改造清单</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712756337688035354">https://juejin.cn/post/7712756337688035354</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>开源突破 10 万+ Star：Archify v3.3.2 深度拆解</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712381923054141449">https://juejin.cn/post/7712381923054141449</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>OpenManus 的架构解析：另一个通用 Agent 的最小内核与扩展边界</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712564916964442131">https://juejin.cn/post/7712564916964442131</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
