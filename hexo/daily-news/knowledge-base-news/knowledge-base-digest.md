@@ -2,6 +2,69 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-11-29
+
+### 今日总览
+
+**一句话结论**：11 月 29 日（周日）固定来源的可核验增量主要来自阿里云开发者社区与腾讯云+社区：DeepSeek Harness 把派活入口放到飞书/QQ，百炼 CLI 让 Agent 批量建知识库，另有一篇 Qwen3.8-Flash 落地教程；腾讯云+社区则对 Anthropic Messages API 迁 Rust 做了当日解读。美团、字节等官方技术博客未发现可确认属于该日的原文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里巴巴、腾讯、字节跳动、百度、美团、京东、滴滴、网易、360、有赞等固定来源，以及掘金；并在固定来源内专项检索 Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering |
+| 核心趋势 | 办公 Agent 继续把「人在常用 IM 里下指令、本地 Agent 执行」做成可远程派活；知识库导入从控制台点击转向 Agent + CLI 流水线；社区同时在消化上周的大厂工程博文（Messages API 迁 Rust） |
+| 可直接关注 | DeepSeek Harness 0.2.3-alpha.3 的飞书/QQ 派活与实验性插件开关；百炼 CLI 批量上传的格式与站点限制；不要把 spring-ai-alibaba 2.1.0.1 的 GitHub 发版当成固定中文来源已同步（本路未见对应原文） |
+| 专项检索结论 | Loop Engineering / Harness：阿里云开发者社区有 DeepSeek Harness 办公化与远程派活实践文，属 harness/入口外置，但不是 `/goal`、`/loop`、Ralph loop 官方脚手架更新。Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI：固定来源内未发现可确认属于该日的专项新文 |
+| 未发现更新 | 阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯技术工程、AlloyTeam、腾讯大讲堂、字节跳动技术团队博客、百度 FEX/EFE/开发者中心、美团技术团队、京东科技开发者、凹凸实验室、滴滴技术博客、网易传媒技术、360 核心安全、有赞技术。掘金当日可见聚合速览与榜单盘点，质量偏转载，不作为本路主要条目 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 办公 Agent / Harness | [DeepSeek Harness 上线办公全家桶、飞书QQ能派活](https://developer.aliyun.com/article/1791487) | 2026-11-29 | 阿里云开发者社区 | 介绍 0.2.3-alpha.3：飞书/QQ 远程派活、官方连接器、自定义 MCP、云端语音、Office 预览和 Windows 电脑操作。派活对象是本地完整 Agent，而不是纯聊天机器人；可用 `/stop`、`/status` 管理任务，高风险动作仍回本地确认。注意官网安装包当时仍停在 0.2.2-rc.5，新能力需 `npx @deepseek-ai/dsh@alpha web`，且默认关在实验性插件里 |
+| 知识库 / RAG 工具 | [告别手动上传！本地文件批量导入知识库指南](https://developer.aliyun.com/article/1791564) | 2026-11-29 | 阿里云开发者社区 | 用阿里云百炼 CLI 让 Agent 扫描本地目录，自动完成凭证、上传和建库。支持递归扫描并跳过 `node_modules`/`.git`，音视频单文件上限 2GiB、一次最多 50 个媒体文件。目前只支持文档和音视频库，且仅对中国站账号开放 |
+| 模型落地教程 | [Qwen3.8-Flash 实操教程：拆解 MoE、百万上下文与工具调用](https://developer.aliyun.com/article/1791431) | 2026-11-29 | 阿里云开发者社区 | 面向生产落地的实操文，强调长上下文缓存、工具循环护栏和快照版本锁定。文中规格（125B 总参、约 6B 激活、百万上下文）对应 2026-08-26 已发布的模型，本日是教程而不是新模型首发 |
+| 工程迁移解读 | [Claude 的 Messages API 从 Python 迁到 Rust：难的不是写代码，是验证](https://cloud.tencent.com/developer/article/2796710) | 2026-11-29（讨论的官方博文为相邻日期 2026-11-25） | 腾讯云+社区 | 提醒不要只看「省 CPU/内存」的转述，核心是生成-验证差距与如何证明迁移正确。原文是 Anthropic 11-25 工程博客，本文为固定来源内的当日解读 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| IM 远程派活 | [DeepSeek Harness 办公全家桶](https://developer.aliyun.com/article/1791487) | 把入口放回已有 IM；本地 Agent 执行检索、读文件、跑命令和 MCP；用指令管理进行中的任务 | 想把办公入口和执行环境拆开、又要保留本地权限确认的团队 |
+| 知识库导入 | [百炼 CLI 批量导入指南](https://developer.aliyun.com/article/1791564) | Agent 自然语言指定目录即可建库；进度与失败原因可查询；图片问答和数据表库暂不支持 | 要用百炼做 RAG、苦于控制台逐个上传的同学 |
+| 长上下文 Agent | [Qwen3.8-Flash 实操教程](https://developer.aliyun.com/article/1791431) | 把缓存、护栏和版本锁定当作生产前提，而不是只看参数表 | 在百炼上跑高并发或长工具循环的工程团队 |
+
+### 工程实践归纳
+
+**总体判断**：本日固定来源的有效信号在「办公 Agent 入口」和「知识库工具链」，而不是新的 LangChain/Langfuse/代码图谱发版；Spring Alibaba AI 的官方发版未出现在固定中文来源原文中。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Loop Engineering / Harness | DeepSeek Harness 将飞书/QQ 作为遥控本地 Agent 的入口，并保留 `/stop`、`/status` 和高风险本地确认 | 远程派活要把「入口」和「副作用发生地」分开，默认关闭的实验开关和本机确认仍然必要 |
+| 知识库工程 | 百炼 CLI 把凭证、对象存储上传和建库登记收成 Agent 可执行流水线 | 批量导入要先说清楚格式、配额和站点限制，避免把控制台点选原样搬进 Agent 后才发现不支持 |
+| Langfuse / LangChain / LangGraph / Code Graph / Spring Alibaba AI | 固定来源内未发现可确认属于该日的专项新文 | 在总结中显式记为未发现，避免用 GitHub 官方发版或旧文填补本路空缺 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [DeepSeek Harness 飞书/QQ 派活](https://developer.aliyun.com/article/1791487) | 把办公 Agent 的入口变化写得比较具体，并标明了版本、安装路径和实验开关等限制 |
+| 推荐 | [百炼 CLI 批量导入知识库](https://developer.aliyun.com/article/1791564) | 对要做私有知识库的团队有直接操作价值，也写清了当前不支持的库类型 |
+| 延伸 | [Qwen3.8-Flash 实操教程](https://developer.aliyun.com/article/1791431) | 适合对照已有模型在百炼上的生产用法，但不要读成 11-29 的模型首发 |
+| 延伸 | [Messages API 迁 Rust 解读](https://cloud.tencent.com/developer/article/2796710) | 适合回顾 11-25 官方博文在中文社区的传播点，重点是验证而不是语言之争 |
+
+### 来源清单
+
+- 检索范围：2026-11-29 00:00:00 到 2026-11-29 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区、掘金，以及其他已检索但无当日原文的固定来源维度
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | DeepSeek Harness 上线办公全家桶、飞书QQ能派活 | 2026-11-29 | https://developer.aliyun.com/article/1791487 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 告别手动上传！本地文件批量导入知识库指南 | 2026-11-29 | https://developer.aliyun.com/article/1791564 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Qwen3.8-Flash 实操教程 | 2026-11-29（模型首发为相邻日期 2026-08-26） | https://developer.aliyun.com/article/1791431 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | Claude 的 Messages API 从 Python 迁到 Rust | 2026-11-29（官方原文为相邻日期 2026-11-25） | https://cloud.tencent.com/developer/article/2796710 |
+
 ## 2026-11-28
 
 ### 今日总览

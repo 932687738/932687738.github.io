@@ -2,6 +2,67 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-11-29
+
+### 今日总览
+
+**一句话结论**：11 月 29 日是周日，OpenAI、Anthropic、Google、GitHub 等官方博客与 changelog 未出现可核验的当日新帖；可确认的官方增量集中在 Java Agent 框架与云桌面治理——阿里 spring-ai-alibaba 发布 2.1.0.1，补强 Graph/RAG 检索复用、命名空间记忆与可恢复的并行工作流，AWS 则预览了 WorkSpaces 内嵌、按角色治理的 Agent。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源 |
+| 核心趋势 | 周日发版窗口较窄，但 Java Agent 运行时继续把记忆、检查点、并行恢复和检索接口收口到框架；云厂商把 Agent 放进已有的桌面治理边界（WorkSpaces + Bedrock），而不是再发一套独立工具 |
+| 可直接关注 | spring-ai-alibaba 2.1.0.1 的 DocumentRetriever 复用、PreferenceMemory 与并行任务检查点；WorkSpaces 预览中的角色技能、沙箱与审计日志；不要把 11 月 23–27 日已出现的 Claude Ship、Workspace MCP GA、Xing4.1 开源误记入本日 |
+| 专项检索结论 | Spring Alibaba AI：官方 GitHub 于 2026-11-29 发布 v2.1.0.1（UTC 12:09，北京时间 20:09）。Claude Code / Codex / OpenClaw / Hermes、Spring AI（spring-projects）、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Agent Skills：未发现可确认属于 2026-11-29 的官方 release 或 changelog。Hugging Face Daily Papers 当日日期页未给出可核验的 11-29 专属列表；arXiv 未检索到可确认提交于 29 Nov 2026 的 LLM/Agent/RAG 论文。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Spring Alibaba AI | [spring-ai-alibaba v2.1.0.1](https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1) | 2026-11-29 | 开源发布 | Graph 的 `KnowledgeRetrievalNode` 可直接使用 Spring AI `DocumentRetriever`，并可与 ReactAgent 搜索工具共用同一检索实现；新增命名空间内按需分页的长期记忆、带版本校验的 PreferenceMemory，以及并行任务检查点与恢复。基线对齐 Spring AI 2.1.0 与 Spring Boot 4.2.0。适合已上 2.1.0.0、需要把 RAG、记忆和长流程恢复收口到框架的 Java 团队 |
+| 企业 Agent / 云桌面 | [Amazon WorkSpaces 发布与人协同的 Agent 能力预览](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/) | 2026-11-29 | 官方发布 | 每个 WorkSpace 内嵌按角色配置的 Agent，模型走客户账号内的 Bedrock，管理员可配置连接器、技能、网络/文件/工具策略，日志可送到 CloudWatch/S3/Firehose。预览限 US East (Ohio)，预览期无额外功能费，仍付 WorkSpaces 与 Bedrock 用量。适合评估「把 Agent 放进已有桌面治理」而不是另搭一套运行时的团队 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Java Agent / Graph / 记忆 | [v2.1.0.1 Release Notes](https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1) | 检索接口复用、scoped recall、上下文预算与模型回退、工具结果分页归档、`MultiCommand` 并行汇合与任务级检查点、`forkState` 从指定检查点分叉 | 使用 spring-ai-alibaba Graph / ReactAgent、要做租户级记忆或长流程恢复的后端 |
+| 桌面侧 Agent 治理 | [Amazon WorkSpaces agentic preview](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/) | Agent 在用户 WorkSpace 沙箱内运行；模型与连接器凭证不落在桌面；用户从首次登录即可按角色使用 | 已有 WorkSpaces、希望统一给知识工作者配 Agent 的平台与安全团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日工程增量几乎全部落在 Spring Alibaba AI 的运行时能力，以及把 Agent 放进云桌面既有治理边界；LangChain 生态与可观测/代码图谱专项没有可核验的当日官方更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Spring Alibaba AI | 2.1.0.1 让固定工作流节点与模型主导的搜索共用 `DocumentRetriever`；Bailian 示例覆盖直接作答、检索未命中时改写，以及证据不足时明确拒绝，并校验引用是否来自提供给模型的文档。记忆按应用给定的 namespace（如租户+用户）按需检索，偏好写入带期望版本与幂等回执 | 检索实现应成为可复用依赖，而不是在 Graph 和 Agent 里各写一套；偏好和审批结果必须能在检查点失败后重放仍保持正确 |
+| 长流程与并行恢复 | 发布说明强调 `MultiCommand` 分派、显式并行汇合、可选任务检查点，恢复时可复用已保存的分派计划与已完成任务，再继续未完成或被中断的并行工作 | 并行 Agent 不要把「整次运行」当成唯一检查点粒度；已完成的子任务应可跳过，避免重跑带来的副作用 |
+| Claude Code / Codex / OpenClaw / Hermes / Skills | 未发现 2026-11-29 的官方 changelog 或 GitHub release。Claude Code 最近可见版本仍为 11 月 25 日的 v2.1.332；Codex CLI 最近可见稳定版为 11 月 24 日前后的 0.172.0 | 增量日不要把上周已记录的发版，或 Claude Ship（11-23）、Workspace MCP GA（11-24）误计入当日 |
+| Spring AI / Langfuse / LangChain / LangGraph / Code Graph / Loop Engineering | 未发现当日官方 release。Spring AI 2.1.0 发布于 11 月 20 日；Langfuse 最近可见 changelog 条目至 11 月 27 日；CodeGraph 最近可见版本 v1.6.5 发布于 11 月 28 日 | 继续沿用既有版本基线；专项主题以「已检索、无当日更新」记录，避免用旧文填空 |
+| 论文 | 未发现可确认提交于 29 Nov 2026 的相关 arXiv 论文；Hugging Face Daily Papers 的 2026-11-29 日期页未提供可核验的当日清单 | 周日论文窗口可能为空，保持不编造条目 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [spring-ai-alibaba v2.1.0.1](https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1) | 本日最扎实的官方工程增量，直接关系到 Java Agent 的检索复用、记忆隔离和长流程恢复 |
+| 推荐 | [Amazon WorkSpaces agentic preview](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/) | 把模型、连接器、技能和审计放进已有桌面产品，是一条与「自建 Agent 运行时」不同的企业落地路径 |
+
+### 来源清单
+
+- 检索范围：2026-11-29 00:00:00 到 2026-11-29 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, aws.amazon.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | spring-ai-alibaba v2.1.0.1 | 2026-11-29（GitHub Published 2026-11-29T12:09:48Z，北京时间 20:09） | https://github.com/alibaba/spring-ai-alibaba/releases/tag/v2.1.0.1 |
+| 官方发布 | Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview) | 2026-11-29 | https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/ |
+| 开源发布（核验当日无新版本） | anthropics/claude-code releases | 最近可见 v2.1.332 于 2026-11-25 | https://github.com/anthropics/claude-code/releases |
+| 开源发布（核验当日无新版本） | spring-projects/spring-ai releases | 最近可见 v2.1.0 于 2026-11-20 | https://github.com/spring-projects/spring-ai/releases |
+| 官方 changelog（核验当日无条目） | Langfuse changelog | 最近可见条目至 2026-11-27 | https://langfuse.com/changelog/2026-11-27-ai-gateway-guardrails |
+| 论文聚合（核验当日无清单） | Hugging Face Daily Papers 2026-11-29 | 日期页未提供可核验的当日专属列表 | https://huggingface.co/papers/date/2026-11-29 |
+
 ## 2026-11-28
 
 ### 今日总览
