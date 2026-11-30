@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-11-30 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-11-30</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/11/">2026-11</a>
+          <span class="post-date">2026-11-30</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：11 月 30 日快照的 9 条新链接全部来自文章热榜，主线是把运行时治理写清楚：Java 侧讨论 Spring AI 2.0 的工具循环上收、线程池隔离和 MQ 选型，AI&#x2F;工具侧则把 Agent 拆成「一个循环 + 可恢复运行时」，收藏热榜本轮没有未见于 <code>seen_urls</code> 的新链接。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 9；跳过已见 111；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>后端热文继续复盘「监控看起来正常、系统其实被共享资源拖死」以及框架把控制权从模型实现里拿回来；前端关注 hover 触发布局抖动和组件拆分的范围膨胀；Agent 文把循环、调度和 Codex 运行时边界讲得更具体</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712409453094256682">Spring AI 2.0 GA 复盘</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658371636985891">订单接口 80ms 到 4s</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7712535963520892938">Agent 只有一个循环</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7713060527442116627">Codex 架构解析</a>；<a target="_blank" rel="noopener" href="https://juejin.cn/post/7711541606445023267">hover 里不要改布局属性</a></td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712409453094256682">Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 2 &#x2F; 藏 3 &#x2F; 阅 277</td>
+<td>以线上客服在 Spring AI 1.x 里连续调用退款接口、无法插入熔断的事故切入，说明 2.0 的关键不是多几个 API，而是把工具调用循环从 <code>ChatModel</code> 实现内部抽到 Advisor 链上，使记忆、重试和治理可以装配。文中给出 Boot 4.1 &#x2F; Framework 7 &#x2F; JDK 21 基线，并建议生产锁 2.0.x、不要急追 2.1 RC。适合正在从 1.x 升级或要把 Agent 运行时收进 Spring 的 Java 同学；版本坐标需按官方发布核对。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712409453094256682">https://juejin.cn/post/7712409453094256682</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658371636985891">监控指标全正常，订单接口从 80ms 涨到 4s 故障复盘</a></td>
+<td>Cosolar</td>
+<td>赞 2 &#x2F; 藏 4 &#x2F; 阅 212</td>
+<td>优惠券下游变慢后，订单接口超时，但 CPU、内存、GC 和数据库连接数都「正常」。根因是所有远程调用共用 <code>Executors.newFixedThreadPool</code>（无界队列），慢调用占满线程后拖垮无关请求。随后把线程池隔离并把核心线程加到 50，又与 HikariCP 的 20 个连接错配，多余线程只增加锁竞争。适合 Java 后端排障；先按依赖做舱壁隔离，再让线程数与连接池、超时预算匹配，而不是只看主机指标。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658371636985891">https://juejin.cn/post/7711658371636985891</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712980904230633507">别再背参数了：Kafka、RocketMQ、RabbitMQ 的设计取舍与生产级避坑指南</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 2 &#x2F; 藏 7 &#x2F; 阅 226</td>
+<td>作者用大促 8 万 TPS 时 RabbitMQ 堆积约 300 万条、消费者被打挂的经历，说明选型应先问「这条消息丢了要不要赔钱」：要赔钱偏向 RocketMQ，日志&#x2F;事件流用 Kafka，灵活路由用 RabbitMQ。并提醒混合选型很常见，已有中间件时不要为特性轻易引入第二套。适合做消息选型或复盘积压事故的后端；文中吞吐与堆积数字来自作者团队案例，落地时要按自身压测校准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712980904230633507">https://juejin.cn/post/7712980904230633507</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711541606445023267">一次 hover 卡顿排查：别在 :hover 里改布局属性</a></td>
+<td>这可不简单</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 341</td>
+<td>列表字段间快速移动鼠标时复制按钮显隐卡顿，注释掉按钮后仍卡。真正的问题是 <code>:hover</code> 里修改了 <code>white-space</code> &#x2F; <code>word-break</code>，触发文本重测和布局重排，并与命中测试互相反馈形成 hover 抖动。<code>opacity</code> &#x2F; <code>visibility</code> &#x2F; <code>transform</code> 更便宜。适合排查「只在悬停时卡」的前端同学；悬停态不要改会改变几何尺寸的属性。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711541606445023267">https://juejin.cn/post/7711541606445023267</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712880724412891177">一个小小的颜色选择器，差点让我开发出一个组件库来</a></td>
+<td>夕水</td>
+<td>赞 3 &#x2F; 藏 2 &#x2F; 阅 321</td>
+<td>作者把一个颜色选择器拆成近 16 个包，覆盖 core、样式、色板、色相&#x2F;透明度滑条、输入、预设色、色值模式和渐变编辑等，几乎做成一套插件化组件库。适合想看前端插件拆分和包边界的同学；也提醒功能范围很容易从「一个控件」膨胀成「一个库」，需要有意识地控制拆分成本。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712880724412891177">https://juejin.cn/post/7712880724412891177</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712535963520892938">Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活</a></td>
+<td>樊小肆</td>
+<td>赞 3 &#x2F; 藏 2 &#x2F; 阅 416</td>
+<td>作者以自研 DeepSeeker-Code（DeepSeek + CLI&#x2F;VSCode）说明：Agent 内核就是模型决定工具、引擎执行并回灌结果，直到不再调用工具。每一轮包含窗口治理、流式推理和按安全等级审批的工具执行，并扩展到 Hooks &#x2F; Skills &#x2F; MCP 与子代理。适合想从产品表象走进实现的人；文中工具名和结构来自该项目，不能直接等同于 Claude Code 或 Codex 的源码。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712535963520892938">https://juejin.cn/post/7712535963520892938</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710853195053350947">概率性计算的系统工程：从 Super-agent 与 Octop 看多 Agent 架构的收敛</a></td>
+<td>Cosolar</td>
+<td>赞 4 &#x2F; 藏 3 &#x2F; 阅 316</td>
+<td>认为模型能力越过阈值后，瓶颈转到并发调度、状态追踪和信任边界，并把聊天窗口、Router、Worker、Watchdog 映射到进程、调度器、执行进程和监理。强调上层只做分派、下层持有工具与记忆，以及「脑手分离」、凭据留在本地。适合设计多 Agent 控制面的同学；这是架构对照文，需回到 DeepSeek &#x2F; Octop 原项目核对本分细节。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710853195053350947">https://juejin.cn/post/7710853195053350947</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713060527442116627">Codex 架构解析：一条对话如何长成一个运行时系统</a></td>
+<td>HarmonSir</td>
+<td>赞 2 &#x2F; 藏 4 &#x2F; 阅 78</td>
+<td>沿 openai&#x2F;codex（Rust）的一次对话路径，说明它不是「CLI 里塞 prompt」，而是带边界的本地运行时：多入口走 JSON-RPC，thread&#x2F;session 有生命周期，ContextManager 做显式投影，工具经统一 ToolInvocation，JSONL rollout 做事实源、SQLite 做索引，memory 两阶段异步沉淀。适合读 Codex 源码或设计可恢复 Agent 运行时的人；分析锚定当时 main 分支，细节需对照当前代码。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713060527442116627">https://juejin.cn/post/7713060527442116627</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713002886972637222">Linux 电脑也能被 UU 远程连进去了：Linux PC 端内测上手，主控和被控我都试了</a></td>
+<td>倔强的石头_</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 81</td>
+<td>记录 UU 远程 Linux PC 端内测：可作主控和被控，当前要求 Ubuntu 18.04+ 的 64 位 GNOME 桌面，被控需接上可用显示器；无图形界面或其他桌面环境不在范围。限制与 Wayland 的截屏&#x2F;键鼠授权有关，锁屏后可能连不上，对端 iOS 需走 TestFlight。适合关心 Linux 远控可用性的读者；内测约束以官方说明为准，文中未放安装入口。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713002886972637222">https://juejin.cn/post/7713002886972637222</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：9</li>
+<li>因 <code>seen_urls</code> 跳过：111（只给数量；不要把已见文再展开成表行）</li>
+<li>同文多标签&#x2F;双榜出现：无（9 条新 URL 均只出现在文章热榜的单一标签槽）</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-11-30（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712409453094256682">https://juejin.cn/post/7712409453094256682</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>监控指标全正常，订单接口从 80ms 涨到 4s 故障复盘</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711658371636985891">https://juejin.cn/post/7711658371636985891</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>别再背参数了：Kafka、RocketMQ、RabbitMQ 的设计取舍与生产级避坑指南</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712980904230633507">https://juejin.cn/post/7712980904230633507</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>一次 hover 卡顿排查：别在 :hover 里改布局属性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7711541606445023267">https://juejin.cn/post/7711541606445023267</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>一个小小的颜色选择器，差点让我开发出一个组件库来</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712880724412891177">https://juejin.cn/post/7712880724412891177</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7712535963520892938">https://juejin.cn/post/7712535963520892938</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>概率性计算的系统工程：从 Super-agent 与 Octop 看多 Agent 架构的收敛</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7710853195053350947">https://juejin.cn/post/7710853195053350947</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Codex 架构解析：一条对话如何长成一个运行时系统</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713060527442116627">https://juejin.cn/post/7713060527442116627</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Linux 电脑也能被 UU 远程连进去了：Linux PC 端内测上手，主控和被控我都试了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7713002886972637222">https://juejin.cn/post/7713002886972637222</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
