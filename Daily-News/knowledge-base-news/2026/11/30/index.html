@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-11-30 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-11-30</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/11/">2026-11</a>
+          <span class="post-date">2026-11-30</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：11 月 30 日固定来源的可核验增量集中在阿里云开发者社区与腾讯云+社区——前者给出百炼 Qwen-MT「按形态翻译」的三条 CLI 路径，后者则讨论跨设备、跨 Agent 的任务编排（ATO v2.4.0）以及移动端 Agent 提交权的治理边界。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里巴巴、腾讯、字节跳动、百度、美团、京东、滴滴、网易、360、有赞等固定来源，以及掘金；并在固定来源内专项检索 Langfuse、LangChain&#x2F;LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>云厂商把多模态翻译收成按文本&#x2F;图片&#x2F;文档分流的 CLI，方便 Agent 直接出成品文件；社区同时把「多 Agent 分活」和「Agent 往主干推代码」拆开讨论——编排可以跨设备，但合并、权限和回滚必须先写死</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>百炼 CLI 的 <code>bl image translate</code> &#x2F; <code>omni translate</code> 适用边界与计费差异；ATO 把 Codex、Claude Code、DeepSeek Harness 分到不同机器后如何汇总检查项；移动端 Agent 落地前先核对分支保护、签名材料隔离和灰度回滚</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse、LangChain&#x2F;LangGraph、Code Graph、Spring Alibaba AI 在固定来源内未发现可确认属于该日的原文；Loop Engineering 无独立范式解读，但腾讯云+社区的 ATO v2.4.0 与移动端 Agent 提交治理文，可作为跨 Agent 编排与 Human-in-the-Loop 的工程实践信号</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>字节跳动技术博客、百度 FEX&#x2F;EFE&#x2F;开发者中心、美团技术团队、京东科技开发者&#x2F;凹凸实验室、滴滴技术博客、网易传媒知乎专栏、360 安全博客、有赞技术、腾讯技术工程&#x2F;AlloyTeam&#x2F;大讲堂、阿里技术（102.alibaba.com）、阿里中间件团队博客、语雀·阿里技术干货；掘金专项检索未发现可确认发布于 11-30 的 Langfuse&#x2F;LangChain&#x2F;Code Graph&#x2F;Spring Alibaba AI 原文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多模态翻译</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1792008">图片翻译与 PDF 翻译怎么做：三条命令按形态翻完</a></td>
+<td>2026-11-30</td>
+<td>阿里云开发者社区</td>
+<td>把文本、图片、文档&#x2F;音频拆成三条百炼 CLI 命令，强调出的是保留价格与版式的成品，而不是一段译文；并给出语言覆盖、残影&#x2F;串行和计费注意点</td>
+</tr>
+<tr>
+<td>Agent 编排</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797733">ATO v2.4.0｜跨设备、跨 Agent 的开源编程任务编排工具</a></td>
+<td>2026-11-30</td>
+<td>腾讯云+社区</td>
+<td>演示在 Mac 上用 Codex 拆需求、Ubuntu 上用 Claude Code 做 Linux 部分、本机 DeepSeek Harness 处理 macOS，再回到主任务核对改动、检查项与交付条件</td>
+</tr>
+<tr>
+<td>工程治理</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797785">AI 能自己写移动端了，可谁来管它提交的那一行</a></td>
+<td>2026-11-30</td>
+<td>腾讯云+社区</td>
+<td>以 Shopify Remote Dev 为引（该能力官方博文发布于 10-22，本文为当日评论），讨论协调式 Agent 在合并、权限边界和强制评审上的风险，并给出分支保护、CODEOWNERS 与回滚三条前提</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>百炼 CLI &#x2F; 翻译</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1792008">图片翻译与 PDF 翻译怎么做</a></td>
+<td><code>bl text translate</code> 钉术语；<code>bl image translate</code> 按张计费（约 0.003 元&#x2F;张）但小字易残影；文档走 omni&#x2F;全模态入口，输出是重构版式而非像素级还原</td>
+<td>需要让 Agent 批量处理菜单、公告、PDF 的应用与工具链同事</td>
+</tr>
+<tr>
+<td>移动端 Agent 治理</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797785">AI 能自己写移动端了，可谁来管它提交的那一行</a></td>
+<td>编译和测试只能证明「没坏」，不能证明「做对了」；签名、渠道和 CI 配置应隔离出 Agent 可写目录；管理员可绕过的分支保护等于没开</td>
+<td>准备把 Agent 写入 iOS&#x2F;Android 仓库的团队</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：当日固定来源没有新的 Langfuse&#x2F;LangChain&#x2F;Code Graph&#x2F;Spring Alibaba AI 落地文，但腾讯云+社区把「跨 Agent 分活」和「谁有权往主干推」写成了可执行的检查清单。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Loop Engineering &#x2F; 多 Agent 编排</td>
+<td>ATO v2.4.0 把不同 Agent 放到不同设备和工作负载上，主任务侧汇总 diff、检查与交付条件</td>
+<td>分活之后必须有统一的验收面；否则跨机并行只会把冲突推迟到合并时</td>
+</tr>
+<tr>
+<td>移动端提交治理</td>
+<td>社区文章强调协调层一旦拥有写仓库权限，风险就从「生成一段坏代码」变成「批量提交看起来没问题的改动」</td>
+<td>先写死权限目录和人类批准，再谈效率；支付、登录和历史包袱模块不要首批接入</td>
+</tr>
+<tr>
+<td>Langfuse &#x2F; LangChain &#x2F; Code Graph &#x2F; Spring Alibaba AI</td>
+<td>固定来源内未发现可核验更新</td>
+<td>不要把 GitHub 侧当日的 Langfuse 4.90.0、CodeGraph 1.6.7 或 11-27 的 spring-ai-alibaba 2.1.0 记成中文知识库已同步</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1792008">图片翻译与 PDF 翻译怎么做</a></td>
+<td>有可复制的 CLI 命令、模型分档和真实菜单&#x2F;公告耗时，适合直接接到 Agent 工作流</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797785">AI 能自己写移动端了，可谁来管它提交的那一行</a></td>
+<td>把 Agent 移动端开发的关键风险写到权限、合并和回滚，而不是模型评分</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797733">ATO v2.4.0</a></td>
+<td>适合已经在用多种编码 Agent、想把任务跨设备编排的同学对照自己的控制台设计</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-11-30 00:00:00 到 2026-11-30 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里云开发者社区、腾讯云+社区；并检索美团、字节、百度、京东、滴滴、网易、360、有赞、掘金及阿里&#x2F;腾讯其他固定渠道</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>图片翻译与 PDF 翻译怎么做：三条命令按形态翻完</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1792008">https://developer.aliyun.com/article/1792008</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>ATO v2.4.0｜跨设备、跨 Agent 的开源编程任务编排工具</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797733">https://cloud.tencent.com/developer/article/2797733</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>AI 能自己写移动端了，可谁来管它提交的那一行</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2797785">https://cloud.tencent.com/developer/article/2797785</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>社区综述（事件日期 2026-11-23）</td>
+<td>GLM-5.4 发布：首个 Loop Transformer 旗舰模型</td>
+<td>2026-11-30（文章发布；模型发布为相邻日期）</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1791955">https://developer.aliyun.com/article/1791955</a></td>
+</tr>
+<tr>
+<td>其余</td>
+<td>固定来源清单</td>
+<td>无新增</td>
+<td>未发现可确认属于该日的官方团队博文</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

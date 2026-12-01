@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-11-30 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-11-30</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/11/">2026-11</a>
+          <span class="post-date">2026-11-30</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：11 月 30 日的主线是「把超智能的能力门槛写成可共享的安全标准」，同时工程侧把 Agent 的可验证循环继续往工具链里收口——OpenAI 发表人类须保持对未来控制的立场书，Anthropic CEO 同日长文宣布将下一代预训练至少推迟六周；Claude Code 2.1.333、Langfuse 4.89&#x2F;4.90 与 AI Gateway 护栏、CodeGraph 1.6.7 则为编码 Agent 补上评审约定、流量护栏和 Codex 侧代码图谱上下文。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>头部实验室把「能力越过阈值必须先证明护栏」写成公开立场，OpenAI 提议以 perplexity 等为共享度量，Amodei 则主张立法阻断与 60–90 天 RSI 冷却，并主动推迟预训练；开发者工具把评审规则、护栏、代码图谱和多模型编排做成可检查的工程接口，而不是再发一个新模型</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>OpenAI 立场书中的能力阈值与可监测性要求；Amodei 文中的六周预训练推迟、14 天 RSI 试验与立法五原则；Claude Code 2.1.333 的 <code>REVIEW.md</code> 与可停单个 workflow agent；Langfuse AI Gateway 的决策模型&#x2F;外部审核护栏与 Bedrock IAM 角色；CodeGraph 1.6.7 为 Codex 增加 prompt hook</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code 当日发布 v2.1.333；Codex 仅见 <code>0.174.0-alpha.10</code> 预发布、未见稳定版；OpenClaw&#x2F;Hermes 未见稳定版当日发布（仅有 beta&#x2F;canary 信号，不作为重大稳定发布）；Spring AI、Spring Alibaba AI、LangChain&#x2F;LangGraph 未发现可核验当日新 release；Langfuse 连续发布 v4.89.0、v4.90.0 并更新 AI Gateway changelog；CodeGraph 发布 v1.6.7；Loop Engineering 无独立范式新文，但 Google Antigravity 的 Orchestrator&#x2F;<code>/swarm</code>+verifier、Claude Code 可停止单个 workflow agent 构成相邻工程信号；Cursor Skills 未见当日更新，Claude Code 则大幅扩展 mod&#x2F;plugin API</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>安全治理</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/people-must-remain-in-control-of-the-future">People must remain in control of the future</a></td>
+<td>2026-11-30</td>
+<td>官方发布</td>
+<td>OpenAI 提出两项原则：超智能相对人类的能力上限应随安全信心演化；越过连续能力阈值须先证明护栏到位，并建议以 perplexity 等作为共享度量，第一道门槛聚焦可监测性</td>
+</tr>
+<tr>
+<td>安全治理</td>
+<td><a target="_blank" rel="noopener" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">We Must Pace the Frontier, Part 2</a></td>
+<td>2026-11-30</td>
+<td>官方立场&#x2F;政策倡导</td>
+<td>Amodei 宣布将下一代模型预训练至少推迟六周（11 月至 1 月），并试验新模型训练后 14 天内不用于提升后续模型能力；同时勾勒风险评估、审计、嵌入式评估员、RSI 限速与能力阻断等立法原则</td>
+</tr>
+<tr>
+<td>安全研究</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/server-firmware-vulnerability">Finding and fixing an 18-year-old vulnerability in server firmware</a></td>
+<td>2026-11-30</td>
+<td>官方研究</td>
+<td>Anthropic 披露用未发布研究模型在 EDK II 网络启动驱动中发现 CVE-2026-97631（CVSS 4.0 评分 9.5），补丁已于 10 月 15 日合入参考实现；强调预启动固件漏洞的披露窗口与补丁落地周期不对称</td>
+</tr>
+<tr>
+<td>数据与隐私</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Opt out of AI training for Google Search history</a></td>
+<td>2026-11-30</td>
+<td>官方产品</td>
+<td>Google 推出 Search Services History 新开关：可保留 Search&#x2F;Maps&#x2F;Shopping 历史，同时选择未来活动不用于训练生成式模型，将在未来数月全球推开</td>
+</tr>
+<tr>
+<td>Agent 工程</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">How autonomous agents are reshaping software engineering</a></td>
+<td>2026-11-30</td>
+<td>官方工程访谈</td>
+<td>文章发布于当日，但 Gemini 4 Neon&#x2F;Hydrogen&#x2F;Carbon 与 Orchestrator、<code>/swarm</code>、Remote Agents 是近几周已落地能力的系统说明，不宜记成模型首发；Orchestrator 在 Terminal-Bench 4.0 上接近 Carbon 成功率，同时快 19%、少用 24% 配额</td>
+</tr>
+<tr>
+<td>科学研究</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/">Bringing climate risk into focus with GenFocal</a></td>
+<td>2026-11-30</td>
+<td>官方研究</td>
+<td>Google Research 开源 GenFocal：用整流流对齐无配对气候统计、再用条件扩散生成约 25 km、2 小时分辨率的区域天气轨迹，并发布代码、checkpoint 与评估集</td>
+</tr>
+<tr>
+<td>基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout">NVIDIA and Partners Power Israel’s AI Infrastructure Buildout</a></td>
+<td>2026-11-30</td>
+<td>官方新闻</td>
+<td>NVIDIA 与 Crusoe、Highrise AI、Nebius、SDS AI 宣布在以色列分阶段部署超过 20 万张 Blackwell&#x2F;Rubin GPU 的 AI factory，计划延伸至 2030 年</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/">Automation and more in GitHub Copilot for JetBrains</a></td>
+<td>2026-11-30</td>
+<td>官方 changelog</td>
+<td>Copilot for JetBrains 增加定时自动化任务（Preview）、在 Agent 中接入 Foundry&#x2F;Azure OpenAI 模型、会话可从 Copilot 应用续接到 IntelliJ；内置 JetBrains MCP 在 2026.1+ 达 GA，并停止支持 IDE 2025.2</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/">Claude Opus 4.8 (fast) deprecated on November 30, 2026</a></td>
+<td>2026-11-30</td>
+<td>官方 changelog</td>
+<td>GitHub 随 Anthropic 下线，在全部 Copilot 体验中移除 Claude Opus 4.8 (fast)，需改用仍受支持的最新 Claude Opus</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.90.0">Langfuse v4.90.0</a></td>
+<td>2026-11-30</td>
+<td>开源发布</td>
+<td>同一天还有 v4.89.0；4.90.0 为仪表盘、Metrics API v2、MCP 与 monitors 增加 billable-units 视图，并为 Bedrock 连接&#x2F;护栏支持 IAM 角色认证</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-openai-moderation-lakera-guard">Screen AI Gateway traffic with OpenAI Moderation and Lakera Guard</a></td>
+<td>2026-11-30</td>
+<td>官方 changelog</td>
+<td>AI Gateway 可把 OpenAI Moderation、Lakera Guard 接成外部护栏，用于拦截或记录有害内容、提示攻击、PII 与恶意链接</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-decision-model-guardrails">Use decision models as AI Gateway guardrails</a></td>
+<td>2026-11-30</td>
+<td>官方 changelog</td>
+<td>可在已有 OpenAI &#x2F; Vercel AI Gateway 连接上用任意 decision model 写是&#x2F;否问题，并按每问概率阈值阻断或记录请求与响应</td>
+</tr>
+<tr>
+<td>代码知识图谱</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7">CodeGraph v1.6.7</a></td>
+<td>2026-11-30</td>
+<td>开源发布</td>
+<td><code>codegraph install</code> 可为 Codex CLI 安装与 Claude Code 同类的 prompt hook，在模型选工具前注入相关代码；并改进 JS&#x2F;TS 配置项&#x2F;翻译键发现，超大类查找约快 3 倍。升级后需 <code>codegraph index</code> 重建索引</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">Claude Code v2.1.333</a></td>
+<td>2026-11-30</td>
+<td>开源发布</td>
+<td><code>/code-review</code> 遵循仓库根目录 <code>REVIEW.md</code>；工作流中可停止单个仍在运行的 agent；并大幅扩展 mod&#x2F;plugin API（OTel 事件、流式 HTTP、会话 load&#x2F;rewind、compare-and-set 文件写入等）</td>
+</tr>
+<tr>
+<td>企业落地</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/business/customer-stories/netomi-2026/">Netomi unlocks the agentic web for the enterprise</a></td>
+<td>2026-11-30</td>
+<td>官方客户案例</td>
+<td>Netomi 用 OpenAI 模型构建 ADX Studio，按会话信号实时整形企业数字体验，并提供 Cortex 控制面与上线前模拟器；属客户故事，不是新模型发布</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 编排</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">How agents are reshaping software engineering</a></td>
+<td>任务中途动态换模型（Carbon 规划&#x2F;校验，Hydrogen 执行）；<code>/swarm</code> 在隔离工作区并行修改并由 verifier 跑测试；仓库要提供快测试、清晰 lint 与可复用 skills 才能让 Agent 自纠</td>
+<td>正在把多 Agent 和工作流引入现有代码库的工程团队</td>
+</tr>
+<tr>
+<td>固件安全</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/server-firmware-vulnerability">Finding and fixing an 18-year-old vulnerability in server firmware</a></td>
+<td>PXE 启动窗口内伪造 ICMP 可在 OS&#x2F;Secure Boot 之前执行代码；AI 辅助发现与补丁速度远快于设备固件推送周期</td>
+<td>数据中心、预启动网络与安全研究同事</td>
+</tr>
+<tr>
+<td>代码图谱</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7">CodeGraph v1.6.7 发布说明</a></td>
+<td>Codex prompt hook 需在 Codex 中用 <code>/hooks</code> 审阅后才会生效；<code>codegraph_explore</code> 可按配置项名称或注释定位字段</td>
+<td>同时使用 Codex 与本地代码图谱的开发者</td>
+</tr>
+<tr>
+<td>LLM 网关护栏</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-decision-model-guardrails">Langfuse AI Gateway changelog</a></td>
+<td>决策模型护栏按问题设概率阈值；Bedrock 可用 IAM 角色代替 API key</td>
+<td>已把流量接到 Langfuse Gateway 的平台团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当日工程增量不在 LangChain&#x2F;LangGraph 发版，而在「把循环、护栏和代码上下文做成可检查接口」——网关侧增加可插拔审核，编码 Agent 侧补上评审约定、单 agent 停机和 Codex 的图谱 hook。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Langfuse &#x2F; 网关护栏</td>
+<td>v4.89.0 为 AI Gateway 增加 JSON&#x2F;SSE 响应护栏与提示注入模板；v4.90.0 补齐计费单位视图，并支持 Bedrock IAM 角色；changelog 同时接入 OpenAI Moderation、Lakera Guard 与 decision-model 护栏</td>
+<td>护栏应作为网关策略而不是散落在应用代码里；云上连接优先走角色认证，并把拦截原因计进可观测指标</td>
+</tr>
+<tr>
+<td>Claude Code 工作流</td>
+<td>2.1.333 允许停止工作流中的单个 agent，其余继续；<code>REVIEW.md</code> 把本地 <code>/code-review</code> 的标准放到仓库默认分支</td>
+<td>多 agent 工作流要能按角色中止，而不是只能杀整个会话；评审标准应进仓库而不是只留在聊天里</td>
+</tr>
+<tr>
+<td>Code Graph × Codex</td>
+<td>v1.6.7 让 Codex 在选工具前先拿到相关代码上下文，查询路径对超大类不再全量展开</td>
+<td>图谱要进 prompt hook，而不是只做事后检索；升级后必须重建索引，hook 要经人工审阅</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>未见 <code>/goal</code>、<code>/loop</code> 或 Ralph loop 的独立官方新文；相邻信号是 Antigravity 的 Orchestrator&#x2F;<code>/swarm</code>+verifier，以及 Claude Code 对单个 workflow agent 的可控停止</td>
+<td>闭环的关键仍是独立校验与可中止，而不是再加一层提示词</td>
+</tr>
+<tr>
+<td>LangChain &#x2F; LangGraph</td>
+<td>未发现 2026-11-30 可核验的官方 changelog 或 GitHub release</td>
+<td>不要把 11 月 20–25 日已出现的 1.2.24 &#x2F; cli 0.4.44 等记入本日</td>
+</tr>
+<tr>
+<td>Spring AI &#x2F; Spring Alibaba AI</td>
+<td>未发现当日新 release；spring-ai-alibaba 2.1.0.0 发布于 11-27</td>
+<td>继续以既有 2.1 线为基准，等待官方或 java2ai 同步</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/people-must-remain-in-control-of-the-future">People must remain in control of the future</a></td>
+<td>当日最完整的官方安全立场，直接给出阈值、可监测性与共享标准的操作化提议</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">We Must Pace the Frontier, Part 2</a></td>
+<td>把「推迟训练」写成可核对的组织动作（人员调动、隔离集群、14 天冷却），并给出立法原则草案</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">Claude Code v2.1.333</a> &#x2F; <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">changelog</a></td>
+<td>对依赖 <code>/code-review</code>、plugin 和多 agent 工作流的团队，是可立即落地的接口变更清单</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7">CodeGraph v1.6.7</a></td>
+<td>首次把 Codex 推进与 Claude Code 对称的「提问前注入代码图谱」路径</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/">GenFocal</a></td>
+<td>展示无配对气候模拟如何用生成模型做区域风险下缩放，并附开源代码</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-11-30 00:00:00 到 2026-11-30 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：openai.com, darioamodei.com, anthropic.com, blog.google, research.google, nvidianews.nvidia.com, github.blog, github.com, langfuse.com, code.claude.com, techcrunch.com, arxiv.org, huggingface.co</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>People must remain in control of the future</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/people-must-remain-in-control-of-the-future">https://openai.com/index/people-must-remain-in-control-of-the-future</a></td>
+</tr>
+<tr>
+<td>官方立场</td>
+<td>We Must Pace the Frontier, Part 2</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Finding and fixing an 18-year-old vulnerability in server firmware</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/server-firmware-vulnerability">https://www.anthropic.com/research/server-firmware-vulnerability</a></td>
+</tr>
+<tr>
+<td>官方产品</td>
+<td>Opt out of AI training for Google Search history</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">https://blog.google/products-and-platforms/products/search/search-services-history-controls/</a></td>
+</tr>
+<tr>
+<td>官方工程访谈</td>
+<td>How agents are reshaping software engineering</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Bringing climate risk into focus with GenFocal</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/">https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/</a></td>
+</tr>
+<tr>
+<td>官方新闻</td>
+<td>NVIDIA and Partners Power Israel’s AI Infrastructure Buildout</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout">https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Automation and more in GitHub Copilot for JetBrains</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/">https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Claude Opus 4.8 (fast) deprecated on November 30, 2026</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/">https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.90.0</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.90.0">https://github.com/langfuse/langfuse/releases/tag/v4.90.0</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Screen AI Gateway traffic with OpenAI Moderation and Lakera Guard</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-openai-moderation-lakera-guard">https://langfuse.com/changelog/2026-11-30-ai-gateway-openai-moderation-lakera-guard</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Use decision models as AI Gateway guardrails</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-decision-model-guardrails">https://langfuse.com/changelog/2026-11-30-ai-gateway-decision-model-guardrails</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Connect Amazon Bedrock to the AI Gateway with an IAM role</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-11-30-ai-gateway-bedrock-iam-role">https://langfuse.com/changelog/2026-11-30-ai-gateway-bedrock-iam-role</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>CodeGraph v1.6.7</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7">https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.333</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333">https://github.com/anthropics/claude-code/releases/tag/v2.1.333</a></td>
+</tr>
+<tr>
+<td>官方客户案例</td>
+<td>Netomi unlocks the agentic web for the enterprise</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/business/customer-stories/netomi-2026/">https://openai.com/business/customer-stories/netomi-2026/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/">https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>OpenAI echoes Anthropic’s call to pace AI, minus the details</td>
+<td>2026-11-30</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
