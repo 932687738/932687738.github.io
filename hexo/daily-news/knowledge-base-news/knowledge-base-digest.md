@@ -2,6 +2,67 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-11-30
+
+### 今日总览
+
+**一句话结论**：11 月 30 日固定来源的可核验增量集中在阿里云开发者社区与腾讯云+社区——前者给出百炼 Qwen-MT「按形态翻译」的三条 CLI 路径，后者则讨论跨设备、跨 Agent 的任务编排（ATO v2.4.0）以及移动端 Agent 提交权的治理边界。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里巴巴、腾讯、字节跳动、百度、美团、京东、滴滴、网易、360、有赞等固定来源，以及掘金；并在固定来源内专项检索 Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering |
+| 核心趋势 | 云厂商把多模态翻译收成按文本/图片/文档分流的 CLI，方便 Agent 直接出成品文件；社区同时把「多 Agent 分活」和「Agent 往主干推代码」拆开讨论——编排可以跨设备，但合并、权限和回滚必须先写死 |
+| 可直接关注 | 百炼 CLI 的 `bl image translate` / `omni translate` 适用边界与计费差异；ATO 把 Codex、Claude Code、DeepSeek Harness 分到不同机器后如何汇总检查项；移动端 Agent 落地前先核对分支保护、签名材料隔离和灰度回滚 |
+| 专项检索结论 | Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI 在固定来源内未发现可确认属于该日的原文；Loop Engineering 无独立范式解读，但腾讯云+社区的 ATO v2.4.0 与移动端 Agent 提交治理文，可作为跨 Agent 编排与 Human-in-the-Loop 的工程实践信号 |
+| 未发现更新 | 字节跳动技术博客、百度 FEX/EFE/开发者中心、美团技术团队、京东科技开发者/凹凸实验室、滴滴技术博客、网易传媒知乎专栏、360 安全博客、有赞技术、腾讯技术工程/AlloyTeam/大讲堂、阿里技术（102.alibaba.com）、阿里中间件团队博客、语雀·阿里技术干货；掘金专项检索未发现可确认发布于 11-30 的 Langfuse/LangChain/Code Graph/Spring Alibaba AI 原文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 多模态翻译 | [图片翻译与 PDF 翻译怎么做：三条命令按形态翻完](https://developer.aliyun.com/article/1792008) | 2026-11-30 | 阿里云开发者社区 | 把文本、图片、文档/音频拆成三条百炼 CLI 命令，强调出的是保留价格与版式的成品，而不是一段译文；并给出语言覆盖、残影/串行和计费注意点 |
+| Agent 编排 | [ATO v2.4.0｜跨设备、跨 Agent 的开源编程任务编排工具](https://cloud.tencent.com/developer/article/2797733) | 2026-11-30 | 腾讯云+社区 | 演示在 Mac 上用 Codex 拆需求、Ubuntu 上用 Claude Code 做 Linux 部分、本机 DeepSeek Harness 处理 macOS，再回到主任务核对改动、检查项与交付条件 |
+| 工程治理 | [AI 能自己写移动端了，可谁来管它提交的那一行](https://cloud.tencent.com/developer/article/2797785) | 2026-11-30 | 腾讯云+社区 | 以 Shopify Remote Dev 为引（该能力官方博文发布于 10-22，本文为当日评论），讨论协调式 Agent 在合并、权限边界和强制评审上的风险，并给出分支保护、CODEOWNERS 与回滚三条前提 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 百炼 CLI / 翻译 | [图片翻译与 PDF 翻译怎么做](https://developer.aliyun.com/article/1792008) | `bl text translate` 钉术语；`bl image translate` 按张计费（约 0.003 元/张）但小字易残影；文档走 omni/全模态入口，输出是重构版式而非像素级还原 | 需要让 Agent 批量处理菜单、公告、PDF 的应用与工具链同事 |
+| 移动端 Agent 治理 | [AI 能自己写移动端了，可谁来管它提交的那一行](https://cloud.tencent.com/developer/article/2797785) | 编译和测试只能证明「没坏」，不能证明「做对了」；签名、渠道和 CI 配置应隔离出 Agent 可写目录；管理员可绕过的分支保护等于没开 | 准备把 Agent 写入 iOS/Android 仓库的团队 |
+
+### 工程实践归纳
+
+**总体判断**：当日固定来源没有新的 Langfuse/LangChain/Code Graph/Spring Alibaba AI 落地文，但腾讯云+社区把「跨 Agent 分活」和「谁有权往主干推」写成了可执行的检查清单。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Loop Engineering / 多 Agent 编排 | ATO v2.4.0 把不同 Agent 放到不同设备和工作负载上，主任务侧汇总 diff、检查与交付条件 | 分活之后必须有统一的验收面；否则跨机并行只会把冲突推迟到合并时 |
+| 移动端提交治理 | 社区文章强调协调层一旦拥有写仓库权限，风险就从「生成一段坏代码」变成「批量提交看起来没问题的改动」 | 先写死权限目录和人类批准，再谈效率；支付、登录和历史包袱模块不要首批接入 |
+| Langfuse / LangChain / Code Graph / Spring Alibaba AI | 固定来源内未发现可核验更新 | 不要把 GitHub 侧当日的 Langfuse 4.90.0、CodeGraph 1.6.7 或 11-27 的 spring-ai-alibaba 2.1.0 记成中文知识库已同步 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [图片翻译与 PDF 翻译怎么做](https://developer.aliyun.com/article/1792008) | 有可复制的 CLI 命令、模型分档和真实菜单/公告耗时，适合直接接到 Agent 工作流 |
+| 推荐 | [AI 能自己写移动端了，可谁来管它提交的那一行](https://cloud.tencent.com/developer/article/2797785) | 把 Agent 移动端开发的关键风险写到权限、合并和回滚，而不是模型评分 |
+| 延伸 | [ATO v2.4.0](https://cloud.tencent.com/developer/article/2797733) | 适合已经在用多种编码 Agent、想把任务跨设备编排的同学对照自己的控制台设计 |
+
+### 来源清单
+
+- 检索范围：2026-11-30 00:00:00 到 2026-11-30 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区；并检索美团、字节、百度、京东、滴滴、网易、360、有赞、掘金及阿里/腾讯其他固定渠道
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 图片翻译与 PDF 翻译怎么做：三条命令按形态翻完 | 2026-11-30 | https://developer.aliyun.com/article/1792008 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | ATO v2.4.0｜跨设备、跨 Agent 的开源编程任务编排工具 | 2026-11-30 | https://cloud.tencent.com/developer/article/2797733 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | AI 能自己写移动端了，可谁来管它提交的那一行 | 2026-11-30 | https://cloud.tencent.com/developer/article/2797785 |
+| 阿里巴巴 | 阿里云开发者社区 | 社区综述（事件日期 2026-11-23） | GLM-5.4 发布：首个 Loop Transformer 旗舰模型 | 2026-11-30（文章发布；模型发布为相邻日期） | https://developer.aliyun.com/article/1791955 |
+| 其余 | 固定来源清单 | 无新增 | 未发现可确认属于该日的官方团队博文 | - | - |
+
 ## 2026-11-29
 
 ### 今日总览
