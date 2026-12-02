@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-01 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-01</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-01</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 1 日的主线是把前沿模型送进企业已有的云治理边界，同时科研与开源侧把能力收成可本地运行或可自建训练环境的工件——OpenAI Daybreak 网防模型与 Anthropic Claude Managed Agents 登陆 Amazon Bedrock；Google 发布 CellGemma 并给 Antigravity 加上可追溯的文献工作流；Langfuse 网关接到阿里云与 Azure Entra ID，LangGraph 修好了工具事件流；阶跃发布 Step 5，Allen AI 开源 DR Tulu 2。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>云厂商把 Claude 托管 Agent 与 OpenAI 网防模型放进 IAM、CloudTrail 和零操作员推理边界，而不是再发一个裸模型；Google 把细胞响应预测和文献核验做成可本地或可追溯的科研工具；可观测性与编排层补的是网关身份、国产模型路由和工具流式，中文开源则强调更少 token 做出日常工作</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Bedrock 上 Daybreak Red&#x2F;Blue 的资格准入、Private Safety Processing 与 Continuum 漏洞优先级；Claude Managed Agents 预览的 IAM&#x2F;计费模型；CellGemma 在单卡工作站上的虚拟筛选；Langfuse AI Gateway 的阿里云与 Entra ID 接入；LangGraph 1.2.25 仅用 <code>stream_mode=&quot;tools&quot;</code> 即可直播工具事件；Step 5 与 DR Tulu 2 的效率与开源训练环境</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code 无上海时区内稳定版（v2.1.334 的 GitHub Published 为 2026-12-01T22:12:28Z，已落入 12-02 06:12 Asia&#x2F;Shanghai，不记入本日）；Codex 仅见 <code>0.174.0-alpha</code> 预发布、未见稳定版；OpenClaw 于当日 09:34 Asia&#x2F;Shanghai 发布标签为 v2026.11.13 的稳定维护版；Hermes 稳定版 v0.23.5 发布于 11-28，当日仅有 canary，不作为重大稳定发布；Spring AI、Spring Alibaba AI 无当日新 release（周报回顾了 2.1，alibaba 2.1.0.1 为 11-29）；Langfuse changelog 标注 2026-12-01（统一 Trace&#x2F;Session 视图、阿里云 Model Studio、Azure Entra ID），GitHub tag v4.91.0 发布于 12-02 01:23 Asia&#x2F;Shanghai，属相邻日期；LangGraph 发布 1.2.25（23:43 Asia&#x2F;Shanghai）；Code Graph 无当日 release；Loop Engineering 无独立范式新文，Claude Managed Agents 与 OpenClaw 发版构成相邻工程信号；Cursor&#x2F;Codex&#x2F;Claude Skills 未见当日官方更新；Claude Team 的 Chat+Cowork 统一体验按事先公布的计划于 12-01 默认开启，不是新功能首发</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业安全</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI and AWS expand partnership at re:Invent</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>合格客户可在 Bedrock 使用 Daybreak Red（GPT-6 Cyber）与 Daybreak Blue（GPT-6 Sol&#x2F;Luna）做授权防御安全；与 AWS Continuum 联通后可按环境证据排漏洞优先级，并把发现带进 Codex；另提供面向关键行业客户的积分与联合 FDE</td>
+</tr>
+<tr>
+<td>企业安全</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/">Daybreak Red&#x2F;Blue models on Amazon Bedrock</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>AWS 同步说明：GPT-6 Cyber 在 ExploitGym 上为 48.5%，相对 GPT-5.6 Cyber 的 32.1% 提升约 51%；推理在芯片级零操作员访问（ZOA）下运行，Private Safety Processing 预览把安全审查留存放到客户自己的 S3&#x2F;KMS</td>
+</tr>
+<tr>
+<td>Agent 平台</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">Claude Managed Agents for Amazon Bedrock is now available in preview</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>AWS 运营、按 IAM 控权、用 CloudTrail&#x2F;CloudWatch 审计的托管 Claude Agent 预览上线 14 个区域；工具与代码跑在客户账号内，不另收托管费，只付模型和资源费用。Claude 平台 release notes 同日记载</td>
+</tr>
+<tr>
+<td>产品发布</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">You can now use Claude by talking to your Apple Watch</a></td>
+<td>2026-12-01</td>
+<td>技术媒体</td>
+<td>TechCrunch 报道当日上线全计划（含 Free）的 Apple Watch 语音应用；需 watchOS 26 与已登录的最新 iOS Claude。官方说明见 <a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">Claude Help Center</a>（企业默认关闭，HIPAA&#x2F;CMEK&#x2F;FERPA 等不可用）</td>
+</tr>
+<tr>
+<td>科学研究</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma: Predicting cell responses to help accelerate cancer research</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>DeepMind 开源基于 Gemma 4 E4B 的轻量细胞响应模型，可在单张工作站 GPU 上对药物、细胞因子、CRISPR 和真实治疗做虚拟筛选；合作实验室已用预测找到使耐药肿瘤细胞重新对 CAR T 敏感的候选药，并在实验中验证</td>
+</tr>
+<tr>
+<td>科研工具</td>
+<td><a target="_blank" rel="noopener" href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Accurate scientific data curation and citation verification with Google Antigravity</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>Antigravity 新增 Dataset Curator 与 Citation Checker：从论文、图表和补充材料抽取带出处的数据，并核对参考文献是否支撑正文论断；同时改进 Paper Finder 以级联获取开放获取全文</td>
+</tr>
+<tr>
+<td>产品发布</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/">Ask Family Link: Manage parental controls just by asking</a></td>
+<td>2026-12-01</td>
+<td>官方产品</td>
+<td>Family Link 内置 Gemini 助手，可用自然语言改锁屏、downtime 等设置并解释孩子的使用习惯；先在美国英语推出，儿童屏幕数据不用于训练生成式模型。同日 <a target="_blank" rel="noopener" href="https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/">December Android Drop</a> 也收录该项，并加入 Android Auto 上的 Gemini 邮件&#x2F;日历</td>
+</tr>
+<tr>
+<td>基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/wireless-networks-physical-ai/">NVIDIA Advances Wireless Networks as Platforms for Physical AI</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>开源 Aerial Sense：从 5G&#x2F;未来 6G 信号中做感知、跟踪与定位，官方称 Neural MTI 检测精度较非加速通感方案高约 1.4 倍，并配数据集与样例</td>
+</tr>
+<tr>
+<td>科研工具</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/geonemo-open-toolkit/">NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence</a></td>
+<td>2026-12-01</td>
+<td>官方发布</td>
+<td>开源地理空间 Agent 工具包，含 skills、cuGeo&#x2F;cuRF 加速库和调参工具，面向卫星数据上的火灾与灾害响应；AWS、Esri、Cesium 等在探索落地</td>
+</tr>
+<tr>
+<td>基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/">NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction</a></td>
+<td>2026-12-01</td>
+<td>官方研究</td>
+<td>用面向推理的 Groq 3 LPX 做量子纠错译码，官方称准确率最高约 5 倍、速度近 14 倍，并可减少 20% 以上物理量子比特需求</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-ai-gateway-alibaba-cloud">Call Alibaba Cloud models through the AI Gateway</a></td>
+<td>2026-12-01</td>
+<td>官方 changelog</td>
+<td>Langfuse AI Gateway 可接入阿里云 Model Studio，路由 Qwen 等托管模型。同日还有 <a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-ai-gateway-azure-entra-id">Azure Entra ID</a> 与 <a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-unified-trace-session-view">统一 Trace&#x2F;Session 视图</a>。GitHub tag v4.91.0 发布于次日 01:23 Asia&#x2F;Shanghai，属相邻日期</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.25">langgraph&#x3D;&#x3D;1.2.25</a></td>
+<td>2026-12-01</td>
+<td>开源发布</td>
+<td>在写入前为 <code>add_messages</code> 与 StateGraph 输入补全 message id；仅 <code>stream_mode=&quot;tools&quot;</code> 即可直播工具事件，并把 <code>&quot;tools&quot;</code> 加入公开 <code>StreamMode</code> 类型。Published 2026-12-01T15:43:20Z（23:43 Asia&#x2F;Shanghai）</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.13">OpenClaw v2026.11.13</a></td>
+<td>2026-12-01</td>
+<td>开源发布</td>
+<td>版本号为 2026.11.13，但 GitHub Published 为 2026-12-01T01:34:06Z（09:34 Asia&#x2F;Shanghai）的稳定维护发布，含 706 commits &#x2F; 511 PRs，并同步 npm <code>openclaw@2026.11.13</code></td>
+</tr>
+<tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://www.stepfun.com/step-5/">Introducing Step 5</a></td>
+<td>2026-12-01</td>
+<td>官方发布&#x2F;中文补充</td>
+<td>阶跃旗舰 Step 5 面向 agentic work：Artificial Analysis 智能指数 40（Preview 为 29），输出 token 减少 53%，加权 API 成本降 36%；Terminal-Bench 4.1 成功率 44.4%，并在 12 个编码 harness 上平均通过率从 59.8% 升至 69.2%。页面写 “Today, we’re releasing”，日期由当日中文报道交叉验证</td>
+</tr>
+<tr>
+<td>开源研究</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/allenai/dr-tulu2">Introducing DR Tulu 2</a></td>
+<td>2026-12-01</td>
+<td>开源发布</td>
+<td>Allen AI 发布 4B 开源 deep research agent 与 DR-Anything 框架，可离线生成可自持的检索训练环境，避免把训练搜索外包给商业 API；官方称在 10 项基准中的 9 项对开源 DR agent 领先</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668">White House seeking to codify AI accords</a></td>
+<td>2026-12-01</td>
+<td>技术媒体</td>
+<td>POLITICO 报道白宫希望把科技公司此前自愿承诺写得更正式，任务组报告预计 2 月；当日未见成文规则或官方文件，只作政策动向，不作为已落地监管</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业网防 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI–AWS 合作说明</a> 与 <a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/">Bedrock Daybreak 公告</a></td>
+<td>Daybreak 需 OpenAI 资格审批后再在 AWS 开通；PSP 预览把自动安全审查留存在客户桶中；Continuum 用网络路径与权限证据判断漏洞是否真正可利用</td>
+<td>已在 AWS 上做应用安全与补丁流转的团队</td>
+</tr>
+<tr>
+<td>托管编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">Claude Managed Agents 预览公告</a></td>
+<td>数据不出 AWS、IAM 控每次会话；无额外托管费；适合遗留系统现代化、安全事件与取证等长任务</td>
+<td>希望 Agent 跑在现有 AWS 账号与审计体系里的平台组</td>
+</tr>
+<tr>
+<td>科研 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Antigravity 文献工作流</a></td>
+<td>先与人共同定义 JSON schema，再并行子 Agent 抽取并保留原文坐标；Citation Checker 同时核书目与论断支撑</td>
+<td>做综述、meta-analysis 或需要防幻觉引用的科研工程</td>
+</tr>
+<tr>
+<td>LLM 网关</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-ai-gateway-alibaba-cloud">Langfuse 阿里云与 Entra ID changelog</a></td>
+<td>同一网关可接 Model Studio 与 Azure 企业身份；统一视图里可在 Trace 与 Session 之间切换 Messages&#x2F;树&#x2F;时间线</td>
+<td>已把流量接到 Langfuse Gateway、需要国产模型或 Azure 身份的团队</td>
+</tr>
+<tr>
+<td>开源 DR 训练</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/allenai/dr-tulu2">DR Tulu 2 与 DR-Anything</a></td>
+<td>从文档集和种子问题生成本地检索语料与评分标准，把搜索从训练环里的第三方 API 拿出来</td>
+<td>要自建 deep research 训练环境的研究与平台团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当日工程增量集中在「把 Agent 放进可审计的云边界」和「让编排&#x2F;网关接口更可检查」，LangGraph 只发了一版偏流式与 message id 的补丁，Loop 范式本身没有新文。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>云上托管 Agent</td>
+<td>Claude Managed Agents 预览由 AWS 运营，IAM 控权，工具跑在客户账号</td>
+<td>长任务 Agent 的第一问题往往是数据与鉴权边界，而不是再包一层框架</td>
+</tr>
+<tr>
+<td>网防闭环</td>
+<td>Daybreak 与 Continuum、Codex 打通：先判断漏洞是否可利用，再生成并验证补丁</td>
+<td>安全 Agent 应把「环境证据」和「补丁是否保持原有行为」放进同一条可人工合并的链路</td>
+</tr>
+<tr>
+<td>LangGraph 流式</td>
+<td>1.2.25 允许只开 tools 模式就直播工具事件，并在持久化前补齐 message id</td>
+<td>前端与评测若依赖工具事件，不必再叠一层自定义 stream mode</td>
+</tr>
+<tr>
+<td>可观测性网关</td>
+<td>Langfuse 增加阿里云路由、Azure Entra ID，并统一 Trace&#x2F;Session 布局</td>
+<td>多云模型路由和身份应收口在网关，而不是每个应用自己拼连接器</td>
+</tr>
+<tr>
+<td>开源 Agent 发布</td>
+<td>OpenClaw 维护版在 12-01 才挂上 2026.11.13 标签；Claude Code 2.1.334 已落到 12-02 上海时间</td>
+<td>记日时以 GitHub Published 转 Asia&#x2F;Shanghai 为准，不要只看 tag 名字或日历日 UTC</td>
+</tr>
+<tr>
+<td>Step &#x2F; DR 效率</td>
+<td>Step 5 把 token 效率写进编码与办公指标；DR Tulu 2 用模拟检索环境降低训练成本</td>
+<td>评模型不要只看成功率，把单任务 token&#x2F;费用和训练环境是否可自持算进去</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI and AWS expand partnership at re:Invent</a></td>
+<td>把网防模型、漏洞优先级和补丁验证放进同一条企业工作流，是当日最完整的官方说明</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma 官方介绍</a></td>
+<td>轻量开源模型 + 实验室验证案例，适合看「预测如何进入实验优先级」</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">Claude Managed Agents 预览</a></td>
+<td>讲清托管 Agent 的责任边界、区域与计费，避免把它理解成新的 Claude 模型</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/allenai/dr-tulu2">DR Tulu 2</a></td>
+<td>说明为什么 deep research 的训练瓶颈常在搜索 API，而不在算力</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://www.stepfun.com/step-5/">Step 5</a></td>
+<td>同时给出智能指数、token 与多 harness 通过率，便于和 Preview 对照</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Antigravity 文献工作流</a></td>
+<td>适合把「带出处的抽取」和「引用是否支撑论断」做成科研 Agent 的标准动作</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.25">LangGraph 1.2.25</a></td>
+<td>短小发布说明，直接对应流式工具事件的工程坑</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-01 00:00:00 到 2026-12-01 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：openai.com, aws.amazon.com, platform.claude.com, support.claude.com, techcrunch.com, blog.google, deepmind.google, blogs.nvidia.com, langfuse.com, github.com, spring.io, stepfun.com, huggingface.co, politico.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>OpenAI and AWS expand partnership at re:Invent</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/openai-aws-reinvent-2026/">https://openai.com/index/openai-aws-reinvent-2026/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Daybreak Red&#x2F;Blue on Amazon Bedrock</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/">https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude Managed Agents for Amazon Bedrock preview</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/">https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude Platform release notes（12-01 条）</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://platform.claude.com/docs/en/release-notes/overview">https://platform.claude.com/docs/en/release-notes/overview</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Claude for Apple Watch</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/</a></td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td>Use Claude for Apple Watch</td>
+<td>2026-12-01（帮助中心，与媒体报道交叉）</td>
+<td><a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>CellGemma</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Antigravity scientific literature workflows</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</a></td>
+</tr>
+<tr>
+<td>官方产品</td>
+<td>Ask Family Link</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/">https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/</a></td>
+</tr>
+<tr>
+<td>官方产品</td>
+<td>December Android Drop 2026</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/">https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>NVIDIA Aerial Sense</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/wireless-networks-physical-ai/">https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>NVIDIA GeoNeMo</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/geonemo-open-toolkit/">https://blogs.nvidia.com/blog/geonemo-open-toolkit/</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Groq 3 LPX quantum error correction</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/">https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Langfuse AI Gateway 阿里云</td>
+<td>2026-12-01（tag v4.91.0 为相邻日期&#x2F;12-02 01:23 Asia&#x2F;Shanghai）</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-ai-gateway-alibaba-cloud">https://langfuse.com/changelog/2026-12-01-ai-gateway-alibaba-cloud</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Langfuse AI Gateway Azure Entra ID</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-ai-gateway-azure-entra-id">https://langfuse.com/changelog/2026-12-01-ai-gateway-azure-entra-id</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Langfuse unified trace and session view</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-01-unified-trace-session-view">https://langfuse.com/changelog/2026-12-01-unified-trace-session-view</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>LangGraph 1.2.25</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.2.25">https://github.com/langchain-ai/langgraph/releases/tag/1.2.25</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.11.13（发布于 12-01）</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.13">https://github.com/openclaw/openclaw/releases/tag/v2026.11.13</a></td>
+</tr>
+<tr>
+<td>官方周报</td>
+<td>This Week in Spring - December 1st, 2026</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026/">https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Step 5</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://www.stepfun.com/step-5/">https://www.stepfun.com/step-5/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>DR Tulu 2</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/allenai/dr-tulu2">https://huggingface.co/blog/allenai/dr-tulu2</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>White House seeking to codify AI accords</td>
+<td>2026-12-01</td>
+<td><a target="_blank" rel="noopener" href="https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668">https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
