@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-02 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-02</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-02</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 2 日的主线是实时语音与可委派的持续 Agent 同时走向更大范围可用，同时安全与治理把「逻辑漏洞审查」「使用方式与福祉」和「生成式滥用禁令」写成可核对的原文——Google 发布 Gemini 4 Live &#x2F; Live Translate，OpenAI 把 dots 扩到 Plus 并加深 Salesforce 工作流，Anthropic 给出逻辑漏洞评测与用户福祉研究，欧盟 AI Act 的 nudification 禁令同日生效；开源侧则落下 Claude Code 2.1.334（上海时区）、Codex 0.173.0、OpenClaw 2026.12.1 与 Langfuse 的 MCP Apps &#x2F; SCIM 更新。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>实时语音把首包延迟和翻译时延压到可对话的量级，并加上主动视频与品牌音色；个人&#x2F;团队 Agent（dots）从「能聊天」转向「持续跟进任务」，并接到 CRM 与付费计划扩容；防御与治理不再只谈内存安全，而是用 Agent 做无通用 oracle 的逻辑漏洞审查，并把生成式性剥削内容写成即日起适用的禁令</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Gemini 4 Live 的 0.39s 首音频与 thinking level、Live Translate 的 70+ 语言与回声抑制；dots 在 Plus&#x2F;EEA 的默认可用性、Enterprise 免费试用截止日与 Salesforce 插件写权限；Claude Code 在逻辑漏洞基准上相对 fuzz&#x2F;符号执行的对比；Codex 默认共享 MCP 与可阻断的 PreToolUse；OpenClaw 的 Code Mode &#x2F; Tool Search &#x2F; Templates；Langfuse 在聊天里渲染图表与 SCIM 组同步；欧盟 12-02 起对 nudification 应用的提供者与使用者义务</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：无 12-02 当日新 tag，但 v2.1.334 的 GitHub Published 为 2026-12-01T22:12:28Z（2026-12-02 06:12 Asia&#x2F;Shanghai），记入本日；Anthropic 同日研究以 Claude Code 做无提示逻辑漏洞审查，21 个历史缺陷中复现 11 个。Codex：稳定版 rust-v0.173.0 于 10:16 Asia&#x2F;Shanghai 发布，默认共享 MCP，PreToolUse 失败可 <code>onFailure=block</code>。OpenClaw：v2026.12.1 于 13:55 Asia&#x2F;Shanghai 发布（3,466 commits &#x2F; 3,184 PRs），亮点为更快的多步 Code Mode、按需 Tool Search 与可分享 Templates（含 skills&#x2F;插件&#x2F;日程）。Hermes：v0.23.6 的 GitHub Published 为 13:35 Asia&#x2F;Shanghai，release notes 标注 December 1，按 Published 记入本日；即时通讯渠道改为插件，并移除 ByteRover&#x2F;RetainDB，完整说明推迟到 v0.24.0。Spring AI、Spring Alibaba AI 无当日新 release（官方最近稳定版仍为 11 月）。Langfuse：changelog 两则均标注 2026-12-02（MCP Apps 图表、SCIM Groups）。LangChain&#x2F;LangGraph：无 12-02 新 changelog 或稳定 release（1.2.25 已记入 12-01）。Code Graph：colbymchenry&#x2F;codegraph 与 codegraph-ai&#x2F;codegraph 未见当日新 release。Loop Engineering：无独立范式新文；OpenClaw Code Mode 与 Hermes 窗口内提及的 <code>/loop --forever</code>&#x2F;<code>--later</code> 只作相邻工程信号，后者官方写明完整说明要等 v0.24.0，不作为已文档化的 loop 发布。skills：除 OpenClaw Templates 打包 skills 外，未见 Codex&#x2F;Claude&#x2F;Cursor Skills 当日官方更新。</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>实时语音模型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Introducing Gemini 4 Live and Gemini 4 Live Translate</a></td>
+<td>2026-12-02</td>
+<td>官方发布</td>
+<td>官方称 Gemini 4 Live 相对 3.8 Live 将首音频延迟降到 0.39 秒（约 3 倍以上），并可调 thinking level；Tau Voice v2 从 65.1% 升至 79.6%。Live Translate 覆盖 70+ 语言，初始翻译等待从超过 3 秒降到 2 秒以内，并加强回声抑制。开发者可在 AI Studio &#x2F; Gemini Live API 使用 2000+ 预设音色，Tier 3 项目可做定制音色复制。同步可见 <a target="_blank" rel="noopener" href="https://venturebeat.com/ai/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x">VentureBeat 报道</a></td>
+</tr>
+<tr>
+<td>产品发布</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">Bringing dots to more people in ChatGPT</a></td>
+<td>2026-12-02</td>
+<td>官方发布</td>
+<td>dots 向全球 Plus &#x2F; Pro &#x2F; Business Standard &#x2F; Business Premium 开放，并扩展到 EEA、英国和瑞士；Enterprise 默认开启，可免费试用至 2027-01-13，2027-01-14 起计费。由 dots 拉起的 ChatGPT Work &#x2F; Codex 线程仍计入原有用量。TechCrunch 同日报道补充了活动视图、密码管理器登录，以及美国 Plus 可用 Wallet 代付等能力，以官方文为准</td>
+</tr>
+<tr>
+<td>企业集成</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/expanding-our-salesforce-partnership/">OpenAI and Salesforce expand partnership</a></td>
+<td>2026-12-02</td>
+<td>官方发布</td>
+<td>增强版 Salesforce 插件进入 ChatGPT beta，新增 Marketing Cloud、Revenue Cloud 工作流和 Sales Cloud skills；dots 可在 ChatGPT 或 Slack 中承接持续跟进。Salesforce 将向全体开发者与知识工作者提供 ChatGPT Enterprise 与 Codex；Slack Voice 将使用 GPT-Live。插件写操作由工作区管理员控制，并沿用 Salesforce 既有权限与审批</td>
+</tr>
+<tr>
+<td>经济研究</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/the-demand-for-frontier-intelligence">The demand for frontier intelligence</a></td>
+<td>2026-12-02</td>
+<td>官方研究</td>
+<td>OpenAI Economic Research 观察 4 月 20 日–11 月 22 日企业用户：每周前沿推理模型请求人均增 3.5 倍，全部请求只增 1.4 倍；工程&#x2F;IT 使用比例更高；部门在 GDPval 上的能力提升与前沿模型使用份额增长相关性为 0.34，说明基准只能部分解释需求</td>
+</tr>
+<tr>
+<td>安全研究</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/finding-logic-bugs">Finding logic bugs without general-purpose bug oracles</a></td>
+<td>2026-12-02</td>
+<td>官方研究</td>
+<td>Frontier Red Team 用 21 个已修复的历史逻辑缺陷做基准：在无提示设定下，用 Claude Code 做 agentic code review 复现 11 个，fuzz 与符号执行为 0。作者还报告了在 Caliptra、macOS、eBPF 和 Rust 编译器上发现的既有未知逻辑问题，并建议安全团队先用简单的 agent 审代码，再投入专用工具</td>
+</tr>
+<tr>
+<td>社会影响研究</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/wellbeing-ai-use">Wellbeing and AI use: a study of 2,000 Claude users</a></td>
+<td>2026-12-02</td>
+<td>官方研究</td>
+<td>约 2000 名 Claude 用户的观察研究（约 600 人六个月随访）。80% 对 AI 影响净正面；有意使用与更高福祉相关，使用时长本身关系弱。随访样本的能力感均分从 4.21 降到 4.12（5 分制），18–24 岁下降 0.27，但作者未发现 Claude 使用变化能解释该下降</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en">AI Act ban on nudification apps starts applying</a></td>
+<td>2026-12-02</td>
+<td>政策标准</td>
+<td>欧盟委员会宣布：自 2026-12-02 起，生成或操纵可识别他人亲密部位或未经同意性内容、以及儿童性虐待材料的 AI 实践开始适用禁令。提供者若无充分技术防护不得继续在欧盟投放，运行或使用此类应用从事上述目的同样被禁止</td>
+</tr>
+<tr>
+<td>企业落地</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/">LSC and Microsoft announce one-year AI legal aid pilot</a></td>
+<td>2026-12-02</td>
+<td>官方发布</td>
+<td>美国 Legal Services Corporation 与 Microsoft 启动为期一年的试点：7 家民事法律援助机构试用 Microsoft 365 Copilot，微软提供 20 万美元资助和 8 万美元 Azure 赞助，并收集准确率、保密与治理方面的实施经验</td>
+</tr>
+<tr>
+<td>教育治理</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/">AI for schools: What families and schools can expect from Microsoft</a></td>
+<td>2026-12-02</td>
+<td>官方文档</td>
+<td>发布《Understanding AI for Schools》指南，说明教育 AI 产品默认项、学校控制权和数据保护；并重申与美国教师联合会签署的可执行安全与隐私标准，学区可将其写入既有许可协议而无需重新采购</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">Claude Code changelog v2.1.334</a></td>
+<td>2026-12-02（相邻日期&#x2F;中国时间窗口传播；GitHub Published 2026-12-01T22:12:28Z）</td>
+<td>开源发布</td>
+<td><code>/model</code> 在超过 25 个模型时增加搜索；Windows Arm 增加 <code>/desktop</code> 与 <code>claude --desktop</code>；<code>/config</code> 可查看 Auto-compact 窗口；<code>/code-review</code> 支持目录级 REVIEW.md。VS Code 侧补充会话变更 diff、Mermaid 与排队消息编辑等。按 Asia&#x2F;Shanghai 记入本日</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">Codex CLI 0.173.0</a></td>
+<td>2026-12-02</td>
+<td>开源发布</td>
+<td>Published 2026-12-02T02:16:28Z（10:16 Asia&#x2F;Shanghai）。默认共享 MCP 连接，并兼容要求首包必须是 <code>initialize</code> 的旧本地服务器；同步命令&#x2F;MCP hook 可将 <code>onFailure</code> 设为 <code>block</code>，使失败的 PreToolUse 阻止工具执行；管理员可用 <code>features.daemon_updates = false</code> 禁止守护进程更新</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.1">OpenClaw v2026.12.1</a></td>
+<td>2026-12-02</td>
+<td>开源发布</td>
+<td>Published 2026-12-02T05:55:13Z（13:55 Asia&#x2F;Shanghai）。官方 <a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.1">release notes</a> 强调：Code Mode 把多步动作合并执行且保留审批；Tool Search 按需加载插件说明以降低上下文；Templates 把指令、skills、插件和日程打成可分享起点，不复制聊天、记忆或凭证</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6">Hermes Agent v0.23.6</a></td>
+<td>2026-12-02（GitHub Published；release notes 标注 December 1, 2026）</td>
+<td>开源发布</td>
+<td>Published 2026-12-02T05:35:59Z（13:35 Asia&#x2F;Shanghai）。飞书&#x2F;Lark、QQ、钉钉、微信改为插件（已有用户会自动安装）；移除 ByteRover 与 RetainDB 记忆后端。窗口内还提到 <code>/loop --forever</code>&#x2F;<code>--later</code> 等，但官方写明完整说明随 v0.24.0 发布，本日只记已写明的破坏性变更</td>
+</tr>
+<tr>
+<td>开发者工具</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0">Gemini CLI v0.72.0</a></td>
+<td>2026-12-02</td>
+<td>开源发布</td>
+<td>Published 2026-12-02T05:40:47Z（13:40 Asia&#x2F;Shanghai）。修复嵌套 <code>.gitignore</code> 取反、Windows 波浪号&#x2F;反斜杠主目录路径、恢复会话时优先最近活跃而非最近创建，以及 A2A server 的 bearer token 校验与输入验证</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-02-mcp-apps-widgets">Render Langfuse charts in chat via MCP Apps</a></td>
+<td>2026-12-02</td>
+<td>官方 changelog</td>
+<td>Langfuse MCP Server 新增 <code>renderWidget</code>，可在支持 MCP Apps 的客户端里内嵌用量、成本、评分类图表，也可按 <code>widgetId</code> 复用已保存仪表盘；不支持 MCP Apps 的客户端仍返回结构化文本摘要</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-02-scim-groups">Sync identity provider groups with SCIM</a></td>
+<td>2026-12-02</td>
+<td>官方 changelog</td>
+<td>支持用 SCIM <code>/Groups</code> 把 IdP（如 Okta）的组与成员同步到 Langfuse，组角色在组织&#x2F;项目设置中配置，只做加法叠加到用户直接角色，变更写入审计日志</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>实时语音 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live &#x2F; Live Translate 官方博文</a></td>
+<td>简单轮次用低 thinking、复杂工具调用再提高；主动视频可在画面变化时开口；音频带 SynthID 水印；定制音色需口头同意与安全护栏</td>
+<td>要做电话&#x2F;眼镜&#x2F;会议翻译，或把 Live API 接到 Antigravity 的团队</td>
+</tr>
+<tr>
+<td>持续 Agent 与 CRM</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">dots 扩容说明</a> 与 <a target="_blank" rel="noopener" href="https://openai.com/index/expanding-our-salesforce-partnership/">Salesforce 合作公告</a></td>
+<td>先由管理员打开插件和写操作，再按 Salesforce 既有权限审批记录更新；dots 拉起的 Codex&#x2F;Work 线程仍走原套餐额度</td>
+<td>已在用 ChatGPT Business&#x2F;Enterprise 并接 Salesforce 的 GTM 与平台组</td>
+</tr>
+<tr>
+<td>逻辑漏洞审查</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/finding-logic-bugs">Anthropic logic bugs 研究</a></td>
+<td>无通用 crash oracle 时，先让 Agent 在标准 harness 里做代码审查和非正式正确性论证，再考虑把它接到 fuzz 种子生成</td>
+<td>安全工程与需要补逻辑缺陷检测的研发团队</td>
+</tr>
+<tr>
+<td>MCP 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-02-mcp-apps-widgets">Langfuse MCP Apps changelog</a></td>
+<td>用项目 API key 连接 <code>/api/public/mcp</code>，在新对话里直接要图表；无 MCP Apps 时仍可拿文本摘要</td>
+<td>已在用 Langfuse、希望把用量和评分问询收进 Agent 对话的人</td>
+</tr>
+<tr>
+<td>OpenClaw 模板与多步执行</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.1">OpenClaw v2026.12.1 说明</a></td>
+<td>Templates 只打包指令&#x2F;skills&#x2F;插件&#x2F;日程；Code Mode 合并多步但仍保留审批；Tool Search 避免把全部插件说明塞进每轮上下文</td>
+<td>自建 OpenClaw Gateway、需要分享可重复 Agent 起点的人</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当日工程增量集中在「更低延迟的实时语音层」「可委派的持续 Agent 与企业插件边界」以及「把可观测性送进 MCP 对话」；LangChain&#x2F;LangGraph、Spring AI 与 Code Graph 没有新的稳定发版，Loop 范式也没有独立新文。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>实时语音与多模态</td>
+<td>Gemini 4 Live 把首包延迟和可调推理深度放到同一条 API，并加主动视频</td>
+<td>语音 Agent 不要只追平均时延，应允许简单轮次低思考、工具密集轮次提高思考，同时避免自己的扬声器音频被再次翻译</td>
+</tr>
+<tr>
+<td>持续委派 Agent</td>
+<td>dots 扩大到 Plus 与欧洲计划，并与 Salesforce 工作流、权限审批对齐</td>
+<td>持续 Agent 的关键控制是「哪些写操作要人批」和「由 Agent 拉起的编码&#x2F;工作线程如何计费」，而不是再加一个聊天入口</td>
+</tr>
+<tr>
+<td>逻辑漏洞与 Claude Code</td>
+<td>简单的 agentic review 在无提示设定下明显好于把 LLM 只当 fuzz&#x2F;符号执行的 oracle</td>
+<td>先把审查 Agent 接到现有仓库和工作流，再决定是否值得做专用运行时插桩</td>
+</tr>
+<tr>
+<td>Codex 工具门禁</td>
+<td>0.173.0 让失败的 PreToolUse 可以硬阻断，并默认共享 MCP 连接</td>
+<td>把策略检查做成同步 hook，失败即不可调用，比事后在日志里补拦截更安全</td>
+</tr>
+<tr>
+<td>OpenClaw &#x2F; Hermes</td>
+<td>OpenClaw 用 Templates 分发 skills，Hermes 把即时通讯通道从核心拆到插件</td>
+<td>渠道集成和记忆后端适合做成可装卸插件；分享 Agent 配置时必须把记忆和凭证排除在模板之外</td>
+</tr>
+<tr>
+<td>Langfuse MCP &#x2F; SCIM</td>
+<td>图表可在对话里渲染，组权限可从 IdP 同步</td>
+<td>可观测性查询应成为 Agent 的只读工具；权限变更要走 IdP 与审计日志，而不是在产品里手工维护平行名单</td>
+</tr>
+<tr>
+<td>框架专项</td>
+<td>LangChain&#x2F;LangGraph、Spring AI、Spring Alibaba AI、Code Graph、独立 Loop Engineering 文当日无新稳定信号</td>
+<td>不要把 OpenClaw Code Mode 或 Hermes 未完整披露的 <code>/loop</code> 选项写成新的 Loop Engineering 规范</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">Gemini 4 Live &#x2F; Live Translate</a></td>
+<td>当日最完整的实时语音与翻译技术说明，含延迟、基准和滚动范围</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/finding-logic-bugs">Finding logic bugs without general-purpose bug oracles</a></td>
+<td>直接比较了 Claude Code 审查与传统自动检测，对安全与编码 Agent 选型都有方法价值</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">Bringing dots to more people in ChatGPT</a> 与 <a target="_blank" rel="noopener" href="https://openai.com/index/expanding-our-salesforce-partnership/">Salesforce 合作公告</a></td>
+<td>可对照计划可用性、试用截止日、插件写权限和 CRM 工作流边界</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.1">OpenClaw v2026.12.1</a> 与 <a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">Codex 0.173.0</a></td>
+<td>分别覆盖多步执行&#x2F;模板化 skills 与 MCP 共享、工具前阻断</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/wellbeing-ai-use">Wellbeing and AI use</a> 与 <a target="_blank" rel="noopener" href="https://openai.com/index/the-demand-for-frontier-intelligence">The demand for frontier intelligence</a></td>
+<td>分别从使用意图与企业前沿模型需求解释「用量增加」不等于同一件事</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en">EU AI Act nudification ban</a></td>
+<td>面向欧盟市场的生成式应用，需要核对技术防护是否覆盖禁令范围</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-02 00:00:00 到 2026-12-02 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：blog.google, openai.com, anthropic.com, commission.europa.eu, blogs.microsoft.com, github.com, code.claude.com, docs.openclaw.ai, langfuse.com, techcrunch.com, venturebeat.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Introducing Gemini 4 Live and Gemini 4 Live Translate</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Bringing dots to more people in ChatGPT</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>OpenAI and Salesforce expand partnership</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/expanding-our-salesforce-partnership/">https://openai.com/index/expanding-our-salesforce-partnership/</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>The demand for frontier intelligence</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/the-demand-for-frontier-intelligence">https://openai.com/index/the-demand-for-frontier-intelligence</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Finding logic bugs without general-purpose bug oracles</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/finding-logic-bugs">https://www.anthropic.com/research/finding-logic-bugs</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Wellbeing and AI use: a study of 2,000 Claude users</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/wellbeing-ai-use">https://www.anthropic.com/research/wellbeing-ai-use</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>AI Act ban on nudification apps starts applying</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en">https://commission.europa.eu/news-and-media/news/ai-act-ban-nudification-apps-starts-applying-2026-12-02_en</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>LSC and Microsoft announce one-year AI legal aid pilot</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/">https://blogs.microsoft.com/on-the-issues/2026/12/02/legal-services-corporation-and-microsoft-announce-one-year-ai-legal-aid-pilot/</a></td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td>AI for schools: What families and schools can expect from Microsoft</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/">https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code changelog v2.1.334</td>
+<td>2026-12-02（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">https://code.claude.com/docs/en/changelog</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Codex CLI rust-v0.173.0</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.173.0">https://github.com/openai/codex/releases/tag/rust-v0.173.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.1</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.1">https://github.com/openclaw/openclaw/releases/tag/v2026.12.1</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.1 release notes</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.1">https://docs.openclaw.ai/releases/2026.12.1</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes Agent v0.23.6</td>
+<td>2026-12-02（GitHub Published；notes 标注 December 1）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6">https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Gemini CLI v0.72.0</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Render Langfuse charts in chat via MCP Apps</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-02-mcp-apps-widgets">https://langfuse.com/changelog/2026-12-02-mcp-apps-widgets</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Sync identity provider groups with SCIM</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-02-scim-groups">https://langfuse.com/changelog/2026-12-02-scim-groups</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>OpenAI rolls out Dots agent to ChatGPT Plus</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Google unveils Gemini 4 Live and Live Translate</td>
+<td>2026-12-02</td>
+<td><a target="_blank" rel="noopener" href="https://venturebeat.com/ai/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x">https://venturebeat.com/ai/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
