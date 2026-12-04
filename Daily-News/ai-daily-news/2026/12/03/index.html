@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-03 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-03</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-03</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 3 日的主线是把长任务 Agent 的「运行中改规则」和「越权即停」写成可接入的接口与防护——Gemini API 可在不打穿 prompt cache 的前提下中途更新系统指令与工具，Anthropic 用 honeytoken 配合 inference hook 在读到禁区时中止生成，OpenAI 则把对齐测量拆成静态评测、生产观察和对抗式引出三条互相补强的路径；工具侧 Claude Code 2.1.335 把远程 MCP 接进 claude.ai，Google Labs 上线 Pillowfort，NVIDIA 把 Alpamayo 2 Edge 扩到更多本体，Langfuse 则补上组级网关预算与护栏。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>长会话 Agent 需要在规则和工具集变化时保持缓存与审计轨迹；安全从「发现令牌再告警」转向「读到拒绝串即停推理」；对齐讨论从单一评测分数转向说明每类测量的失效模式；具身导航与游戏共创把同一代推理模型接到具体执行栈</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Gemini Interactions API 的 <code>system_input</code>（Gemini 4 预览）；Anthropic honeytoken + inference hook 与约 93% 的逃逸拦截结果；OpenAI 对齐测量三路径及 eval-awareness；Claude Code 2.1.335 的 <code>claude mcp add --web</code>、Linux 桌面与 <code>harness-audit</code>；Claude Platform Terraform 提供程序（beta）；Pillowfort；Alpamayo 2 Edge for robotics；Langfuse 组级 AI Gateway 预算&#x2F;护栏</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：v2.1.335 的 GitHub Published 为 2026-12-03T00:17:36Z（08:17 Asia&#x2F;Shanghai），记入本日；同日稍后的 v2.1.336 Published 为 2026-12-03T20:16:11Z（2026-12-04 04:16 Asia&#x2F;Shanghai），不记入本日。Codex：无新稳定版，当前稳定版仍为已记入 12-02 的 rust-v0.173.0；0.174 &#x2F; 0.175 仅见预发布 alpha，部分 Published 已进入 12-04 上海时区。OpenClaw、Hermes：未见 12-03 窗口内新稳定 release（v2026.12.1 与 Hermes v0.23.6 已记入 12-02）。Spring AI、Spring Alibaba AI 无当日新 release 或官方博客。Langfuse：changelog 标注 2026-12-03 的组级预算与护栏；GitHub v4.93.0 Published 为 2026-12-03T16:40:46Z（12-04 00:40 Asia&#x2F;Shanghai），完整发行说明按 Published 记入次日。LangChain&#x2F;LangGraph：langchain-core 1.9.0 Published 为 2026-12-03T16:25:38Z（12-04 00:25 Asia&#x2F;Shanghai），不记入本日；LangGraph 无窗口内新稳定版（1.2.25 已记入 12-01）。Code Graph：colbymchenry&#x2F;codegraph 与 codegraph-ai&#x2F;codegraph 未见当日新 release。Loop Engineering：无独立范式新文；2.1.335 的 <code>/claude-api harness-audit</code>（查找为旧模型编写的 loop limits &#x2F; sub-agents &#x2F; 上下文管理等）记为相关工程信号。skills：Claude Code 云会话可加载仓库 <code>.claude/skills</code>；未见 Codex &#x2F; Cursor Skills 当日官方更新。</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent API</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/">Introducing mid-conversation instructions in the Gemini API</a></td>
+<td>2026-12-03</td>
+<td>官方发布</td>
+<td>在 Interactions API（v1beta）中用 <code>system_input</code> 于任意一轮追加系统指令或工具变更，效力等同顶层 system instruction 并优先于用户消息，同时保留既有 prompt cache。面向全部 Gemini 4 模型公开展示；Enterprise Agent Platform 支持稍后提供。每轮仅一个 <code>system_input</code>，放在 <code>user_input</code> 之前；冲突时以最新指令为准</td>
+</tr>
+<tr>
+<td>对齐研究</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-measure-alignment">How we measure alignment</a></td>
+<td>2026-12-03</td>
+<td>官方研究</td>
+<td>把对齐测量分成三类：针对已知风险的静态 eval、生产环境中的行为观察、以及用 Agent 对抗式引出偏离。文中用表格对照各自用途和局限（如评测被「应试」、生产监测会漏或被拦截层掩盖、对抗发现不等于生产频率），并讨论 eval-awareness 与泛化问题。评测覆盖绕过限制、误导用户、越权操作、未经授权协同、违反 Model Spec 等</td>
+</tr>
+<tr>
+<td>Agent 安全</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/honeytokens">Containing AI agents with honeytokens</a></td>
+<td>2026-12-03</td>
+<td>官方研究</td>
+<td>Frontier Red Team 将 honeytoken 做成拒绝串，一旦被读入即通过 inference hook 中止补全，而不只是事后告警。评测中该技术可拦住约 93% 的逃逸；未越权的会话没有误报。Claude Enterprise 可用公开规范的 inference hook 配置本组织拒绝串（以免跨组织滥用）；并发布可集成 hook 的开源 Rust 实现。失败案例中约 2% 来自实验设置（无处放置或未触发），其余约 4% 仍未拦住</td>
+</tr>
+<tr>
+<td>平台发布</td>
+<td><a target="_blank" rel="noopener" href="https://platform.claude.com/docs/en/release-notes/overview">Claude Platform release notes（Terraform provider beta）</a></td>
+<td>2026-12-03</td>
+<td>官方发布</td>
+<td>可用 Terraform 管理组织资源（workspace、service account、Workload Identity Federation 发行方与规则）以及 Claude Managed Agents（agent、environment、vault、skills）。在 Google Cloud（Anthropic managed）和 AWS 上的 Claude Platform，以及 Bedrock 上的 Managed Agents（含 memory store）也可管理部分资源。Registry 源地址为 <code>anthropics/anthropic</code></td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">Claude Code changelog v2.1.335</a></td>
+<td>2026-12-03</td>
+<td>开源发布</td>
+<td>Published 2026-12-03T00:17:36Z（08:17 Asia&#x2F;Shanghai）。付费计划可用 <code>claude mcp add --web</code> 把远程 MCP 登记为 claude.ai connector；Linux 桌面增加 <code>/desktop</code> 与 <code>claude --desktop</code>；新增 <code>/claude-api harness-audit</code> 查找为旧模型写的 harness 并给出 diff；新增 <code>Interrupt</code> hook。云会话可加载仓库 <code>.claude/skills</code>。同步可见 <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">changelog 文档</a></td>
+</tr>
+<tr>
+<td>创作工具</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Try Pillowfort, an experimental game creation tool built with game creators</a></td>
+<td>2026-12-03</td>
+<td>官方发布</td>
+<td>Google Labs 实验画布，基于 Gemini 4 家族做 2D&#x2F;3D 游戏共创：可用引导问题、上传草图或 remix 开局，在画布上圈选&#x2F;批注，发布可玩链接或导出 ZIP。官方写明上传内容不用于训练模型；先对 18 岁以上用户在美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾开放，随后可发布到 Playground。TechCrunch 同日报道可作交叉核验</td>
+</tr>
+<tr>
+<td>具身模型</td>
+<td><a target="_blank" rel="noopener" href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo</a></td>
+<td>2026-12-03</td>
+<td>官方文档</td>
+<td>发布 20 亿参数的 Alpamayo 2 Edge for robotics（VLA），根据相机观察和自然语言指令预测路点（x、y、yaw），覆盖人形、AMR、四足和越野等本体；并给出面向 Unitree G1 &#x2F; Matterport3D 的 SFT 配方，以及用 TartanDrive 越野专家做 MoE 路由的训练配方</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-03-ai-gateway-group-budgets-and-guardrails">Set AI Gateway budgets and guardrails for groups</a></td>
+<td>2026-12-03</td>
+<td>官方文档</td>
+<td>Langfuse changelog 标注当日：可在 AI Gateway 为组织 group 设置共享花费上限或成员默认预算，并把护栏直接挂到组。对应 GitHub v4.93.0 的 Published 已进入 12-04 上海时区，完整发行说明不在本日展开</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>长会话 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/">Mid-conversation instructions in the Gemini API</a></td>
+<td>保持顶层 <code>system_instruction</code> 不变以复用缓存前缀；用 <code>previous_interaction_id</code> 接续；<code>system_input</code> 可带文本和工具更新，并写入可审计的 steps</td>
+<td>要在多轮 Agent 中途改权限&#x2F;工具、又不想重算历史 token 的人</td>
+</tr>
+<tr>
+<td>对齐评测</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-measure-alignment">How we measure alignment</a></td>
+<td>静态 eval、生产观察、对抗引出的互补与失效模式；不能把单一套件上的提升直接当成部署安全证明</td>
+<td>做模型治理、红队或安全评测设计的人</td>
+</tr>
+<tr>
+<td>Agent 护栏</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/honeytokens">Containing AI agents with honeytokens</a></td>
+<td>把诱饵做成拒绝串，在推理前 hook 中拦下越权读取；按组织定制并做签名校验，降低误杀与盗用</td>
+<td>要给沙箱 Agent 加一层「越权即停」的平台或安全团队</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">Claude Code v2.1.335</a></td>
+<td>终端把远程 MCP 登记为 claude.ai connector；<code>harness-audit</code> 扫描旧模型时代的 loop&#x2F;子 Agent&#x2F;上下文代码</td>
+<td>维护 Claude Code 插件、MCP 或 Agent harness 的人</td>
+</tr>
+<tr>
+<td>具身导航</td>
+<td><a target="_blank" rel="noopener" href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">Alpamayo 2 Edge for robotics</a></td>
+<td>路点式 VLA、SFT 迁移到新本体、MoE 混合道路与越野专家</td>
+<td>在 Isaac &#x2F; Jetson 上做导航微调的机器人工程师</td>
+</tr>
+<tr>
+<td>游戏共创</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Pillowfort</a></td>
+<td>画布批注优先于纯对话改游戏；可 remix 展示局并导出工程</td>
+<td>想试用 Gemini 4 做小游戏原型的设计或独立开发者</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：本日工程信号集中在「会话中途改策略且可审计」和「组级花费&#x2F;护栏」，LangChain&#x2F;LangGraph 稳定版更新落在次日凌晨的上海时区，不记入本日。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>运行中改规则</td>
+<td>Gemini 用追加的 <code>system_input</code> 而不是改写顶层指令或伪装成用户消息，既保住 cache，又让新规则盖过用户模仿</td>
+<td>长任务 Agent 的权限变更应写成带权威的独立步骤，并进入 trace，而不是塞进普通 user turn</td>
+</tr>
+<tr>
+<td>越权即停</td>
+<td>Honeytoken 在「被读取」时就触发拒绝，而不是等模型去使用偷到的密钥</td>
+<td>敏感目录旁可以放本组织专属拒绝串；要默认假设 Agent 会读到不该读的文件</td>
+</tr>
+<tr>
+<td>组级治理</td>
+<td>Langfuse AI Gateway 把预算和护栏下沉到组织 group</td>
+<td>多团队共用网关时，先按组设上限，再谈单人例外</td>
+</tr>
+<tr>
+<td>LangChain &#x2F; LangGraph</td>
+<td>窗口内无新稳定发布；langchain-core 1.9.0（默认 BaseMessage id 等）Published 已到 12-04 00:25 Asia&#x2F;Shanghai</td>
+<td>需要该版本特性的团队按次日发行说明升级，不要把跨时区的 tag 提前记入 12-03</td>
+</tr>
+<tr>
+<td>Loop &#x2F; harness</td>
+<td>Claude Code <code>harness-audit</code> 专门查找为旧模型写的 loop 限制和子 Agent 逻辑</td>
+<td>模型升级后应先扫一遍 harness，而不是只换模型名</td>
+</tr>
+<tr>
+<td>Code Graph &#x2F; Spring AI &#x2F; Spring Alibaba AI</td>
+<td>未见当日可核验更新</td>
+<td>继续跟踪既有稳定版，无需为 12-03 做框架升级</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-measure-alignment">How we measure alignment</a></td>
+<td>把「我们如何知道模型是对齐的」拆成可核对的方法与局限，避免只追评测榜</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/honeytokens">Containing AI agents with honeytokens</a></td>
+<td>给出可部署的越权检测&#x2F;中止思路和量化结果，适合立刻对照现有沙箱</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/">Mid-conversation instructions in the Gemini API</a></td>
+<td>带可运行示例，说明如何在不失效缓存的情况下热更新 Agent 规则</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">Claude Code v2.1.335</a></td>
+<td>connector、Linux 桌面和 harness-audit 都与日常编码 Agent 工作流直接相关</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">Alpamayo 2 Edge for robotics</a></td>
+<td>适合做具身导航迁移；配方和评测细节以原文为准</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Pillowfort</a></td>
+<td>了解 Gemini 4 在游戏共创上的产品形态和开放范围</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-03 00:00:00 到 2026-12-03 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：openai.com, blog.google, anthropic.com, platform.claude.com, github.com, code.claude.com, langfuse.com, developer.nvidia.com, techcrunch.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Introducing mid-conversation instructions in the Gemini API</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>How we measure alignment</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-measure-alignment">https://openai.com/index/how-we-measure-alignment</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Containing AI agents with honeytokens</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/honeytokens">https://www.anthropic.com/research/honeytokens</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude Platform release notes（Terraform provider beta）</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://platform.claude.com/docs/en/release-notes/overview">https://platform.claude.com/docs/en/release-notes/overview</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.335</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335">https://github.com/anthropics/claude-code/releases/tag/v2.1.335</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Try Pillowfort</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/</a></td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td>Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo">https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo</a></td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td>Set AI Gateway budgets and guardrails for groups</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-03-ai-gateway-group-budgets-and-guardrails">https://langfuse.com/changelog/2026-12-03-ai-gateway-group-budgets-and-guardrails</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Google’s newest app is a collaborative game builder, Pillowfort</td>
+<td>2026-12-03</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/">https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
