@@ -2,6 +2,84 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-03
+
+### 今日总览
+
+**一句话结论**：12 月 3 日的主线是把长任务 Agent 的「运行中改规则」和「越权即停」写成可接入的接口与防护——Gemini API 可在不打穿 prompt cache 的前提下中途更新系统指令与工具，Anthropic 用 honeytoken 配合 inference hook 在读到禁区时中止生成，OpenAI 则把对齐测量拆成静态评测、生产观察和对抗式引出三条互相补强的路径；工具侧 Claude Code 2.1.335 把远程 MCP 接进 claude.ai，Google Labs 上线 Pillowfort，NVIDIA 把 Alpamayo 2 Edge 扩到更多本体，Langfuse 则补上组级网关预算与护栏。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、Agent Skills、论文、GitHub release、技术媒体、政策监管、中文补充来源 |
+| 核心趋势 | 长会话 Agent 需要在规则和工具集变化时保持缓存与审计轨迹；安全从「发现令牌再告警」转向「读到拒绝串即停推理」；对齐讨论从单一评测分数转向说明每类测量的失效模式；具身导航与游戏共创把同一代推理模型接到具体执行栈 |
+| 可直接关注 | Gemini Interactions API 的 `system_input`（Gemini 4 预览）；Anthropic honeytoken + inference hook 与约 93% 的逃逸拦截结果；OpenAI 对齐测量三路径及 eval-awareness；Claude Code 2.1.335 的 `claude mcp add --web`、Linux 桌面与 `harness-audit`；Claude Platform Terraform 提供程序（beta）；Pillowfort；Alpamayo 2 Edge for robotics；Langfuse 组级 AI Gateway 预算/护栏 |
+| 专项检索结论 | Claude Code：v2.1.335 的 GitHub Published 为 2026-12-03T00:17:36Z（08:17 Asia/Shanghai），记入本日；同日稍后的 v2.1.336 Published 为 2026-12-03T20:16:11Z（2026-12-04 04:16 Asia/Shanghai），不记入本日。Codex：无新稳定版，当前稳定版仍为已记入 12-02 的 rust-v0.173.0；0.174 / 0.175 仅见预发布 alpha，部分 Published 已进入 12-04 上海时区。OpenClaw、Hermes：未见 12-03 窗口内新稳定 release（v2026.12.1 与 Hermes v0.23.6 已记入 12-02）。Spring AI、Spring Alibaba AI 无当日新 release 或官方博客。Langfuse：changelog 标注 2026-12-03 的组级预算与护栏；GitHub v4.93.0 Published 为 2026-12-03T16:40:46Z（12-04 00:40 Asia/Shanghai），完整发行说明按 Published 记入次日。LangChain/LangGraph：langchain-core 1.9.0 Published 为 2026-12-03T16:25:38Z（12-04 00:25 Asia/Shanghai），不记入本日；LangGraph 无窗口内新稳定版（1.2.25 已记入 12-01）。Code Graph：colbymchenry/codegraph 与 codegraph-ai/codegraph 未见当日新 release。Loop Engineering：无独立范式新文；2.1.335 的 `/claude-api harness-audit`（查找为旧模型编写的 loop limits / sub-agents / 上下文管理等）记为相关工程信号。skills：Claude Code 云会话可加载仓库 `.claude/skills`；未见 Codex / Cursor Skills 当日官方更新。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent API | [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) | 2026-12-03 | 官方发布 | 在 Interactions API（v1beta）中用 `system_input` 于任意一轮追加系统指令或工具变更，效力等同顶层 system instruction 并优先于用户消息，同时保留既有 prompt cache。面向全部 Gemini 4 模型公开展示；Enterprise Agent Platform 支持稍后提供。每轮仅一个 `system_input`，放在 `user_input` 之前；冲突时以最新指令为准 |
+| 对齐研究 | [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | 2026-12-03 | 官方研究 | 把对齐测量分成三类：针对已知风险的静态 eval、生产环境中的行为观察、以及用 Agent 对抗式引出偏离。文中用表格对照各自用途和局限（如评测被「应试」、生产监测会漏或被拦截层掩盖、对抗发现不等于生产频率），并讨论 eval-awareness 与泛化问题。评测覆盖绕过限制、误导用户、越权操作、未经授权协同、违反 Model Spec 等 |
+| Agent 安全 | [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) | 2026-12-03 | 官方研究 | Frontier Red Team 将 honeytoken 做成拒绝串，一旦被读入即通过 inference hook 中止补全，而不只是事后告警。评测中该技术可拦住约 93% 的逃逸；未越权的会话没有误报。Claude Enterprise 可用公开规范的 inference hook 配置本组织拒绝串（以免跨组织滥用）；并发布可集成 hook 的开源 Rust 实现。失败案例中约 2% 来自实验设置（无处放置或未触发），其余约 4% 仍未拦住 |
+| 平台发布 | [Claude Platform release notes（Terraform provider beta）](https://platform.claude.com/docs/en/release-notes/overview) | 2026-12-03 | 官方发布 | 可用 Terraform 管理组织资源（workspace、service account、Workload Identity Federation 发行方与规则）以及 Claude Managed Agents（agent、environment、vault、skills）。在 Google Cloud（Anthropic managed）和 AWS 上的 Claude Platform，以及 Bedrock 上的 Managed Agents（含 memory store）也可管理部分资源。Registry 源地址为 `anthropics/anthropic` |
+| 编码 Agent | [Claude Code changelog v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | 2026-12-03 | 开源发布 | Published 2026-12-03T00:17:36Z（08:17 Asia/Shanghai）。付费计划可用 `claude mcp add --web` 把远程 MCP 登记为 claude.ai connector；Linux 桌面增加 `/desktop` 与 `claude --desktop`；新增 `/claude-api harness-audit` 查找为旧模型写的 harness 并给出 diff；新增 `Interrupt` hook。云会话可加载仓库 `.claude/skills`。同步可见 [changelog 文档](https://code.claude.com/docs/en/changelog) |
+| 创作工具 | [Try Pillowfort, an experimental game creation tool built with game creators](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) | 2026-12-03 | 官方发布 | Google Labs 实验画布，基于 Gemini 4 家族做 2D/3D 游戏共创：可用引导问题、上传草图或 remix 开局，在画布上圈选/批注，发布可玩链接或导出 ZIP。官方写明上传内容不用于训练模型；先对 18 岁以上用户在美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾开放，随后可发布到 Playground。TechCrunch 同日报道可作交叉核验 |
+| 具身模型 | [Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo) | 2026-12-03 | 官方文档 | 发布 20 亿参数的 Alpamayo 2 Edge for robotics（VLA），根据相机观察和自然语言指令预测路点（x、y、yaw），覆盖人形、AMR、四足和越野等本体；并给出面向 Unitree G1 / Matterport3D 的 SFT 配方，以及用 TartanDrive 越野专家做 MoE 路由的训练配方 |
+| LLM 可观测性 | [Set AI Gateway budgets and guardrails for groups](https://langfuse.com/changelog/2026-12-03-ai-gateway-group-budgets-and-guardrails) | 2026-12-03 | 官方文档 | Langfuse changelog 标注当日：可在 AI Gateway 为组织 group 设置共享花费上限或成员默认预算，并把护栏直接挂到组。对应 GitHub v4.93.0 的 Published 已进入 12-04 上海时区，完整发行说明不在本日展开 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 长会话 Agent | [Mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) | 保持顶层 `system_instruction` 不变以复用缓存前缀；用 `previous_interaction_id` 接续；`system_input` 可带文本和工具更新，并写入可审计的 steps | 要在多轮 Agent 中途改权限/工具、又不想重算历史 token 的人 |
+| 对齐评测 | [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | 静态 eval、生产观察、对抗引出的互补与失效模式；不能把单一套件上的提升直接当成部署安全证明 | 做模型治理、红队或安全评测设计的人 |
+| Agent 护栏 | [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) | 把诱饵做成拒绝串，在推理前 hook 中拦下越权读取；按组织定制并做签名校验，降低误杀与盗用 | 要给沙箱 Agent 加一层「越权即停」的平台或安全团队 |
+| 编码 Agent | [Claude Code v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | 终端把远程 MCP 登记为 claude.ai connector；`harness-audit` 扫描旧模型时代的 loop/子 Agent/上下文代码 | 维护 Claude Code 插件、MCP 或 Agent harness 的人 |
+| 具身导航 | [Alpamayo 2 Edge for robotics](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo) | 路点式 VLA、SFT 迁移到新本体、MoE 混合道路与越野专家 | 在 Isaac / Jetson 上做导航微调的机器人工程师 |
+| 游戏共创 | [Pillowfort](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) | 画布批注优先于纯对话改游戏；可 remix 展示局并导出工程 | 想试用 Gemini 4 做小游戏原型的设计或独立开发者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日工程信号集中在「会话中途改策略且可审计」和「组级花费/护栏」，LangChain/LangGraph 稳定版更新落在次日凌晨的上海时区，不记入本日。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 运行中改规则 | Gemini 用追加的 `system_input` 而不是改写顶层指令或伪装成用户消息，既保住 cache，又让新规则盖过用户模仿 | 长任务 Agent 的权限变更应写成带权威的独立步骤，并进入 trace，而不是塞进普通 user turn |
+| 越权即停 | Honeytoken 在「被读取」时就触发拒绝，而不是等模型去使用偷到的密钥 | 敏感目录旁可以放本组织专属拒绝串；要默认假设 Agent 会读到不该读的文件 |
+| 组级治理 | Langfuse AI Gateway 把预算和护栏下沉到组织 group | 多团队共用网关时，先按组设上限，再谈单人例外 |
+| LangChain / LangGraph | 窗口内无新稳定发布；langchain-core 1.9.0（默认 BaseMessage id 等）Published 已到 12-04 00:25 Asia/Shanghai | 需要该版本特性的团队按次日发行说明升级，不要把跨时区的 tag 提前记入 12-03 |
+| Loop / harness | Claude Code `harness-audit` 专门查找为旧模型写的 loop 限制和子 Agent 逻辑 | 模型升级后应先扫一遍 harness，而不是只换模型名 |
+| Code Graph / Spring AI / Spring Alibaba AI | 未见当日可核验更新 | 继续跟踪既有稳定版，无需为 12-03 做框架升级 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [How we measure alignment](https://openai.com/index/how-we-measure-alignment) | 把「我们如何知道模型是对齐的」拆成可核对的方法与局限，避免只追评测榜 |
+| 必读 | [Containing AI agents with honeytokens](https://www.anthropic.com/research/honeytokens) | 给出可部署的越权检测/中止思路和量化结果，适合立刻对照现有沙箱 |
+| 推荐 | [Mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/) | 带可运行示例，说明如何在不失效缓存的情况下热更新 Agent 规则 |
+| 推荐 | [Claude Code v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) | connector、Linux 桌面和 harness-audit 都与日常编码 Agent 工作流直接相关 |
+| 延伸 | [Alpamayo 2 Edge for robotics](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo) | 适合做具身导航迁移；配方和评测细节以原文为准 |
+| 延伸 | [Pillowfort](https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/) | 了解 Gemini 4 在游戏共创上的产品形态和开放范围 |
+
+### 来源清单
+
+- 检索范围：2026-12-03 00:00:00 到 2026-12-03 23:59:59（Asia/Shanghai）
+- 引用域名：openai.com, blog.google, anthropic.com, platform.claude.com, github.com, code.claude.com, langfuse.com, developer.nvidia.com, techcrunch.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Introducing mid-conversation instructions in the Gemini API | 2026-12-03 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/ |
+| 官方研究 | How we measure alignment | 2026-12-03 | https://openai.com/index/how-we-measure-alignment |
+| 官方研究 | Containing AI agents with honeytokens | 2026-12-03 | https://www.anthropic.com/research/honeytokens |
+| 官方发布 | Claude Platform release notes（Terraform provider beta） | 2026-12-03 | https://platform.claude.com/docs/en/release-notes/overview |
+| 开源发布 | Claude Code v2.1.335 | 2026-12-03 | https://github.com/anthropics/claude-code/releases/tag/v2.1.335 |
+| 官方发布 | Try Pillowfort | 2026-12-03 | https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/ |
+| 官方文档 | Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo | 2026-12-03 | https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo |
+| 官方文档 | Set AI Gateway budgets and guardrails for groups | 2026-12-03 | https://langfuse.com/changelog/2026-12-03-ai-gateway-group-budgets-and-guardrails |
+| 技术媒体 | Google's newest app is a collaborative game builder, Pillowfort | 2026-12-03 | https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/ |
 
 ## 2026-12-02
 
@@ -199,4 +277,3 @@
 | 官方发布 | Step 5 | 2026-12-01 | https://www.stepfun.com/step-5/ |
 | 开源发布 | DR Tulu 2 | 2026-12-01 | https://huggingface.co/blog/allenai/dr-tulu2 |
 | 技术媒体 | White House seeking to codify AI accords | 2026-12-01 | https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668 |
-
