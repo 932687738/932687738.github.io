@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-04 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-04</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-04</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 4 日的主线是「用什么尺子给前沿定速、怎样在没有标注推理轨迹时训练，以及把编码 Agent 接到云端与桌面」——Anthropic 回应以预训练 loss 约束前沿的提议，指出它会漏掉 RL 带来的能力并可能把竞赛推向更危险的 RL 扩张；Google 用 commitment tuning 把 RLVR 与边际似然连成同一族损失，使推理模型可从问答对学习；OpenAI 与加州达成政务版 ChatGPT Enterprise 协议，微软向美加 Windows Insider 放开 Copilot Code Preview，Codex CLI 0.174.0 打通 Cloud 会话，Langfuse 则为 AI Gateway 补上按团队&#x2F;密钥的模型访问策略。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文与政策</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>前沿治理从「算力上限」转向「能力度量是否可博弈」；推理后训练开始尝试去掉对标注 rationale 的依赖；编码 Agent 继续向云会话、桌面低门槛生成和网关级模型权限延伸</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Anthropic 对 loss &#x2F; ECI 作为 pacing 指标的三点批评；Google JQ &#x2F; GARL 的 commitment 参数；Codex Cloud 与 &#x2F;status；Langfuse AI Gateway 模型访问策略；OverReach 对「已放行 MCP 调用仍越权」的测量</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Codex</strong> 0.174.0 于 12-04 10:05（Asia&#x2F;Shanghai，GitHub 04 Dec 02:05 UTC）发布，含 Cloud 会话与 Agent Command Center。<strong>Langfuse</strong> 同日发布 AI Gateway 模型访问策略，GitHub 标签 v4.94.0。<strong>Claude Code</strong> 2.1.337 的 GitHub 发布时间为 2026-12-04T19:25:32Z（上海 12-05 03:25），官方 changelog 虽标注 December 4，按本 skill 的上海窗口记入次日，不写入本日事件表。<strong>OpenClaw</strong> 稳定版 2026.12.2 属 12-03；本日未见新稳定版。<strong>Hermes</strong> 未见官方仓库同日 release，技术媒体报道 OpenShell 沙箱插件 beta。<strong>Spring AI</strong>、<strong>Spring Alibaba AI</strong>、<strong>LangChain&#x2F;LangGraph</strong>、<strong>Code Graph</strong>、<strong>Loop Engineering</strong>、<strong>skills</strong> 官方渠道本日无独立发版（Claude Code 的后台 skill 与 &#x2F;loop 修复随 2.1.337，记入次日）</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>前沿治理</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></td>
+<td>2026-12-04</td>
+<td>官方研究</td>
+<td>Jared Kaplan 公开 Anthropic 预训练 loss 曲线，回应 OpenAI 用 loss 设定共同上限的设想。指出 loss 几乎不反映大规模 RL 带来的能力（如 ECI）、易被 Goodhart，且只限制预训练会激励转向更危险的 RL 扩张；主张补充更接近真实使用的能力与风险指标</td>
+</tr>
+<tr>
+<td>推理训练</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning: Training reasoning models without annotated rationales</a></td>
+<td>2026-12-04</td>
+<td>官方研究</td>
+<td>Google 提出 JQ 损失族，用 commitment 参数 q 在 RLVR（q&#x3D;0）与边际似然（q&#x3D;1）之间插值；配套 GARL 可在无标注推理轨迹、仅有问答对时做单阶段后训练，并对噪声标签保持一定鲁棒性。目前实验以文本问答为主</td>
+</tr>
+<tr>
+<td>政务落地</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/expanding-ai-access-california-government">Expanding AI access for California’s public servants</a></td>
+<td>2026-12-04</td>
+<td>官方发布</td>
+<td>OpenAI for Government 与加州达成 statewide 协议：合格州&#x2F;地方政府可用 ChatGPT Enterprise，无按席月费、用量 5 折，且无最低席位或消费承诺。属 OneGov 2.0 的州级扩展，不是新模型发布</td>
+</tr>
+<tr>
+<td>桌面编码</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/">Copilot Code (Preview) now available to Windows Insiders</a></td>
+<td>2026-12-04</td>
+<td>官方发布</td>
+<td>面向美国和加拿大、使用个人微软账号且订阅 Microsoft 365 Premium&#x2F;Pro 的 Windows Insider。在 Copilot 应用中用自然语言生成并预览应用，项目保存在本机；需将 Copilot 应用更新到 157.0.4341.60 及以上。可选 Anthropic &#x2F; OpenAI &#x2F; Auto 模型</td>
+</tr>
+<tr>
+<td>IDE Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/">GitHub Copilot in VS Code, November 2026 releases</a></td>
+<td>2026-12-04</td>
+<td>官方发布</td>
+<td>汇总 VS Code 1.145–1.148：Browser Use（预览）可让 Copilot 操作本机 Chrome&#x2F;Edge；远程工作区可预览 HTML；Inbox 模式整理并行 agent 会话；聊天可独立窗口。需显式打开对应设置项，不是单日功能开关</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Codex CLI 0.174.0</a></td>
+<td>2026-12-04</td>
+<td>开源发布</td>
+<td><code>codex --cloud</code> &#x2F; <code>codex resume --cloud</code> 接入 Cloud 会话；Agent Command Center 可并列本地与 Cloud 任务；<code>/diff</code> 与引用行高亮；推理摘要可选 Auto&#x2F;Concise&#x2F;Detailed&#x2F;None；<code>/status</code> 改为分页的用量与权限报告。并修复 Cloud 断线恢复、只读会话与沙箱符号链接绕过等</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies">Control AI Gateway model access with policies</a></td>
+<td>2026-12-04</td>
+<td>官方发布</td>
+<td>Langfuse AI Gateway 可为团队、用户和 API key 限制可用模型。同日 GitHub 发布 <a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.94.0">v4.94.0</a>，还包括 tracing 表元数据列、公开分享前确认、S3 事件桶加密，以及过期 group spend 计数修复</td>
+</tr>
+<tr>
+<td>端侧机器人</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash: a leading Physical AI model built for the edge</a></td>
+<td>2026-12-04</td>
+<td>开源发布</td>
+<td>Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的 π0.5，得到约小 60% 的 Ash-Droid &#x2F; Ash-Libero，自称基准更高、时延约降 40–50%、显存减半，并可在 Jetson Orin Nano Super 上运行。数字来自作者自测，需独立复核</td>
+</tr>
+<tr>
+<td>Agent 安全</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04826">OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant</a></td>
+<td>2026-12-04</td>
+<td>论文原文</td>
+<td>指出 MCP 网关按工具名与参数放行后，后端仍可能通过关联对象读到授权范围外的私有 issue。在 Gitea 上，良性调用与越权调用在策略可见属性上完全一致，10&#x2F;10 次读到另一用户的私有 issue。项目令牌能挡住跨项目读写，但粒度仍是项目</td>
+</tr>
+<tr>
+<td>工具检索</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04768">QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval</a></td>
+<td>2026-12-04</td>
+<td>论文原文</td>
+<td>重庆大学提出免训练的大规模工具检索：用 query-shot 做文档锚定的意图原型，再沿工具关系做图扩展；在线只需一次编码与向量检索。称在 ToolBench 上可接近有监督 SOTA</td>
+</tr>
+<tr>
+<td>Hermes 沙箱</td>
+<td><a target="_blank" rel="noopener" href="https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/">Nous Research Adds OpenShell Sandboxing to Hermes Agent With Host-Held API Keys</a></td>
+<td>2026-12-04</td>
+<td>技术媒体</td>
+<td>报道 Hermes 的 OpenShell 插件（beta）：配置文件在 NVIDIA OpenShell 沙箱中运行，API 密钥留在宿主，按需批准文件&#x2F;网络。安装文档覆盖 Windows 11 与 Linux；Marketplace 与已知问题写明 macOS 暂不支持。本日未检索到官方仓库 release，细节以官方说明为准</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>能力度量与定速</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></td>
+<td>预训练 loss 与 RL 后能力脱节；Goodhart 风险；只限预训练会激励加 RL</td>
+<td>关注对齐治理、评测指标和实验室承诺设计的人</td>
+</tr>
+<tr>
+<td>无标注推理后训练</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning</a></td>
+<td>JQ 损失、commitment q、GARL 单阶段训练、冷启动与噪声的权衡</td>
+<td>做推理模型后训练或想减少 rationale 标注的研究&#x2F;工程人员</td>
+</tr>
+<tr>
+<td>编码 Agent 云会话</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Codex CLI 0.174.0</a></td>
+<td>Cloud 启停与恢复、任务并列、推理摘要与 &#x2F;status</td>
+<td>已在用 Codex 终端、需要把本地会话接到 Cloud 的人</td>
+</tr>
+<tr>
+<td>网关模型治理</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies">Langfuse model access policies</a></td>
+<td>按团队&#x2F;用户&#x2F;密钥限制模型</td>
+<td>已把流量接到 Langfuse AI Gateway、需要分环境权限的平台组</td>
+</tr>
+<tr>
+<td>MCP 授权边界</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04826">OverReach</a></td>
+<td>放行调用仍可能经由关联对象越权；响应过滤与项目令牌的能力边界</td>
+<td>为内部 Agent 配 MCP 网关或最小权限凭证的安全&#x2F;平台工程</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当天工程增量集中在「会话可以换地方继续」和「放行不等于安全」——Codex 把本地与 Cloud 任务放进同一指挥面，Langfuse 把模型选择收进网关策略，OverReach 则说明 MCP 网关只检查工具名和参数时挡不住对象图上的越权。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Codex Cloud</td>
+<td>0.174.0 支持 Cloud 新建&#x2F;恢复，并可在宽终端并列任务列表</td>
+<td>远程会话要处理断线补历史、草稿保留和权限在 resume 后仍然有效，不能只做「换个后端」</td>
+</tr>
+<tr>
+<td>Langfuse Gateway</td>
+<td>模型访问策略按身份生效，v4.94.0 同时修了 group spend 计数</td>
+<td>把「谁能调哪个模型」从提示词或客户端配置上收到网关，避免密钥被共用后越权</td>
+</tr>
+<tr>
+<td>MCP 越权</td>
+<td>OverReach 证明允许的 read 可能返回授权范围外的私有对象</td>
+<td>最小权限要落到对象和凭证范围，而不是只校验 tool schema；响应过滤也要覆盖生成文本里的定位符</td>
+</tr>
+<tr>
+<td>LangChain &#x2F; LangGraph</td>
+<td>官方 changelog 最近一期仍为 2026-11-23 至 11-30，本日无新条目</td>
+<td>不必为 12-04 升级 LangGraph；MCP tracing 等能力见既有周更新</td>
+</tr>
+<tr>
+<td>Claude Code &#x2F; skills &#x2F; Loop</td>
+<td>2.1.337 含终端插件安装、skill 后台运行及 &#x2F;loop 在 fork 后重复调度的修复，但发布时间已进入 12-05 上海窗口</td>
+<td>按增量规则记入次日，避免跨日重复记账</td>
+</tr>
+<tr>
+<td>Spring AI &#x2F; Spring Alibaba AI &#x2F; Code Graph</td>
+<td>本日无官方博客或 release；spring-ai-alibaba 最近正式版仍为 2.1.0.1（11-29）</td>
+<td>无需为当日做框架升级</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a></td>
+<td>直接讨论「用什么指标约束前沿」的可博弈性，是对上个月 OpenAI loss 提议的正式回应</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning</a></td>
+<td>把 SFT 与 RLVR 写成同一参数谱，对减少推理轨迹标注有方法价值</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04826">OverReach</a></td>
+<td>用可重复实验说明 MCP 网关的典型盲区，适合对照自己的工具授权</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">Codex CLI 0.174.0</a></td>
+<td>当天最具体的编码 Agent 产品增量，Cloud 与状态面板可直接试用</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash 端侧 VLA</a></td>
+<td>看压缩后的机器人模型如何塞进边缘硬件，数字需自行复核</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/">OpenShell × Hermes 报道</a></td>
+<td>了解「密钥留在宿主、沙箱跑 agent」的形态，安装与平台限制以官方为准</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-04 00:00:00 到 2026-12-04 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：anthropic.com, research.google, openai.com, blogs.windows.com, github.blog, github.com, langfuse.com, huggingface.co, arxiv.org, tao.media</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方研究</td>
+<td>Measuring model capabilities for pacing the frontier</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Commitment tuning: Training reasoning models without annotated rationales</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Expanding AI access for California’s public servants</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/expanding-ai-access-california-government">https://openai.com/index/expanding-ai-access-california-government</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Copilot Code (Preview) now available to Windows Insiders</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/">https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>GitHub Copilot in VS Code, November 2026 releases</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/">https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Codex CLI 0.174.0</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0">https://github.com/openai/codex/releases/tag/rust-v0.174.0</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Control AI Gateway model access with policies</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies">https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.94.0</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.94.0">https://github.com/langfuse/langfuse/releases/tag/v4.94.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Ash: a leading Physical AI model built for the edge</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04826">https://arxiv.org/abs/2612.04826</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.04768">https://arxiv.org/abs/2612.04768</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Nous Research Adds OpenShell Sandboxing to Hermes Agent With Host-Held API Keys</td>
+<td>2026-12-04</td>
+<td><a target="_blank" rel="noopener" href="https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/">https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
