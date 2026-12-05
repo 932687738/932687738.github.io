@@ -1,6 +1,6 @@
 ---
 title: GitHub 本周热榜
-date: 2026-12-04 08:08:34
+date: 2026-12-05 08:08:09
 categories: GitHub
 tags:
   - 快照
@@ -8,7 +8,7 @@ tags:
 timeline: GitHub
 ---
 
-2026-12-04 抓取的 GitHub Trending 本周榜。仓库下的 Star 与 Fork 是累计值，「本周」一列才是这周新增。
+2026-12-05 抓取的 GitHub Trending 本周榜。仓库下的 Star 与 Fork 是累计值，「本周」一列才是这周新增。
 
 <!-- more -->
 
@@ -16,21 +16,19 @@ timeline: GitHub
 
 | # | 仓库 | 本周 | 简介 |
 | ---: | --- | ---: | --- |
-| 1 | [`backnotprop/plannotator`](https://github.com/backnotprop/plannotator)<small>TypeScript<br>16351 stars · 1380 forks</small>| 1,153 | 用于随时掌握最新动态并掌控代理的工作空间——塑造、决策、规划、添加注释、审核代码、与团队分享，并一键将所有反馈发送给代理。 |
-| 2 | [`google-labs-code/stitch-skills`](https://github.com/google-labs-code/stitch-skills)<small>TypeScript<br>16111 stars · 1845 forks</small>| 2,852 | 一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。 |
-| 3 | [`GoogleChrome/modern-web-guidance-src`](https://github.com/GoogleChrome/modern-web-guidance-src)<small>TypeScript<br>12508 stars · 757 forks</small>| 1,319 | 让您的编码代理始终掌握最新的网络最佳实践 |
-| 4 | [`n8n-io/nod`](https://github.com/n8n-io/nod)<small>TypeScript<br>6560 stars · 942 forks</small>| 2,652 | 拥有自己计算机的开源个人代理。它可以催缴发票、为您准备通话、在真实网站上取消试用，并在采取行动前征求您的意见。在您的计算机上运行，使用您选择的模型。由 n8n 提供。 |
-| 5 | [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review)<small>Go<br>58050 stars · 4617 forks</small>| 1,511 | 安全、快速、高效，经阿里巴巴规模的实战检验。混合架构代码审查工具：确定性管道 + LLM 代理、精确的行级注释、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。 |
-| 6 | [`mvanhorn/last30days-skill`](https://github.com/mvanhorn/last30days-skill)<small>Python<br>80212 stars · 7389 forks</small>| 4,623 | 排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。 |
-| 7 | [`ChromeDevTools/chrome-devtools-mcp`](https://github.com/ChromeDevTools/chrome-devtools-mcp)<small>TypeScript<br>60365 stars · 4856 forks</small>| 933 | 适用于编码代理的 Chrome DevTools |
-| 8 | [`tradermonty/claude-trading-skills`](https://github.com/tradermonty/claude-trading-skills)<small>Python<br>9644 stars · 1515 forks</small>| 1,089 | 面向股票投资者和交易者的 Claude Code 技能——市场分析、技术图表、经济日历、筛选器和交易策略制定。 |
-| 9 | [`ag-ui-protocol/ag-ui`](https://github.com/ag-ui-protocol/ag-ui)<small>TypeScript<br>22574 stars · 2052 forks</small>| 753 | AG-UI：代理-用户交互协议。将代理引入前端应用程序。 |
-| 10 | [`meta/astryx`](https://github.com/meta/astryx)<small>TypeScript<br>34731 stars · 2702 forks</small>| 1,409 | 一个完全可定制且适用于客服代表的开源设计系统 |
-| 11 | [`pookjw/HermesEnabler`](https://github.com/pookjw/HermesEnabler)<small>Objective-C<br>2781 stars · 218 forks</small>| 248 | 在任何Apple Watch设备上启用爱马仕表盘 |
-| 12 | [`we-promise/sure`](https://github.com/we-promise/sure)<small>Ruby<br>19002 stars · 1606 forks</small>| 929 | 面向所有人的个人理财应用（由所有人打造） |
-| 13 | [`obsidianmd/obsidian-skills`](https://github.com/obsidianmd/obsidian-skills)<small>Shell<br>56088 stars · 3962 forks</small>| 2,175 | 教您的代理使用 Obsidian 和开放格式，包括 Markdown、Bases、JSON Canvas。 |
-| 14 | [`dream-num/univer`](https://github.com/dream-num/univer)<small>TypeScript<br>32493 stars · 2850 forks</small>| 675 | 使用 Univer Office SDK 构建您自己的 AI Office。将编辑、计算、协作和文件处理功能集成到您的产品中，供人和 AI 代理使用。基于可扩展的开源核心构建。 |
-| 15 | [`kajisho5/ffmpeg-skill`](https://github.com/kajisho5/ffmpeg-skill)<small>Python<br>14010 stars · 1096 forks</small>| 2,577 | 面向编程代理的本地视频编辑器：41 款 FFmpeg 工具，配备机器可读合约和 MCP 服务器，适用于 Claude Code、Cursor 和 Codex。剪辑、字幕、重构、音量、平台导出。无需云端，无需 API 密钥。 |
-| 16 | [`jiwoochris/artex-global`](https://github.com/jiwoochris/artex-global)<small>Go<br>5805 stars · 4319 forks</small>| 658 | ARTEX 全球版——一款基于大语言模型的多代理自主渗透测试框架。默认语言为英语，可切换为韩语/中文/西班牙语/日语。仅供授权、防御和检测使用。（上游：Autumn-27/ARTEX，AGPL-3.0） |
+| 1 | [`anthropics/formal-math`](https://github.com/anthropics/formal-math)<small>Lean<br>1912 stars · 248 forks</small>| 761 | 页面上没有仓库简介。 |
+| 2 | [`p-e-w/heretic`](https://github.com/p-e-w/heretic)<small>Python<br>45487 stars · 8586 forks</small>| 2,050 | 无需训练的语言模型修改：去除审查、抑制胡言乱语、减少溜须拍马等 |
+| 3 | [`elementalsouls/Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter)<small>Python<br>35290 stars · 3488 forks</small>| 9,864 | 用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。 |
+| 4 | [`zhouxiaoka/autoclip`](https://github.com/zhouxiaoka/autoclip)<small>Python<br>22076 stars · 3070 forks</small>| 4,676 | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
+| 5 | [`mvanhorn/last30days-skill`](https://github.com/mvanhorn/last30days-skill)<small>Python<br>80678 stars · 7488 forks</small>| 4,550 | 排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。 |
+| 6 | [`VoltAgent/awesome-design-md`](https://github.com/VoltAgent/awesome-design-md)<small>133412 stars<br>14644 forks</small>| 3,289 | 由热门品牌设计系统进行的DESIGN.md文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。 |
+| 7 | [`cathrynlavery/diagram-design`](https://github.com/cathrynlavery/diagram-design)<small>HTML<br>79175 stars · 5544 forks</small>| 4,880 | 适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。独立的 HTML + SVG。无阴影。无Mermaid杂乱。 |
+| 8 | [`HKUDS/CLI-Anything`](https://github.com/HKUDS/CLI-Anything)<small>Python<br>70976 stars · 6686 forks</small>| 4,236 | “CLI-Anything：让所有软件都具备原生代理功能” -- CLI-Hub：https://clianything.cc/ |
+| 9 | [`obra/superpowers`](https://github.com/obra/superpowers)<small>Shell<br>332834 stars · 29829 forks</small>| 6,175 | 一个行之有效的代理技能框架和软件开发方法。 |
+| 10 | [`google-labs-code/stitch-skills`](https://github.com/google-labs-code/stitch-skills)<small>TypeScript<br>16471 stars · 1900 forks</small>| 2,963 | 一个专为与 Stitch MCP 服务器配合使用的 Agent Skills 库。每项技能均遵循 Agent Skills 开放标准，以兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理。 |
+| 11 | [`stablyai/orca`](https://github.com/stablyai/orca)<small>TypeScript<br>156447 stars · 10054 forks</small>| 14,211 | Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。 |
+| 12 | [`toeverything/AFFiNE`](https://github.com/toeverything/AFFiNE)<small>TypeScript<br>82390 stars · 6224 forks</small>| 3,257 | 除了 Notion 和 Miro，还有更多选择。AFFiNE（发音为 [ə‘fain]）是一款新一代知识库，将规划、整理和创作融为一体。隐私至上、开源、可定制且开箱即用。 |
+| 13 | [`yc-software/qm`](https://github.com/yc-software/qm)<small>TypeScript<br>16260 stars · 2019 forks</small>| 440 | 适用于团队的多玩家客服代表工具 |
+| 14 | [`cursor/plugins`](https://github.com/cursor/plugins)<small>TypeScript<br>21647 stars · 2622 forks</small>| 1,667 | Cursor 插件规范和官方插件 |
 
-同日还有 [全局 Star 榜](/2026/12/04/github/stars-snapshot/)、[今日热榜](/2026/12/04/github/trending-daily/) 和 [本月热榜](/2026/12/04/github/trending-monthly/)。
+同日还有 [全局 Star 榜](/2026/12/05/github/stars-snapshot/)、[今日热榜](/2026/12/05/github/trending-daily/) 和 [本月热榜](/2026/12/05/github/trending-monthly/)。

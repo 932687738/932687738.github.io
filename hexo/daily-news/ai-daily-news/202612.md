@@ -2,6 +2,90 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-04
+
+### 今日总览
+
+**一句话结论**：12 月 4 日的主线是「用什么尺子给前沿定速、怎样在没有标注推理轨迹时训练，以及把编码 Agent 接到云端与桌面」——Anthropic 回应以预训练 loss 约束前沿的提议，指出它会漏掉 RL 带来的能力并可能把竞赛推向更危险的 RL 扩张；Google 用 commitment tuning 把 RLVR 与边际似然连成同一族损失，使推理模型可从问答对学习；OpenAI 与加州达成政务版 ChatGPT Enterprise 协议，微软向美加 Windows Insider 放开 Copilot Code Preview，Codex CLI 0.174.0 打通 Cloud 会话，Langfuse 则为 AI Gateway 补上按团队/密钥的模型访问策略。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 前沿治理从「算力上限」转向「能力度量是否可博弈」；推理后训练开始尝试去掉对标注 rationale 的依赖；编码 Agent 继续向云会话、桌面低门槛生成和网关级模型权限延伸 |
+| 可直接关注 | Anthropic 对 loss / ECI 作为 pacing 指标的三点批评；Google JQ / GARL 的 commitment 参数；Codex Cloud 与 /status；Langfuse AI Gateway 模型访问策略；OverReach 对「已放行 MCP 调用仍越权」的测量 |
+| 专项检索结论 | **Codex** 0.174.0 于 12-04 10:05（Asia/Shanghai，GitHub 04 Dec 02:05 UTC）发布，含 Cloud 会话与 Agent Command Center。**Langfuse** 同日发布 AI Gateway 模型访问策略，GitHub 标签 v4.94.0。**Claude Code** 2.1.337 的 GitHub 发布时间为 2026-12-04T19:25:32Z（上海 12-05 03:25），官方 changelog 虽标注 December 4，按本 skill 的上海窗口记入次日，不写入本日事件表。**OpenClaw** 稳定版 2026.12.2 属 12-03；本日未见新稳定版。**Hermes** 未见官方仓库同日 release，技术媒体报道 OpenShell 沙箱插件 beta。**Spring AI**、**Spring Alibaba AI**、**LangChain/LangGraph**、**Code Graph**、**Loop Engineering**、**skills** 官方渠道本日无独立发版（Claude Code 的后台 skill 与 /loop 修复随 2.1.337，记入次日） |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 前沿治理 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | 2026-12-04 | 官方研究 | Jared Kaplan 公开 Anthropic 预训练 loss 曲线，回应 OpenAI 用 loss 设定共同上限的设想。指出 loss 几乎不反映大规模 RL 带来的能力（如 ECI）、易被 Goodhart，且只限制预训练会激励转向更危险的 RL 扩张；主张补充更接近真实使用的能力与风险指标 |
+| 推理训练 | [Commitment tuning: Training reasoning models without annotated rationales](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | 2026-12-04 | 官方研究 | Google 提出 JQ 损失族，用 commitment 参数 q 在 RLVR（q=0）与边际似然（q=1）之间插值；配套 GARL 可在无标注推理轨迹、仅有问答对时做单阶段后训练，并对噪声标签保持一定鲁棒性。目前实验以文本问答为主 |
+| 政务落地 | [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) | 2026-12-04 | 官方发布 | OpenAI for Government 与加州达成 statewide 协议：合格州/地方政府可用 ChatGPT Enterprise，无按席月费、用量 5 折，且无最低席位或消费承诺。属 OneGov 2.0 的州级扩展，不是新模型发布 |
+| 桌面编码 | [Copilot Code (Preview) now available to Windows Insiders](https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/) | 2026-12-04 | 官方发布 | 面向美国和加拿大、使用个人微软账号且订阅 Microsoft 365 Premium/Pro 的 Windows Insider。在 Copilot 应用中用自然语言生成并预览应用，项目保存在本机；需将 Copilot 应用更新到 157.0.4341.60 及以上。可选 Anthropic / OpenAI / Auto 模型 |
+| IDE Agent | [GitHub Copilot in VS Code, November 2026 releases](https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/) | 2026-12-04 | 官方发布 | 汇总 VS Code 1.145–1.148：Browser Use（预览）可让 Copilot 操作本机 Chrome/Edge；远程工作区可预览 HTML；Inbox 模式整理并行 agent 会话；聊天可独立窗口。需显式打开对应设置项，不是单日功能开关 |
+| 编码 Agent | [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 2026-12-04 | 开源发布 | `codex --cloud` / `codex resume --cloud` 接入 Cloud 会话；Agent Command Center 可并列本地与 Cloud 任务；`/diff` 与引用行高亮；推理摘要可选 Auto/Concise/Detailed/None；`/status` 改为分页的用量与权限报告。并修复 Cloud 断线恢复、只读会话与沙箱符号链接绕过等 |
+| LLM 可观测性 | [Control AI Gateway model access with policies](https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies) | 2026-12-04 | 官方发布 | Langfuse AI Gateway 可为团队、用户和 API key 限制可用模型。同日 GitHub 发布 [v4.94.0](https://github.com/langfuse/langfuse/releases/tag/v4.94.0)，还包括 tracing 表元数据列、公开分享前确认、S3 事件桶加密，以及过期 group spend 计数修复 |
+| 端侧机器人 | [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) | 2026-12-04 | 开源发布 | Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的 π0.5，得到约小 60% 的 Ash-Droid / Ash-Libero，自称基准更高、时延约降 40–50%、显存减半，并可在 Jetson Orin Nano Super 上运行。数字来自作者自测，需独立复核 |
+| Agent 安全 | [OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant](https://arxiv.org/abs/2612.04826) | 2026-12-04 | 论文原文 | 指出 MCP 网关按工具名与参数放行后，后端仍可能通过关联对象读到授权范围外的私有 issue。在 Gitea 上，良性调用与越权调用在策略可见属性上完全一致，10/10 次读到另一用户的私有 issue。项目令牌能挡住跨项目读写，但粒度仍是项目 |
+| 工具检索 | [QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval](https://arxiv.org/abs/2612.04768) | 2026-12-04 | 论文原文 | 重庆大学提出免训练的大规模工具检索：用 query-shot 做文档锚定的意图原型，再沿工具关系做图扩展；在线只需一次编码与向量检索。称在 ToolBench 上可接近有监督 SOTA |
+| Hermes 沙箱 | [Nous Research Adds OpenShell Sandboxing to Hermes Agent With Host-Held API Keys](https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/) | 2026-12-04 | 技术媒体 | 报道 Hermes 的 OpenShell 插件（beta）：配置文件在 NVIDIA OpenShell 沙箱中运行，API 密钥留在宿主，按需批准文件/网络。安装文档覆盖 Windows 11 与 Linux；Marketplace 与已知问题写明 macOS 暂不支持。本日未检索到官方仓库 release，细节以官方说明为准 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 能力度量与定速 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | 预训练 loss 与 RL 后能力脱节；Goodhart 风险；只限预训练会激励加 RL | 关注对齐治理、评测指标和实验室承诺设计的人 |
+| 无标注推理后训练 | [Commitment tuning](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | JQ 损失、commitment q、GARL 单阶段训练、冷启动与噪声的权衡 | 做推理模型后训练或想减少 rationale 标注的研究/工程人员 |
+| 编码 Agent 云会话 | [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | Cloud 启停与恢复、任务并列、推理摘要与 /status | 已在用 Codex 终端、需要把本地会话接到 Cloud 的人 |
+| 网关模型治理 | [Langfuse model access policies](https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies) | 按团队/用户/密钥限制模型 | 已把流量接到 Langfuse AI Gateway、需要分环境权限的平台组 |
+| MCP 授权边界 | [OverReach](https://arxiv.org/abs/2612.04826) | 放行调用仍可能经由关联对象越权；响应过滤与项目令牌的能力边界 | 为内部 Agent 配 MCP 网关或最小权限凭证的安全/平台工程 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：当天工程增量集中在「会话可以换地方继续」和「放行不等于安全」——Codex 把本地与 Cloud 任务放进同一指挥面，Langfuse 把模型选择收进网关策略，OverReach 则说明 MCP 网关只检查工具名和参数时挡不住对象图上的越权。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Codex Cloud | 0.174.0 支持 Cloud 新建/恢复，并可在宽终端并列任务列表 | 远程会话要处理断线补历史、草稿保留和权限在 resume 后仍然有效，不能只做「换个后端」 |
+| Langfuse Gateway | 模型访问策略按身份生效，v4.94.0 同时修了 group spend 计数 | 把「谁能调哪个模型」从提示词或客户端配置上收到网关，避免密钥被共用后越权 |
+| MCP 越权 | OverReach 证明允许的 read 可能返回授权范围外的私有对象 | 最小权限要落到对象和凭证范围，而不是只校验 tool schema；响应过滤也要覆盖生成文本里的定位符 |
+| LangChain / LangGraph | 官方 changelog 最近一期仍为 2026-11-23 至 11-30，本日无新条目 | 不必为 12-04 升级 LangGraph；MCP tracing 等能力见既有周更新 |
+| Claude Code / skills / Loop | 2.1.337 含终端插件安装、skill 后台运行及 /loop 在 fork 后重复调度的修复，但发布时间已进入 12-05 上海窗口 | 按增量规则记入次日，避免跨日重复记账 |
+| Spring AI / Spring Alibaba AI / Code Graph | 本日无官方博客或 release；spring-ai-alibaba 最近正式版仍为 2.1.0.1（11-29） | 无需为当日做框架升级 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) | 直接讨论「用什么指标约束前沿」的可博弈性，是对上个月 OpenAI loss 提议的正式回应 |
+| 必读 | [Commitment tuning](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) | 把 SFT 与 RLVR 写成同一参数谱，对减少推理轨迹标注有方法价值 |
+| 推荐 | [OverReach](https://arxiv.org/abs/2612.04826) | 用可重复实验说明 MCP 网关的典型盲区，适合对照自己的工具授权 |
+| 推荐 | [Codex CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 当天最具体的编码 Agent 产品增量，Cloud 与状态面板可直接试用 |
+| 延伸 | [Ash 端侧 VLA](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) | 看压缩后的机器人模型如何塞进边缘硬件，数字需自行复核 |
+| 延伸 | [OpenShell × Hermes 报道](https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/) | 了解「密钥留在宿主、沙箱跑 agent」的形态，安装与平台限制以官方为准 |
+
+### 来源清单
+
+- 检索范围：2026-12-04 00:00:00 到 2026-12-04 23:59:59（Asia/Shanghai）
+- 引用域名：anthropic.com, research.google, openai.com, blogs.windows.com, github.blog, github.com, langfuse.com, huggingface.co, arxiv.org, tao.media
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方研究 | Measuring model capabilities for pacing the frontier | 2026-12-04 | https://www.anthropic.com/research/measuring-capabilities-pacing-frontier |
+| 官方研究 | Commitment tuning: Training reasoning models without annotated rationales | 2026-12-04 | https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/ |
+| 官方发布 | Expanding AI access for California’s public servants | 2026-12-04 | https://openai.com/index/expanding-ai-access-california-government |
+| 官方发布 | Copilot Code (Preview) now available to Windows Insiders | 2026-12-04 | https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/ |
+| 官方发布 | GitHub Copilot in VS Code, November 2026 releases | 2026-12-04 | https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/ |
+| 开源发布 | Codex CLI 0.174.0 | 2026-12-04 | https://github.com/openai/codex/releases/tag/rust-v0.174.0 |
+| 官方发布 | Control AI Gateway model access with policies | 2026-12-04 | https://langfuse.com/changelog/2026-12-04-ai-gateway-model-access-policies |
+| 开源发布 | Langfuse v4.94.0 | 2026-12-04 | https://github.com/langfuse/langfuse/releases/tag/v4.94.0 |
+| 开源发布 | Ash: a leading Physical AI model built for the edge | 2026-12-04 | https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model |
+| 论文原文 | OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant | 2026-12-04 | https://arxiv.org/abs/2612.04826 |
+| 论文原文 | QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval | 2026-12-04 | https://arxiv.org/abs/2612.04768 |
+| 技术媒体 | Nous Research Adds OpenShell Sandboxing to Hermes Agent With Host-Held API Keys | 2026-12-04 | https://www.tao.media/nous-research-adds-openshell-sandboxing-to-hermes-agent-with-host-held-api-keys/ |
+
 ## 2026-12-03
 
 ### 今日总览
