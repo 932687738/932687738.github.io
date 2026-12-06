@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-05 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-05</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-05</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 5 日的主线是「未发布模型发现了既有密码学弱点，以及编码 Agent 在插件来源、skill 后台执行和会话分享上继续收紧」——OpenAI 与 Anthropic 联合披露，测试未发布模型时分别发现部分互联网密码学在底层数学中一直存在的弱点，称其不影响 NIST 后量子标准、也不是对公众的即时威胁，但把自身系统迁移提前到 2027 年上半年，并支持政府加速迁往后量子密码；Claude Code 2.1.337 的 GitHub 发布时间落入上海窗口，支持按 git 地址安装插件并把运行中的 skill 放到后台；OpenClaw 稳定版 2026.12.3 加强插件安装与审批安全，预发布 2026.12.6-beta.1 则加入按会话邀请协作。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文与政策</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>前沿实验室把密码学能力测试写成负责任披露，并把后量子迁移日程从数年压缩到 2027 年上半年；编码 Agent 继续补齐插件来源、skill 后台执行和会话级分享；稳定通道优先修权限与恢复，较大功能面放在 beta</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>联合声明中的「弱点一直存在、不影响 NIST PQC、不公开方法与发现时间」边界；Claude Code <code>/plugin install</code>、skill 后台执行，以及 <code>claude -p</code>&#x2F;SDK 在安全检查无法完成时退出 1；OpenClaw 中断安装的插件须先批准能力、allow-once 只覆盖一次 Codex MCP 调用；按会话邀请的读&#x2F;建议&#x2F;发送权限</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Claude Code</strong> 2.1.337 的 GitHub Published 为 2026-12-04T19:25:32Z（上海 12-05 03:25），官方 changelog 标注 December 4，按本 skill 的上海窗口记入本日。<strong>OpenClaw</strong> 稳定版 2026.12.3 于 12-05 10:39（Asia&#x2F;Shanghai，GitHub 05 Dec 02:39 UTC）发布；预发布 2026.12.6-beta.1 于 11:15（03:15 UTC）发布。<strong>Codex</strong> 窗口内仅有 0.176.0-alpha.13 至 alpha.18 等自动化预发布、无功能说明，不记入事件表；0.174.0 属 12-04；alpha.19 及之后的 Published 晚于 15:59:59Z，超出本日窗口。<strong>Hermes</strong> 未见可核验的同日稳定版或官方 canary 标签。<strong>Spring AI</strong>、<strong>Spring Alibaba AI</strong>、<strong>Langfuse</strong>、<strong>LangChain&#x2F;LangGraph</strong>、<strong>Code Graph</strong> 官方渠道本日无独立发版。<strong>Loop Engineering</strong> 无独立范式&#x2F;脚手架更新；Claude Code 2.1.337 修复了仍打开的会话被 fork 后 <code>/loop</code> 等仅会话定时任务跑两次的问题。<strong>skills</strong> 无独立市场发版；运行中 skill 的后台执行随 Claude Code 2.1.337 一并提供</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>密码学与安全</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></td>
+<td>2026-12-05</td>
+<td>官方发布</td>
+<td>两家实验室称在测试未发布模型时分别发现部分互联网密码学的既有数学弱点，已向美国政府报告，并指出这不影响 NIST 后量子标准、也不是对公众的即时威胁。声明支持政府加速迁往后量子密码，并把自身系统迁移从数年之后提前到 2027 年上半年（关键系统更早完成）；同时限制相关发现的访问、加强对高能力模型的安全控制，且不公开方法与精确发现时间。对应 <a target="_blank" rel="noopener" href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic 同文</a>。声明提及的政府公告属 12-02，见来源清单</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Claude Code 2.1.337</a></td>
+<td>2026-12-05（GitHub Published 2026-12-04T19:25:32Z，上海 03:25；官方 changelog 标注 December 4）</td>
+<td>开源发布</td>
+<td>终端新增 <code>/plugin install</code>，可粘贴 <code>git@</code>、<code>https://</code> 或 <code>owner/repo</code> 立即安装插件；Desktop、cloud 和 Remote Control 可为运行中的 skill 选择后台执行（第三方供应商除外），frontmatter 写 <code>background: false</code> 则留在对话。Hooks 收到的 MCP 服务器信息新增 <code>built_in</code>。<code>claude -p</code> 与 SDK 在 auto mode 无法完成安全检查时以 <code>is_error: true</code> 并退出 1（可用 <code>CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1</code> 退出该行为）。组织已封禁的插件会拒绝相关配置项。并修复仍打开的会话被 fork 后 <code>/loop</code> 等仅会话定时任务跑两次等问题。官方说明见 <a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">changelog</a></td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3">OpenClaw 2026.12.3</a></td>
+<td>2026-12-05</td>
+<td>开源发布</td>
+<td>Published 2026-12-05T02:39:46Z（10:39 Asia&#x2F;Shanghai）。稳定版重点在安全与恢复：中断安装的插件在能力获批前不能加载；WhatsApp&#x2F;Matrix 在允许名单没有可用条目时拒绝消息；模型在工具调用卡住时可回退且避免限流后重复执行命令；Stop 针对正在运行的 turn 并保留未被该轮接受的排队消息；ACP 与长对话可恢复历史。allow-once 只覆盖一次 Codex MCP 调用（含并行相同调用），通过脚本启动的 shell 仍要为该脚本单独批准。另支持在 Talk 中选用 Gemini 4 Live &#x2F; Live Translate，默认 Google Talk 模型未改</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1">OpenClaw 2026.12.6-beta.1</a></td>
+<td>2026-12-05</td>
+<td>开源预发布</td>
+<td>Published 2026-12-05T03:15:52Z（11:15 Asia&#x2F;Shanghai）。可在角色限度内邀请他人对单个会话只读、建议或发送，并在 Control UI 或 iPhone 管理访问；被降权或撤权的人，已开始的工作会被停下。同时重做 iPhone 聊天、支持通过聊天应用或 Web Push 接收相关收件箱通知，并可选择自动化的执行位置。属预发布，稳定通道仍以 2026.12.3 为准</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>密码迁移与披露</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI &#x2F; Anthropic 联合声明</a></td>
+<td>未发布模型的密码学能力测试、向政府报告、不公开方法与发现时间；自身 PQC 迁移提前到 2027 年上半年；并写明与 NIST 后量子标准及 Anthropic 近期格密码论文无关</td>
+<td>安全、基础设施与模型治理负责人</td>
+</tr>
+<tr>
+<td>插件与 skill 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">Claude Code 2.1.337 changelog</a></td>
+<td>按 git 地址安装插件；运行中 skill 的后台执行与 <code>background: false</code>；组织封禁插件的配置拒绝；非交互运行在安全检查失败时退出 1</td>
+<td>要在团队里分发插件，或编写 <code>claude -p</code>&#x2F;SDK 非交互流程的人</td>
+</tr>
+<tr>
+<td>会话权限与恢复</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3">OpenClaw 2026.12.3</a></td>
+<td>未完成安装的插件不可用、消息允许名单、allow-once 的单次语义、Stop 与 ACP&#x2F;长对话恢复</td>
+<td>自托管 Agent 网关和维护消息通道权限的人</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：本日没有 LangChain &#x2F; LangGraph 或 Langfuse 的独立发版，工程增量集中在插件来源、skill 是否离开对话、会话能否按角色分享，以及把密码学能力测试的结果限制在负责任披露范围内。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>插件安装链</td>
+<td>Claude Code 可直接从 git 地址安装并立即使用，同时拒绝组织已封禁插件的配置项；OpenClaw 禁止中断安装的插件在能力批准前加载</td>
+<td>插件来源放开时，必须配套组织策略和「未完成安装不可用」</td>
+</tr>
+<tr>
+<td>Skill 与后台执行</td>
+<td>Claude Code 在 Desktop、cloud 和 Remote Control 可为运行中的 skill 选择后台执行（第三方供应商除外），frontmatter 的 <code>background: false</code> 可强制留在对话</td>
+<td>长任务 skill 与对话内 skill 应能在元数据里声明执行位置，而不是默认全部后台化</td>
+</tr>
+<tr>
+<td>会话级分享</td>
+<td>OpenClaw 预发布可在角色限度内邀请他人只读、建议或发送；访问被降低或取消时，会停下该人已经开始的工作</td>
+<td>分享的是单个会话而不是整个工作区；权限变更要能作用于进行中的运行</td>
+</tr>
+<tr>
+<td>工具审批</td>
+<td>OpenClaw 稳定版规定 allow-once 只覆盖一次 Codex MCP 调用，即便相同调用并行发生；通过脚本启动的 shell 仍要为该脚本单独批准</td>
+<td>「允许一次」不要隐式覆盖并行副本或脚本里的后续命令</td>
+</tr>
+<tr>
+<td>Loop &#x2F; 定时任务</td>
+<td>Claude Code 修复仍打开的会话被 fork 后 <code>/loop</code> 等仅会话定时任务跑两次；OpenClaw 稳定版把显式后台 <code>exec</code> 与需要后续 agent turn 才能恢复的一次性任务区分开</td>
+<td>循环任务与一次性任务的恢复语义要分开，避免 fork 或中断后重复执行</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI &#x2F; Anthropic 密码学联合声明</a></td>
+<td>看实验室如何划定「不是即时威胁、不影响 NIST PQC，但要把迁移提前，且不公开方法」</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">Claude Code 2.1.337</a></td>
+<td>插件安装、后台 skill、SDK 失败退出和 <code>/loop</code> 修复都在同一版本，适合对照官方 changelog 升级</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3">OpenClaw 2026.12.3</a></td>
+<td>适合先看稳定通道的权限、审批与恢复，再决定是否试用 beta 的会话邀请</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1">OpenClaw 2026.12.6-beta.1</a></td>
+<td>了解按会话邀请、iPhone 聊天与聊天应用通知的完整范围；属预发布</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/">白宫 12-02 联合声明</a></td>
+<td>理解本日披露所回应的政府公告背景，发布日期为 2026-12-02，不是本日新闻</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-05 00:00:00 到 2026-12-05 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：openai.com, anthropic.com, github.com, code.claude.com, whitehouse.gov</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Joint statement from OpenAI and Anthropic on recent advances in cryptography</td>
+<td>2026-12-05</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/joint-statement-recent-advances-cryptography/">https://openai.com/index/joint-statement-recent-advances-cryptography/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Joint statement from Anthropic and OpenAI on recent advances in cryptography</td>
+<td>2026-12-05</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/joint-statement-cryptography">https://www.anthropic.com/news/joint-statement-cryptography</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.337</td>
+<td>2026-12-05（GitHub Published 2026-12-04T19:25:32Z；官方 changelog 标注 December 4）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.337">https://github.com/anthropics/claude-code/releases/tag/v2.1.337</a></td>
+</tr>
+<tr>
+<td>官方文档</td>
+<td>Claude Code changelog（2.1.337）</td>
+<td>2026-12-05（页面标注 December 4；按 GitHub Published 落入上海窗口收录）</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">https://code.claude.com/docs/en/changelog</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>openclaw 2026.12.3</td>
+<td>2026-12-05</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.3">https://github.com/openclaw/openclaw/releases/tag/v2026.12.3</a></td>
+</tr>
+<tr>
+<td>开源预发布</td>
+<td>openclaw 2026.12.6-beta.1</td>
+<td>2026-12-05</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1">https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities</td>
+<td>2026-12-02（背景；本日联合声明所引用的政府公告）</td>
+<td><a target="_blank" rel="noopener" href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/">https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
