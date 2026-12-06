@@ -2,6 +2,74 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-05
+
+### 今日总览
+
+**一句话结论**：12 月 5 日的主线是「未发布模型发现了既有密码学弱点，以及编码 Agent 在插件来源、skill 后台执行和会话分享上继续收紧」——OpenAI 与 Anthropic 联合披露，测试未发布模型时分别发现部分互联网密码学在底层数学中一直存在的弱点，称其不影响 NIST 后量子标准、也不是对公众的即时威胁，但把自身系统迁移提前到 2027 年上半年，并支持政府加速迁往后量子密码；Claude Code 2.1.337 的 GitHub 发布时间落入上海窗口，支持按 git 地址安装插件并把运行中的 skill 放到后台；OpenClaw 稳定版 2026.12.3 加强插件安装与审批安全，预发布 2026.12.6-beta.1 则加入按会话邀请协作。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 前沿实验室把密码学能力测试写成负责任披露，并把后量子迁移日程从数年压缩到 2027 年上半年；编码 Agent 继续补齐插件来源、skill 后台执行和会话级分享；稳定通道优先修权限与恢复，较大功能面放在 beta |
+| 可直接关注 | 联合声明中的「弱点一直存在、不影响 NIST PQC、不公开方法与发现时间」边界；Claude Code `/plugin install`、skill 后台执行，以及 `claude -p`/SDK 在安全检查无法完成时退出 1；OpenClaw 中断安装的插件须先批准能力、allow-once 只覆盖一次 Codex MCP 调用；按会话邀请的读/建议/发送权限 |
+| 专项检索结论 | **Claude Code** 2.1.337 的 GitHub Published 为 2026-12-04T19:25:32Z（上海 12-05 03:25），官方 changelog 标注 December 4，按本 skill 的上海窗口记入本日。**OpenClaw** 稳定版 2026.12.3 于 12-05 10:39（Asia/Shanghai，GitHub 05 Dec 02:39 UTC）发布；预发布 2026.12.6-beta.1 于 11:15（03:15 UTC）发布。**Codex** 窗口内仅有 0.176.0-alpha.13 至 alpha.18 等自动化预发布、无功能说明，不记入事件表；0.174.0 属 12-04；alpha.19 及之后的 Published 晚于 15:59:59Z，超出本日窗口。**Hermes** 未见可核验的同日稳定版或官方 canary 标签。**Spring AI**、**Spring Alibaba AI**、**Langfuse**、**LangChain/LangGraph**、**Code Graph** 官方渠道本日无独立发版。**Loop Engineering** 无独立范式/脚手架更新；Claude Code 2.1.337 修复了仍打开的会话被 fork 后 `/loop` 等仅会话定时任务跑两次的问题。**skills** 无独立市场发版；运行中 skill 的后台执行随 Claude Code 2.1.337 一并提供 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 密码学与安全 | [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) | 2026-12-05 | 官方发布 | 两家实验室称在测试未发布模型时分别发现部分互联网密码学的既有数学弱点，已向美国政府报告，并指出这不影响 NIST 后量子标准、也不是对公众的即时威胁。声明支持政府加速迁往后量子密码，并把自身系统迁移从数年之后提前到 2027 年上半年（关键系统更早完成）；同时限制相关发现的访问、加强对高能力模型的安全控制，且不公开方法与精确发现时间。对应 [Anthropic 同文](https://www.anthropic.com/news/joint-statement-cryptography)。声明提及的政府公告属 12-02，见来源清单 |
+| 编码 Agent | [Claude Code 2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) | 2026-12-05（GitHub Published 2026-12-04T19:25:32Z，上海 03:25；官方 changelog 标注 December 4） | 开源发布 | 终端新增 `/plugin install`，可粘贴 `git@`、`https://` 或 `owner/repo` 立即安装插件；Desktop、cloud 和 Remote Control 可为运行中的 skill 选择后台执行（第三方供应商除外），frontmatter 写 `background: false` 则留在对话。Hooks 收到的 MCP 服务器信息新增 `built_in`。`claude -p` 与 SDK 在 auto mode 无法完成安全检查时以 `is_error: true` 并退出 1（可用 `CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1` 退出该行为）。组织已封禁的插件会拒绝相关配置项。并修复仍打开的会话被 fork 后 `/loop` 等仅会话定时任务跑两次等问题。官方说明见 [changelog](https://code.claude.com/docs/en/changelog) |
+| 编码 Agent | [OpenClaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3) | 2026-12-05 | 开源发布 | Published 2026-12-05T02:39:46Z（10:39 Asia/Shanghai）。稳定版重点在安全与恢复：中断安装的插件在能力获批前不能加载；WhatsApp/Matrix 在允许名单没有可用条目时拒绝消息；模型在工具调用卡住时可回退且避免限流后重复执行命令；Stop 针对正在运行的 turn 并保留未被该轮接受的排队消息；ACP 与长对话可恢复历史。allow-once 只覆盖一次 Codex MCP 调用（含并行相同调用），通过脚本启动的 shell 仍要为该脚本单独批准。另支持在 Talk 中选用 Gemini 4 Live / Live Translate，默认 Google Talk 模型未改 |
+| 编码 Agent | [OpenClaw 2026.12.6-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1) | 2026-12-05 | 开源预发布 | Published 2026-12-05T03:15:52Z（11:15 Asia/Shanghai）。可在角色限度内邀请他人对单个会话只读、建议或发送，并在 Control UI 或 iPhone 管理访问；被降权或撤权的人，已开始的工作会被停下。同时重做 iPhone 聊天、支持通过聊天应用或 Web Push 接收相关收件箱通知，并可选择自动化的执行位置。属预发布，稳定通道仍以 2026.12.3 为准 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 密码迁移与披露 | [OpenAI / Anthropic 联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) | 未发布模型的密码学能力测试、向政府报告、不公开方法与发现时间；自身 PQC 迁移提前到 2027 年上半年；并写明与 NIST 后量子标准及 Anthropic 近期格密码论文无关 | 安全、基础设施与模型治理负责人 |
+| 插件与 skill 运行时 | [Claude Code 2.1.337 changelog](https://code.claude.com/docs/en/changelog) | 按 git 地址安装插件；运行中 skill 的后台执行与 `background: false`；组织封禁插件的配置拒绝；非交互运行在安全检查失败时退出 1 | 要在团队里分发插件，或编写 `claude -p`/SDK 非交互流程的人 |
+| 会话权限与恢复 | [OpenClaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3) | 未完成安装的插件不可用、消息允许名单、allow-once 的单次语义、Stop 与 ACP/长对话恢复 | 自托管 Agent 网关和维护消息通道权限的人 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日没有 LangChain / LangGraph 或 Langfuse 的独立发版，工程增量集中在插件来源、skill 是否离开对话、会话能否按角色分享，以及把密码学能力测试的结果限制在负责任披露范围内。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 插件安装链 | Claude Code 可直接从 git 地址安装并立即使用，同时拒绝组织已封禁插件的配置项；OpenClaw 禁止中断安装的插件在能力批准前加载 | 插件来源放开时，必须配套组织策略和「未完成安装不可用」 |
+| Skill 与后台执行 | Claude Code 在 Desktop、cloud 和 Remote Control 可为运行中的 skill 选择后台执行（第三方供应商除外），frontmatter 的 `background: false` 可强制留在对话 | 长任务 skill 与对话内 skill 应能在元数据里声明执行位置，而不是默认全部后台化 |
+| 会话级分享 | OpenClaw 预发布可在角色限度内邀请他人只读、建议或发送；访问被降低或取消时，会停下该人已经开始的工作 | 分享的是单个会话而不是整个工作区；权限变更要能作用于进行中的运行 |
+| 工具审批 | OpenClaw 稳定版规定 allow-once 只覆盖一次 Codex MCP 调用，即便相同调用并行发生；通过脚本启动的 shell 仍要为该脚本单独批准 | 「允许一次」不要隐式覆盖并行副本或脚本里的后续命令 |
+| Loop / 定时任务 | Claude Code 修复仍打开的会话被 fork 后 `/loop` 等仅会话定时任务跑两次；OpenClaw 稳定版把显式后台 `exec` 与需要后续 agent turn 才能恢复的一次性任务区分开 | 循环任务与一次性任务的恢复语义要分开，避免 fork 或中断后重复执行 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [OpenAI / Anthropic 密码学联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) | 看实验室如何划定「不是即时威胁、不影响 NIST PQC，但要把迁移提前，且不公开方法」 |
+| 推荐 | [Claude Code 2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) | 插件安装、后台 skill、SDK 失败退出和 `/loop` 修复都在同一版本，适合对照官方 changelog 升级 |
+| 推荐 | [OpenClaw 2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3) | 适合先看稳定通道的权限、审批与恢复，再决定是否试用 beta 的会话邀请 |
+| 延伸 | [OpenClaw 2026.12.6-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1) | 了解按会话邀请、iPhone 聊天与聊天应用通知的完整范围；属预发布 |
+| 延伸 | [白宫 12-02 联合声明](https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/) | 理解本日披露所回应的政府公告背景，发布日期为 2026-12-02，不是本日新闻 |
+
+### 来源清单
+
+- 检索范围：2026-12-05 00:00:00 到 2026-12-05 23:59:59（Asia/Shanghai）
+- 引用域名：openai.com, anthropic.com, github.com, code.claude.com, whitehouse.gov
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Joint statement from OpenAI and Anthropic on recent advances in cryptography | 2026-12-05 | https://openai.com/index/joint-statement-recent-advances-cryptography/ |
+| 官方发布 | Joint statement from Anthropic and OpenAI on recent advances in cryptography | 2026-12-05 | https://www.anthropic.com/news/joint-statement-cryptography |
+| 开源发布 | Claude Code v2.1.337 | 2026-12-05（GitHub Published 2026-12-04T19:25:32Z；官方 changelog 标注 December 4） | https://github.com/anthropics/claude-code/releases/tag/v2.1.337 |
+| 官方文档 | Claude Code changelog（2.1.337） | 2026-12-05（页面标注 December 4；按 GitHub Published 落入上海窗口收录） | https://code.claude.com/docs/en/changelog |
+| 开源发布 | openclaw 2026.12.3 | 2026-12-05 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.3 |
+| 开源预发布 | openclaw 2026.12.6-beta.1 | 2026-12-05 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.6-beta.1 |
+| 政策标准 | Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities | 2026-12-02（背景；本日联合声明所引用的政府公告） | https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/ |
+
 ## 2026-12-04
 
 ### 今日总览

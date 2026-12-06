@@ -2,6 +2,87 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-05
+
+### 今日总览
+
+**一句话结论**：12 月 5 日固定来源里，可核验的主线是「把 Agent 的失败从全绿面板里揪出来」——阿里云开发者社区连续出现多篇基于 Flink Agents 0.4.0（Preview）的复盘：漏掉 `await` 会让子 Agent 调用静默挂起，下游没消息但算子仍是 RUNNING；prompt 里按常见模板引擎习惯写成的双花括号会被原样发给模型，`json.loads` 全线失败；默认 `AUTO` 结构化输出策略会在条件不满足时静默退回 prompt 路径，调用指标全成功、只有下游解析才暴露。同一站点还有一篇把云上 MCP 的难点收在容器里的 stdio 进程生存条件。掘金则转述了 TypeScript 7.1 RC（官方博客时间为 2026-12-04 18:47 UTC，对应北京时间 12-05 02:47）。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | Agent 接入实时作业后，故障不再表现为进程崩溃，而是「指标全绿、结果不对」：未结算的 handle、未转义的花括号、以及静默降级的结构化输出，都会让模型调用看起来成功；云上 MCP 的第一道坎则是容器里 stdio 进程能不能持续说话 |
+| 可直接关注 | Flink Agents 里每个 `submit` 必须 `await` 或 `cancel`；Prompt 只有 `{variable_name}`，没有双花括号转义；生产环境把 `structured_output_strategy` 设成 `NATIVE`，避免 `AUTO` 静默回退；MCP stdio 要处理出网、镜像预热、1 号进程和启动超时；TypeScript 7.1 RC 把 ES2026 做成稳定 target，但正式业务建议等 GA |
+| 专项检索结论 | Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering：在固定来源内均未发现可确认属于 12-05 的专题新文。当日 Flink Agents 复盘与 MCP 容器化实践不能记成 LangGraph、Langfuse 或 Loop Engineering 官方更新。腾讯云+社区与掘金同日出现的 DeepMind / AlphaProof Code 验证 Signal 协议文，对应官方博客发布于 2026-11-10，属于迟发转述，不计入本日专题更新 |
+| 未发现更新 | 美团技术团队（12-03 的 AIDE 文已收录，本日无新文）、字节跳动技术博客（techblog.toutiao.com 当前返回 404）、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴技术博客、网易传媒知乎专栏、360 核心安全博客（站点请求失败，检索未发现可核验 12-05 原文）、有赞技术、阿里技术（102.alibaba.com）、阿里中间件团队博客（jm.taobao.org 当前返回 404）、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；Tencent_TEG 公众号未检索到可核验的 12-05 原文（12-04 17:36 发布的《最高提速4.2倍！腾讯混元开源新一代草稿模型DFly2》已落在前一日窗口，不计入本日） |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 多 Agent 委派 | [多 Agent 不是把两个 Agent 串起来就完了，子 Agent 挂死与会话陷阱](https://developer.aliyun.com/article/1794211) | 2026-12-05 | 阿里云开发者社区 | 以 Flink Agents 0.4.0（Preview）上的订单审核流为例：漏掉 `await` 后，算子与 checkpoint 全绿，下游 Kafka 审核结果却不再增长。作者区分模型驱动与调用方驱动两种委派，强调每个 `submit` 得到的 handle 必须 `await` 或 `cancel`；内部子 Agent 即使复用同一个 `session_id`，感知记忆与短期记忆也会从空开始。文中修复后的对照数字标明为样例压测阈值，不是生产实测。0.x API 在 1.0 前可能变更 |
+| Prompt 渲染 | [ReAct Agent 的 prompt 里一个双花括号，让 JSON 解析全线崩溃](https://developer.aliyun.com/article/1794298) | 2026-12-05 | 阿里云开发者社区 | 同系列：有人把 JSON 示例的单花括号改成双花括号后，模型调用成功、`json.loads` 全线失败。根因是 Flink Agents 的 Prompt 只有 `{variable_name}` 一种替换语法，没有 `{{` / `}}` 转义，双花括号会原样进入 prompt，模型照抄回来。未提供的占位符也会原样保留。建议 JSON 示例一律写单花括号，并把解析失败做成可观察事件。官方文档见 Flink Agents 0.4 Prompt 与 ReAct 快速开始 |
+| 结构化输出 | [结构化输出悄悄退化成 prompt，JSON 开始随机失败](https://developer.aliyun.com/article/1794367) | 2026-12-05 | 阿里云开发者社区 | 同系列互补篇：给 chat model 配了 `output_schema` 不等于输出被约束。默认 `AUTO` 在条件不满足时静默退回 prompt 路径，日志无警告，调用指标仍显示成功。作者列出 `AUTO` / `NATIVE` / `PROMPT` 三种策略，并说明 typed class 才可能走原生、`RowTypeInfo` 与跨语言 setup 会走 prompt、开放键字段会阻断部分 Provider 的原生路径。生产建议先设 `NATIVE`，让不满足条件的配置在调用前报错。Ollama 原生需服务端 v0.5.0 以上，Azure 则看底层模型名和 `api_version` 不低于 `2024-08-01` |
+| MCP 容器化 | [云上跑 MCP，难在容器里的 stdio 进程](https://developer.aliyun.com/article/1794205) | 2026-12-05 | 阿里云开发者社区 | 把「本机 `npx` 一行能起、容器里进程在但工具列表空」拆成出网/DNS、镜像预热、1 号进程与信号处理、启动/调用超时、权限收敛几条。文中给出 153 个真实 server × 17 个宿主的矩阵口径，并指出 stdio 失败集中在进程生存，http 类相对更好容器化。文末注明由 DeepSeek Harness Hub 自动整理，属于社区实践整理，不是某个框架的官方发版 |
+| TypeScript 工具链 | [TypeScript 7.1 RC 发布：ES2026 进入稳定 target，新增 Source 导入与分入口编译器 API](https://juejin.cn/post/7715394391154819112) | 2026-12-05（官方博客 2026-12-04 18:47 UTC，即北京时间 12-05 02:47，属中国时间窗口） | 掘金（阿波技术栈） | 对照官方博客的转述：可用 `npm install -D typescript@rc` 安装；`--target es2026` / `--lib es2026` 成为稳定选项；环境模块声明支持 import attributes；`import source` 进入类型层；编译器 API 拆成 `typescript/sync`、`typescript/async`、`typescript/fs`、`typescript/ast` 等入口。文内提醒 RC 不等于正式版，线上稳定业务不必追 RC。细节以 [Announcing TypeScript 7.1 RC](https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/) 为准 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 实时多 Agent | [子 Agent 挂死与会话陷阱](https://developer.aliyun.com/article/1794211) | 委派方式决定谁发起，实现形态决定何时发请求；handle 必须结算；会话延续只属于外部子 Agent；框架没有单次子 Agent 调用超时 | 把子 Agent 接进 Flink / 实时流，或正在排查「作业全绿但下游无输出」的人 |
+| Prompt 与解析 | [双花括号导致 JSON 解析崩溃](https://developer.aliyun.com/article/1794298) | 无双花括号转义；占位符必须与输入类型对齐；解析失败应 fail-fast 或打标输出 | 在 ReAct / 模板 prompt 里写 JSON 示例的开发者 |
+| 结构化输出策略 | [AUTO 策略静默回退](https://developer.aliyun.com/article/1794367) | 原生路径与 prompt 路径的差异；四类让原生不可用的条件；工具循环后的额外转换调用 | 已经配了 output schema、却仍看到随机 JSON 失败的平台组 |
+| MCP 部署 | [云上跑 MCP 的 stdio 进程](https://developer.aliyun.com/article/1794205) | 构建期预装包、tini/`--init`、非 root 与只读根文件系统；http 类可放反代，但要处理 SSE 缓冲和长连接超时 | 要把 MCP server 放进 ECS 或容器长期跑的运维与平台工程师 |
+| 约束解码 | [LLM 是如何输出 JSON 的](https://developer.aliyun.com/article/1794213) | 用 JSON Schema / CFG 建语法解析器，再结合 Tokenizer Trie 在采样前把非法 token 概率置为负无穷；同时说明性能、语义以及与投机采样、Beam Search 的张力 | 想理解「原生结构化输出」到底保证了什么、没保证什么的人 |
+| 实时同传模型 | [Qwen3.8-LiveTranslate-Flash-Realtime 全面解读](https://developer.aliyun.com/article/1794176) | 识别、翻译、合成压成一段实时链路；文称 60 种源语言、29 种语音输出，字均延迟约 2.3 秒；不支持 Function Calling / 结构化输出；华北2 音频输出单价高于文本，RPM 10 是硬限流 | 要评估是否替换「ASR + 翻译 + TTS」拼接链路的业务 |
+| 模型选型与成本 | [DeepSeek-V4.1-Flash 全解](https://developer.aliyun.com/article/1794179) | 文章发布于 12-05，但文内写明模型于 2026-10-17 迭代至 `deepseek-v4.1-flash-1017`，不能记成当日发版。重点是非对称 CED 架构、KV Cache 压缩、忙闲时与缓存命中价差 | 已在百炼上调用该模型、要算长任务成本的人 |
+| 嵌入式 AI 流程 | [09 · 两个真实项目走完：质量提高了，周期还略短](https://developer.aliyun.com/article/1794401) | 《嵌入式 AI 落地手记》第九篇：需求追问前置、知识库复用、逐模块硬件验证，人仍需卡住方案评审和硬件验证。作者明确没有精确人时对照，只确认质量提高且总周期略短 | 正在把 AI 编码流程引进嵌入式或硬件项目的团队 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量，不在新框架发版，而在把 Agent 接入生产后「看起来成功」的失败写成可核对的纪律；Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering 未发现可核验专题更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 子 Agent 结算 | 阿里云开发者社区用一次全绿故障说明：未 await 的 handle 不会自动收口 | 先保证每个委派都有结算路径和可见指标，再谈多 Agent 协作 |
+| Prompt 字面量 | 同系列指出 Flink Agents Prompt 没有双花括号转义 | 不要把 Jinja / `str.format` 的转义习惯直接搬进新框架的模板 |
+| 结构化输出 | 默认 `AUTO` 会静默退化，生产应显式选择 `NATIVE` 或接受 `PROMPT` | 「配了 schema」不等于「输出被约束」；要用调用前报错代替下游随机失败 |
+| MCP 上云 | 社区文把空工具列表的根因收到 stdio 进程的生存条件 | 本机能跑不是验收标准，容器里要能拉包或预装、能优雅退出、工具列表非空 |
+| TypeScript 7.1 RC | 掘金转述官方 RC：ES2026 稳定 target、Source 导入、分入口编译器 API | 可在非生产分支试用，正式升级等到 GA；模块选项不在 esnext 系时 Source 导入不可用 |
+| 专项主题 | 五个强制专项在固定来源内无当日新文 | 不要把 Flink Agents 复盘、MCP 容器化或迟发的 AlphaProof Code 转述误记成 Langfuse、LangChain 或 Loop Engineering 的发版 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [子 Agent 挂死与会话陷阱](https://developer.aliyun.com/article/1794211) | 把「作业全绿、下游无输出」写成可对照的排查步骤和代码纪律，适合直接对照自己的多 Agent 编排 |
+| 推荐 | [双花括号导致 JSON 解析崩溃](https://developer.aliyun.com/article/1794298) | 用一个字符讲清模板渲染与模型照抄示例的放大效应，短、可操作 |
+| 推荐 | [结构化输出悄悄退化成 prompt](https://developer.aliyun.com/article/1794367) | 把 `AUTO` / `NATIVE` / `PROMPT` 的判定规则和禁用条件写全，适合做生产配置清单 |
+| 推荐 | [云上跑 MCP 的 stdio 进程](https://developer.aliyun.com/article/1794205) | 针对「本机能用、容器里空列表」给出验收清单；数据来自整理后的兼容矩阵，部署前需回看原文口径 |
+| 延伸 | [TypeScript 7.1 RC 转述](https://juejin.cn/post/7715394391154819112) | 适合快速浏览 RC 要点，细节和破坏性变更以官方博客为准 |
+| 延伸 | [LLM 是如何输出 JSON 的](https://developer.aliyun.com/article/1794213) | 从约束解码原理解释原生结构化输出的能力边界，以及它为何可能和投机采样打架 |
+| 延伸 | [OpenAI 下架 5.6 Sol，用户反应激烈，模型强弱听谁的？](https://cloud.tencent.com/developer/article/2802972) | 腾讯云+社区评论：官方目标下架日为 2026-12-23，并指出新模型评测更强不等于用户工作流更可靠；用户案例不能代表全部任务，口径以 OpenAI 发布说明为准 |
+
+### 来源清单
+
+- 检索范围：2026-12-05 00:00:00 到 2026-12-05 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区、掘金；其余清单内来源已检索但无新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 多 Agent 不是把两个 Agent 串起来就完了，子 Agent 挂死与会话陷阱 | 2026-12-05 | https://developer.aliyun.com/article/1794211 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | ReAct Agent 的 prompt 里一个双花括号，让 JSON 解析全线崩溃 | 2026-12-05 | https://developer.aliyun.com/article/1794298 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 结构化输出悄悄退化成 prompt，JSON 开始随机失败 | 2026-12-05 | https://developer.aliyun.com/article/1794367 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 云上跑 MCP，难在容器里的 stdio 进程 | 2026-12-05 | https://developer.aliyun.com/article/1794205 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | LLM是如何输出JSON的 | 2026-12-05 | https://developer.aliyun.com/article/1794213 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里云 Qwen3.8-LiveTranslate-Flash-Realtime 全面解读：从模型定位、核心特征、能力边界到适用场景与计费方式 | 2026-12-05 | https://developer.aliyun.com/article/1794176 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里云最新 DeepSeek-V4.1-Flash 全解：定位、核心特征、实操能力、落地场景与计费逻辑 | 2026-12-05（文内模型迭代时间为 2026-10-17，非当日发版） | https://developer.aliyun.com/article/1794179 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 09 · 两个真实项目走完：质量提高了，周期还略短 | 2026-12-05 | https://developer.aliyun.com/article/1794401 |
+| （社区） | 掘金 | 技术文章 | TypeScript 7.1 RC 发布：ES2026 进入稳定 target，新增 Source 导入与分入口编译器 API | 2026-12-05（官方博客 2026-12-04 18:47 UTC，属中国时间窗口） | https://juejin.cn/post/7715394391154819112 |
+| 腾讯 | 腾讯云+社区 | 社区文章 | OpenAI 下架 5.6 Sol，用户反应激烈，模型强弱听谁的？ | 2026-12-05 | https://cloud.tencent.com/developer/article/2802972 |
+
 ## 2026-12-04
 
 ### 今日总览
