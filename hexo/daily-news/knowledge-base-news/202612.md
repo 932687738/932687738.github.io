@@ -2,6 +2,78 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-06
+
+### 今日总览
+
+**一句话结论**：12 月 6 日固定来源里，可核验的新文主要是转述与评论，而不是大厂技术团队的原发实践——阿里云开发者社区集中编译了 Visual Studio 2026 18.12、Windows Server 2028 公共预览、Wireshark 5.0 和 VS Code「定时发送」；腾讯云+社区则出现 MiniMax-M4 技术报告解读，以及一篇把 Gemini Robotics 2.5 安全边界问题写清楚的评论（官方发布日期为 2026-11-10，须标注）。五个强制专项在固定来源内均未发现属于当日的专题新文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | 周日的固定来源增量偏「把近日官方更新编译进社区」：开发工具链（VS / VS Code / Wireshark）和服务器预览被集中转述；另一条线是对开源 MoE 技术报告与机器人基础模型安全边界的评论，需严格区分转述日期与官方发布日期 |
+| 可直接关注 | VS 18.12 中 Copilot Skills / MCP / 指令文件管理是否值得对照官方发行说明；Windows Server 2028 预览里的本地推理与 PQC 方向；MiniMax-M4「模型-系统-硬件」一起贴近功耗墙的写法；机器人评论提出的「单步约束不够、要问清序列级拦截」 |
+| 专项检索结论 | Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering：在固定来源内均未发现可确认属于 12-06 的专题新文。当日 VS / VS Code 转述、MiniMax 评论和机器人评论不能记成上述专项的官方更新 |
+| 未发现更新 | 美团技术团队（12-03 的 AIDE 文已收录，本日无新文）、字节跳动技术博客（techblog.toutiao.com 近期检索无 12-06 原文）、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴技术博客、网易传媒知乎专栏、360 核心安全博客、有赞技术、阿里技术（102.alibaba.com）、阿里中间件团队博客、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；Tencent_TEG 公众号未检索到可核验的 12-06 原文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 开发工具链 | [Visual Studio 2026 v18.12](https://developer.aliyun.com/article/1794604) | 2026-12-06（文章日期；文内写明 18.12.0 为 November Update，安装包标注 2026-11-12，属对官方更新的转述） | 阿里云开发者社区 | 社区编译了 Solution Explorer 文件系统视图、Output 窗口 ANSI 颜色、Copilot 指令文件 / Skills / MCP Servers 管理、用 Copilot 分析崩溃转储与通过 MCP 检查调试器状态、以及用 AI 解决 Git 冲突等。细节和可用性以 Visual Studio 官方发行说明为准，不能把 12-06 的转载日写成微软发版日 |
+| 服务器与混合推理 | [Windows Server 2028 公共预览版现已发布](https://developer.aliyun.com/article/1794564) | 2026-12-06（文章日期；正文引用的微软说明写有 2026-11-18，属迟发转述） | 阿里云开发者社区 | 转述公共预览重点：默认强化的 Server Core 与新安全基线、Trusted Launch、开始支持 Confidential VM、自动化证书管理与后量子密码、默认原生 NVMe，以及把 Microsoft Foundry 扩展到本地 Token 工厂、引入 AMD Instinct MI350P（预告 2027 年上半年）等本地推理方向。以微软原文为准 |
+| 协议分析 | [Wireshark 5.0 发布](https://developer.aliyun.com/article/1794529) | 2026-12-06（文章日期；文内写明 Wireshark 5.0.0 于 2026-12-02 发布，属迟发转述） | 阿里云开发者社区 | 编译了 Zstandard 压缩保存、`--process-info` 记录发包进程、IMSI 列表、紧凑 JSON 导出和 HTTP/3 等相关能力。版本事实以 Wireshark 官方发布说明为准 |
+| 编辑器自动化 | [VS Code 上线定时发送消息功能](https://developer.aliyun.com/article/1794518) | 2026-12-06 | 阿里云开发者社区 | 转述实验性 Send Later：可在 Agent 窗口预约指令执行时间，支持精确到分或自然语言时间。需手动打开 `sessions.sendLater.enabled` 与 `chat.automations.enabled`。本文较短，未核验到 VS Code 官方博客的独立原文，配置项名称以产品说明为准 |
+| 开源模型 | [MiniMax-M4 技术报告：2.74T 开源 MoE 如何把智能推到算力墙边](https://cloud.tencent.com/developer/article/2803286) | 2026-12-06 | 腾讯云+社区 | 社区解读强调 M4 的看点不只是 2.74T 总参数、每 token 激活 66B 与 1M 上下文，而是把模型、系统与硬件一起推到功耗墙附近。具体结构、评测与许可证以 MiniMax 技术报告原文为准 |
+| 机器人安全 | [机器人学得越快，我越担心那道没人写清的边界](https://cloud.tencent.com/developer/article/2803454) | 2026-12-06（评论文章日期；文中讨论的 Gemini Robotics 2.5，DeepMind 官方发布为 2026-11-10） | 腾讯云+社区 | 作者明确只有发布信息、没有技术报告或可复现接口，重点追问「更安全」是装在执行层、策略层还是意图层，以及拦截是单步还是动作序列。建议把力矩/工作空间等硬约束独立于模型，并为决策留可回放审计。不能记成 DeepMind 当日发版 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| IDE 与 Agent 工作流 | [Visual Studio 2026 v18.12 转述](https://developer.aliyun.com/article/1794604) | Copilot Skills / MCP / 指令文件管理；崩溃转储分析；Git 冲突的 AI 辅助 | 仍在 Windows 上用 VS 做 .NET / C++，并想对照官方发行说明的人 |
+| 本地推理基础设施 | [Windows Server 2028 公共预览转述](https://developer.aliyun.com/article/1794564) | 混合智能、本地 Token 工厂、PQC 与证书自动化、NVMe 默认路径 | 评估把推理放在靠近数据的 Windows 服务器上的基础设施团队 |
+| 开源 MoE | [MiniMax-M4 技术报告解读](https://cloud.tencent.com/developer/article/2803286) | 稀疏激活、长上下文与系统/硬件约束要一起看 | 关心开源大 MoE 落地成本的人，读完需回到报告原文 |
+| 具身智能安全 | [机器人安全边界评论](https://cloud.tencent.com/developer/article/2803454) | 快速学习会让离线穷举失效；要区分单步约束和序列级约束 | 计划接入机器人基础模型、需要先列出硬约束清单的人 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量不在新框架发版，而在把近周的官方更新与开源报告编译进社区，并补上一篇对机器人安全边界的追问；Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering 未发现可核验专题更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 转述与日期 | 多篇 12-06 社区文章对应的官方发布在 11 月中下旬或 12-02 | 入库时必须同时写清「社区刊出日」和「官方发布日」，避免把转载日当成发版日 |
+| 工具链 Agent 化 | VS 18.12 转述把 Skills、MCP 和指令文件写进 IDE 管理面；VS Code 转述出现可预约的 Agent 指令 | 编辑器里的 Agent 能力要能被开关和审计，而不是默认随时后台执行 |
+| 模型报告阅读 | MiniMax-M4 评论把「参数量」降为配角，把功耗墙和系统实现拉到前台 | 评估开源 MoE 时要同时看激活参数、上下文实现和硬件约束 |
+| 具身安全 | 评论把风险从「会不会做错一个动作」改写成「会不会学出审查时看不到的动作序列」 | 上线前先确认执行层硬约束独立于模型，并问清拦截是单步还是序列 |
+| 专项主题 | 五个强制专项在固定来源内无当日新文 | 不要把 IDE 转述或机器人评论误记成 Langfuse、LangChain、Code Graph、Spring Alibaba AI 或 Loop Engineering 的发版 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 推荐 | [MiniMax-M4 技术报告解读](https://cloud.tencent.com/developer/article/2803286) | 适合快速抓住「不要只看总参数」的阅读框架，细节回到报告原文 |
+| 推荐 | [机器人安全边界评论](https://cloud.tencent.com/developer/article/2803454) | 把通稿里的「更安全、学得更快」拆成可提问的工程清单；须记住官方模型发布于 11-10 |
+| 延伸 | [Visual Studio 2026 v18.12 转述](https://developer.aliyun.com/article/1794604) | 可作对照清单，升级前以官方 November Update 发行说明为准 |
+| 延伸 | [Windows Server 2028 公共预览转述](https://developer.aliyun.com/article/1794564) | 关注本地推理与 PQC 的方向性描述，预览功能范围以微软原文为准 |
+| 延伸 | [VS Code 定时发送转述](https://developer.aliyun.com/article/1794518) | 篇幅短，只适合知道有实验性预约发送，以及两个开关名称 |
+
+### 来源清单
+
+- 检索范围：2026-12-06 00:00:00 到 2026-12-06 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区；其余清单内来源已检索但无新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（转述） | Visual Studio 2026 v18.12 | 2026-12-06（官方为 November Update / 安装包标注 2026-11-12） | https://developer.aliyun.com/article/1794604 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（转述） | Windows Server 2028 公共预览版现已发布 | 2026-12-06（正文引用微软说明日期 2026-11-18） | https://developer.aliyun.com/article/1794564 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（转述） | Wireshark 5.0 发布 | 2026-12-06（官方发布 2026-12-02） | https://developer.aliyun.com/article/1794529 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（转述） | VS Code 上线定时发送消息功能 | 2026-12-06 | https://developer.aliyun.com/article/1794518 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | MiniMax-M4 技术报告：2.74T 开源 MoE 如何把智能推到算力墙边 | 2026-12-06 | https://cloud.tencent.com/developer/article/2803286 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 机器人学得越快，我越担心那道没人写清的边界 | 2026-12-06（评述对象 Gemini Robotics 2.5 官方发布于 2026-11-10） | https://cloud.tencent.com/developer/article/2803454 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | AI开始分工：一个动脑，一群干活 | 2026-12-06（主要讨论 11 月 Antigravity Orchestrator 等，不作为当日新发版） | https://cloud.tencent.com/developer/article/2803436 |
+
 ## 2026-12-05
 
 ### 今日总览

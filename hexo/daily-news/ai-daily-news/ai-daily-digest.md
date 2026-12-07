@@ -2,6 +2,61 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-06
+
+### 今日总览
+
+**一句话结论**：12 月 6 日可核验的官方增量，集中在「长程 Agent 不必每一步都调用云端大模型」——NVIDIA 发布 EdgeWise，用端侧小模型做主求解器，并以步骤级强化学习决定何时把关键步交给云端 LLM，在 SWE-Rebench 上最高降低约 62% 推理成本、在 Terminal-Bench 2.1 上约 34%，并称可达到或超过全程使用大模型的表现。编码 Agent 与可观测性专项在当日窗口内未见新的稳定发版。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 长程 Agent 的成本优化转向「只在关键步骤上云」；密码学迁移与浏览器证书计划仍在媒体传播，但官方文本分别属于 12-05 与 12-03，本日不再作为新事件重复收录 |
+| 可直接关注 | EdgeWise 的委托时机、上下文共享与云端调用频率；用独立 judge 做对照，避免把「是否上云」和「任务是否完成」搅在同一个不可拆的分数里 |
+| 专项检索结论 | **Claude Code** 窗口内无新于 2.1.337 的稳定版。**Codex** 可见 0.176.0-alpha.22 至 alpha.25 等自动化预发布（Published 落入 12-06 上海窗口），无稳定版发行说明，不记入事件表；alpha.26 / alpha.27 的 Published 已晚于 15:59:59Z，超出本日窗口。**OpenClaw** 稳定版仍为 2026.12.3，预发布 2026.12.6-beta.1 属 12-05。**Hermes** 未见可核验的同日稳定版或官方 canary 标签。**Spring AI**、**Spring Alibaba AI**、**Langfuse**（changelog 最近为 12-04 的 AI Gateway 模型访问策略）、**LangChain / LangGraph**、**Code Graph**（colbymchenry/codegraph 最近为 11-30 的 v1.6.7）官方渠道本日无独立发版。**Loop Engineering** 无独立范式/脚手架更新。**skills** 无独立市场发版。12-05 的 OpenAI / Anthropic 密码学联合声明、12-03 的 Chrome「2027-03-15 起不再信任 ECDSA P-256 CA 密钥」计划，仅作为相邻日期背景，不写入本日事件表 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 端云 Agent | [EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation](https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation) | 2026-12-06 | 论文/官方研究 | NVIDIA 研究页标注 Publication Date 为 Sunday, December 6, 2026。观察是：长程轨迹里只有少量步骤真正需要前沿 LLM，其余步骤用端侧 SLM 即可。框架以本地小模型为主求解器，必要时把关键步交给云端 LLM；用步骤级 RL 同时优化任务完成与委托决策，并为单次委托做细粒度信用分配。文中还用外部 judge 委托策略系统考察何时委托、如何决策、共享哪些上下文、以及云端调用频率。实验称可达到或超过全程使用 LLM 的表现，同时在 SWE-Rebench 上最高降低约 62% 推理成本、在 Terminal-Bench 2.1 上约 34%，并在本地工作站做了端云部署验证 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 端云协作 Agent | [NVIDIA EdgeWise](https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation) | 端侧 SLM 主循环 + 选择性云端委托；步骤级 RL 与外部 judge 对照；委托时机、共享上下文和调用频率是独立设计点 | 要把长程编码/终端 Agent 从「每步都走 API」降到可承受成本的平台与研究团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日没有 LangChain / LangGraph 或 Langfuse 的独立发版，工程增量来自一篇可核验的端云协作论文，而不是新的框架发行说明。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 按步委托 | EdgeWise 把「要不要上云」写成逐步决策，而不是整段轨迹绑定同一个模型 | 成本优化应发生在步骤边界；先定义何为关键步，再谈换模型 |
+| 训练信号 | 步骤级 RL 为单次委托分配信用，并与外部 judge 策略对照 | 委托策略要能单独评估，避免任务成功时把错误的上云/不上云一起记成正确 |
+| 专项主题 | Claude Code、Codex 稳定版、OpenClaw、Hermes、Spring AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills 均无同日官方稳定更新 | 预发布 alpha 与媒体对既有声明的转述，不应记成新的稳定发版 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [NVIDIA EdgeWise](https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation) | 把长程 Agent 的成本问题写成可对照的委托机制和基准数字，适合直接对照自己的端云分工 |
+| 延伸 | [OpenAI / Anthropic 密码学联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) | 官方文本属 2026-12-05，已在前一日日报收录；本日仅作背景，避免把媒体跟进误当成新披露 |
+| 延伸 | [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) | 官方博客日期为 2026-12-03：自 2027-03-15 起，Chrome 打算不再信任使用 ECDSA P-256 的 CA 密钥。属相邻日期背景，不是本日新闻 |
+
+### 来源清单
+
+- 检索范围：2026-12-06 00:00:00 到 2026-12-06 23:59:59（Asia/Shanghai）
+- 引用域名：research.nvidia.com, openai.com, blog.google, github.com, langfuse.com, code.claude.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 论文原文 | EdgeWise: Bringing Long-Horizon Agents to the Edge via Selective Cloud Delegation | 2026-12-06 | https://research.nvidia.com/publication/2026-12_edgewise-bringing-long-horizon-agents-edge-selective-cloud-delegation |
+| 官方发布 | Joint statement from OpenAI and Anthropic on recent advances in cryptography | 2026-12-05（背景；本日仅作相邻日期说明，不作为新事件） | https://openai.com/index/joint-statement-recent-advances-cryptography/ |
+| 官方发布 | Keeping HTTPS Connections Safe in Chrome | 2026-12-03（背景；2027-03-15 起不再信任 P-256 CA 密钥） | https://blog.google/security/keeping-https-connections-safe-in-chrome/ |
+
 ## 2026-12-05
 
 ### 今日总览
