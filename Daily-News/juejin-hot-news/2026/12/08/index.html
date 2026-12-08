@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-08 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-08</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-08</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：今天四标签×双榜的 15 篇新文章，集中在「后台任务怎么免费跑、缓存和结算在等什么、以及编码 Agent 的审查与并发边界」——后端热榜有 Gemini Task 扩区转述、支付 T+1 清结算，以及用 Canal + RocketMQ 替代延迟双删；前端热榜讨论实习生用 AI 两天后仍要资深审查的竞态和 CSV 注入、Electron 桌宠穿透，以及从前端编码转向意图驱动；人工智能侧有豆包工作与 WorkBuddy 的扣费对照、Agent Harness 对比，以及 2080 Ti 上 Strata 相对 llama.cpp 只快约 4% 的实测。收藏热榜四个标签本轮都没有新 URL。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 数 15；跳过已见 105；详情成功 15；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>热文更多是实践复盘和对照实验，而不是新框架发版：Gemini Task 的免费扩区是 12 月 2 日官宣的转述；本地推理对照把社区「快 4 倍」收成同机约 4%；多会话控浏览器则把隔离粒度落到标签归属，而不是全局锁</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>支付里「已支付」不等于银行到账；缓存失效改由 Binlog 派生；AI 生成页面的请求竞态与 CSV 公式注入；Electron 穿透不要信假 mouseleave；Strata 与已调优 llama.cpp 的同机差距</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716453038512472090">绝了，Gemini 可以免费白嫖了</a></td>
+<td>cxuanAI</td>
+<td>赞 12 &#x2F; 藏 1 &#x2F; 阅 436</td>
+<td>转述 12 月 2 日 Gemini 把客户端 Task 功能扩展到 190 个国家和地区。作者说明 Task 前身是 Gemini Spark，定位接近后台个人事务 Agent，免费档可用 4 Hydrogen，并可在云端 Linux 环境跑后台任务；付费档才解锁更多模型与 Mac 本地文件夹。属对既有官宣的社区介绍，扩区日期以 Google 原文为准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716453038512472090">https://juejin.cn/post/7716453038512472090</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715326207734677514">支付清结算（三）：T+1 在等什么</a></td>
+<td>用户4867895253390</td>
+<td>赞 4 &#x2F; 藏 7 &#x2F; 阅 288</td>
+<td>用「页面已支付、公司账户一分没多」说明交易、清算、结算不是同一件事：清算算净额，结算才把钱划到商户账户。T+1 被写成差错、退款、轧差和银行营业窗口留出的缓冲，而不是渠道拖延。作者指出项目里的定金单有渠道流水号，却没有给「待结算」留科目，所以答不出昨天收的钱今天到账没有。时间点是示意，实际批次以渠道协议为准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715326207734677514">https://juejin.cn/post/7715326207734677514</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715222587439169579">别再用“延迟双删”赌一致性：Canal + RocketMQ + Redis 的工业级缓存失效链路</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 1 &#x2F; 藏 5 &#x2F; 阅 327</td>
+<td>指出延迟双删的 500ms 没有正确性依据：主从延迟、GC、慢查询都可能让旧值在第二次删除之后回填，旁路写入还会绕开业务代码。作者主张把缓存失效从业务线程里搬出去，改由数据库提交后的 Binlog 经 Canal 和 MQ 驱动删除，失败可重试、可告警。低并发、允许秒级脏读的业务仍可用 Cache Aside + TTL 作为降级。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715222587439169579">https://juejin.cn/post/7715222587439169579</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716068321631928320">当你的竞争对手是一个会用 AI 的实习生</a></td>
+<td>ErpanOmer</td>
+<td>赞 8 &#x2F; 藏 5 &#x2F; 阅 442</td>
+<td>实习生用 Codex 两天交出原本估五天的订单导出页，页面本身完整，但审查发现两处隐患：筛选条件变化时旧请求后返回会覆盖新结果；前端拼接的 CSV 对买家填写的姓名和备注没有防公式注入。作者的结论是 AI 降低了把页面做出来的门槛，但识别竞态和注入、并把规则沉淀下来，仍然依赖审查。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716068321631928320">https://juejin.cn/post/7716068321631928320</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343185974">Electron 桌宠穿透：从 40ms 轮询到多矩形 + 心跳</a></td>
+<td>COS85</td>
+<td>赞 4 &#x2F; 藏 10 &#x2F; 阅 480</td>
+<td>透明置顶窗口若整窗接收点击，角色周围的透明像素会挡住桌面；全程穿透又点不到角色。作者从主进程 40ms 轮询，改到 <code>setIgnoreMouseEvents(true, { forward: true })</code> 加命中矩形和 180ms 滞回。真机上发现切换穿透会补发假的 mouseleave，不能把它当成离开；<code>-webkit-app-region: drag</code> 会吞掉右键，菜单要改到主进程弹出。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343185974">https://juejin.cn/post/7715418967343185974</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7714980606442422314">AI 重塑研发体系，从技能驱动到意图驱动</a></td>
+<td>KooFE</td>
+<td>赞 1 &#x2F; 藏 4 &#x2F; 阅 404</td>
+<td>把近两年的编码方式分成人工编码、Copilot、Vibe Coding，以及按 Spec 交付。文章认为个人执行半径被放大，组织衡量从人头规模转向人效和上下文沉淀。属趋势论述，阶段划分是作者归纳，不是某家公司的发版说明。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7714980606442422314">https://juejin.cn/post/7714980606442422314</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716419425365475354">写页面的人变少了，但前端并没有变简单：写在 2026 年末</a></td>
+<td>纯爱掌门人</td>
+<td>赞 5 &#x2F; 藏 3 &#x2F; 阅 337</td>
+<td>从 12 月 4 日 TypeScript 7.1 RC 与 Vue 3.6 RC 前后发布说起：一边让非标准文件进入类型系统，一边用 Vapor Mode 绕开虚拟 DOM。作者把今年框架共识写成「把运行时开销挪到编译时」，同时提醒存量网站仍大量运行 jQuery。文中性能数字来自官方或早期评测转述。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716419425365475354">https://juejin.cn/post/7716419425365475354</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715678521902186505">WorkBuddy 固然很香，但豆姐她免费呀</a></td>
+<td>码事漫谈</td>
+<td>赞 7 &#x2F; 藏 6 &#x2F; 阅 687</td>
+<td>作者用同一套 prompt、同一模型 DeepSeek-V4.1-Flash，对照豆包工作和 WorkBuddy 的实际扣费。日常问答、一段金价网页和 3D 展厅这几组任务里，豆包界面显示 0 消耗，WorkBuddy 合计扣 84.25 积分，约一块四毛七。作者承认两边不提供 token 明细，推理强度也未逐项对齐，结论只代表这一晚的账单。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715678521902186505">https://juejin.cn/post/7715678521902186505</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715269542658015266">Agent Harness 架构演进与核心设计原则</a></td>
+<td>Cosolar</td>
+<td>赞 6 &#x2F; 藏 6 &#x2F; 阅 252</td>
+<td>对照 Pi、OpenCode、Hermes、OpenClaw：同一份模型权重放进不同 harness，会变成终端编码助手、跨端编码器、会学技能的助理，或常驻多聊天渠道的网关。文章把 harness 定义为模型周围的记忆、工具、规划、会话和沙盒，并认为核心循环多年来没有变。属对比研究，不是这四个项目的发版说明。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715269542658015266">https://juejin.cn/post/7715269542658015266</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715275686121914377">用 Google Antigravity 踩遍登录和环境坑后，我开源了个 30 秒只读体检脚本 + Agent Skill</a></td>
+<td>Jimmy彭</td>
+<td>赞 3 &#x2F; 藏 3 &#x2F; 阅 472</td>
+<td>开源 MIT 的 antigravity-setup：零依赖 Python 3 只读检查 IPv4&#x2F;IPv6 出口是否落在不同地区、本地路由、残留环境变量和会话目录，并支持脱敏。作者强调不改系统配置、不做 OAuth 反代、不补丁客户端。也可装成 Agent Skill。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715275686121914377">https://juejin.cn/post/7715275686121914377</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715488465362059318">「阴升阳降」不符合物理常识？我用一台热虹吸做了个可拆解的 3D 模型</a></td>
+<td>yuki蜜语</td>
+<td>赞 4 &#x2F; 藏 2 &#x2F; 阅 345</td>
+<td>作者用两相闭式热虹吸解释一句中医表述：底部液相吸热成蒸汽上升，顶部蒸汽放热凝结后沿壁回流。文中用干度描述相变，并做成 three.js 可拆解模型和视频。这是跨学科可视化记录，不是医学或物理结论的实验验证。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715488465362059318">https://juejin.cn/post/7715488465362059318</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715094216569143339">Google 扫码验证卡住了？注册 Gmail 和登录谷歌账号跳二维码验证发短信的解决方法</a></td>
+<td>Mac的实验室</td>
+<td>赞 2 &#x2F; 藏 1 &#x2F; 阅 443</td>
+<td>记录电脑上 Google「验证您的信息后才能继续」的扫码页：可先看「试试其他方式」；新建账号可改走手机 Gmail App 的注册入口收验证码；已有账号若扫出 YouTube 提示，就在手机上确认后再回电脑。属操作向排障，步骤随页面变化。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715094216569143339">https://juejin.cn/post/7715094216569143339</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715588442151288847">看起来快 4 倍，实测只快 4%：Strata 与 llama.cpp 的 200K 长上下文对决</a></td>
+<td>用户133599394542</td>
+<td>赞 1 &#x2F; 藏 0 &#x2F; 阅 432</td>
+<td>在同一台 RTX 2080 Ti 22GB、200K 上下文、关闭 prompt cache 的条件下，对比已调优的 llama.cpp 与 Strata。作者结论是 Strata 解码只快约 4%，prompt 基本持平；首 token 更快，但当前 Qwen4 引擎缺少 MTP 和视觉。社区里 90+ 对 26.4 tok&#x2F;s 的差距，和这台已经把 KV 留在 GPU 的 llama.cpp 不是同一基线。两套量化文件也不是同一份。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715588442151288847">https://juejin.cn/post/7715588442151288847</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391200496271395">我给 DeepSeek Harness 写了一个 VS Code 式工作区面板</a></td>
+<td>echoVic</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 150</td>
+<td>dsh-workspace-ide 挂在 DeepSeek Harness 侧边栏，提供懒加载文件树、轻量编辑、工作区全文搜索和 Git 暂存&#x2F;提交。编辑器用透明 textarea 叠语法高亮，没有引入 Monaco，因此没有 LSP 和补全。保存只覆盖已有普通文件，并用临时文件加 rename 原子替换。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391200496271395">https://juejin.cn/post/7715391200496271395</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489839104">多会话并行控 Chrome 不打架：标签归属隔离、桌面输入互斥与第六色状态灯实战</a></td>
+<td>用户9609845792240</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 151</td>
+<td>多个终端会话共用一个调试 Chrome 时会互踩标签、抢焦点。作者没有上全局互斥锁，而是用双向 MCP 代理按 CDP targetId 做标签归属；物理键鼠才用跨会话租约锁。终端标题增加带 15 秒防闪烁的第六色状态灯，用来区分哪个分屏正在动浏览器或桌面。并指出 chrome-devtools-mcp 的 pageId 是子进程内局部计数，不能拿来做跨进程归属。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489839104">https://juejin.cn/post/7715391159489839104</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：15</li>
+<li>因 <code>seen_urls</code> 跳过：105（只给数量；已见文不再展开成表行）</li>
+<li>同文多标签&#x2F;双榜出现：无（15 条新 URL 均只出现在各自一个文章热榜槽位）</li>
+<li>详情失败：0</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-08（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>绝了，Gemini 可以免费白嫖了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716453038512472090">https://juejin.cn/post/7716453038512472090</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>支付清结算（三）：T+1 在等什么</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715326207734677514">https://juejin.cn/post/7715326207734677514</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>别再用“延迟双删”赌一致性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715222587439169579">https://juejin.cn/post/7715222587439169579</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>当你的竞争对手是一个会用 AI 的实习生</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716068321631928320">https://juejin.cn/post/7716068321631928320</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Electron 桌宠穿透</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343185974">https://juejin.cn/post/7715418967343185974</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>AI 重塑研发体系，从技能驱动到意图驱动</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7714980606442422314">https://juejin.cn/post/7714980606442422314</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>写页面的人变少了，但前端并没有变简单</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716419425365475354">https://juejin.cn/post/7716419425365475354</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>WorkBuddy 固然很香，但豆姐她免费呀</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715678521902186505">https://juejin.cn/post/7715678521902186505</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Agent Harness 架构演进与核心设计原则</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715269542658015266">https://juejin.cn/post/7715269542658015266</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Antigravity 只读体检脚本 + Agent Skill</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715275686121914377">https://juejin.cn/post/7715275686121914377</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>「阴升阳降」与热虹吸 3D 模型</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715488465362059318">https://juejin.cn/post/7715488465362059318</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Google 扫码验证卡住了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715094216569143339">https://juejin.cn/post/7715094216569143339</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Strata 与 llama.cpp 的 200K 长上下文对决</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715588442151288847">https://juejin.cn/post/7715588442151288847</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>DeepSeek Harness 工作区面板</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391200496271395">https://juejin.cn/post/7715391200496271395</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>多会话并行控 Chrome 不打架</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489839104">https://juejin.cn/post/7715391159489839104</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-07 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-07</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-07</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 7 日固定来源里，可核验的新文分成两条线——阿里云开发者社区把一周模型与工具更新收进「周一上线」，并补了 RocketMQ 顺序消息、MCP 生产接入和 ESA 后量子默认开启；腾讯云+社区则出现 MiniMax 开源 MFlashKV、腾讯云 Agentic SOC 开放体验，以及一篇核对 DeepSeek V4.1 Pro「尚未发布」的信号文。五个强制专项在固定来源内没有独立的官方框架发版，但 MCP 生产接入与 Agent Context 属于可核验的工程实践文。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里（阿里技术 &#x2F; 阿里云开发者社区 &#x2F; 中间件 &#x2F; 语雀）、腾讯（腾讯云+社区 &#x2F; AlloyTeam &#x2F; 大讲堂 &#x2F; Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX &#x2F; EFE &#x2F; 开发者中心）、美团技术团队、京东（科技开发者 &#x2F; 凹凸）、滴滴、网易传媒、360、有赞</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>周一的固定来源一边做周回顾，一边把生产里的顺序、断流和鉴权写成可对照步骤；另一边是把 KV Cache 从 HBM 挪到 SSD 的开源存储引擎，以及把安全运营里的告警研判交给 Agent、人只审结论</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>RocketMQ 分区顺序的三层对齐；MCP Streamable HTTP 在 GET 返回 200 后立刻 EOF 时的断流误判；ESA 默认 X25519MLKEM768；MFlashKV 用 SSD 承接 KV Cache；Agentic SOC 的告警降噪与人工复核边界</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Langfuse</strong>、<strong>LangChain&#x2F;LangGraph</strong>、<strong>Code Graph</strong>、<strong>Spring Alibaba AI</strong>、<strong>Loop Engineering</strong>：在固定来源内未发现可确认属于 12-07 的专题新文或官方发版。当日 MCP 生产实战、Agent Context 产品介绍不能记成上述专项的官方更新</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队（最近公开文仍为 12-03 的 AIDE）、字节跳动技术博客、百度 FEX&#x2F;EFE&#x2F;开发者中心、京东科技开发者&#x2F;凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；Tencent_TEG 公众号未检索到可核验的 12-07 原文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>周回顾</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795039">周一上线 ｜ Cursor 更名 Grok Build，MiniMax M4 亮相</a></td>
+<td>2026-12-07</td>
+<td>阿里云开发者社区</td>
+<td>社区周回顾汇总 MiniMax M4、Qwen4-35B-A3B 开放权重、Gemini 4 Live、Amazon Ergo、FLUX 3.1、IBM Granite 文档模型，以及 Cursor 更名、Docker 沙箱密钥泄露修复等。多数条目是对近一周官方发布的汇编，不能把周回顾刊出日写成各产品的发版日</td>
+</tr>
+<tr>
+<td>开源模型实测</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795229">MiniMax悄悄发布2.74T大模型</a></td>
+<td>2026-12-07（文内写「昨晚」发布；12-06 知识库已收录腾讯云对 M4 技术报告的解读）</td>
+<td>阿里云开发者社区</td>
+<td>袋鼠帝用 MiniMax Code 实测游戏生成、视频与网页案例，称 M4 总参数 2.74 万亿、激活 66B。属社区实测，跑分与许可证以 MiniMax 原文为准</td>
+</tr>
+<tr>
+<td>后量子传输</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795228">后量子迁移提速，阿里云ESA默认开启抗量子传输保护</a></td>
+<td>2026-12-07</td>
+<td>阿里云开发者社区</td>
+<td>简介称 ESA 已在全球边缘节点集成后量子能力，支持客户端到边缘的后量子混合密钥交换，全站默认开启，免配置、免换证。算法细节以 ESA 帮助文档的 X25519MLKEM768 说明为准</td>
+</tr>
+<tr>
+<td>消息顺序</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795347">RocketMQ顺序消息乱序，Java后端3步修好</a></td>
+<td>2026-12-07</td>
+<td>阿里云开发者社区</td>
+<td>说明顺序消息只保证同一 MessageQueue 内先进先出。默认轮询发送和并发消费都会造成订单状态乱序。生产端要用 MessageQueueSelector 按业务键固定队列，消费端用 MessageListenerOrderly 串行消费，并补队列锁、失败重试和幂等</td>
+</tr>
+<tr>
+<td>MCP 生产接入</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795345">MCP协议生产实战：本地桥接与鉴权</a></td>
+<td>2026-12-07</td>
+<td>阿里云开发者社区</td>
+<td>本地 stdio 能跑通，云端 Streamable HTTP 却常报 SSE 重试超限：宿主握手后会 GET 独立 SSE，若网关对 GET 返回 200 再立刻断开，客户端会当成断流。无需服务端推送时应让 GET 返回 405，并关闭反代缓冲。另讨论鉴权隔离、写入并发和 Schema</td>
+</tr>
+<tr>
+<td>多 Agent 上下文</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1794914">推荐阿里云 Agent Context</a></td>
+<td>2026-12-07</td>
+<td>阿里云开发者社区</td>
+<td>简介称 Agent Context（原 RDS ContextDB）统一治理记忆、知识与 Skill，并写明小红书 SDBP 支撑 3000+ 用户子 Agent 协同、沉淀上万条记忆、接入数千份手册，重复问题处理耗时降 30%。属产品介绍，效果数字来自文案</td>
+</tr>
+<tr>
+<td>KV Cache 存储</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803842">MiniMax 开源 MFlashKV</a></td>
+<td>2026-12-07</td>
+<td>腾讯云+社区</td>
+<td>概述称把 KV Cache 放到普通 SSD 存储池，单 GB 成本从约 220 美元降到约 1.25 美元，并称读写接近顶级显存。属社区转述开源，吞吐对比要以仓库与论文为准</td>
+</tr>
+<tr>
+<td>安全运营 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803769">腾讯云Agentic SOC开放体验</a></td>
+<td>2026-12-07</td>
+<td>腾讯云+社区</td>
+<td>介绍 AI 工作台 Agentic SOC：Agent 看告警、查事件，给出失陷、可疑、正常三级结论和可复核报告。文称整体告警降噪率 99%，数千台主机规模下人只需分析 10+ 台。数字来自产品介绍</td>
+</tr>
+<tr>
+<td>模型信号核对</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2804039">DeepSeek V4.1 Pro 还没发布，12 月这三个信号更值得看</a></td>
+<td>2026-12-07</td>
+<td>腾讯云+社区</td>
+<td>明确 V4.1 Pro 尚未发布，只核对灰度测试、被撤下的开放权重风险政策和昇腾推理代码开源三条线索。不能记成模型发版</td>
+</tr>
+<tr>
+<td>AI 测试工具</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2804158">AI 渗透工具大盘点：推荐 6 款</a></td>
+<td>2026-12-07</td>
+<td>腾讯云+社区</td>
+<td>接续上一篇，盘点让 AI 串联既有测试工具的 6 款渗透 Agent。属工具盘点，不是安全产品发版</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>顺序消息</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795347">RocketMQ 顺序消息乱序</a></td>
+<td>分区顺序；按业务键选队列；MessageListenerOrderly；幂等兜底</td>
+<td>订单状态、余额、库存流水会乱序的后端</td>
+</tr>
+<tr>
+<td>MCP 断流</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795345">MCP 协议生产实战</a></td>
+<td>GET SSE 返回 200 后 EOF 被当成断流；应返回 405；反代缓冲</td>
+<td>把 MCP Server 从本机 stdio 迁到云端 HTTP 的平台组</td>
+</tr>
+<tr>
+<td>后量子边缘</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795228">阿里云 ESA 后量子</a></td>
+<td>客户端到边缘的混合密钥交换，默认开启</td>
+<td>评估边缘接入是否已覆盖 PQC 的基础设施同学</td>
+</tr>
+<tr>
+<td>KV Cache 成本</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803842">MiniMax MFlashKV</a></td>
+<td>用 SSD 承接多轮 Agent 的 KV Cache</td>
+<td>长上下文、多轮会话下显存不够的推理团队</td>
+</tr>
+<tr>
+<td>安全运营</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803769">Agentic SOC</a></td>
+<td>规则狩猎与 AI 研判分工，结论附证据，人只审关键决策</td>
+<td>告警过多、需要把误报从值班清单里拿掉的安全团队</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：当天固定来源的增量，不在五个专项的框架发版，而在把顺序、MCP 断流、边缘后量子和 KV Cache 成本写成可核对的工程步骤。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>顺序语义</td>
+<td>RocketMQ 默认发送与消费都不保证业务顺序</td>
+<td>先确认是分区顺序，再同时改生产选队列和消费串行</td>
+</tr>
+<tr>
+<td>MCP 传输</td>
+<td>Streamable HTTP 的独立 GET 若被网关半开，会让健康的 POST 也被标成不可用</td>
+<td>排障先用 curl 看 GET 的状态码和是否立刻 EOF</td>
+</tr>
+<tr>
+<td>周回顾与日期</td>
+<td>「周一上线」汇编近一周模型，社区刊出日是 12-07</td>
+<td>入库要分开写社区刊出日和官方发布日</td>
+</tr>
+<tr>
+<td>安全运营</td>
+<td>Agentic SOC 把已知手法交给规则，把像运维的可疑动作交给 AI，人审结论</td>
+<td>降噪数字要能回到证据，不能只看百分比</td>
+</tr>
+<tr>
+<td>专项主题</td>
+<td>五个强制专项在固定来源内无当日专题新文</td>
+<td>不要把 MCP 实践文或周回顾误记成 Langfuse、LangChain、Code Graph、Spring Alibaba AI 或 Loop Engineering 发版</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795347">RocketMQ 顺序消息乱序</a></td>
+<td>把「顺序开关」拆成发送、存储、消费三层，适合对照现有订单链路</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795345">MCP 协议生产实战</a></td>
+<td>给出一条 curl 就能定位的 SSE 断流误判</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803842">MiniMax MFlashKV</a></td>
+<td>看把 KV Cache 成本从 HBM 迁到 SSD 的社区转述，细节回仓库</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795039">周一上线周回顾</a></td>
+<td>适合扫一眼近一周模型与工具，不适合当单日发版清单</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803769">Agentic SOC</a></td>
+<td>了解告警研判如何分工，降噪率以产品说明复核</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2804039">DeepSeek V4.1 Pro 信号文</a></td>
+<td>标题已写明模型尚未发布，适合避免误收录</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-07 00:00:00 到 2026-12-07 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里云开发者社区、腾讯云+社区；其余清单内来源已检索但无新增</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章（周回顾）</td>
+<td>周一上线 ｜ Cursor 更名 Grok Build，MiniMax M4 亮相</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795039">https://developer.aliyun.com/article/1795039</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>MiniMax悄悄发布2.74T大模型</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795229">https://developer.aliyun.com/article/1795229</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>后量子迁移提速，阿里云ESA默认开启抗量子传输保护</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795228">https://developer.aliyun.com/article/1795228</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>RocketMQ顺序消息乱序，Java后端3步修好</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795347">https://developer.aliyun.com/article/1795347</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>MCP协议生产实战：本地桥接与鉴权</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1795345">https://developer.aliyun.com/article/1795345</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>推荐阿里云 Agent Context</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1794914">https://developer.aliyun.com/article/1794914</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>MiniMax 开源 MFlashKV</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803842">https://cloud.tencent.com/developer/article/2803842</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>腾讯云Agentic SOC开放体验</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2803769">https://cloud.tencent.com/developer/article/2803769</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>DeepSeek V4.1 Pro 还没发布</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2804039">https://cloud.tencent.com/developer/article/2804039</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云+社区</td>
+<td>技术文章</td>
+<td>AI 渗透工具大盘点</td>
+<td>2026-12-07</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2804158">https://cloud.tencent.com/developer/article/2804158</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
