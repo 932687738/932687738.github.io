@@ -2,6 +2,83 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-07
+
+### 今日总览
+
+**一句话结论**：12 月 7 日可核验的官方增量，集中在「共享会话重启后的权限归属、开源语音模型，以及 Agent 上下文互通被写进公开承诺」——OpenClaw 稳定版 2026.12.4 规定：共享会话若未保存原请求者，中断恢复不再沿用会话所有者权限；Cohere 发布 Apache 2.0 的 Transcribe 2 与 Nano；OpenAI、Microsoft、NVIDIA 与 Notion 公开 Interoperable Context 承诺；Anthropic 用一场社会学 RCT 说明，随机获得 Claude Code 的研究者会多开项目，但六个月里并没有多交论文。Claude Code 2.1.339 的 GitHub 发布时间已进入上海 12 月 8 日，不写入本日事件表。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 自托管 Agent 网关继续把「恢复时用谁的权限」写成发布说明；开源 ASR 把词级时间戳和端侧 Nano 做成默认可选项；大厂开始承诺可迁移的上下文工件，同时明确会话记忆可以留私；研究侧提醒工具普及不等于论文产出立刻上升 |
+| 可直接关注 | OpenClaw 共享会话重启的权限归属、模型策略是否覆盖 Talk/转写/媒体；Interoperable Context 覆盖知识库、Skills、Plugins，不承诺迁移对话记忆；Cohere Transcribe 2 的 Apache 2.0 权重与 450M Nano；Anthropic RCT 的「多开项目、未多交论文」 |
+| 专项检索结论 | **OpenClaw** 稳定版 2026.12.4 于 2026-12-07T00:27:40Z（上海 08:27）发布。**Claude Code** 2.1.339 的 GitHub Published 为 2026-12-07T21:23:46Z（上海 12-08 05:23），按上海窗口记入次日，不写入本日事件表。**Codex** 窗口内只有 0.176.0-alpha.30 至 alpha.35 等预发布（alpha.36 / alpha.37 的 Published 已晚于 15:59:59Z），无稳定版发行说明。**Hermes** 未见同日稳定版或官方 canary。**Spring AI**、**Spring Alibaba AI**、**Langfuse**（最近稳定版仍为 12-04 的 v4.94.0）、**Code Graph**（最近仍为 11-30 的 v1.6.7）官方渠道本日无独立发版。**LangChain / LangGraph**：langchain-core 1.9.2（02:05Z，上海 10:05）与 langgraph-cli 0.5.0（14:57Z，上海 22:57）落入本日窗口，属维护向发版；langchain-openai 1.8.8（18:27Z，上海 12-08 02:27）超出本日窗口。**Loop Engineering** 无独立脚手架发版；Hugging Face 同日发布 harness adapters 训练配方。**skills** 无独立市场发版 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 编码 Agent | [OpenClaw 2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4) | 2026-12-07 | 开源发布 | Published 2026-12-07T00:27:40Z（08:27 Asia/Shanghai）。共享会话若未保存原请求者、又有他人加入，中断后的恢复不再沿用会话所有者权限；Talk、转写和媒体生成也遵守调用方的模型策略，没有允许名单时不会因此挡住已配置的非对话模型；已确认的 follow-up 在重启打断启动时保留，子结果在父会话重启后仍可取回；Agent 可在配对设备与云 worker 上按分支、tag 或 commit checkout 后再启动仓库任务；Gateway 证书续期不完整或不匹配时不再替换仍可用的证书链；捆绑 Codex app-server 0.174.0 |
+| 开源语音 | [Introducing Transcribe 2](https://cohere.com/blog/transcribe-2) | 2026-12-07 | 官方发布 | Cohere 发布 Transcribe 2（约 2B）与 Transcribe 2 Nano（450M），Apache 2.0，训练覆盖 14 种语言。官方称在开放 ASR 榜单及远场、长音频、口音英语和语码转换等条件下词错误率领先，并原生支持词级时间戳、自动语种检测，以及 verbatim / clean 两种转写模式。权重在 Hugging Face，也可经 Cohere API 或 Model Vault 调用 |
+| Agent 互操作 | [Interoperable Context](https://interoperable-context.org/letter) | 2026-12-07 | 官方倡议 | OpenAI、Microsoft、NVIDIA 与 Notion 等公开信，页面标注 Last updated December 7, 2026。承诺扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等已有标准，让跨 Agent 共享的知识库、插件、skills、指令，以及一个 Agent 产出、另一个 Agent 可使用的文档和产物可以复用；同时写明会话历史、记忆、个性化和其他内部状态可以由用户或平台保留在单个 Agent 内。没有给出新规范、时间表或治理机构 |
+| 研究与采用 | [Can coding agents accelerate social science?](https://www.anthropic.com/research/social-science-rct) | 2026-12-07 | 官方研究 | Anthropic 公布 2026 年 3 月启动的随机对照试验：向尚未采用编码 Agent 的量化社科研究者随机提供两个月 Claude Code。六个月后，处理组更常把 AI 用于数据清洗（34% 对 25%）、分析（42% 对 35%）和稳健性检查（39% 对 28%），并多启动约 14% 的实证项目；但提交或发布论文的数量、以及自动评分的质量，相对对照组没有显著提升。处理组中 31% 后来自费购买 Claude Max，对照组为 14%。作者认为卡点更多在数据可得性和写作，而不是编码本身 |
+| LangChain 生态 | [langchain-core 1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) | 2026-12-07 | 开源发布 | Published 2026-12-07T02:05:32Z（上海 10:05）。修复 `ainvoke` 被取消时 chat model run 未结束的问题 |
+| LangChain 生态 | [langgraph-cli 0.5.0](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) | 2026-12-07 | 开源发布 | Published 2026-12-07T14:57:46Z（上海 22:57）。以依赖升级、避免本地 Python 包触发 Hadolint 警告、以及去掉 Python 3.10 兼容路径为主，不是新的编排范式 |
+| 评测课程 | [Google and Kaggle AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) | 2026-12-07 | 官方发布 | 面向已经上线 Agent、想从体感抽检转到可复现评测的开发者。五天课程安排在 2027-01-25 至 01-29，免费、平台中立。这是课程报名，不是模型发版 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 共享会话恢复 | [OpenClaw 2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4) | 重启后按原请求者而不是会话所有者恢复权限；模型策略覆盖非对话能力；证书续期失败不替换可用链 | 自托管 OpenClaw、关心共享聊天与 Gateway 稳定性的人 |
+| 开源 ASR | [Cohere Transcribe 2](https://cohere.com/blog/transcribe-2) | Apache 2.0、词级时间戳、自动语种检测、450M Nano | 要自托管转写，或把 ASR 接到语音入口的人 |
+| 上下文可迁移边界 | [Interoperable Context](https://interoperable-context.org/letter) | 可互通的是知识库、Skills、Plugins 和产物；记忆与会话可以私有 | 设计多 Agent 平台、担心被单一宿主锁死的架构组 |
+| 工具采用与产出 | [Anthropic 社科 RCT](https://www.anthropic.com/research/social-science-rct) | 随机给工具会改变用法和开题数量，六个月内不自动变成更多论文 | 评估编码 Agent 是否真的提高研究产出的团队 |
+| Harness 适配 | [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | 冻结基座、只训 LoRA，让开放权重更好使用某个 harness 的工具循环 | 做开放权重 Agent、想为不同 harness 补适配器的人 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日没有 LangChain / LangGraph 的新范式发版，工程增量在恢复时的权限归属、可带走的上下文工件，以及开源语音入口。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 权限归属 | OpenClaw 规定共享会话重启不能默认继承所有者的工具权限；从只读会话排的自动化保持只读 | 恢复路径要记录原请求者，不能用会话所有者兜底 |
+| 上下文互通 | Interoperable Context 承诺扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins，但不承诺迁移对话记忆 | 多 Agent 迁移清单先列工件，记忆导出要单独设计 |
+| LangChain 维护 | langchain-core 1.9.2 处理取消时未结束的 model run；langgraph-cli 0.5.0 去掉 Python 3.10 | 升级前核对取消语义和运行时版本，而不是期待新编排能力 |
+| Loop / harness | 无独立 Loop Engineering 脚手架发版；Hugging Face 发布 harness adapter 配方，在真实 harness 循环里用异步 GRPO 训练小适配器 | 模型不适应某个 harness 时，可先训适配器，而不是整模微调 |
+| 研究产出 | Anthropic RCT：随机获得 Claude Code 后项目数上升约 14%，论文提交与质量六个月内无显著变化 | 采用率和项目启动数不能直接当成研究产出指标 |
+| 专项主题 | Claude Code 2.1.339 属上海次日；Codex 稳定版、Hermes、Spring AI、Spring Alibaba AI、Langfuse、Code Graph 无同日官方稳定更新 | 不要把跨日发布或媒体跟进记成本日新发版 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [OpenClaw 2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4) | 共享会话恢复、模型策略和证书续期都在同一稳定版 |
+| 必读 | [Interoperable Context](https://interoperable-context.org/letter) | 看公开信如何把可带走的上下文和可私有的记忆写在一起 |
+| 推荐 | [Anthropic 社科 RCT](https://www.anthropic.com/research/social-science-rct) | 用随机试验区分「多用了工具」和「多产出了论文」 |
+| 推荐 | [Cohere Transcribe 2](https://cohere.com/blog/transcribe-2) | 需要自托管 ASR 或端侧 Nano 时的官方入口 |
+| 延伸 | [Harness Adapters for All](https://huggingface.co/blog/harness-adapters-for-all) | 想给开放权重补某个 harness 手感时，可复用训练配方 |
+| 延伸 | [Claude Code 2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | GitHub 时间已是上海 12 月 8 日，本日只作次日预告，不作为本日事件 |
+
+### 来源清单
+
+- 检索范围：2026-12-07 00:00:00 到 2026-12-07 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, cohere.com, interoperable-context.org, anthropic.com, blog.google, huggingface.co
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | openclaw 2026.12.4 | 2026-12-07 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.4 |
+| 官方发布 | Introducing Transcribe 2 | 2026-12-07 | https://cohere.com/blog/transcribe-2 |
+| 官方倡议 | Interoperable Context | 2026-12-07 | https://interoperable-context.org/letter |
+| 官方研究 | Can coding agents accelerate social science? | 2026-12-07 | https://www.anthropic.com/research/social-science-rct |
+| 开源发布 | langchain-core 1.9.2 | 2026-12-07 | https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2 |
+| 开源发布 | langgraph-cli 0.5.0 | 2026-12-07 | https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0 |
+| 官方发布 | Google and Kaggle AI Evaluation Intensive | 2026-12-07 | https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/ |
+| 技术博客 | Harness Adapters for All, Now! | 2026-12-07 | https://huggingface.co/blog/harness-adapters-for-all |
+| 开源发布 | Claude Code v2.1.339 | 2026-12-08（Published 2026-12-07T21:23:46Z，上海次日；本日不作为新事件） | https://github.com/anthropics/claude-code/releases/tag/v2.1.339 |
+
 ## 2026-12-06
 
 ### 今日总览

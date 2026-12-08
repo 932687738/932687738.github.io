@@ -1,6 +1,6 @@
 ---
 title: GitHub 全局 Star 榜快照
-date: 2026-12-07 07:59:43
+date: 2026-12-08 08:11:51
 categories: GitHub
 tags:
   - 快照
@@ -8,24 +8,24 @@ tags:
 timeline: GitHub
 ---
 
-2026-12-07 的全局累计 Star 快照。数据来自 GitHub Search API，按 Star 数排序，并与历史榜单合并：已有仓库更新 Star 数，新仓库按 Star 降序插入。这是累计声量，不是近日热度。
+2026-12-08 的全局累计 Star 快照。数据来自 GitHub Search API，按 Star 数排序，并与历史榜单合并：已有仓库更新 Star 数，新仓库按 Star 降序插入。这是累计声量，不是近日热度。
 
 <!-- more -->
 
-最近一次更新时间（Asia/Shanghai）：2026-12-07 08:05:43。
+最近一次更新时间（Asia/Shanghai）：2026-12-08 08:17:51。
 
 | 序号 | 仓库 | Stars | 简介 |
 | ---: | --- | ---: | --- |
-| 1 | [`codecrafters-io/build-your-own-x`](https://github.com/codecrafters-io/build-your-own-x) | 567755 | 通过从零重写各类代表性技术来学习编程与设计，加深对底层原理的理解。 |
-| 2 | [`sindresorhus/awesome`](https://github.com/sindresorhus/awesome) | 548606 | 围绕多种主题整理的「Awesome」精品清单合集。 |
-| 3 | [`public-apis/public-apis`](https://github.com/public-apis/public-apis) | 503324 | 免费可用的公共 API 资源汇总清单。 |
-| 4 | [`morluto/rea`](https://github.com/morluto/rea) | 491412 | 对任何事物进行逆向工程，重新构想一切。从应用程序行为到原生二进制文件，对任何内容进行逆向工程。   Discord：                  https://discord.gg/reatools |
-| 5 | [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 459989 | freeCodeCamp 官网开源代码与学习课程：可免费学习编程、数学与计算机科学。 |
-| 6 | [`EbookFoundation/free-programming-books`](https://github.com/EbookFoundation/free-programming-books) | 403349 | 可免费获取的编程与计算机类书籍书单汇总。 |
-| 7 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | 395743 | 可在多系统运行的个人 AI 助手（吉祥物为龙虾图标）。 |
-| 8 | [`donnemartin/system-design-primer`](https://github.com/donnemartin/system-design-primer) | 379527 | 大厂级系统设计学习与面试备战材料（含 Anki 卡片范例）。 |
-| 9 | [`nilbuild/developer-roadmap`](https://github.com/nilbuild/developer-roadmap) | 373412 | 交互式开发者路线图、入门与进阶教程等学习资料合集。 |
-| 10 | [`jwasham/coding-interview-university`](https://github.com/jwasham/coding-interview-university) | 365432 | 面向软件工程师岗位的系统化计算机科学与面试自学路线图。 |
+| 1 | [`codecrafters-io/build-your-own-x`](https://github.com/codecrafters-io/build-your-own-x) | 567958 | 通过从零重写各类代表性技术来学习编程与设计，加深对底层原理的理解。 |
+| 2 | [`sindresorhus/awesome`](https://github.com/sindresorhus/awesome) | 549108 | 围绕多种主题整理的「Awesome」精品清单合集。 |
+| 3 | [`public-apis/public-apis`](https://github.com/public-apis/public-apis) | 503541 | 免费可用的公共 API 资源汇总清单。 |
+| 4 | [`morluto/rea`](https://github.com/morluto/rea) | 492516 | 对任何事物进行逆向工程，重新构想一切。对从应用程序行为到原生二进制文件的任何内容进行逆向工程。   Discord：                  https://discord.gg/reatools |
+| 5 | [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460035 | freeCodeCamp 官网开源代码与学习课程：可免费学习编程、数学与计算机科学。 |
+| 6 | [`EbookFoundation/free-programming-books`](https://github.com/EbookFoundation/free-programming-books) | 403429 | 可免费获取的编程与计算机类书籍书单汇总。 |
+| 7 | [`openclaw/openclaw`](https://github.com/openclaw/openclaw) | 395811 | 可在多系统运行的个人 AI 助手（吉祥物为龙虾图标）。 |
+| 8 | [`donnemartin/system-design-primer`](https://github.com/donnemartin/system-design-primer) | 379631 | 大厂级系统设计学习与面试备战材料（含 Anki 卡片范例）。 |
+| 9 | [`nilbuild/developer-roadmap`](https://github.com/nilbuild/developer-roadmap) | 373476 | 交互式开发者路线图、入门与进阶教程等学习资料合集。 |
+| 10 | [`jwasham/coding-interview-university`](https://github.com/jwasham/coding-interview-university) | 365485 | 面向软件工程师岗位的系统化计算机科学与面试自学路线图。 |
 | 11 | [`re4/LibreCode`](https://github.com/re4/LibreCode) | 361048 | 类似 Cursor 的本地编码助手，可对接 Ollama。 |
 | 12 | [`awesome-selfhosted/awesome-selfhosted`](https://github.com/awesome-selfhosted/awesome-selfhosted) | 339555 | 可自行部署的各类自由软件网络服务与 Web 应用清单。 |
 | 13 | [`vinta/awesome-python`](https://github.com/vinta/awesome-python) | 328498 | 带选型倾向的 Python 框架、库、工具与学习资源。 |
@@ -39,4 +39,4 @@ timeline: GitHub
 | 21 | [`n8n-io/n8n`](https://github.com/n8n-io/n8n) | 195721 | 带原生 AI 能力的工作流自动化平台，可自托管，集成 400 多个服务。 |
 | 22 | [`microsoft/vscode`](https://github.com/microsoft/vscode) | 187216 | Visual Studio Code |
 
-同一天的热度榜另见 [今日](/2026/12/07/github/trending-daily/)、[本周](/2026/12/07/github/trending-weekly/) 与 [本月](/2026/12/07/github/trending-monthly/)。热度榜看的是周期内新增 Star，和本表的累计排序不是同一口径。
+同一天的热度榜另见 [今日](/2026/12/08/github/trending-daily/)、[本周](/2026/12/08/github/trending-weekly/) 与 [本月](/2026/12/08/github/trending-monthly/)。热度榜看的是周期内新增 Star，和本表的累计排序不是同一口径。

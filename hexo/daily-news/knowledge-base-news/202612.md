@@ -2,6 +2,87 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-07
+
+### 今日总览
+
+**一句话结论**：12 月 7 日固定来源里，可核验的新文分成两条线——阿里云开发者社区把一周模型与工具更新收进「周一上线」，并补了 RocketMQ 顺序消息、MCP 生产接入和 ESA 后量子默认开启；腾讯云+社区则出现 MiniMax 开源 MFlashKV、腾讯云 Agentic SOC 开放体验，以及一篇核对 DeepSeek V4.1 Pro「尚未发布」的信号文。五个强制专项在固定来源内没有独立的官方框架发版，但 MCP 生产接入与 Agent Context 属于可核验的工程实践文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | 周一的固定来源一边做周回顾，一边把生产里的顺序、断流和鉴权写成可对照步骤；另一边是把 KV Cache 从 HBM 挪到 SSD 的开源存储引擎，以及把安全运营里的告警研判交给 Agent、人只审结论 |
+| 可直接关注 | RocketMQ 分区顺序的三层对齐；MCP Streamable HTTP 在 GET 返回 200 后立刻 EOF 时的断流误判；ESA 默认 X25519MLKEM768；MFlashKV 用 SSD 承接 KV Cache；Agentic SOC 的告警降噪与人工复核边界 |
+| 专项检索结论 | **Langfuse**、**LangChain/LangGraph**、**Code Graph**、**Spring Alibaba AI**、**Loop Engineering**：在固定来源内未发现可确认属于 12-07 的专题新文或官方发版。当日 MCP 生产实战、Agent Context 产品介绍不能记成上述专项的官方更新 |
+| 未发现更新 | 美团技术团队（最近公开文仍为 12-03 的 AIDE）、字节跳动技术博客、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；Tencent_TEG 公众号未检索到可核验的 12-07 原文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 周回顾 | [周一上线 ｜ Cursor 更名 Grok Build，MiniMax M4 亮相](https://developer.aliyun.com/article/1795039) | 2026-12-07 | 阿里云开发者社区 | 社区周回顾汇总 MiniMax M4、Qwen4-35B-A3B 开放权重、Gemini 4 Live、Amazon Ergo、FLUX 3.1、IBM Granite 文档模型，以及 Cursor 更名、Docker 沙箱密钥泄露修复等。多数条目是对近一周官方发布的汇编，不能把周回顾刊出日写成各产品的发版日 |
+| 开源模型实测 | [MiniMax悄悄发布2.74T大模型](https://developer.aliyun.com/article/1795229) | 2026-12-07（文内写「昨晚」发布；12-06 知识库已收录腾讯云对 M4 技术报告的解读） | 阿里云开发者社区 | 袋鼠帝用 MiniMax Code 实测游戏生成、视频与网页案例，称 M4 总参数 2.74 万亿、激活 66B。属社区实测，跑分与许可证以 MiniMax 原文为准 |
+| 后量子传输 | [后量子迁移提速，阿里云ESA默认开启抗量子传输保护](https://developer.aliyun.com/article/1795228) | 2026-12-07 | 阿里云开发者社区 | 简介称 ESA 已在全球边缘节点集成后量子能力，支持客户端到边缘的后量子混合密钥交换，全站默认开启，免配置、免换证。算法细节以 ESA 帮助文档的 X25519MLKEM768 说明为准 |
+| 消息顺序 | [RocketMQ顺序消息乱序，Java后端3步修好](https://developer.aliyun.com/article/1795347) | 2026-12-07 | 阿里云开发者社区 | 说明顺序消息只保证同一 MessageQueue 内先进先出。默认轮询发送和并发消费都会造成订单状态乱序。生产端要用 MessageQueueSelector 按业务键固定队列，消费端用 MessageListenerOrderly 串行消费，并补队列锁、失败重试和幂等 |
+| MCP 生产接入 | [MCP协议生产实战：本地桥接与鉴权](https://developer.aliyun.com/article/1795345) | 2026-12-07 | 阿里云开发者社区 | 本地 stdio 能跑通，云端 Streamable HTTP 却常报 SSE 重试超限：宿主握手后会 GET 独立 SSE，若网关对 GET 返回 200 再立刻断开，客户端会当成断流。无需服务端推送时应让 GET 返回 405，并关闭反代缓冲。另讨论鉴权隔离、写入并发和 Schema |
+| 多 Agent 上下文 | [推荐阿里云 Agent Context](https://developer.aliyun.com/article/1794914) | 2026-12-07 | 阿里云开发者社区 | 简介称 Agent Context（原 RDS ContextDB）统一治理记忆、知识与 Skill，并写明小红书 SDBP 支撑 3000+ 用户子 Agent 协同、沉淀上万条记忆、接入数千份手册，重复问题处理耗时降 30%。属产品介绍，效果数字来自文案 |
+| KV Cache 存储 | [MiniMax 开源 MFlashKV](https://cloud.tencent.com/developer/article/2803842) | 2026-12-07 | 腾讯云+社区 | 概述称把 KV Cache 放到普通 SSD 存储池，单 GB 成本从约 220 美元降到约 1.25 美元，并称读写接近顶级显存。属社区转述开源，吞吐对比要以仓库与论文为准 |
+| 安全运营 Agent | [腾讯云Agentic SOC开放体验](https://cloud.tencent.com/developer/article/2803769) | 2026-12-07 | 腾讯云+社区 | 介绍 AI 工作台 Agentic SOC：Agent 看告警、查事件，给出失陷、可疑、正常三级结论和可复核报告。文称整体告警降噪率 99%，数千台主机规模下人只需分析 10+ 台。数字来自产品介绍 |
+| 模型信号核对 | [DeepSeek V4.1 Pro 还没发布，12 月这三个信号更值得看](https://cloud.tencent.com/developer/article/2804039) | 2026-12-07 | 腾讯云+社区 | 明确 V4.1 Pro 尚未发布，只核对灰度测试、被撤下的开放权重风险政策和昇腾推理代码开源三条线索。不能记成模型发版 |
+| AI 测试工具 | [AI 渗透工具大盘点：推荐 6 款](https://cloud.tencent.com/developer/article/2804158) | 2026-12-07 | 腾讯云+社区 | 接续上一篇，盘点让 AI 串联既有测试工具的 6 款渗透 Agent。属工具盘点，不是安全产品发版 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 顺序消息 | [RocketMQ 顺序消息乱序](https://developer.aliyun.com/article/1795347) | 分区顺序；按业务键选队列；MessageListenerOrderly；幂等兜底 | 订单状态、余额、库存流水会乱序的后端 |
+| MCP 断流 | [MCP 协议生产实战](https://developer.aliyun.com/article/1795345) | GET SSE 返回 200 后 EOF 被当成断流；应返回 405；反代缓冲 | 把 MCP Server 从本机 stdio 迁到云端 HTTP 的平台组 |
+| 后量子边缘 | [阿里云 ESA 后量子](https://developer.aliyun.com/article/1795228) | 客户端到边缘的混合密钥交换，默认开启 | 评估边缘接入是否已覆盖 PQC 的基础设施同学 |
+| KV Cache 成本 | [MiniMax MFlashKV](https://cloud.tencent.com/developer/article/2803842) | 用 SSD 承接多轮 Agent 的 KV Cache | 长上下文、多轮会话下显存不够的推理团队 |
+| 安全运营 | [Agentic SOC](https://cloud.tencent.com/developer/article/2803769) | 规则狩猎与 AI 研判分工，结论附证据，人只审关键决策 | 告警过多、需要把误报从值班清单里拿掉的安全团队 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量，不在五个专项的框架发版，而在把顺序、MCP 断流、边缘后量子和 KV Cache 成本写成可核对的工程步骤。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 顺序语义 | RocketMQ 默认发送与消费都不保证业务顺序 | 先确认是分区顺序，再同时改生产选队列和消费串行 |
+| MCP 传输 | Streamable HTTP 的独立 GET 若被网关半开，会让健康的 POST 也被标成不可用 | 排障先用 curl 看 GET 的状态码和是否立刻 EOF |
+| 周回顾与日期 | 「周一上线」汇编近一周模型，社区刊出日是 12-07 | 入库要分开写社区刊出日和官方发布日 |
+| 安全运营 | Agentic SOC 把已知手法交给规则，把像运维的可疑动作交给 AI，人审结论 | 降噪数字要能回到证据，不能只看百分比 |
+| 专项主题 | 五个强制专项在固定来源内无当日专题新文 | 不要把 MCP 实践文或周回顾误记成 Langfuse、LangChain、Code Graph、Spring Alibaba AI 或 Loop Engineering 发版 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 推荐 | [RocketMQ 顺序消息乱序](https://developer.aliyun.com/article/1795347) | 把「顺序开关」拆成发送、存储、消费三层，适合对照现有订单链路 |
+| 推荐 | [MCP 协议生产实战](https://developer.aliyun.com/article/1795345) | 给出一条 curl 就能定位的 SSE 断流误判 |
+| 推荐 | [MiniMax MFlashKV](https://cloud.tencent.com/developer/article/2803842) | 看把 KV Cache 成本从 HBM 迁到 SSD 的社区转述，细节回仓库 |
+| 延伸 | [周一上线周回顾](https://developer.aliyun.com/article/1795039) | 适合扫一眼近一周模型与工具，不适合当单日发版清单 |
+| 延伸 | [Agentic SOC](https://cloud.tencent.com/developer/article/2803769) | 了解告警研判如何分工，降噪率以产品说明复核 |
+| 延伸 | [DeepSeek V4.1 Pro 信号文](https://cloud.tencent.com/developer/article/2804039) | 标题已写明模型尚未发布，适合避免误收录 |
+
+### 来源清单
+
+- 检索范围：2026-12-07 00:00:00 到 2026-12-07 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区；其余清单内来源已检索但无新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（周回顾） | 周一上线 ｜ Cursor 更名 Grok Build，MiniMax M4 亮相 | 2026-12-07 | https://developer.aliyun.com/article/1795039 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | MiniMax悄悄发布2.74T大模型 | 2026-12-07 | https://developer.aliyun.com/article/1795229 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 后量子迁移提速，阿里云ESA默认开启抗量子传输保护 | 2026-12-07 | https://developer.aliyun.com/article/1795228 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | RocketMQ顺序消息乱序，Java后端3步修好 | 2026-12-07 | https://developer.aliyun.com/article/1795347 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | MCP协议生产实战：本地桥接与鉴权 | 2026-12-07 | https://developer.aliyun.com/article/1795345 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 推荐阿里云 Agent Context | 2026-12-07 | https://developer.aliyun.com/article/1794914 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | MiniMax 开源 MFlashKV | 2026-12-07 | https://cloud.tencent.com/developer/article/2803842 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 腾讯云Agentic SOC开放体验 | 2026-12-07 | https://cloud.tencent.com/developer/article/2803769 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | DeepSeek V4.1 Pro 还没发布 | 2026-12-07 | https://cloud.tencent.com/developer/article/2804039 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | AI 渗透工具大盘点 | 2026-12-07 | https://cloud.tencent.com/developer/article/2804158 |
+
 ## 2026-12-06
 
 ### 今日总览
