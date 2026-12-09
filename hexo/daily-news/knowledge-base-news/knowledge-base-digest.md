@@ -2,6 +2,89 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-08
+
+### 今日总览
+
+**一句话结论**：12 月 8 日固定来源里，可核验的新文分成三条线——阿里云开发者社区记录蚂蚁百灵开放 Ling-3.2-flash 权重、阿里发布可一次生成 45 秒视频的 HappyWan，以及 Agent 上生产前的五道闸；掘金出现 hi harness（小嗨）开源，以及绝味、远东基于阿里云 AgentCore 的研发产线和数字员工实践；腾讯云+社区则有 AI 周报，以及两篇把 Harness 拆成可测试部件、按七层治理编码代理的实践文。五个强制专项没有独立的官方框架发版，但 Harness / Loop 相关的中文工程文在腾讯云+社区和掘金可以核验。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | 固定来源一边记录权重开放和视频生成时长，一边把 Agent 上线写成沙箱、最小权限、核验后提交、灰度和审计；另一边是把「跟进事情」从人身上挪到主动 Personal Agent，以及用多角色 Agent 团队承接研发交付 |
+| 可直接关注 | Ling-3.2-flash 的 MIT 权重与 575GB 体积；HappyWan 的 45 秒与 70 组参考；Agent 五道闸的核验后提交；hi harness 的 Decision Model 与 Goal；Harness 七层结构和可注入模型的测试循环 |
+| 专项检索结论 | **Langfuse**、**LangChain/LangGraph**、**Code Graph**、**Spring Alibaba AI**：在固定来源内未发现可确认属于 12-08 的专题新文或官方发版。**Loop Engineering**：腾讯云+社区 12-08 有 Harness Engineering 企业级实践和 Harness 解剖学，掘金同日有 hi harness 开源；这些是中文工程实践和开源项目介绍，不是 cobusgreyling/loop-engineering 的脚手架发版 |
+| 未发现更新 | 美团技术团队（最近公开文仍为 12-03 的 AIDE）、字节跳动技术博客、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 开放权重 | [蚂蚁百灵开放 Ling-3.2-flash 权重，采用 MIT 许可](https://developer.aliyun.com/article/1795617) | 2026-12-08 | 阿里云开发者社区 | 写明北京时间 12 月 8 日凌晨开放权重。仓库约 575GB，总参数 5600 亿、每 token 约 250 亿激活，上下文标称一百万 token，支持图文视频。MIT 许可。GDP.pdf 全部通过率从上一版 12.6% 到 24.8%，数字来自团队披露。11 月 24 日开放的是 Ling-3.2-air，不要和这次 flash 混成同一次开放 |
+| 视频生成 | [阿里 HappyWan 视频大模型发布](https://developer.aliyun.com/article/1795660) | 2026-12-08 | 阿里云开发者社区 | 社区稿称 HappyWan 单次原生生成最长 45 秒，最多 70 组全模态参考，已在百炼上线。480P / 720P / 1080P 标价 0.3 / 0.6 / 1.2 元每秒。同日另有一篇价格与竞品对照长文。官方「全球首个」表述以阿里原文为准 |
+| Agent 上线治理 | [Agent 上生产前的五道闸](https://developer.aliyun.com/article/1795829) | 2026-12-08 | 阿里云开发者社区 | 把上线前工作分成沙箱隔离、最小权限、核验后提交、灰度熔断、审计回放。强调权限判断放在工具网关，不写进提示词；不可逆动作先核验再提交。属工程方法文，不是某个产品发版 |
+| 注册配置中心 | [从五彩石到AI Registry：Nacos 的技术演进与实战解析](https://developer.aliyun.com/article/1795812) | 2026-12-08 | 阿里云开发者社区 | 社区回顾 Nacos 从配置管理到服务发现，以及 3.0 把定位扩到 AI Agent、MCP、Prompt 治理。是演进综述，不能记成 12 月 8 日的 Nacos 新版本发布 |
+| Personal Agent | [hi harness 开源了](https://juejin.cn/post/7716799648997589018) | 2026-12-08 | 掘金 | 页面标注 2026-12-08。Apache 2.0 的 Personal Agent：用 Channel Plugin 接飞书、钉钉、Gmail 等事件，由独立 Decision Model 决定 Do / Wait / Record；长期事项做成 Goal，会话可以结束但 Goal 留下；记忆保留原始信源。通知和后台执行分开，避免主动 Agent 变成频繁打扰 |
+| 研发产线 | [绝味食品基于 AgentCore 打造 AI 研发产线](https://juejin.cn/post/7716732354773008399) | 2026-12-08 | 掘金 | 阿里云云原生账号发布。TL Agent 统筹架构、开发、部署、测试角色，对接 CI/CD，人负责提需求和验收。文称 BUG 修复周期缩短 40%、新项目交付效率提升 40%，数字来自案例叙述 |
+| 数字员工 | [远东基于 AgentCore 构建数字员工协作体系](https://juejin.cn/post/7716606322779340834) | 2026-12-08 | 掘金 | 阿里云云原生账号，2026-12-08。文称已部署 62 个智能体、10 个协作团队，覆盖约 2000 名核心员工；截至 2026 年 11 月累计开通 25 个工作区。规模数字是建设范围，不等于单任务质量 |
+| Harness 工程 | [Harness Engineering 企业级实践](https://cloud.tencent.com/developer/article/2805660) | 2026-12-08 | 腾讯云+社区 | 发布于 2026-12-08 18:07。把企业级 Harness 分成任务、上下文、工具、执行、验证、观测、治理七层，并区分提示工程、上下文工程和 Harness。属方法文 |
+| Harness 测试 | [Harness 解剖学——把 Agent 拆成可测试的部件](https://cloud.tencent.com/developer/article/2805683) | 2026-12-08 | 腾讯云+社区 | 发布于 2026-12-08 18:35。主张把模型做成可替换接口，控制循环用上下文装配、工具契约、外部验证和步骤/时间预算；验证失败回灌模型，而不是让模型自述完成 |
+| 运维平台 | [LightningPom 0.3.0 发布](https://cloud.tencent.com/developer/article/2805505) | 2026-12-08 | 腾讯云+社区 | 发布于 2026-12-08 16:39。自托管运维平台，控制面为 Java 25 + Spring Boot，经 WebSocket 管理机器上的 agent。社区称这是 0.2.2 之后的功能版本，补了 AI 能力面、MCP 工具面和 PostgreSQL。文内有「请在自有或获授权的机器上使用」 |
+| 周回顾 | [【AI周报】第二期](https://cloud.tencent.com/developer/article/2804755) | 2026-12-08 | 腾讯云+社区 | 发布于 2026-12-08 09:09。汇编本周 MiniMax-M4、Step 5、Qwen4-35B-A3B，以及 Anthropic 与 OpenAI 的控速表态。周回顾刊出日不等于各模型发版日 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 上线闸门 | [Agent 上生产前的五道闸](https://developer.aliyun.com/article/1795829) | 沙箱、最小权限、verify-then-commit、熔断、审计回放 | 要把 Agent 从 Demo 推到生产、担心误删和越权的团队 |
+| 主动跟进 | [hi harness 开源](https://juejin.cn/post/7716799648997589018) | 事件决策与执行分离；Goal 跨会话；记忆可追溯 | 已经有编码 Agent，但跟进责任仍在人身上的团队 |
+| 可测试 Harness | [Harness 解剖学](https://cloud.tencent.com/developer/article/2805683) | 模型作为依赖注入；外部验证；预算和可注入时钟 | 想给 Agent 循环写单测的工程同学 |
+| 企业治理 | [Harness Engineering 企业级实践](https://cloud.tencent.com/developer/article/2805660) | 七层：任务到治理；最小权限和验证前置 | 多仓库、要审计的企业编码代理落地 |
+| 开放权重部署 | [Ling-3.2-flash 权重](https://developer.aliyun.com/article/1795617) | MIT、575GB、MoE 激活参数、文档测试通过率 | 评估是否把百灵放到自有机器的团队 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量，不在五个专项的框架发版，而在把 Agent 的上线边界、主动跟进和 Harness 测试写成可对照的工程步骤，同时记录权重开放和视频模型的社区稿。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 执行可控 | 五道闸把沙箱、权限、核验提交和熔断拆开，不依赖模型自觉 | 不可逆动作单独设提交点，检查点还原不了已发出的外部副作用 |
+| 主动 Personal Agent | hi harness 用 Decision Model 决定是否唤醒 Harness，用 Goal 保存跨对话进度 | 接入更多事件源不等于每条消息都跑一次 Agent |
+| Harness 可测试 | 解剖学把模型、工具、装配、验证、预算拆成可替换部件 | 先让验证成为外部判据，再谈循环是否继续 |
+| 多角色交付 | 绝味、远东的 AgentCore 案例把角色 Agent 和人工验收分开 | 案例里的 40%、62 个智能体是叙述数字，入库时标明来自文章 |
+| 专项主题 | Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI 无固定来源内当日专题发版；Loop / Harness 有中文实践文 | 不要把 Harness 实践文记成 Loop Engineering 官方脚手架更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 推荐 | [Agent 上生产前的五道闸](https://developer.aliyun.com/article/1795829) | 把上线检查拆成可验收的闸门 |
+| 推荐 | [hi harness 开源了](https://juejin.cn/post/7716799648997589018) | 看主动决策、Goal 和通知门控如何分开 |
+| 推荐 | [Harness 解剖学](https://cloud.tencent.com/developer/article/2805683) | 适合对照自己的 Agent 循环能不能单测 |
+| 延伸 | [Harness Engineering 企业级实践](https://cloud.tencent.com/developer/article/2805660) | 七层治理清单 |
+| 延伸 | [Ling-3.2-flash 权重](https://developer.aliyun.com/article/1795617) | 开放权重的体积、许可和文档测试口径 |
+| 延伸 | [HappyWan](https://developer.aliyun.com/article/1795660) | 45 秒和按秒计价的社区发布稿 |
+
+### 来源清单
+
+- 检索范围：2026-12-08 00:00:00 到 2026-12-08 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云+社区、掘金；其余清单内来源已检索但无新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 蚂蚁百灵开放 Ling-3.2-flash 权重，采用 MIT 许可 | 2026-12-08 | https://developer.aliyun.com/article/1795617 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里视频大模型HappyWan发布：45秒直出，一次成片 | 2026-12-08 | https://developer.aliyun.com/article/1795660 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Agent 上生产前的五道闸 | 2026-12-08 | https://developer.aliyun.com/article/1795829 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（演进综述） | 从五彩石到AI Registry：Nacos 的技术演进与实战解析 | 2026-12-08 | https://developer.aliyun.com/article/1795812 |
+| 字节跳动 | 掘金 | 技术文章 | hi harness 开源了 | 2026-12-08 | https://juejin.cn/post/7716799648997589018 |
+| 字节跳动 | 掘金 | 技术文章 | 绝味食品基于 AgentCore 打造 AI 研发产线 | 2026-12-08 | https://juejin.cn/post/7716732354773008399 |
+| 字节跳动 | 掘金 | 技术文章 | 远东基于 AgentCore 构建数字员工协作体系 | 2026-12-08 | https://juejin.cn/post/7716606322779340834 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | Harness Engineering 企业级实践 | 2026-12-08 | https://cloud.tencent.com/developer/article/2805660 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | Harness 解剖学 | 2026-12-08 | https://cloud.tencent.com/developer/article/2805683 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | LightningPom 0.3.0 发布 | 2026-12-08 | https://cloud.tencent.com/developer/article/2805505 |
+| 腾讯 | 腾讯云+社区 | 技术文章（周回顾） | 【AI周报】第二期 | 2026-12-08 | https://cloud.tencent.com/developer/article/2804755 |
+
 ## 2026-12-07
 
 ### 今日总览

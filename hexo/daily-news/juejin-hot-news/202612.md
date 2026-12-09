@@ -2,6 +2,109 @@
 
 按 Asia/Shanghai 时区汇总掘金文章热榜与收藏热榜（后端 / 前端 / 人工智能 / 开发工具），按文章链接去重并归纳正文。
 
+## 2026-12-09
+
+### 今日总览
+
+**一句话结论**：今天四标签×双榜的 15 篇新文章，集中在「本地把 Qwen4-35B 跑起来的门槛、把配置刷新和升级里的静默失效拆开，以及编码 Agent 周围的 Harness 与多 Agent 工作台」——后端热榜有 Rust 重做的 OpenIDEA、两篇 Qwen4-35B-A3B 本地部署、单文件 Mermaid ER 查看器、Spring @RefreshScope 和 Boot 3 升级；前端热榜是 Three.js 汽车交互、弹窗层级改飞悬浮球、颜色选择器插件化和设计 Token；人工智能侧是 WorkBuddy 上手、Codex 的 Harness Engineering 精译，以及删掉编排代码后的薄 AOP；开发工具侧是 Orca 同时跑 Claude Code、Codex 与 Antigravity，以及另一篇 Qwen4-35B 的 196K 上下文实测。收藏热榜四个标签本轮都没有新 URL。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 文章热榜 + 收藏热榜 × 后端/前端/人工智能/开发工具 |
+| 榜单规模 | 每槽最多 15 条；列表总条数 120；去重后新 URL 数 15；跳过已见 105；详情成功 15；详情失败 0 |
+| 核心趋势 | 热文更多是部署实测和排障复盘：Qwen4-35B-A3B 的两篇都把消费级内存门槛往 24GB～48GB 收，但一篇走 Unsloth 量化选型，一篇比较 sushi、llama.cpp 和 Ollama 的长上下文代价；前端排障把 z-index 和对象引用触发的 Effect 分开；Agent 文则把「哪些底线用代码焊死」和「哪些流程交给模型」分开 |
+| 可直接关注 | OpenIDEA 的插件生态仍薄；Qwen4 量化与 Engram 精度、SSD 常驻；@RefreshScope 不要和 @ConfigurationProperties 叠用；Boot 3 的 MyBatis-Plus 坐标；悬浮球被内联 position 对象重置；Orca 的 worktree 隔离 |
+
+### 后端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 4 | [IntelliJ IDEA卡成狗，OpenIdea或许是开发者的第二选择](https://juejin.cn/post/7716491160890310694) | SimonKing | 赞 2 / 藏 2 / 阅 438 | 介绍用 Rust 重做、默认沿用 IDEA 快捷键的开源 IDE OpenIDEA（l0ng-ai/openidea，Apache 2.0，与 JetBrains 无关联）。官方对比称同样项目就绪 13.2 秒对 1.1 秒、内存 2011MB 对 169MB；作者同项目实测大约 1500M 对 620M，并说明和插件有关。调试、Git、终端、数据库和 HTTP 客户端做进一个窗口，插件跑在 WebAssembly 沙箱，并内置 MCP server。作者指出插件社区大约只有 100 个，试装 svn、maven helper 效果不好。 | https://juejin.cn/post/7716491160890310694 |
+| 5 | [从 0 到 1 教你本地部署 Qwen4 35B-A3B](https://juejin.cn/post/7716453038512652314) | cxuanAI | 赞 5 / 藏 5 / 阅 389 | 按 Unsloth 文档梳理 Qwen4-35B-A3B 的本地部署：Unsloth Desktop 可搜 unsloth/Qwen4-35B-A3B-GGUF，Dynamic v3.1 有多档量化。文中按总内存给选型，24GB 机器首推 UD-IQ4_XS，32GB Mac 主力用 UD-Q4_K_XL。Engram 表可单独换成 Q8_0，作者转述平均 KLD 再降大约 6%。思考档位有 off、low、high、xhigh，并可接 Claude Code / Codex。总结称 3B 激活 MoE 加 Engram 和 MTP，把本地门槛从 64GB 拉回 24GB～32GB；前提是 SSD 留出 35～45GB，上下文从 16K～32K 慢慢加。 | https://juejin.cn/post/7716453038512652314 |
+| 11 | [没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器](https://juejin.cn/post/7715046618051543050) | parade岁月 | 赞 2 / 藏 4 / 阅 318 | 作者找不到只看、只导出 Mermaid erDiagram 的顺手工具，就让 AI 做了单文件前端 ER Atlas。可直接拖入或粘贴 Markdown，本地解析、排版和导出，不上传文档。左下角有与画布 1:1 的鸦脚图例，悬停连线给出中文基数解读；可聚焦关联表，导出 2×/3× PNG、SVG 和 PDF。实现没有引入 Mermaid.js，用拓扑分层和正交端口减少交叉。 | https://juejin.cn/post/7715046618051543050 |
+| 12 | [深入理解 Spring @RefreshScope：从入门用法到源码原理，再到举一反三实战扩展](https://juejin.cn/post/7715275686123061257) | 李白的手机 | 赞 1 / 藏 3 / 阅 267 | 用限流阈值从 Nacos 改完不用重启，区分四种读到新配置的办法：每次读 Environment、@Value 加 @RefreshScope、@ConfigurationProperties 原地重绑定、监听 EnvironmentChangeEvent。@RefreshScope 清掉旧实例，下次访问再建。Spring Cloud 里 @ConfigurationProperties 默认就会被 Rebinder 原地重绑，作者不建议再叠 @RefreshScope：语义冲突、代理开销，以及销毁时写锁卡住可能导致线程耗尽。只有 Bean 内部持有需要按新配置重建的有状态资源，例如 SDK Client，才给这个 Bean 加 @RefreshScope。 | https://juejin.cn/post/7715275686123061257 |
+| 15 | [Spring Boot 3 升级实战：真正吃掉工期的，是 MyBatis-Plus 坐标和 Security 6 重写](https://juejin.cn/post/7715391159489757184) | Rain的Java大神之路 | 赞 1 / 藏 2 / 阅 298 | 作者认为 javax 换 jakarta 是编译期体力活，真正吃工期的是依赖坐标和鉴权语义。Boot 3 基线是 Java 17。包名迁移建议按白名单，避免误伤 javax.crypto、javax.sql 等 JDK 包，并单独建第三方 Starter 的兼容矩阵。MyBatis-Plus 不是把旧 starter 版本号往上改，而是换 artifactId，问题可能到启动或调接口才暴露。Security 6 删除 WebSecurityConfigurerAdapter 会直接编译失败；更隐蔽的是迁移后配置看起来在，实际鉴权行为已经变了。 | https://juejin.cn/post/7715391159489757184 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 前端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 6 | [Three.js 实现 3D 汽车交互2.0版本](https://juejin.cn/post/7715804550073974803) | Mh | 赞 6 / 藏 5 / 阅 624 | 在第一版静态展示之上，让科尔维特 C8 的车门、前备箱、后备箱可开合，车轮可转，前后灯可开关，滚轮可推进座舱。交互版把 GLB 动画收集起来复用，而不是只摆一次初始闭合姿态。部件按关键词收顶层节点，避免父子一起转导致动画叠加；动画名很泛时，沿轨道目标节点的父级判断归属。作者强调难点在模型节点和 pivot，不在按钮本身。 | https://juejin.cn/post/7715804550073974803 |
+| 7 | [🤔改了个弹窗层级，却把悬浮球改“飞”了？](https://juejin.cn/post/7716008835848814618) | 古茗前端团队 | 赞 7 / 藏 3 / 阅 490 | 古茗前端团队钱周雨记录：为解决 ActionSheet 被列表滚动容器的层叠上下文挡住，把面板提升到页面父组件。之后只有拖动过的悬浮球会在打开面板时跳到顶部。原因不是面板改了悬浮球坐标，而是父组件重渲染时 JSX 里的内联 position 对象每次都是新引用，悬浮球里依赖 position 的 useEffect 用 Object.is 判定变化，再把内部拖拽位置写回默认值。未拖动过的球本来就在默认位置，所以看不出跳动。 | https://juejin.cn/post/7716008835848814618 |
+| 13 | [我把颜色选择器拆成了 15 个插件，最后长成了 22 个包](https://juejin.cn/post/7715733370110705715) | 夕水 | 赞 4 / 藏 2 / 阅 207 | 作者重构 ew-color-picker 2.x，把界面拆成插件，包数量长到 22。最大坑是面板定位：12 个方位先算、再翻转、最后夹紧。本地四个视口看起来正常，线上三个视口仍盖住色块，后来把「重叠面积为 0」写成断言才收敛。主题用一套 CSS 变量，不做 CSS-in-JS。文中版本是 ew-color-picker 2.0.26、ew-solid-ui 0.0.10。 | https://juejin.cn/post/7715733370110705715 |
+| 14 | [我用 AI 把 CSS 从"每人一种风格"统一成了设计系统 Token，再也不吵"用什么颜色"了](https://juejin.cn/post/7714882900403912754) | 打呵欠的猫 | 赞 2 / 藏 1 / 阅 417 | 项目有 300 多个 Less 文件，同一个蓝色有多种写法。作者让 AI 扫描实际用到的颜色、间距和字号，生成 Design Token，再用 Stylelint 禁止硬编码颜色，并辅助批量替换。自定义 token 与 Ant Design 5 的 theme token 对齐命名。效果被写成换主题只改一个文件。 | https://juejin.cn/post/7714882900403912754 |
+| 15 | [Lupine.js 的 原生 5 端实现：一套代码覆盖 iOS、Android、macOS、Windows 和 Web](https://juejin.cn/post/7715642495338790962) | uuware | 赞 5 / 藏 5 / 阅 354 | 作者把跨端的两条常见路写成网页套壳，以及虚拟 DOM 加异步原生桥。lupine.native 走第三条：细粒度 Signals、没有虚拟 DOM，组件函数只运行一次，响应式表达式绑到单个原生控件或 DOM 属性；JS 同步跑在 UI 线程，和 Yoga 布局在同一步完成。没有专用编译器，用标准 TSX 和 esbuild。JS 引擎可静态链接 Hermes 或 QuickJS-ng。 | https://juejin.cn/post/7715642495338790962 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 人工智能
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 13 | [WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台](https://juejin.cn/post/7715492239975350307) | XiaoLei_Liu | 赞 1 / 藏 2 / 阅 537 | 面向零编程基础的上手指南：区分只会给步骤的对话 AI，和能在本地工作空间执行文件与 Office 任务的 WorkBuddy。内容包括安装登录、三大工作模式、工作空间、微信远程控制，以及积分节省。提示词部分强调写明目录、拆开高风险动作、给出验收标准。属使用教程，不是产品发版说明。 | https://juejin.cn/post/7715492239975350307 |
+| 14 | [Harness Engineering：在 Agent 优先的世界中用好 Codex](https://juejin.cn/post/7715483987427246122) | oil欧哟 | 赞 6 / 藏 3 / 阅 386 | 欧呦精译 OpenAI 团队 Ryan Lopopolo 的文章。团队用五个月从空仓库交付内部 Beta，称没有一行代码是人工手写。工程师角色转向定义任务、约束架构和验收。Agent 会复制仓库里已有的坏模式，团队曾每周五花一天清理，后来把黄金原则写进仓库，定期让 Codex 巡检并发起重构 PR。作者把这比作垃圾回收：持续小额偿还技术债。 | https://juejin.cn/post/7715483987427246122 |
+| 15 | [删掉 1800 行编排代码后，我用 Agent-Native + 薄 AOP 重写了内容工作台](https://juejin.cn/post/7715391159489265664) | 忆想不到的晖 | 赞 4 / 藏 3 / 阅 403 | 作者删掉自己内容工作台里约 1800 行编排流水线，改成 Agent-Native 加薄 AOP 和原子工具。代码级拒绝正式发布动词，只暴露检查草稿和保存草稿；禁止请求覆盖受保护的浏览器入口和登录配置。不建议用于高并发确定性链路、弱小模型和外围护栏还没建好的外部写操作。 | https://juejin.cn/post/7715391159489265664 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 开发工具
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 7 | [手把手上手 Orca：用一套开源工作台同时跑 Claude Code、Codex 与 Antigravity](https://juejin.cn/post/7716495265452965915) | Yue的AI工坊 | 赞 2 / 藏 1 / 阅 234 | 上手开源工作台 Orca（stablyai/orca），用来并行跑 Claude Code、Codex 和 Antigravity。安装时提醒 Homebrew 必须写完整 tap，直接装 bare orca 会装成无关的 Plotly 软件。用独立 worktree 隔离任务。验收可在 Chat 与终端间切换。大需求可由 Coordinator 拆给不同 Worker，在各自 worktree 完成后汇总。 | https://juejin.cn/post/7716495265452965915 |
+| 8 | [本地部署 Qwen4-35B：详细部署方案与 196K 上下文实测](https://juejin.cn/post/7715948353713520694) | Jason的落地思考 | 赞 0 / 藏 1 / 阅 214 | 在 48GB 统一内存的 Mac 上实测 Qwen4-35B。作者结论是装得下，但 196K 上下文有日常代价。对比三条引擎：要 256K 到 1M 长上下文只有 sushi；要快、要稳且 196K 够用选 llama.cpp；只想两条命令、上下文不大用 Ollama。三条不能同时常驻。隐藏成本是 token 胃口：作者引用 Artificial Analysis，平均每任务输出约 205k token，其中约 160k 是推理 token；本地按 56 token/秒估算，一个任务的全部输出大约 61 分钟。 | https://juejin.cn/post/7715948353713520694 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 跨榜重复与去重说明
+
+- 本轮新摘要 URL 数：15
+- 因 seen_urls 跳过：105（只给数量；已见文不再展开成表行）
+- 同文多标签/双榜出现：无（15 条新 URL 均只出现在各自一个文章热榜槽位）
+- 详情失败：0
+
+### 来源清单
+
+- 快照日：2026-12-09（Asia/Shanghai）
+- 页面：https://juejin.cn/hot/articles 、 https://juejin.cn/hot/collected-articles
+- 抓取：tools/juejin_hot_fetch.py 到 _staging_latest.json
+
+| 标签 | 榜单 | 标题 | 链接 |
+| --- | --- | --- | --- |
+| 后端 | 文章热榜 | IntelliJ IDEA卡成狗，OpenIdea或许是开发者的第二选择 | https://juejin.cn/post/7716491160890310694 |
+| 后端 | 文章热榜 | 从 0 到 1 教你本地部署 Qwen4 35B-A3B | https://juejin.cn/post/7716453038512652314 |
+| 后端 | 文章热榜 | 单文件 Mermaid ER 查看器 | https://juejin.cn/post/7715046618051543050 |
+| 后端 | 文章热榜 | 深入理解 Spring @RefreshScope | https://juejin.cn/post/7715275686123061257 |
+| 后端 | 文章热榜 | Spring Boot 3 升级实战 | https://juejin.cn/post/7715391159489757184 |
+| 前端 | 文章热榜 | Three.js 实现 3D 汽车交互2.0版本 | https://juejin.cn/post/7715804550073974803 |
+| 前端 | 文章热榜 | 改了个弹窗层级，却把悬浮球改“飞”了 | https://juejin.cn/post/7716008835848814618 |
+| 前端 | 文章热榜 | 颜色选择器拆成插件 | https://juejin.cn/post/7715733370110705715 |
+| 前端 | 文章热榜 | AI 把 CSS 统一成设计系统 Token | https://juejin.cn/post/7714882900403912754 |
+| 前端 | 文章热榜 | Lupine.js 的原生 5 端实现 | https://juejin.cn/post/7715642495338790962 |
+| 人工智能 | 文章热榜 | WorkBuddy 零基础实战指南 | https://juejin.cn/post/7715492239975350307 |
+| 人工智能 | 文章热榜 | Harness Engineering：在 Agent 优先的世界中用好 Codex | https://juejin.cn/post/7715483987427246122 |
+| 人工智能 | 文章热榜 | Agent-Native + 薄 AOP 重写内容工作台 | https://juejin.cn/post/7715391159489265664 |
+| 开发工具 | 文章热榜 | 手把手上手 Orca | https://juejin.cn/post/7716495265452965915 |
+| 开发工具 | 文章热榜 | 本地部署 Qwen4-35B：196K 上下文实测 | https://juejin.cn/post/7715948353713520694 |
+
 ## 2026-12-08
 
 ### 今日总览

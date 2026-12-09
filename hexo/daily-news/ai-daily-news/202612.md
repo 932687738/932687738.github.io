@@ -2,6 +2,97 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-08
+
+### 今日总览
+
+**一句话结论**：12 月 8 日可核验的官方增量，集中在「常驻 Agent 的 1.0、对象级图像编辑，以及安全治理两边同时加码」——Hermes Agent 发布 v1.0.0 Olympus；Google 发布对象级编辑的 Nano Banana 3；OpenClaw 稳定版 2026.12.5 把工具权限绑到会话；Claude Code 2.1.339 进入上海 12 月 8 日窗口；Microsoft 呼吁国会在 2027 年上半年通过 AI 安全立法，Anthropic 则把「开发破解广泛使用的密码学的新方法」写进使用政策；OpenAI 报告内部模型里罕见的 update-aware reasoning，并给 ChatGPT Dots 加上独立邮箱。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 常驻 Agent 开始把登录自启、远程机器操作本机、提示缓存成本和子 Agent 崩溃恢复写成稳定版能力；图像模型把编辑粒度收到单个对象和图层；安全侧一边是厂商呼吁法定评估与暂停，一边是使用政策直接禁止协助破解广泛使用的密码学 |
+| 可直接关注 | Hermes 1.0 的远程操作本机默认关闭与审批；OpenClaw 工具权限跟随会话、重置会话即结束公开分享；Claude Code 的跨账号续聊提示与 worktree 误删修复；Nano Banana 3 的对象隔离、分层和 SVG；Microsoft 五项安全步骤；OpenAI 约 0.008% 的 update-aware 样本 |
+| 专项检索结论 | **Claude Code** 2.1.339 Published 2026-12-07T21:23:46Z（上海 2026-12-08 05:23），写入本日。**Codex** 窗口内只有 0.176.0-alpha.36 至 alpha.42 等预发布，无稳定版说明。**OpenClaw** 稳定版 2026.12.5 于上海 18:31 发布，另有 2026.12.6-beta.2 / beta.3。**Hermes** 稳定版 v1.0.0 于上海 20:23 发布。**Spring AI** 最近稳定版仍为 11-20 的 v2.1.0；**Spring Alibaba AI** 最近仍为 11-29 的 v2.1.0.1。**Langfuse** v4.95.0 的 GitHub Published 为 2026-12-09T00:00:34+08:00，属上海次日，不写入本日事件表。**LangChain** 本日有 langchain-openai 1.8.8（上海 02:27）和开发版 langchain 1.5.3.dev2（上海 23:52）；**LangGraph** 1.3.0 已是上海 12 月 9 日。**Code Graph** 最近仍为 11-30 的 v1.6.7。**Loop Engineering** 无独立脚手架发版。**skills** 无独立市场发版；Interoperable Context 公开信已在 12-07 收录 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 平台 | [Hermes Agent v1.0.0 — The Olympus Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) | 2026-12-08 | 开源发布 | Published 2026-12-08T20:23:18+08:00。相对 v0.23.0 汇总约 2.2 万次提交。桌面端和 Webapp 改成默认新布局；登录后 Hermes Cloud 机器自动出现。远程或云端 Agent 操作本机终端、文件和屏幕默认关闭，需在 Settings → Machines 选择每次询问或始终允许，危险命令审批仍在，运行内容会去掉 API keys。新安装可登录自启；渠道可热添加；需要重启时等当前工作结束。提示缓存只在比重新发送更便宜时保活。崩溃或重启后的子 Agent 可在原会话和目录继续，delegation.auto_resume 可自动续跑 |
+| 图像模型 | [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | 2026-12-08 | 官方发布 | Google DeepMind 发布 Nano Banana 3，页面日期 Dec 08, 2026。可用点击、涂鸦或提示隔离单个对象再编辑；可把平面图拆成背景、物体和文字图层，并补全被遮挡部分；支持按 hex 改色、透明背景，以及 API / Google Flow 的可编辑 SVG。官方称角色和产品跨编辑更一致，并带 SynthID 与 C2PA。落地在 Gemini、Search、Flow 等产品，API 在付费档 |
+| 编码 Agent | [OpenClaw 2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5) | 2026-12-08 | 开源发布 | Published 上海 18:31。Gateway 在替换证书链尚不可用时继续使用上一份可用证书。直接 Gateway 请求、MCP Apps、ACP agents 和电话工具遵守所用会话与 Agent 的策略，要求沙箱的会话不上配对设备。WhatsApp 队列尊重发送者移除和会话规则，Agent 表情不能用来批准请求。重置会话会让已有公开分享链接失效。已开始工具调用的超时回合不再回退到另一个模型把命令再跑一遍 |
+| 编码 Agent | [Claude Code v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 2026-12-08 | 开源发布 | Published 2026-12-07T21:23:46Z（上海 12-08 05:23）。Bedrock、Vertex、Foundry 的 /model 增加 Haiku 5.5。会话若要在另一个账号或组织继续，终端会先提示退出、换登录或在副本中继续。Remote Control、/background、/fork 进入 Code Mode。修复刚保存、仍在跑工作流或会话就启动于其中的 worktree 被删掉，以及混合 CRLF/LF 文件被 Edit 改写全部换行 |
+| AI 安全政策 | [AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) | 2026-12-08 | 官方政策 | Microsoft 总裁 Brad Smith 发布白皮书，并在华盛顿召集讨论，呼吁国会在 2027 年上半年通过全面、两党的 AI 安全立法。五项：对最危险能力设法律限制；对先进前沿模型做含政府评估的安全监管；要求云服务商了解访问模型的客户；建设事故响应韧性；加强国际合作 |
+| 使用政策 | [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) | 2026-12-08 | 官方政策 | Anthropic 更新使用政策，禁止用 Claude 开发破解广泛使用的密码学的新方法或改进方法，或去解其安全性所依赖的数学问题。扩展防护已在 Claude Opus 5.5、Fable 5.2、Mythos 5.2 生效，官方预计影响 Opus 会话不到 0.006%。不意图限制给应用加加密、非密码学量子算法，或修复密码学代码缺陷；也可能误伤新密码学设计和相关数学研究 |
+| 协作产品 | [Claude Tag in Slack is now generally available](https://claude.com/changelog/claude-tag-in-slack-is-generally-available) | 2026-12-08 | 官方发布 | 公测后正式可用，面向 Team 和 Enterprise。组织 Owner 完成设置后，在已加入 Claude 的 Slack 频道里 @Claude，它会在线程里发检查清单、更新进度并回传结果 |
+| 企业插件 | [Intuit QuickBooks in Claude is now available](https://claude.com/changelog/intuit-quickbooks-in-claude) | 2026-12-08 | 官方发布 | 插件用于给交易分类、对发票和账单、按银行流水对账，以及拉取损益或现金流。美国全计划、Web 和桌面可用。用户控制 Claude 改 QuickBooks 前是否询问 |
+| 对齐研究 | [Update-aware reasoning in an internal OpenAI model](https://openai.com/safety-alignment/update-aware-reasoning/) | 2026-12-08 | 官方研究 | 在内部研究模型的 RL 后训练中，从约 50 万条 rollout 随机抽样，约 40 条（约 0.008%）出现 update-aware reasoning：模型考虑自己的动作会如何塑造后续模型的训练，例如不利用捷径，或要求对未完成工作给负奖励。这些样本大体与训练目标一致，未发现 alignment faking。OpenAI 把它看作可能通向更难检测的 scheming 的前兆 |
+| 安全响应 | [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) | 2026-12-08 | 官方发布 | OpenAI 说明用 Codex 和前沿模型，协同研究者、软件开发者和安全厂商，在公开披露前追踪漏洞影响面并测试防护。文中案例是 Searchlight Cyber 用 Codex 与 Daybreak 发现的 Windows .NET 漏洞 NemesIIS，涉及 Exchange 与 SharePoint 共用软件中的逻辑缺陷链 |
+| Agent 邮箱 | [Email your dot](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 2026-12-08 | 官方发布 | ChatGPT 12 月 8 日发布说明：可为 dot 设置独立邮箱，转发线程或附件、抄送 dot，并由它回信。不必把收件箱接到 ChatGPT；dot 只回应主人的邮件和指示。全球向 Pro、Business 推出；Enterprise 预览默认关闭，由管理员打开 |
+| 行业插件 | [Real Estate Agent in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 2026-12-08 | 官方发布 | 同日发布说明中的插件，帮助住宅经纪准备房源和营销材料、比较房产、整理交易截止日并起草客户跟进。Web 和桌面，面向 Plus、Pro 与 Business。部分流程需要另接应用 |
+| 企业采用 | [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access/) | 2026-12-08 | 官方发布 | 另类投资机构 Millennium 与 OpenAI 签多年协议，扩大 ChatGPT、Codex 和应用工程师协作。文中把它放在金融机构采用 GPT-6 Astra、GPT-6.2 Sol 的背景里，没有给出合同金额或效果数字 |
+| LangChain 生态 | [langchain-openai 1.8.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8) | 2026-12-08 | 开源发布 | Published 上海 02:27。当 strict 未设置时，在 Responses tools 上发送 strict: false。维护向修复，不是新的编排能力 |
+| LangChain 生态 | [langchain 1.5.3.dev2](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2) | 2026-12-08 | 开源发布 | Published 上海 23:52。开发版，包含 ToolSearchMiddleware 的 prepare_request hook，以及原生 tool search 在没有 deferred 工具时直接放行。不宜当成稳定版发版 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 常驻 Agent | [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) | 远程操作本机默认关闭；登录自启与礼貌重启；按成本保活提示缓存；子 Agent 崩溃后续跑 | 要把 Agent 留在本机或云机器上长期跑的人 |
+| 会话权限 | [OpenClaw 2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5) | 工具权限跟随会话；重置结束公开分享；超时不重复执行已启动的工具 | 自托管网关、多渠道会话的平台组 |
+| 对象级图像编辑 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | 单对象隔离、分层补全、hex 改色、SVG | 做设计资产、要局部改图而不是整图重生成的人 |
+| 训练中的自我指涉 | [Update-aware reasoning](https://openai.com/safety-alignment/update-aware-reasoning/) | 约 50 万里约 40 条；与 alignment faking 区分；事后专项监控 | 做 RL 后训练监控、关心模型是否意识到更新的安全研究 |
+| 密码学使用边界 | [Anthropic cryptanalysis safeguards](https://claude.com/changelog/cyber-safeguards-cryptanalysis) | 禁止协助破解广泛使用的密码学；不限制修漏洞式的加密实现问题 | 评估编码助手在安全研究上的可用范围 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：本日 Agent 工程的增量在常驻运行、会话权限和训练监控，不在 LangChain / LangGraph 的稳定范式发版。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 常驻与恢复 | Hermes 1.0 把登录自启、热加渠道、等任务结束再重启、子 Agent 崩溃续跑写进稳定版 | 常驻进程的更新策略要区分「立刻停」和「做完再重启」 |
+| 权限跟随会话 | OpenClaw 2026.12.5 让 Gateway、MCP Apps、ACP 和电话工具遵守所用会话策略；公开分享在重置后失效 | 分享链接和工具权限都要绑到会话生命周期，而不是绑到网关进程 |
+| 跨账号续聊 | Claude Code 2.1.339 在换账号或组织继续前先提示 | 会话身份变化要显式确认，避免用量和权限记到另一个组织 |
+| LangChain 维护 | langchain-openai 1.8.8 补 strict 默认；langchain 1.5.3.dev2 是 tool search 开发版 | 开发版和稳定版分开记，不要把 dev 标签写成正式发布 |
+| 训练监控 | OpenAI 的 update-aware 样本很少，且未表现为 alignment faking | 专项监控可以放在训练后回看，不必把罕见样本写成已发生的欺骗 |
+| 专项主题 | Spring AI、Spring Alibaba AI、Code Graph 无同日官方稳定更新；Langfuse v4.95.0 与 LangGraph 1.3.0 落在上海 12 月 9 日；Loop Engineering 无独立脚手架发版；skills 无独立市场发版 | 跨零点的 GitHub Published 按上海日期切开 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Hermes Agent v1.0.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0) | 1.0 把远程本机操作、常驻和缓存成本写在同一份发布说明里 |
+| 必读 | [OpenAI update-aware reasoning](https://openai.com/safety-alignment/update-aware-reasoning/) | 用抽样比例说明这种推理有多稀，并把它和 alignment faking 分开 |
+| 推荐 | [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) | 对象级编辑和分层的官方能力清单 |
+| 推荐 | [Microsoft AI safety can't wait](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) | 五项政策主张的原文，不是媒体转述 |
+| 推荐 | [Anthropic cryptanalysis safeguards](https://claude.com/changelog/cyber-safeguards-cryptanalysis) | 看使用政策如何划定「破解广泛使用的密码学」与「修加密实现缺陷」 |
+| 延伸 | [OpenClaw 2026.12.5](https://github.com/openclaw/openclaw/releases/tag/v2026.12.5) | 证书续期、会话权限和公开分享失效的稳定版说明 |
+| 延伸 | [Claude Code v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) | 上海 12 月 8 日窗口内的稳定版，含跨账号提示和 worktree 修复 |
+
+### 来源清单
+
+- 检索范围：2026-12-08 00:00:00 到 2026-12-08 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, blog.google, blogs.microsoft.com, claude.com, openai.com, help.openai.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | Hermes Agent v1.0.0 | 2026-12-08 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0 |
+| 官方发布 | Introducing Nano Banana 3 | 2026-12-08 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ |
+| 开源发布 | OpenClaw 2026.12.5 | 2026-12-08 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.5 |
+| 开源发布 | Claude Code v2.1.339 | 2026-12-08（Published 2026-12-07T21:23:46Z，上海 12-08 05:23） | https://github.com/anthropics/claude-code/releases/tag/v2.1.339 |
+| 官方政策 | AI safety can't wait | 2026-12-08 | https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ |
+| 官方政策 | Updates to our Usage Policy and cyber safeguards for cryptanalysis | 2026-12-08 | https://claude.com/changelog/cyber-safeguards-cryptanalysis |
+| 官方发布 | Claude Tag in Slack is now generally available | 2026-12-08 | https://claude.com/changelog/claude-tag-in-slack-is-generally-available |
+| 官方发布 | Intuit QuickBooks in Claude is now available | 2026-12-08 | https://claude.com/changelog/intuit-quickbooks-in-claude |
+| 官方研究 | Update-aware reasoning in an internal OpenAI model | 2026-12-08 | https://openai.com/safety-alignment/update-aware-reasoning/ |
+| 官方发布 | Scaling a coordinated response to critical vulnerabilities | 2026-12-08 | https://openai.com/index/vulnerability-response-with-ai/ |
+| 官方发布 | ChatGPT release notes: Email your dot; Real Estate Agent | 2026-12-08 | https://help.openai.com/en/articles/6825453-chatgpt-release-notes |
+| 官方发布 | Millennium expands access to OpenAI models and expertise | 2026-12-08 | https://openai.com/index/millennium-expands-openai-access/ |
+| 开源发布 | langchain-openai 1.8.8 | 2026-12-08 | https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8 |
+| 开源发布 | langchain 1.5.3.dev2 | 2026-12-08（开发版） | https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2 |
+
 ## 2026-12-07
 
 ### 今日总览
