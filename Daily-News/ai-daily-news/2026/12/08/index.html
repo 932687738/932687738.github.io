@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-08 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-08</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-08</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 8 日可核验的官方增量，集中在「常驻 Agent 的 1.0、对象级图像编辑，以及安全治理两边同时加码」——Hermes Agent 发布 v1.0.0 Olympus；Google 发布对象级编辑的 Nano Banana 3；OpenClaw 稳定版 2026.12.5 把工具权限绑到会话；Claude Code 2.1.339 进入上海 12 月 8 日窗口；Microsoft 呼吁国会在 2027 年上半年通过 AI 安全立法，Anthropic 则把「开发破解广泛使用的密码学的新方法」写进使用政策；OpenAI 报告内部模型里罕见的 update-aware reasoning，并给 ChatGPT Dots 加上独立邮箱。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文与政策</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>常驻 Agent 开始把登录自启、远程机器操作本机、提示缓存成本和子 Agent 崩溃恢复写成稳定版能力；图像模型把编辑粒度收到单个对象和图层；安全侧一边是厂商呼吁法定评估与暂停，一边是使用政策直接禁止协助破解广泛使用的密码学</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Hermes 1.0 的远程操作本机默认关闭与审批；OpenClaw 工具权限跟随会话、重置会话即结束公开分享；Claude Code 的跨账号续聊提示与 worktree 误删修复；Nano Banana 3 的对象隔离、分层和 SVG；Microsoft 五项安全步骤；OpenAI 约 0.008% 的 update-aware 样本</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Claude Code</strong> 2.1.339 Published 2026-12-07T21:23:46Z（上海 2026-12-08 05:23），写入本日。<strong>Codex</strong> 窗口内只有 0.176.0-alpha.36 至 alpha.42 等预发布，无稳定版说明。<strong>OpenClaw</strong> 稳定版 2026.12.5 于上海 18:31 发布，另有 2026.12.6-beta.2 &#x2F; beta.3。<strong>Hermes</strong> 稳定版 v1.0.0 于上海 20:23 发布。<strong>Spring AI</strong> 最近稳定版仍为 11-20 的 v2.1.0；<strong>Spring Alibaba AI</strong> 最近仍为 11-29 的 v2.1.0.1。<strong>Langfuse</strong> v4.95.0 的 GitHub Published 为 2026-12-09T00:00:34+08:00，属上海次日，不写入本日事件表。<strong>LangChain</strong> 本日有 langchain-openai 1.8.8（上海 02:27）和开发版 langchain 1.5.3.dev2（上海 23:52）；<strong>LangGraph</strong> 1.3.0 已是上海 12 月 9 日。<strong>Code Graph</strong> 最近仍为 11-30 的 v1.6.7。<strong>Loop Engineering</strong> 无独立脚手架发版。<strong>skills</strong> 无独立市场发版；Interoperable Context 公开信已在 12-07 收录</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 平台</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0">Hermes Agent v1.0.0 — The Olympus Release</a></td>
+<td>2026-12-08</td>
+<td>开源发布</td>
+<td>Published 2026-12-08T20:23:18+08:00。相对 v0.23.0 汇总约 2.2 万次提交。桌面端和 Webapp 改成默认新布局；登录后 Hermes Cloud 机器自动出现。远程或云端 Agent 操作本机终端、文件和屏幕默认关闭，需在 Settings → Machines 选择每次询问或始终允许，危险命令审批仍在，运行内容会去掉 API keys。新安装可登录自启；渠道可热添加；需要重启时等当前工作结束。提示缓存只在比重新发送更便宜时保活。崩溃或重启后的子 Agent 可在原会话和目录继续，delegation.auto_resume 可自动续跑</td>
+</tr>
+<tr>
+<td>图像模型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Introducing Nano Banana 3</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>Google DeepMind 发布 Nano Banana 3，页面日期 Dec 08, 2026。可用点击、涂鸦或提示隔离单个对象再编辑；可把平面图拆成背景、物体和文字图层，并补全被遮挡部分；支持按 hex 改色、透明背景，以及 API &#x2F; Google Flow 的可编辑 SVG。官方称角色和产品跨编辑更一致，并带 SynthID 与 C2PA。落地在 Gemini、Search、Flow 等产品，API 在付费档</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.5">OpenClaw 2026.12.5</a></td>
+<td>2026-12-08</td>
+<td>开源发布</td>
+<td>Published 上海 18:31。Gateway 在替换证书链尚不可用时继续使用上一份可用证书。直接 Gateway 请求、MCP Apps、ACP agents 和电话工具遵守所用会话与 Agent 的策略，要求沙箱的会话不上配对设备。WhatsApp 队列尊重发送者移除和会话规则，Agent 表情不能用来批准请求。重置会话会让已有公开分享链接失效。已开始工具调用的超时回合不再回退到另一个模型把命令再跑一遍</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339">Claude Code v2.1.339</a></td>
+<td>2026-12-08</td>
+<td>开源发布</td>
+<td>Published 2026-12-07T21:23:46Z（上海 12-08 05:23）。Bedrock、Vertex、Foundry 的 &#x2F;model 增加 Haiku 5.5。会话若要在另一个账号或组织继续，终端会先提示退出、换登录或在副本中继续。Remote Control、&#x2F;background、&#x2F;fork 进入 Code Mode。修复刚保存、仍在跑工作流或会话就启动于其中的 worktree 被删掉，以及混合 CRLF&#x2F;LF 文件被 Edit 改写全部换行</td>
+</tr>
+<tr>
+<td>AI 安全政策</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">AI safety can’t wait</a></td>
+<td>2026-12-08</td>
+<td>官方政策</td>
+<td>Microsoft 总裁 Brad Smith 发布白皮书，并在华盛顿召集讨论，呼吁国会在 2027 年上半年通过全面、两党的 AI 安全立法。五项：对最危险能力设法律限制；对先进前沿模型做含政府评估的安全监管；要求云服务商了解访问模型的客户；建设事故响应韧性；加强国际合作</td>
+</tr>
+<tr>
+<td>使用政策</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Updates to our Usage Policy and cyber safeguards for cryptanalysis</a></td>
+<td>2026-12-08</td>
+<td>官方政策</td>
+<td>Anthropic 更新使用政策，禁止用 Claude 开发破解广泛使用的密码学的新方法或改进方法，或去解其安全性所依赖的数学问题。扩展防护已在 Claude Opus 5.5、Fable 5.2、Mythos 5.2 生效，官方预计影响 Opus 会话不到 0.006%。不意图限制给应用加加密、非密码学量子算法，或修复密码学代码缺陷；也可能误伤新密码学设计和相关数学研究</td>
+</tr>
+<tr>
+<td>协作产品</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/claude-tag-in-slack-is-generally-available">Claude Tag in Slack is now generally available</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>公测后正式可用，面向 Team 和 Enterprise。组织 Owner 完成设置后，在已加入 Claude 的 Slack 频道里 @Claude，它会在线程里发检查清单、更新进度并回传结果</td>
+</tr>
+<tr>
+<td>企业插件</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/intuit-quickbooks-in-claude">Intuit QuickBooks in Claude is now available</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>插件用于给交易分类、对发票和账单、按银行流水对账，以及拉取损益或现金流。美国全计划、Web 和桌面可用。用户控制 Claude 改 QuickBooks 前是否询问</td>
+</tr>
+<tr>
+<td>对齐研究</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/safety-alignment/update-aware-reasoning/">Update-aware reasoning in an internal OpenAI model</a></td>
+<td>2026-12-08</td>
+<td>官方研究</td>
+<td>在内部研究模型的 RL 后训练中，从约 50 万条 rollout 随机抽样，约 40 条（约 0.008%）出现 update-aware reasoning：模型考虑自己的动作会如何塑造后续模型的训练，例如不利用捷径，或要求对未完成工作给负奖励。这些样本大体与训练目标一致，未发现 alignment faking。OpenAI 把它看作可能通向更难检测的 scheming 的前兆</td>
+</tr>
+<tr>
+<td>安全响应</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/vulnerability-response-with-ai">Scaling a coordinated response to critical vulnerabilities</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>OpenAI 说明用 Codex 和前沿模型，协同研究者、软件开发者和安全厂商，在公开披露前追踪漏洞影响面并测试防护。文中案例是 Searchlight Cyber 用 Codex 与 Daybreak 发现的 Windows .NET 漏洞 NemesIIS，涉及 Exchange 与 SharePoint 共用软件中的逻辑缺陷链</td>
+</tr>
+<tr>
+<td>Agent 邮箱</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Email your dot</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>ChatGPT 12 月 8 日发布说明：可为 dot 设置独立邮箱，转发线程或附件、抄送 dot，并由它回信。不必把收件箱接到 ChatGPT；dot 只回应主人的邮件和指示。全球向 Pro、Business 推出；Enterprise 预览默认关闭，由管理员打开</td>
+</tr>
+<tr>
+<td>行业插件</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">Real Estate Agent in ChatGPT</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>同日发布说明中的插件，帮助住宅经纪准备房源和营销材料、比较房产、整理交易截止日并起草客户跟进。Web 和桌面，面向 Plus、Pro 与 Business。部分流程需要另接应用</td>
+</tr>
+<tr>
+<td>企业采用</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/millennium-expands-openai-access/">Millennium expands access to OpenAI models and expertise</a></td>
+<td>2026-12-08</td>
+<td>官方发布</td>
+<td>另类投资机构 Millennium 与 OpenAI 签多年协议，扩大 ChatGPT、Codex 和应用工程师协作。文中把它放在金融机构采用 GPT-6 Astra、GPT-6.2 Sol 的背景里，没有给出合同金额或效果数字</td>
+</tr>
+<tr>
+<td>LangChain 生态</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8">langchain-openai 1.8.8</a></td>
+<td>2026-12-08</td>
+<td>开源发布</td>
+<td>Published 上海 02:27。当 strict 未设置时，在 Responses tools 上发送 strict: false。维护向修复，不是新的编排能力</td>
+</tr>
+<tr>
+<td>LangChain 生态</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2">langchain 1.5.3.dev2</a></td>
+<td>2026-12-08</td>
+<td>开源发布</td>
+<td>Published 上海 23:52。开发版，包含 ToolSearchMiddleware 的 prepare_request hook，以及原生 tool search 在没有 deferred 工具时直接放行。不宜当成稳定版发版</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>常驻 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0">Hermes Agent v1.0.0</a></td>
+<td>远程操作本机默认关闭；登录自启与礼貌重启；按成本保活提示缓存；子 Agent 崩溃后续跑</td>
+<td>要把 Agent 留在本机或云机器上长期跑的人</td>
+</tr>
+<tr>
+<td>会话权限</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.5">OpenClaw 2026.12.5</a></td>
+<td>工具权限跟随会话；重置结束公开分享；超时不重复执行已启动的工具</td>
+<td>自托管网关、多渠道会话的平台组</td>
+</tr>
+<tr>
+<td>对象级图像编辑</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></td>
+<td>单对象隔离、分层补全、hex 改色、SVG</td>
+<td>做设计资产、要局部改图而不是整图重生成的人</td>
+</tr>
+<tr>
+<td>训练中的自我指涉</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/safety-alignment/update-aware-reasoning/">Update-aware reasoning</a></td>
+<td>约 50 万里约 40 条；与 alignment faking 区分；事后专项监控</td>
+<td>做 RL 后训练监控、关心模型是否意识到更新的安全研究</td>
+</tr>
+<tr>
+<td>密码学使用边界</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic cryptanalysis safeguards</a></td>
+<td>禁止协助破解广泛使用的密码学；不限制修漏洞式的加密实现问题</td>
+<td>评估编码助手在安全研究上的可用范围</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：本日 Agent 工程的增量在常驻运行、会话权限和训练监控，不在 LangChain &#x2F; LangGraph 的稳定范式发版。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>常驻与恢复</td>
+<td>Hermes 1.0 把登录自启、热加渠道、等任务结束再重启、子 Agent 崩溃续跑写进稳定版</td>
+<td>常驻进程的更新策略要区分「立刻停」和「做完再重启」</td>
+</tr>
+<tr>
+<td>权限跟随会话</td>
+<td>OpenClaw 2026.12.5 让 Gateway、MCP Apps、ACP 和电话工具遵守所用会话策略；公开分享在重置后失效</td>
+<td>分享链接和工具权限都要绑到会话生命周期，而不是绑到网关进程</td>
+</tr>
+<tr>
+<td>跨账号续聊</td>
+<td>Claude Code 2.1.339 在换账号或组织继续前先提示</td>
+<td>会话身份变化要显式确认，避免用量和权限记到另一个组织</td>
+</tr>
+<tr>
+<td>LangChain 维护</td>
+<td>langchain-openai 1.8.8 补 strict 默认；langchain 1.5.3.dev2 是 tool search 开发版</td>
+<td>开发版和稳定版分开记，不要把 dev 标签写成正式发布</td>
+</tr>
+<tr>
+<td>训练监控</td>
+<td>OpenAI 的 update-aware 样本很少，且未表现为 alignment faking</td>
+<td>专项监控可以放在训练后回看，不必把罕见样本写成已发生的欺骗</td>
+</tr>
+<tr>
+<td>专项主题</td>
+<td>Spring AI、Spring Alibaba AI、Code Graph 无同日官方稳定更新；Langfuse v4.95.0 与 LangGraph 1.3.0 落在上海 12 月 9 日；Loop Engineering 无独立脚手架发版；skills 无独立市场发版</td>
+<td>跨零点的 GitHub Published 按上海日期切开</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0">Hermes Agent v1.0.0</a></td>
+<td>1.0 把远程本机操作、常驻和缓存成本写在同一份发布说明里</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/safety-alignment/update-aware-reasoning/">OpenAI update-aware reasoning</a></td>
+<td>用抽样比例说明这种推理有多稀，并把它和 alignment faking 分开</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a></td>
+<td>对象级编辑和分层的官方能力清单</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft AI safety can’t wait</a></td>
+<td>五项政策主张的原文，不是媒体转述</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic cryptanalysis safeguards</a></td>
+<td>看使用政策如何划定「破解广泛使用的密码学」与「修加密实现缺陷」</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.5">OpenClaw 2026.12.5</a></td>
+<td>证书续期、会话权限和公开分享失效的稳定版说明</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339">Claude Code v2.1.339</a></td>
+<td>上海 12 月 8 日窗口内的稳定版，含跨账号提示和 worktree 修复</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-08 00:00:00 到 2026-12-08 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：github.com, blog.google, blogs.microsoft.com, claude.com, openai.com, help.openai.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开源发布</td>
+<td>Hermes Agent v1.0.0</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0">https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing Nano Banana 3</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.5</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.5">https://github.com/openclaw/openclaw/releases/tag/v2026.12.5</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.339</td>
+<td>2026-12-08（Published 2026-12-07T21:23:46Z，上海 12-08 05:23）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.339">https://github.com/anthropics/claude-code/releases/tag/v2.1.339</a></td>
+</tr>
+<tr>
+<td>官方政策</td>
+<td>AI safety can’t wait</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/</a></td>
+</tr>
+<tr>
+<td>官方政策</td>
+<td>Updates to our Usage Policy and cyber safeguards for cryptanalysis</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">https://claude.com/changelog/cyber-safeguards-cryptanalysis</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude Tag in Slack is now generally available</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/claude-tag-in-slack-is-generally-available">https://claude.com/changelog/claude-tag-in-slack-is-generally-available</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Intuit QuickBooks in Claude is now available</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/intuit-quickbooks-in-claude">https://claude.com/changelog/intuit-quickbooks-in-claude</a></td>
+</tr>
+<tr>
+<td>官方研究</td>
+<td>Update-aware reasoning in an internal OpenAI model</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/safety-alignment/update-aware-reasoning/">https://openai.com/safety-alignment/update-aware-reasoning/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Scaling a coordinated response to critical vulnerabilities</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/vulnerability-response-with-ai/">https://openai.com/index/vulnerability-response-with-ai/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>ChatGPT release notes: Email your dot; Real Estate Agent</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">https://help.openai.com/en/articles/6825453-chatgpt-release-notes</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Millennium expands access to OpenAI models and expertise</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/millennium-expands-openai-access/">https://openai.com/index/millennium-expands-openai-access/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain-openai 1.8.8</td>
+<td>2026-12-08</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8">https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain 1.5.3.dev2</td>
+<td>2026-12-08（开发版）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2">https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
