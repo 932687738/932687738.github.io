@@ -2,6 +2,71 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-09
+
+### 今日总览
+
+**一句话结论**：12 月 9 日固定来源里，可核验的新文主要落在阿里云开发者社区——一边把私域知识治理写成「评测基准验收」，一边继续给 Agent 补执行层与运维组织案例；美团、字节官方技术博客、腾讯 AlloyTeam/大讲堂、百度 FEX/EFE 等未发现同日专题新文。五个强制专项没有独立的官方框架发版；Loop / Harness 相关信号主要出现在阿里云社区的 AgentCore 运维案例与 Agent+RPA 分工文，不是 cobusgreyling/loop-engineering 脚手架更新。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | 固定来源把「知识有没有被 Agent 用上」改成可重复评测；同时强调决策与执行拆开，以及把个人 Agent 提效沉淀成组织级数字员工 |
+| 可直接关注 | 私域知识评测基准与 Fail-to-Pass / Pass-to-Pass；Agent+RPA 的决策/执行分层；易点天下基于 AgentCore 的运维多 Agent 与质量门禁 |
+| 专项检索结论 | **Langfuse**、**LangChain/LangGraph**、**Code Graph**、**Spring Alibaba AI**：固定来源内未发现可确认属于 12-09 的专题新文或官方发版。**Loop Engineering**：阿里云开发者社区有 AgentCore 运维组织案例与 Agent+RPA 分工文，属于中文工程实践，不是 loop-engineering 脚手架发版 |
+| 未发现更新 | 美团技术团队、字节跳动技术博客、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；腾讯云+社区未检索到可确认属于 12-09 的高价值专题新文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 私域知识评测 | [企业私域知识治理怎么做才有效？用评测基准检验成效](https://developer.aliyun.com/article/1796418) | 2026-12-09 | 阿里云开发者社区 | 把私域知识治理的验收从「入库条数」改成可重复执行的长程软件工程评测基准。流程是：从 PR/工单/需求还原任务，绑定基线代码并拆开开发/测试，再跑 Fail-to-Pass 与 Pass-to-Pass。也介绍 RepoMeasure：用静态分析与差分模拟，在 6312 条公开轨迹上与真实执行整体通过率只差 0.5 个百分点，关键任务仍需企业自有测试把关 |
+| Agent 执行分层 | [Agent 与执行层的分工：决策交给人，操作交给 RPA](https://developer.aliyun.com/article/1796423) | 2026-12-09 | 阿里云开发者社区 | 主张决策层负责理解与拆解，执行层用 RPA 点按钮、填表、跨系统搬运。理由包括 token 成本、页面改版后的元素自愈、无 API 的 Windows/ERP，以及内网离线。落地提醒：AI 生成脚本要转成可运行流程，并支持聊天指令触发与结果回调 |
+| 运维数字员工 | [易点天下：AI 驱动 IT 运维组织提效的实践](https://developer.aliyun.com/article/1796460) | 2026-12-09 | 阿里云开发者社区 | 阿里云云原生账号案例。从个人 OpenClaw/Chat 提效，走到基于 AgentCore 的 Leader/Worker 多 Agent、质量门禁与持续运营。文中称上半年四类高频场景平均提效 68%~87%；举例 Aerospike 故障由 AI 在约 8 分钟定位到连接池耗尽。强调少手搓底座、持续运营 AgentLoop |
+| 多模态自主决策 | [融合多模态感知与大模型的自主决策系统架构与实践](https://developer.aliyun.com/article/1795995) | 2026-12-09 | 阿里云开发者社区 | 提出感知接入、跨模态对齐、大模型+思维链、规则沙箱四层架构，并用 JSON Schema 与置信度阈值做后置校验。偏架构综述与示例代码，不是某个产品发版说明 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 知识治理验收 | [私域知识评测基准](https://developer.aliyun.com/article/1796418) | 任务还原；Fail-to-Pass；RepoMeasure | 已建知识库但不知道 Agent 有没有用上的团队 |
+| 决策/执行拆分 | [Agent + RPA](https://developer.aliyun.com/article/1796423) | 决策层与执行层；元素自愈；内网离线 | 业务系统缺 API、又想把 Agent 推到生产点击链路的团队 |
+| 运维 Agent 组织化 | [易点天下 AgentCore 实践](https://developer.aliyun.com/article/1796460) | Leader/Worker；质量门禁；持续运营 | 个人 Agent 已提效、要沉淀成组织资产的运维团队 |
+| 工业自主决策 | [多模态自主决策架构](https://developer.aliyun.com/article/1795995) | 跨模态对齐；规则沙箱；JSON 输出校验 | 做制造/配送等需护栏的决策系统同学 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量，不在五个专项的框架发版，而在把「知识是否生效」「Agent 如何动手」「运维 Agent 如何组织化」写成可对照的工程步骤。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 知识治理闭环 | 评测基准把知识库改造成可重复验收资产 | 先固定一批真实任务，再谈知识库改得好不好 |
+| 执行层边界 | Agent+RPA 把点按钮从模型循环里拆出去 | 不可逆点击放在可自愈、可离线的执行层 |
+| 组织级数字员工 | AgentCore 案例强调 Leader 调度、Worker 诊断、门禁与运营 | 个人提效数字不能直接当成组织能力 |
+| 专项主题 | Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI 无固定来源内当日专题发版；Loop/Harness 仅有中文实践与案例 | 不要把 AgentCore/RPA 文记成 Loop Engineering 官方脚手架更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 推荐 | [私域知识评测基准](https://developer.aliyun.com/article/1796418) | 给知识治理补验收回路 |
+| 推荐 | [Agent + RPA](https://developer.aliyun.com/article/1796423) | 决策与执行拆开的落地清单 |
+| 推荐 | [易点天下 AgentCore 实践](https://developer.aliyun.com/article/1796460) | 运维 Agent 从个人到组织的路径 |
+| 延伸 | [多模态自主决策架构](https://developer.aliyun.com/article/1795995) | 工业场景护栏与 JSON 约束示例 |
+
+### 来源清单
+
+- 检索范围：2026-12-09 00:00:00 到 2026-12-09 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区；其余清单内来源已检索但无新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 企业私域知识治理怎么做才有效？用评测基准检验成效 | 2026-12-09 | https://developer.aliyun.com/article/1796418 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Agent 与执行层的分工：决策交给人，操作交给 RPA | 2026-12-09 | https://developer.aliyun.com/article/1796423 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 易点天下：AI 驱动 IT 运维组织提效的实践 | 2026-12-09 | https://developer.aliyun.com/article/1796460 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章（架构综述） | 融合多模态感知与大模型的自主决策系统架构与实践 | 2026-12-09 | https://developer.aliyun.com/article/1795995 |
+
 ## 2026-12-08
 
 ### 今日总览

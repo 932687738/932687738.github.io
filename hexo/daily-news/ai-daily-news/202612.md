@@ -2,6 +2,82 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-09
+
+### 今日总览
+
+**一句话结论**：12 月 9 日可核验的官方增量，集中在「企业 Agent 平台开始同时挂三家模型、编码 Agent 把云任务和回滚做成稳定路径，以及企业侧安全控件继续下沉」——Google 宣布 Gemini agent for business 全球扩容，管理员今天可加 Claude Opus/Sonnet 5.5，OpenAI 模型下周预览；Codex 0.175.0 用 `codex exec --cloud` 取代旧 Cloud 命令；OpenClaw 稳定版 2026.12.6 进入上海 12 月 9 日窗口；Claude Code 2.1.340、LangGraph 1.3.0、Langfuse v4.95.0 与 langchain 1.5.3 同日可核验；Anthropic changelog 则把 IP Allowlist API、Security Center GA 和 CMEK 写进 12 月 9 日。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 企业 Agent 产品开始把「选哪家模型」做成管理员开关，而不是单一厂商锁定；编码 Agent 把云任务、会话回退和沙箱凭据默认收紧写成稳定版说明；安全与合规控件继续进 changelog 和 API |
+| 可直接关注 | Gemini agent 的 Workspace 内联、minis 身份与 Claude/OpenAI 模型选项；Codex 的 `exec --cloud` 与 `-c/--config` 弃用；OpenClaw 2026.12.6 的会话恢复与自动化；Claude Code 2.1.340 的 managed effort 与 Vertex Google 登录；LangGraph 1.3.0 的流式与取消路径；Langfuse v4.95.0 的 MCP widget 与审计导出 |
+| 专项检索结论 | **Claude Code** 2.1.340 Published 2026-12-08T22:05:51Z（上海 2026-12-09 06:05），写入本日；2.1.341 已进入上海 12 月 10 日，不写入本日事件表。**Codex** 稳定版 rust-v0.175.0 Published 2026-12-09T01:53:45Z（上海 09:53）。**OpenClaw** 稳定版 2026.12.6 Published 2026-12-09T05:44:48Z（上海 13:44）；2026.12.7 / 2026.12.9-beta 已进入上海次日。**Hermes** 稳定版仍为 12-08 的 v1.0.0；本日仅有 canary 预发布。**Spring AI** 最近稳定版仍为 11-20 的 v2.1.0；**Spring Alibaba AI** 最近仍为 11-29 的 v2.1.0.1。**Langfuse** v4.95.0 Published 2026-12-08T16:00:34Z（上海 2026-12-09 00:00），写入本日。**LangChain** langchain==1.5.3 Published 2026-12-09T02:15:57Z（上海 10:15）；**LangGraph** 1.3.0 Published 2026-12-08T22:33:18Z（上海 06:33）。**Code Graph** 最近仍为 11-30 的 v1.6.7。**Loop Engineering** 无独立脚手架发版；Iru Agent Loops 属 IT/安全工作流产品发布，不记成 loop-engineering 脚手架更新。**skills** 无独立市场发版 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 企业 Agent 平台 | [Bringing the Gemini agent to businesses everywhere](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | 2026-12-09 | 官方发布 | Pichai 宣布 Gemini agent for business 全球扩容。Agent 进入 Workspace，并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack；可直连 BigQuery 等数据而不先搬文件。新增预览中的 minis：个人与团队同事型 Agent，团队 minis 有独立 Workspace 身份。管理员今天可加 Claude Opus 5.5 / Sonnet 5.5，OpenAI 模型下周预览；文中称届时 Google Cloud 将是唯一在同一企业平台提供三家封闭前沿模型的超大规模云 |
+| 编码 Agent | [Codex rust-v0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 2026-12-09 | 开源发布 | Published 2026-12-09T01:53:45Z。用 `codex exec --cloud` 从脚本跑 Cloud 任务、恢复线程并以 JSON 流式输出；移除旧 `codex cloud` / `codex apply`。`-c` / `--config` 只保留给 legacy 配置键，其余改走专用 flag 或 `config.toml`。`/diff` 覆盖整棵 worktree 的暂存、未暂存与未跟踪；Agent Plugins 可在 `plugin.json` 声明 hooks |
+| Agent 运行时 | [OpenClaw 2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6) | 2026-12-09 | 开源发布 | Published 2026-12-09T05:44:48Z。稳定版覆盖 3422 个 PR、217 名贡献者。发布说明强调会话与长任务恢复、自动化、记忆、消息与 Web UI，以及安全加固；安装引导在浏览器打不开时会换兼容浏览器打开控制台。详细变更见 docs/releases/2026.12.6 |
+| 编码 Agent | [Claude Code v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | 2026-12-09 | 开源发布 | Published 2026-12-08T22:05:51Z（上海 06:05）。managed settings 增加 `lockedEffortLevel`；Vertex AI 且由 Enterprise Admin Console 管理的组织可用 Google 登录替代本机 gcloud。Gateway 增加 `managed.require_loaded_settings`，并把登录、IP、UA 写入审计。修复 Intel Linux 容器崩溃、恢复会话丢消息、git 无响应挂起等 |
+| Agent 框架 | [LangGraph 1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) | 2026-12-09 | 开源发布 | Published 2026-12-08T22:33:18Z（上海 06:33）。优化 StreamMessagesHandler、子图与 v2 流式路径；`stream_mode=messages` 只扫描新增输入消息；把 cancel 消息转发进 v3 run stream；去掉 Python 3.10 兼容路径 |
+| LLM 可观测 | [Langfuse v4.95.0](https://github.com/langfuse/langfuse/releases/tag/v4.95.0) | 2026-12-09 | 开源发布 | Published 2026-12-08T16:00:34Z（上海 00:00）。MCP 外部 dashboard 改用带版本的 widgets；组织审计日志可下 CSV/JSON/JSONL；AI Gateway 可限制 reasoning level 与 fast mode；模型列表 API 支持 scope 过滤；新增 SCIM patch（Entra）与仪表盘模板入口 |
+| Agent 框架 | [langchain 1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) | 2026-12-09 | 开源发布 | Published 2026-12-09T02:15:57Z。允许 langgraph 1.3；MCP 调用卡住会超时并把失败回给模型；流结束无 finish 信号时抛 IncompleteStreamError；Responses tools 在 unset 时发送 `strict: false`；默认给 BaseMessage 生成 id |
+| 企业安全控件 | [Claude changelog · Dec 9, 2026](https://claude.com/changelog) | 2026-12-09 | 官方发布 | IP Allowlist Admin API 进入 beta；Explore 页面 beta；Unified Claude 支持客户自管加密密钥 CMEK；Security Center GA；异步工具可先告知“仍在运行”再回结果。另：11 月 9 日前添加的 Microsoft 365 写工具，从 12 月 9 日起逐步默认打开并设 Always ask |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 企业 Agent 选型 | [Gemini agent 扩容](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | Workspace 内联；minis 身份；Claude/OpenAI 模型开关 | 要在 Workspace 里上企业 Agent、又想保留模型选择权的团队 |
+| Cloud 编码任务 | [Codex 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | `exec --cloud`；旧 Cloud 命令移除；config 弃用边界 | 用脚本调度 Codex Cloud、或依赖 `-c` 的自动化 |
+| 自托管 Agent | [OpenClaw 2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6) | 会话恢复；安装引导；自动化与安全加固 | 跑共享 Gateway / 长任务的 OpenClaw 用户 |
+| 托管 Claude Code | [Claude Code 2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | lockedEffortLevel；Vertex Google 登录；require_loaded_settings | 企业管理员与自托管 runner 运维 |
+| 流式 Agent | [LangGraph 1.3.0](https://github.com/langchain-ai/langgraph/releases/tag/1.3.0) | 消息流扫描范围；cancel 转发；去掉 3.10 | 依赖 messages 流式与取消语义的编排服务 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：当天可核验增量主要落在「企业平台多模型路由」「编码 Agent 云任务与回滚」「可观测/审计控件」，而不是新的通用模型权重。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 多模型企业平台 | Gemini agent 把 Claude 做成管理员可选项，OpenAI 下周预览 | 采购合同和审计日志要按「任务实际用了哪家模型」记账，不能只记平台名 |
+| Cloud 任务 API | Codex 用 `exec --cloud` 统一非交互 Cloud，并删旧命令 | 升级前先改自动化脚本；`-c` 只留给 legacy 键 |
+| 流式与取消 | LangGraph 1.3.0 收紧 messages 扫描并转发 cancel | 长任务取消路径要测到子图和 v3 run stream |
+| 可观测与治理 | Langfuse v4.95.0 加强审计导出与 Gateway 策略 | MCP dashboard 与组织审计日志开始成为交付清单项 |
+| Loop Engineering | 无 cobusgreyling/loop-engineering 脚手架发版 | 不要把 IT/安全产品的 Agent Loops 记成 loop-engineering 官方更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Gemini agent 扩容](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) | 企业 Agent + 三家模型选项的官方口径 |
+| 必读 | [Codex 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | Cloud 命令与配置兼容性变更 |
+| 推荐 | [OpenClaw 2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6) | 自托管 Agent 稳定版的恢复与安全面 |
+| 推荐 | [Claude Code 2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) | 企业 managed settings 与审计 |
+| 延伸 | [Langfuse v4.95.0](https://github.com/langfuse/langfuse/releases/tag/v4.95.0) | MCP widget 与审计导出细节 |
+| 延伸 | [Claude changelog Dec 9](https://claude.com/changelog) | CMEK、Security Center、异步工具 |
+
+### 来源清单
+
+- 检索范围：2026-12-09 00:00:00 到 2026-12-09 23:59:59（Asia/Shanghai）
+- 引用域名：blog.google, github.com, claude.com, langfuse.com, docs.openclaw.ai
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Bringing the Gemini agent to businesses everywhere | 2026-12-09 | https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ |
+| 开源发布 | Codex rust-v0.175.0 | 2026-12-09 | https://github.com/openai/codex/releases/tag/rust-v0.175.0 |
+| 开源发布 | OpenClaw 2026.12.6 | 2026-12-09 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.6 |
+| 开源发布 | Claude Code v2.1.340 | 2026-12-09（上海窗口） | https://github.com/anthropics/claude-code/releases/tag/v2.1.340 |
+| 开源发布 | LangGraph 1.3.0 | 2026-12-09（上海窗口） | https://github.com/langchain-ai/langgraph/releases/tag/1.3.0 |
+| 开源发布 | Langfuse v4.95.0 | 2026-12-09（上海窗口） | https://github.com/langfuse/langfuse/releases/tag/v4.95.0 |
+| 开源发布 | langchain 1.5.3 | 2026-12-09 | https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3 |
+| 官方发布 | Claude changelog Dec 9, 2026 | 2026-12-09 | https://claude.com/changelog |
+
 ## 2026-12-08
 
 ### 今日总览

@@ -2,6 +2,111 @@
 
 按 Asia/Shanghai 时区汇总掘金文章热榜与收藏热榜（后端 / 前端 / 人工智能 / 开发工具），按文章链接去重并归纳正文。
 
+## 2026-12-10
+
+### 今日总览
+
+**一句话结论**：今天四标签×双榜的 16 篇新文章，集中在「把 Agent 的假成功拆成可核对收据、把前端导出与结构化输出做成硬约束，以及继续给多 Agent 工作台补安装与选型入口」——后端热榜有 Spring AI 客服实战、Apache Tika、Go 值拷贝/并发 map，以及四张回读收据；前端热榜是 dompdf.js 分页、转岗体验、JSON 约束解码和 uni-app x 气泡菜单；人工智能侧是 Orca 工作台与 dsh-market-pro；开发工具侧则从 Rune 跨平台框架、测模型下限，写到个人支付盒子、渗透 Agent 盘点、Rex Lua 定制和项目级 .agent 隔离。收藏热榜四个标签本轮都没有新 URL。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 文章热榜 + 收藏热榜 × 后端/前端/人工智能/开发工具 |
+| 榜单规模 | 每槽最多 15 条；列表总条数 120；去重后新 URL 数 16；跳过已见 104；详情成功 16；详情失败 0 |
+| 核心趋势 | 热文更多是把“看起来成功”拆成可回读证据，以及把分页、JSON、权限这类软约束改成工程硬门槛；Agent 工作台文则继续比拼多 bot 协同和插件选型 |
+| 可直接关注 | Spring AI 记忆隔离与工具鉴权；发布成功后的公开收据；dompdf.js 的矢量分页；Prompt JSON 之外的约束解码；Orca / dsh-market-pro 的安装入口；项目级 `.agent/` 与双协议 Hooks |
+
+### 后端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 5 | [30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战](https://juejin.cn/post/7716512074034217014) | Rain的Java大神之路 | 赞 3 / 藏 7 / 阅 381 | 用 JDK 17、Spring Boot 3.5.x、Spring AI 1.1.x、DeepSeek 与 Vue 3 搭客服演示。强调模型只能请求工具，鉴权、SQL、脱敏必须由 Java 执行；前端不拼 Prompt、不直连模型。30 分钟路径覆盖 ChatClient、按 conversationId 隔离的 ChatMemory、@Tool 订单查询，以及 Flux SSE。生产侧再补超时、异常与会话校验。 | https://juejin.cn/post/7716512074034217014 |
+| 7 | [为什么越来越多人用Apache Tika？](https://juejin.cn/post/7716491538498371622) | 苏三说技术 | 赞 4 / 藏 6 / 阅 365 | 对比 PDFBox、POI 各管一摊的成本，介绍 Apache Tika：一个 API 自动识别并解析 1000+ 格式，输出统一文本与元数据。适合要同时吃 PDF/Office/图片文字的入库与 RAG 前置解析，而不是再为每种格式学一套库。 | https://juejin.cn/post/7716491538498371622 |
+| 14 | [Go 线上偶发数据错乱：值拷贝、slice、并发 map 的识别与规避](https://juejin.cn/post/7714979094500769827) | Sailing | 赞 3 / 藏 5 / 阅 244 | 压测正常、真实并发才出现串单、重复追加和 `concurrent map writes`。作者指出局部加锁或 `sync.Map` 只保护 map 自身，结构体和内部 slice 底层数组仍可能共享。要求分清赋值拷贝了什么、哪些底层数据还在共享、谁在并发写；示例面向 Go 1.21+。 | https://juejin.cn/post/7714979094500769827 |
+| 15 | [Agent 说发布成功，文章却 404：我补了 4 张回读收据](https://juejin.cn/post/7715389914183729171) | badhope | 赞 0 / 藏 2 / 阅 226 | 自动化发掘金出现“发布成功但公开页 404”、评论 200 空 body、关注状态接口滞后。作者把写操作拆成请求、受理、公开、状态四张收据，公开 URL 与正文指纹一致后才算成功；`accepted` 不能直接重试，先查状态。适合给 Agent 写操作加幂等与回读。 | https://juejin.cn/post/7715389914183729171 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 前端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [前端html转pdf分页问题终极解决方案，已开源](https://juejin.cn/post/7716747988887453747) | 刘发财 | 赞 12 / 藏 25 / 阅 2028 | 复盘 html2canvas+jsPDF 的三代分页：白块遮挡、行高取模分片、空白行扫描裁片，并指出位图体积与文字不可选中的硬伤。随后介绍自研 `dompdf.js`（Rust+WASM）走矢量分页，仓库 lmn1919/dompdf.js，在线演示可生成上万页。适合报表、合同这类要页眉页脚和不断行的导出。 | https://juejin.cn/post/7716747988887453747 |
+| 6 | [前端转产品经理的真实体验：薪资降了 30%](https://juejin.cn/post/7716894272147423272) | ErpanOmer | 赞 10 / 藏 5 / 阅 736 | 记录同事内部转产品：月薪 28K 到 20K，动机是不想再做最后一个知道需求为什么要做的人。文中拆短期学费、中期年龄曲线和内部转岗窗口，以及第一年没有产出感等难点。偏职业经验，不是技术方案。 | https://juejin.cn/post/7716894272147423272 |
+| 10 | [Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？](https://juejin.cn/post/7716471871487901711) | FatMii | 赞 3 / 藏 6 / 阅 609 | 解释模型生成的是 token 序列，Prompt 只是软约束；真正硬约束在约束解码，按 Schema/正则限制合法 token。只写“只输出 JSON”不够，还要字段、类型、缺省与禁止项。适合把 LLM 输出接进程序解析的前端/全栈。 | https://juejin.cn/post/7716471871487901711 |
+| 13 | [uni-app x 气泡菜单组件，还原微信同款气泡样式](https://juejin.cn/post/7716044056498389007) | 前端梦工厂 | 赞 5 / 藏 4 / 阅 428 | 介绍贴触发元素的气泡菜单，而不是带遮罩的 ActionSheet。`placement` 六档，打开时先透明挂载再测矩形；纵向放不下就翻面，横向只往内侧推。菜单内容完全交给 `#menu` slot，便于竖排、横排或自定义卡片。 | https://juejin.cn/post/7716044056498389007 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 人工智能
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 5 | [又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。](https://juejin.cn/post/7716590387704676367) | 沉默王二 | 赞 9 / 藏 10 / 阅 840 | 体验 Orca：把 Codex、DeepSeek Harness、Antigravity 等放进同一工作台，支持 bot 群组共享会话与任务面板。演示用统筹/文稿/生图/视频四个 bot 生成一分钟视频；状态栏可看各 Agent 额度。作者提到 Claude Code 因虚拟机隔离、Grok 因尚未支持，暂时没法直接接入。 | https://juejin.cn/post/7716590387704676367 |
+| 12 | [3.3 万个 DSH 插件不知道装哪个？dsh-market-pro 让你聊着天就能选、能装](https://juejin.cn/post/7716352192995065875) | BruceVan | 赞 4 / 藏 4 / 阅 571 | DeepSeek Harness 插件市场 Pro：目录来自 awesome-dsh-plugin-pro，审核后约 3.3 万个。对话里 `/market-pro` 可按需求选插件、Skills、MCP，先核对兼容再走原生审批安装；密钥不写明文，配置可做成分享图。 | https://juejin.cn/post/7716352192995065875 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 开发工具
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 3 | [opencode都下场做跨平台框架了，你还觉得AI时代应该搞原生吗](https://juejin.cn/post/7716747650695282739) | 程序员老刘 | 赞 3 / 藏 0 / 阅 483 | 介绍 opencode 用 Rust 自研的跨平台 UI 框架 Rune，以及基于它的桌面客户端 opencode-rune。重点不是省那点 UI 内存，而是无头渲染成 PNG、dump 元素树、脚本灌输入，让编码 Agent 在组件级自测。仓库 anomalyco/rune。 | https://juejin.cn/post/7716747650695282739 |
+| 10 | [测不出上限，但能摸清模型下限](https://juejin.cn/post/7715094216569733163) | 程序员老刘 | 赞 0 / 藏 0 / 阅 201 | 建议把 OpenCode 的 `agents.title` 换成待测模型，主对话仍用主力模型。标题任务看似简单，却容易在链接乱访问、边界噪声上翻车，用来摸下限而不污染业务代码。 | https://juejin.cn/post/7715094216569733163 |
+| 12 | [【个人支付解决方案】一站式开发者工具包 包含大部分开发所需](https://juejin.cn/post/7716746296892506138) | 池易 | 赞 2 / 藏 1 / 阅 124 | 介绍个人工具箱 cyi-box：密码箱、网盘、终端、数据库管理、共享记忆 MCP 之外，重点是用发卡站包一层易支付协议做个人收款，并补验证码与授权。适合个人开发者收款与防刷，不是企业支付中台方案。 | https://juejin.cn/post/7716746296892506138 |
+| 13 | [AI 渗透工具大盘点：推荐 6 款让 AI 串联你手里测试工具的Agent](https://juejin.cn/post/7716429497763463177) | 狂师 | 赞 0 / 藏 0 / 阅 183 | 盘点 HexStrike AI、Pentest Copilot 等 6 款，定位是调度已有 Kali/Nmap/Nuclei/Burp，而不是从零重做工具箱。文中强调只能在授权目标使用；部分仓库活跃度需自行核对。 | https://juejin.cn/post/7716429497763463177 |
+| 14 | [Rex 定制指南：用 Lua 打造自己的终端工作流](https://juejin.cn/post/7715492239975546915) | TonyBai | 赞 0 / 藏 1 / 阅 181 | 用 Rex 的 Lua 配置、Custom Actions、Key Modes 与事件，一键拉起 Go 开发的编辑/测试/服务三窗格，并在 `cd` 后自动更新标签。把终端从手动准备变成可编程工作流。 | https://juejin.cn/post/7715492239975546915 |
+| 15 | [项目级 .agent/ 隔离、双协议 Hooks 与只读 DB/Redis 插件实战](https://juejin.cn/post/7715394391153885224) | 用户9609845792240 | 赞 0 / 藏 0 / 阅 185 | 在多人仓库落地 AGY：`.agent/` 不引用同事的 `.codex/.claude`；用 PreToolUse/PostToolUse 双协议 Hooks 拦宿主机编译与 Docker；本地 DB/Redis 插件只读且限行，避免密码进日志。工程脚本下沉到公共 `scripts/`。 | https://juejin.cn/post/7715394391153885224 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 跨榜重复与去重说明
+
+- 本轮新摘要 URL 数：16
+- 因 `seen_urls` 跳过：104（只给数量；不要把已见文再展开成表行）
+- 同文多标签/双榜出现：无（16 条新 URL 均只出现在各自一个文章热榜槽位）
+- 详情失败：0
+
+### 来源清单
+
+- 快照日：2026-12-10（Asia/Shanghai）
+- 页面：https://juejin.cn/hot/articles 、 https://juejin.cn/hot/collected-articles
+- 抓取：`tools/juejin_hot_fetch.py` → `_staging_latest.json`
+
+| 标签 | 榜单 | 标题 | 链接 |
+| --- | --- | --- | --- |
+| 后端 | 文章热榜 | 30 分钟跑通，生产环境别翻车：Spring AI + DeepSeek 全栈 AI 客服实战 | https://juejin.cn/post/7716512074034217014 |
+| 后端 | 文章热榜 | 为什么越来越多人用Apache Tika？ | https://juejin.cn/post/7716491538498371622 |
+| 后端 | 文章热榜 | Go 线上偶发数据错乱：值拷贝、slice、并发 map 的识别与规避 | https://juejin.cn/post/7714979094500769827 |
+| 后端 | 文章热榜 | Agent 说发布成功，文章却 404：我补了 4 张回读收据 | https://juejin.cn/post/7715389914183729171 |
+| 前端 | 文章热榜 | 前端html转pdf分页问题终极解决方案，已开源 | https://juejin.cn/post/7716747988887453747 |
+| 前端 | 文章热榜 | 前端转产品经理的真实体验：薪资降了 30% | https://juejin.cn/post/7716894272147423272 |
+| 前端 | 文章热榜 | Prompt 里明明写了 “只输出 JSON” 为什么大模型还是总翻车？ | https://juejin.cn/post/7716471871487901711 |
+| 前端 | 文章热榜 | uni-app x 气泡菜单组件，还原微信同款气泡样式 | https://juejin.cn/post/7716044056498389007 |
+| 人工智能 | 文章热榜 | 又一个 Agent 工作台火了！统一管理 Codex、DeepSeek Harness，Antigravity 也能接入。 | https://juejin.cn/post/7716590387704676367 |
+| 人工智能 | 文章热榜 | 3.3 万个 DSH 插件不知道装哪个？dsh-market-pro 让你聊着天就能选、能装 | https://juejin.cn/post/7716352192995065875 |
+| 开发工具 | 文章热榜 | opencode都下场做跨平台框架了，你还觉得AI时代应该搞原生吗 | https://juejin.cn/post/7716747650695282739 |
+| 开发工具 | 文章热榜 | 测不出上限，但能摸清模型下限 | https://juejin.cn/post/7715094216569733163 |
+| 开发工具 | 文章热榜 | 【个人支付解决方案】一站式开发者工具包 包含大部分开发所需 | https://juejin.cn/post/7716746296892506138 |
+| 开发工具 | 文章热榜 | AI 渗透工具大盘点：推荐 6 款让 AI 串联你手里测试工具的Agent | https://juejin.cn/post/7716429497763463177 |
+| 开发工具 | 文章热榜 | Rex 定制指南：用 Lua 打造自己的终端工作流 | https://juejin.cn/post/7715492239975546915 |
+| 开发工具 | 文章热榜 | 项目级 .agent/ 隔离、双协议 Hooks 与只读 DB/Redis 插件实战 | https://juejin.cn/post/7715394391153885224 |
+
 ## 2026-12-09
 
 ### 今日总览
