@@ -152,13 +152,13 @@
 }
 .radio-skin,
 .radio-skin--Jottings,
+.radio-skin--Stories,
 .radio-skin--GitHub,
 .radio-skin--Java,
 .radio-skin--React,
 .radio-skin--Vue,
 .radio-skin--AI,
-.radio-skin--Spring Alibaba AI,
-.radio-skin--Code Graph {
+.radio-skin--AIAgent {
   height: 100%;
   width: 2px;
   border-radius: 1px;
@@ -167,13 +167,13 @@
 }
 .radio-skin::after,
 .radio-skin--Jottings::after,
+.radio-skin--Stories::after,
 .radio-skin--GitHub::after,
 .radio-skin--Java::after,
 .radio-skin--React::after,
 .radio-skin--Vue::after,
 .radio-skin--AI::after,
-.radio-skin--Spring Alibaba AI::after,
-.radio-skin--Code Graph::after {
+.radio-skin--AIAgent::after {
   transition: all 0.4s ease;
   display: block;
   height: 20px;
@@ -205,6 +205,29 @@
 .timeline-item-Jottings .line-date-tag,
 .timeline-item-Jottings--hidden .line-date-tag {
   background-color: #ee936c;
+}
+/*
+  .timeline-item-app, .timeline-item-event {
+    font-weight: bold;
+  }
+  */
+.radio-skin--Stories::after {
+  border-color: #a67c52;
+}
+#radio-Stories:checked+.radio-skin--Stories {
+  background-color: #a67c52;
+}
+#radio-Stories:checked+.radio-skin--Stories::after {
+  background-color: #a67c52;
+  top: -2px;
+}
+.timeline-item-Stories .line-anchor::after,
+.timeline-item-Stories--hidden .line-anchor::after {
+  background-color: #a67c52;
+}
+.timeline-item-Stories .line-date-tag,
+.timeline-item-Stories--hidden .line-date-tag {
+  background-color: #a67c52;
 }
 /*
   .timeline-item-app, .timeline-item-event {
@@ -326,46 +349,23 @@
     font-weight: bold;
   }
   */
-.radio-skin--Spring Alibaba AI::after {
-  border-color: #e67e22;
+.radio-skin--AIAgent::after {
+  border-color: #3d5a80;
 }
-#radio-Spring Alibaba AI:checked+.radio-skin--Spring Alibaba AI {
-  background-color: #e67e22;
+#radio-AIAgent:checked+.radio-skin--AIAgent {
+  background-color: #3d5a80;
 }
-#radio-Spring Alibaba AI:checked+.radio-skin--Spring Alibaba AI::after {
-  background-color: #e67e22;
+#radio-AIAgent:checked+.radio-skin--AIAgent::after {
+  background-color: #3d5a80;
   top: -2px;
 }
-.timeline-item-Spring Alibaba AI .line-anchor::after,
-.timeline-item-Spring Alibaba AI--hidden .line-anchor::after {
-  background-color: #e67e22;
+.timeline-item-AIAgent .line-anchor::after,
+.timeline-item-AIAgent--hidden .line-anchor::after {
+  background-color: #3d5a80;
 }
-.timeline-item-Spring Alibaba AI .line-date-tag,
-.timeline-item-Spring Alibaba AI--hidden .line-date-tag {
-  background-color: #e67e22;
-}
-/*
-  .timeline-item-app, .timeline-item-event {
-    font-weight: bold;
-  }
-  */
-.radio-skin--Code Graph::after {
-  border-color: #1abc9c;
-}
-#radio-Code Graph:checked+.radio-skin--Code Graph {
-  background-color: #1abc9c;
-}
-#radio-Code Graph:checked+.radio-skin--Code Graph::after {
-  background-color: #1abc9c;
-  top: -2px;
-}
-.timeline-item-Code Graph .line-anchor::after,
-.timeline-item-Code Graph--hidden .line-anchor::after {
-  background-color: #1abc9c;
-}
-.timeline-item-Code Graph .line-date-tag,
-.timeline-item-Code Graph--hidden .line-date-tag {
-  background-color: #1abc9c;
+.timeline-item-AIAgent .line-date-tag,
+.timeline-item-AIAgent--hidden .line-date-tag {
+  background-color: #3d5a80;
 }
 /*
   .timeline-item-app, .timeline-item-event {

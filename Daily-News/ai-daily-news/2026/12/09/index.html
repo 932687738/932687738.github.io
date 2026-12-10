@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-09 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-09</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-09</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 9 日可核验的官方增量，集中在「企业 Agent 平台开始同时挂三家模型、编码 Agent 把云任务和回滚做成稳定路径，以及企业侧安全控件继续下沉」——Google 宣布 Gemini agent for business 全球扩容，管理员今天可加 Claude Opus&#x2F;Sonnet 5.5，OpenAI 模型下周预览；Codex 0.175.0 用 <code>codex exec --cloud</code> 取代旧 Cloud 命令；OpenClaw 稳定版 2026.12.6 进入上海 12 月 9 日窗口；Claude Code 2.1.340、LangGraph 1.3.0、Langfuse v4.95.0 与 langchain 1.5.3 同日可核验；Anthropic changelog 则把 IP Allowlist API、Security Center GA 和 CMEK 写进 12 月 9 日。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文与政策</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>企业 Agent 产品开始把「选哪家模型」做成管理员开关，而不是单一厂商锁定；编码 Agent 把云任务、会话回退和沙箱凭据默认收紧写成稳定版说明；安全与合规控件继续进 changelog 和 API</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Gemini agent 的 Workspace 内联、minis 身份与 Claude&#x2F;OpenAI 模型选项；Codex 的 <code>exec --cloud</code> 与 <code>-c/--config</code> 弃用；OpenClaw 2026.12.6 的会话恢复与自动化；Claude Code 2.1.340 的 managed effort 与 Vertex Google 登录；LangGraph 1.3.0 的流式与取消路径；Langfuse v4.95.0 的 MCP widget 与审计导出</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Claude Code</strong> 2.1.340 Published 2026-12-08T22:05:51Z（上海 2026-12-09 06:05），写入本日；2.1.341 已进入上海 12 月 10 日，不写入本日事件表。<strong>Codex</strong> 稳定版 rust-v0.175.0 Published 2026-12-09T01:53:45Z（上海 09:53）。<strong>OpenClaw</strong> 稳定版 2026.12.6 Published 2026-12-09T05:44:48Z（上海 13:44）；2026.12.7 &#x2F; 2026.12.9-beta 已进入上海次日。<strong>Hermes</strong> 稳定版仍为 12-08 的 v1.0.0；本日仅有 canary 预发布。<strong>Spring AI</strong> 最近稳定版仍为 11-20 的 v2.1.0；<strong>Spring Alibaba AI</strong> 最近仍为 11-29 的 v2.1.0.1。<strong>Langfuse</strong> v4.95.0 Published 2026-12-08T16:00:34Z（上海 2026-12-09 00:00），写入本日。<strong>LangChain</strong> langchain&#x3D;&#x3D;1.5.3 Published 2026-12-09T02:15:57Z（上海 10:15）；<strong>LangGraph</strong> 1.3.0 Published 2026-12-08T22:33:18Z（上海 06:33）。<strong>Code Graph</strong> 最近仍为 11-30 的 v1.6.7。<strong>Loop Engineering</strong> 无独立脚手架发版；Iru Agent Loops 属 IT&#x2F;安全工作流产品发布，不记成 loop-engineering 脚手架更新。<strong>skills</strong> 无独立市场发版</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业 Agent 平台</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Bringing the Gemini agent to businesses everywhere</a></td>
+<td>2026-12-09</td>
+<td>官方发布</td>
+<td>Pichai 宣布 Gemini agent for business 全球扩容。Agent 进入 Workspace，并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack；可直连 BigQuery 等数据而不先搬文件。新增预览中的 minis：个人与团队同事型 Agent，团队 minis 有独立 Workspace 身份。管理员今天可加 Claude Opus 5.5 &#x2F; Sonnet 5.5，OpenAI 模型下周预览；文中称届时 Google Cloud 将是唯一在同一企业平台提供三家封闭前沿模型的超大规模云</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">Codex rust-v0.175.0</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T01:53:45Z。用 <code>codex exec --cloud</code> 从脚本跑 Cloud 任务、恢复线程并以 JSON 流式输出；移除旧 <code>codex cloud</code> &#x2F; <code>codex apply</code>。<code>-c</code> &#x2F; <code>--config</code> 只保留给 legacy 配置键，其余改走专用 flag 或 <code>config.toml</code>。<code>/diff</code> 覆盖整棵 worktree 的暂存、未暂存与未跟踪；Agent Plugins 可在 <code>plugin.json</code> 声明 hooks</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6">OpenClaw 2026.12.6</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T05:44:48Z。稳定版覆盖 3422 个 PR、217 名贡献者。发布说明强调会话与长任务恢复、自动化、记忆、消息与 Web UI，以及安全加固；安装引导在浏览器打不开时会换兼容浏览器打开控制台。详细变更见 docs&#x2F;releases&#x2F;2026.12.6</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">Claude Code v2.1.340</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-08T22:05:51Z（上海 06:05）。managed settings 增加 <code>lockedEffortLevel</code>；Vertex AI 且由 Enterprise Admin Console 管理的组织可用 Google 登录替代本机 gcloud。Gateway 增加 <code>managed.require_loaded_settings</code>，并把登录、IP、UA 写入审计。修复 Intel Linux 容器崩溃、恢复会话丢消息、git 无响应挂起等</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.0">LangGraph 1.3.0</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-08T22:33:18Z（上海 06:33）。优化 StreamMessagesHandler、子图与 v2 流式路径；<code>stream_mode=messages</code> 只扫描新增输入消息；把 cancel 消息转发进 v3 run stream；去掉 Python 3.10 兼容路径</td>
+</tr>
+<tr>
+<td>LLM 可观测</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.95.0">Langfuse v4.95.0</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-08T16:00:34Z（上海 00:00）。MCP 外部 dashboard 改用带版本的 widgets；组织审计日志可下 CSV&#x2F;JSON&#x2F;JSONL；AI Gateway 可限制 reasoning level 与 fast mode；模型列表 API 支持 scope 过滤；新增 SCIM patch（Entra）与仪表盘模板入口</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3">langchain 1.5.3</a></td>
+<td>2026-12-09</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T02:15:57Z。允许 langgraph 1.3；MCP 调用卡住会超时并把失败回给模型；流结束无 finish 信号时抛 IncompleteStreamError；Responses tools 在 unset 时发送 <code>strict: false</code>；默认给 BaseMessage 生成 id</td>
+</tr>
+<tr>
+<td>企业安全控件</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog">Claude changelog · Dec 9, 2026</a></td>
+<td>2026-12-09</td>
+<td>官方发布</td>
+<td>IP Allowlist Admin API 进入 beta；Explore 页面 beta；Unified Claude 支持客户自管加密密钥 CMEK；Security Center GA；异步工具可先告知“仍在运行”再回结果。另：11 月 9 日前添加的 Microsoft 365 写工具，从 12 月 9 日起逐步默认打开并设 Always ask</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>企业 Agent 选型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Gemini agent 扩容</a></td>
+<td>Workspace 内联；minis 身份；Claude&#x2F;OpenAI 模型开关</td>
+<td>要在 Workspace 里上企业 Agent、又想保留模型选择权的团队</td>
+</tr>
+<tr>
+<td>Cloud 编码任务</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">Codex 0.175.0</a></td>
+<td><code>exec --cloud</code>；旧 Cloud 命令移除；config 弃用边界</td>
+<td>用脚本调度 Codex Cloud、或依赖 <code>-c</code> 的自动化</td>
+</tr>
+<tr>
+<td>自托管 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6">OpenClaw 2026.12.6</a></td>
+<td>会话恢复；安装引导；自动化与安全加固</td>
+<td>跑共享 Gateway &#x2F; 长任务的 OpenClaw 用户</td>
+</tr>
+<tr>
+<td>托管 Claude Code</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">Claude Code 2.1.340</a></td>
+<td>lockedEffortLevel；Vertex Google 登录；require_loaded_settings</td>
+<td>企业管理员与自托管 runner 运维</td>
+</tr>
+<tr>
+<td>流式 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.0">LangGraph 1.3.0</a></td>
+<td>消息流扫描范围；cancel 转发；去掉 3.10</td>
+<td>依赖 messages 流式与取消语义的编排服务</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当天可核验增量主要落在「企业平台多模型路由」「编码 Agent 云任务与回滚」「可观测&#x2F;审计控件」，而不是新的通用模型权重。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多模型企业平台</td>
+<td>Gemini agent 把 Claude 做成管理员可选项，OpenAI 下周预览</td>
+<td>采购合同和审计日志要按「任务实际用了哪家模型」记账，不能只记平台名</td>
+</tr>
+<tr>
+<td>Cloud 任务 API</td>
+<td>Codex 用 <code>exec --cloud</code> 统一非交互 Cloud，并删旧命令</td>
+<td>升级前先改自动化脚本；<code>-c</code> 只留给 legacy 键</td>
+</tr>
+<tr>
+<td>流式与取消</td>
+<td>LangGraph 1.3.0 收紧 messages 扫描并转发 cancel</td>
+<td>长任务取消路径要测到子图和 v3 run stream</td>
+</tr>
+<tr>
+<td>可观测与治理</td>
+<td>Langfuse v4.95.0 加强审计导出与 Gateway 策略</td>
+<td>MCP dashboard 与组织审计日志开始成为交付清单项</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>无 cobusgreyling&#x2F;loop-engineering 脚手架发版</td>
+<td>不要把 IT&#x2F;安全产品的 Agent Loops 记成 loop-engineering 官方更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Gemini agent 扩容</a></td>
+<td>企业 Agent + 三家模型选项的官方口径</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">Codex 0.175.0</a></td>
+<td>Cloud 命令与配置兼容性变更</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6">OpenClaw 2026.12.6</a></td>
+<td>自托管 Agent 稳定版的恢复与安全面</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">Claude Code 2.1.340</a></td>
+<td>企业 managed settings 与审计</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.95.0">Langfuse v4.95.0</a></td>
+<td>MCP widget 与审计导出细节</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog">Claude changelog Dec 9</a></td>
+<td>CMEK、Security Center、异步工具</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-09 00:00:00 到 2026-12-09 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：blog.google, github.com, claude.com, langfuse.com, docs.openclaw.ai</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Bringing the Gemini agent to businesses everywhere</td>
+<td>2026-12-09</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Codex rust-v0.175.0</td>
+<td>2026-12-09</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.175.0">https://github.com/openai/codex/releases/tag/rust-v0.175.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.6</td>
+<td>2026-12-09</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.6">https://github.com/openclaw/openclaw/releases/tag/v2026.12.6</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.340</td>
+<td>2026-12-09（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.340">https://github.com/anthropics/claude-code/releases/tag/v2.1.340</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>LangGraph 1.3.0</td>
+<td>2026-12-09（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.0">https://github.com/langchain-ai/langgraph/releases/tag/1.3.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.95.0</td>
+<td>2026-12-09（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.95.0">https://github.com/langfuse/langfuse/releases/tag/v4.95.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain 1.5.3</td>
+<td>2026-12-09</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3">https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude changelog Dec 9, 2026</td>
+<td>2026-12-09</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog">https://claude.com/changelog</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
