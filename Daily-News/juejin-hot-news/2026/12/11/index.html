@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-11 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-11</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-11</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：今天四标签×双榜的 13 篇新文章，集中在「后端回到网关、JDK 版本与虚拟线程这些基础选型，前端用 AI 生成 Mock 与框架细节实测，人工智能侧尝试多 Agent 集群调度并反思重度依赖 AI，开发工具侧则围绕测试验证与本地优先 AI 办公」——后端文章热榜有 Kong 网关、微服务合并复盘、JDK 版本选型和 JDK 25 + Spring Boot 4 虚拟线程；前端文章热榜是 AI 生成接口 Mock、Rust + WASM 修图 PhotoCraft 与 Vue3 watch 的 deep 默认值；人工智能文章热榜是 20 个 Codex 并行重写 SQLite&#x2F;Redis、纯 AI 做跨端 APP，以及重度依赖 AI 后的能力反思；开发工具文章热榜是 googletest、20 台手机并行的 AI 测试 Agent 与本地优先 AI 办公工作台 AI Mate。收藏热榜四个标签本轮都没有新 URL。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 数 13；跳过已见 107；详情成功 13；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>后端热文偏基础设施与版本选型的经验复盘；AI 相关热文从单个 Agent 走向多 Agent 并行调度，同时开始讨论“验证”而不是“生成”；工具类热文强调本地运行与数据不出本机</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>虚拟线程开启后的连接池与缓存问题；微服务拆分后的“分布式单体”信号；agent swarm + git worktree 的并行调度；mobile-agent-testers 的多设备并行测试；AI Mate 的本地优先设计</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717485594670432266">为什么越来越多人用Kong？</a></td>
+<td>苏三说技术</td>
+<td>赞 9 &#x2F; 藏 4 &#x2F; 阅 396</td>
+<td>从“Nginx 解决流量怎么进来，网关解决进来之后怎么管”讲起，说明认证、限流、日志、灰度等横切能力应收口到网关。介绍 Kong 基于 Nginx + OpenResty&#x2F;LuaJIT 的架构，以及 Service、Route、Plugin 三个核心抽象。适合微服务网关选型时了解 Kong 与 Spring Cloud Gateway 的差异。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717485594670432266">https://juejin.cn/post/7717485594670432266</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496227826843682">9 个微服务，半年后我亲手合回了 2 个</a></td>
+<td>卷毛的技术笔记</td>
+<td>赞 4 &#x2F; 藏 4 &#x2F; 阅 320</td>
+<td>复盘 6 人团队把单体拆成 9 个服务后的联调、进程膨胀、排查困难和组织问题，最终合回只保留支付和通知两个独立服务。作者认为微服务解决的是组织和部署摩擦，并给出“分布式单体”的三个信号：多服务一起发布、共享数据库表、同步调用超过 3 跳。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496227826843682">https://juejin.cn/post/7716496227826843682</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716868037898485811">JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？</a></td>
+<td>苏三说技术</td>
+<td>赞 2 &#x2F; 藏 4 &#x2F; 阅 299</td>
+<td>结合 2026 年的补丁与许可证变化讨论 JDK 选型：仍在 JDK 8 的团队先确认发行版免费补丁到期时间；JDK 11 建议升级；JDK 17 最稳妥；JDK 21 适合 I&#x2F;O 密集服务但要注意 Oracle JDK 21 许可证；JDK 25 适合新项目，存量系统可再观望。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716868037898485811">https://juejin.cn/post/7716868037898485811</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716443916244877375">JDK 25 + Spring Boot 4 虚拟线程实战：QPS 提升只是开始，真正的硬骨头在 MySQL、Redis 和限流</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 1 &#x2F; 藏 7 &#x2F; 阅 310</td>
+<td>一行配置开启虚拟线程后订单接口 QPS 从 850 提升到 8300，但过程中出现 P99 飙升、连接池打满和缓存重建风暴。文章强调虚拟线程解决的是阻塞等待占用线程的问题，并把业务重构、并发编排、上下文传递、MySQL&#x2F;Redis 调优和压测排障串起来。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716443916244877375">https://juejin.cn/post/7716443916244877375</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716429497763250185">我让 AI 写了一个”接口 Mock 生成器”，后端没开发完前端就能联调，提前 2 天进入联调</a></td>
+<td>打呵欠的猫</td>
+<td>赞 3 &#x2F; 藏 2 &#x2F; 阅 411</td>
+<td>后端给出接口文档或字段定义后，用 AI 按约定生成 Mock 数据，且生成的是带筛选、分页逻辑的动态 Mock。通过开关或按接口切换 Mock 与真实接口，并可生成边界测试数据，提前发现 UI 溢出、XSS 等问题。作者已开源相关 Skills。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716429497763250185">https://juejin.cn/post/7716429497763250185</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343022134">我在浏览器里试了试 PhotoCraft｜Rust + WASM 修图，是玩具还是生产力？</a></td>
+<td>独立开发阿平</td>
+<td>赞 1 &#x2F; 藏 3 &#x2F; 阅 512</td>
+<td>试用 Rust 洁净室重写的图像编辑器 PhotoCraft：可打开分层 PSD、操作蒙版和混合模式并导出，GPU 合成基于 wgpu。项目仍是早期 alpha，官方 parity 文档估计“可投入真实工作”约 45%，作者认为能用与好用之间还有差距。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343022134">https://juejin.cn/post/7715418967343022134</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715277685958017033">Vue3中watch的deep默认值：reactive与ref为什么相反</a></td>
+<td>htzyl206</td>
+<td>赞 4 &#x2F; 藏 7 &#x2F; 阅 382</td>
+<td>基于 vue 3.5.46 的 53 项实测，说明 <code>watch</code> 对 <code>reactive</code> 源默认深监听、对 <code>ref</code> 源默认浅监听，且 <code>reactive</code> 源显式 <code>deep: false</code> 只退到第 1 层。还测试了 <code>deep: N</code> 的层级含义、循环引用和 <code>flush</code> 三档的执行时序。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715277685958017033">https://juejin.cn/post/7715277685958017033</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>4</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808229380997147">用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis</a></td>
+<td>周末程序猿</td>
+<td>赞 7 &#x2F; 藏 8 &#x2F; 阅 686</td>
+<td>作者搭建 agent swarm 调度多个 Codex 进程，用 git worktree 隔离改动，并行用 Rust 重写 SQLite 和 Redis。方法上用 harness 判对错、openspec 管理目标与进度，并按上一轮结果决定下一轮分工。文中称 SQLite 上游用例通过率超过 96%，Redis 1656 个用例全部通过，并认为 loop engineering 可能向集群化的 RSI engineering 演进。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808229380997147">https://juejin.cn/post/7716808229380997147</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779127842">设计和开发全流程打通！纯用AI我搓了一个跨端APP</a></td>
+<td>鹏多多</td>
+<td>赞 6 &#x2F; 藏 2 &#x2F; 阅 575</td>
+<td>记录不用模板和脚手架、全程与 AI 结对开发跨端 APP Sniffing Browser 的过程：内置媒体嗅探，可捕获网页中的图片、音视频、HLS 与 DASH 流并下载转码。作者给出 35 天、145 次提交、3.1 万行 Dart、300+ 单元测试等数据，项目 MIT 开源。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779127842">https://juejin.cn/post/7716606322779127842</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322780307490">如果明天没有 AI 可用，我们还剩下什么？写给所有重度依赖 AI 的工程师们</a></td>
+<td>蝎子莱莱爱打怪</td>
+<td>赞 3 &#x2F; 藏 4 &#x2F; 阅 395</td>
+<td>作者声明并不反对 AI，而是反思重度使用 Claude Code、OpenCode、Antigravity 之后，工程师原有的排查与设计能力是否会“生锈”，并讨论如何在依赖 AI 的同时保持基本功。偏观点与经验分享。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322780307490">https://juejin.cn/post/7716606322780307490</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808873265479731">太狠了！谷歌又开源一款测试框架：googletest 帮你自动测代码!</a></td>
+<td>狂师</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 226</td>
+<td>从“AI 生成代码不难，难的是验证”切入，介绍用单元测试断言验证代码行为，并以 Google 开源的 googletest 为例讲 C++ 单元测试框架的用法。适合需要给 AI 生成代码补验证环节的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808873265479731">https://juejin.cn/post/7716808873265479731</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716720045996769318">卷疯了！这个AI测试开源项目让20台手机并行测App！</a></td>
+<td>狂师</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 236</td>
+<td>介绍手机 App 测试 Agent 项目 mobile-agent-testers：基于 Claude Code Agent 与 GitHub Actions，每个 Agent 分配一台 iOS 或 Android 模拟器，通过看截图代替脚本做探索测试。作者引用的实跑记录为 20 台模拟器、14 种语言，发现 103 条问题，耗时 69 分钟。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716720045996769318">https://juejin.cn/post/7716720045996769318</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716471980005900314">零登录、零后端、数据不出本机：我把自己每天在用的 AI 办公工作台开源了</a></td>
+<td>Wellijohn</td>
+<td>赞 1 &#x2F; 藏 2 &#x2F; 阅 200</td>
+<td>介绍作者开源的本地优先桌面应用 AI Mate（WelliJohn&#x2F;AI-Mate）：对话、Agent 工具调用、Office&#x2F;PDF 生成、会议纪要、工作流与定时任务都在本机运行，无需登录和后端，API Key 存系统密钥箱，可接任意 OpenAI 兼容端点或本地 Ollama。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716471980005900314">https://juejin.cn/post/7716471980005900314</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：13</li>
+<li>因 <code>seen_urls</code> 跳过：107（只给数量；不要把已见文再展开成表行）</li>
+<li>同文多标签&#x2F;双榜出现：无（13 条新 URL 均只出现在各自一个文章热榜槽位）</li>
+<li>详情失败：0</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-11（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>为什么越来越多人用Kong？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717485594670432266">https://juejin.cn/post/7717485594670432266</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>9 个微服务，半年后我亲手合回了 2 个</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496227826843682">https://juejin.cn/post/7716496227826843682</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>JDK8、JDK11、JDK17、JDK21和JDK25，到底该选哪个版本？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716868037898485811">https://juejin.cn/post/7716868037898485811</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>JDK 25 + Spring Boot 4 虚拟线程实战：QPS 提升只是开始，真正的硬骨头在 MySQL、Redis 和限流</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716443916244877375">https://juejin.cn/post/7716443916244877375</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我让 AI 写了一个”接口 Mock 生成器”，后端没开发完前端就能联调，提前 2 天进入联调</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716429497763250185">https://juejin.cn/post/7716429497763250185</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我在浏览器里试了试 PhotoCraft｜Rust + WASM 修图，是玩具还是生产力？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715418967343022134">https://juejin.cn/post/7715418967343022134</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Vue3中watch的deep默认值：reactive与ref为什么相反</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715277685958017033">https://juejin.cn/post/7715277685958017033</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808229380997147">https://juejin.cn/post/7716808229380997147</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>设计和开发全流程打通！纯用AI我搓了一个跨端APP</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779127842">https://juejin.cn/post/7716606322779127842</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>如果明天没有 AI 可用，我们还剩下什么？写给所有重度依赖 AI 的工程师们</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322780307490">https://juejin.cn/post/7716606322780307490</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>太狠了！谷歌又开源一款测试框架：googletest 帮你自动测代码!</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716808873265479731">https://juejin.cn/post/7716808873265479731</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>卷疯了！这个AI测试开源项目让20台手机并行测App！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716720045996769318">https://juejin.cn/post/7716720045996769318</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>零登录、零后端、数据不出本机：我把自己每天在用的 AI 办公工作台开源了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716471980005900314">https://juejin.cn/post/7716471980005900314</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

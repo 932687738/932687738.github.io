@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-10 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-10</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-10</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 10 日固定来源里，可核验的团队级新文主要来自美团技术团队与掘金上的大厂账号——美团把搜索运营 Agent 的「看懂业务数据」落成本体（Ontology）建模与分层评测；阿里云大数据 AI 技术在掘金介绍 Agentic Context，把知识库、Memory、Skill 与智能语义合成统一上下文服务；字节跳动数据平台介绍火山引擎知识引擎 VeKnow 的图纸问答与三维重建；得物技术拆解 Text2SQL 中的 HITL 暂停与恢复。阿里云开发者社区当天文章量大，但以 Token Plan&#x2F;服务器促销、工具下载教程和社区综述为主，可收录的工程文集中在 Spring AI、Agent 权限与 Harness 讨论。五个强制专项没有独立的官方框架发版；Loop&#x2F;Harness 相关信号主要是掘金的 AI 自验证闭环实践与阿里云社区的 Harness 讨论。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里（阿里技术 &#x2F; 阿里云开发者社区 &#x2F; 中间件 &#x2F; 语雀）、腾讯（腾讯云+社区 &#x2F; AlloyTeam &#x2F; 大讲堂 &#x2F; Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX &#x2F; EFE &#x2F; 开发者中心）、美团技术团队、京东（科技开发者 &#x2F; 凹凸）、滴滴、网易传媒、360、有赞</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>大厂把「Agent 理解业务数据」从提示词转向结构化语义资产（本体、上下文引擎、图纸知识图谱）；把口径判断交给人（HITL），并要求每条结论可回溯；社区侧继续讨论 Agent 权限边界与 Harness 的松紧</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>美团本体的实体&#x2F;关系&#x2F;指标口径注册、独立 Verifier Agent 与语义层消融（任务完成率 31.7% → 85%）；Agentic Context 的四类上下文；得物 HITL 的选表暂停；VeKnow 的图纸问答附原图核验；自验证闭环的 Stop Hook 与独立 diff 审查</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Langfuse</strong>：固定来源内未发现可确认属于 12-10 的专题新文。<strong>LangChain&#x2F;LangGraph</strong>：掘金有个人教程《LangChain - tools工具》，偏入门，不单列。<strong>Code Graph</strong>：未发现代码知识图谱专题新文。<strong>Spring Alibaba AI</strong>：未发现 spring-ai-alibaba 专题新文；阿里云社区有 Spring AI 环境搭建与 Advisor 链教程，掘金有 Spring AI Agent（类型安全图）解读，均属 Spring AI 而非 Spring Alibaba AI。<strong>Loop Engineering</strong>：掘金 ZzT《建立 AI 自验证闭环》对照 Claude Code Stop Hook、Codex review 与 Antigravity 本地验证循环，属中文 loop&#x2F;harness 实践；阿里云社区有 Harness 分寸讨论；均非 loop-engineering 脚手架发版</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>字节跳动技术博客（techblog.toutiao.com 无可读列表）、百度 FEX&#x2F;EFE&#x2F;开发者中心、京东科技开发者&#x2F;凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞（最新文章为 2022 年）、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；腾讯云+社区 12-10 可见内容以个人排障与安全综述为主，未发现高价值团队专题新文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>业务语义建模</td>
+<td><a target="_blank" rel="noopener" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html">让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</a></td>
+<td>2026-12-10</td>
+<td>美团技术团队</td>
+<td>美团服务零售技术部把搜索运营中的数据分散、口径不统一、依赖经验三类问题，转成实体、关系、指标口径与物理表的本体建模。Agent 侧做三级查找生成跨表 SQL、标准指标注册、分析模板沉淀、全程落盘与 manifest 状态校验，并引入不看生成侧推理过程的独立 Verifier Agent 复核。消融实验中，有语义层组任务完成率从 31.7% 提升到 85%，pass@2 从 40% 提升到 96.7%。评测按护栏、算法、过程、结果四类指标分层</td>
+</tr>
+<tr>
+<td>上下文工程</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717515108726636571">阿里云 Agentic Context 实践：从个人记忆到企业级上下文引擎</a></td>
+<td>2026-12-10</td>
+<td>掘金（阿里云大数据AI技术）</td>
+<td>整理自阿里云 AI 搜索团队分享。把 Agent 上下文分成四类：知识库提供可引用资料，Memory 延续个人与任务状态，Skill 保存可执行方法，智能语义解释业务定义并连接数据；通过在线检索、离线整理和技能评测，让个人会话中的经验按权限沉淀给团队复用</td>
+</tr>
+<tr>
+<td>图纸知识引擎</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717280859510554675">火山引擎知识引擎 VeKnow：从图纸问答、备料核对到三维建模</a></td>
+<td>2026-12-10</td>
+<td>掘金（字节跳动数据平台）</td>
+<td>把二维图纸、三维模型和物料清单连接起来，工程师可用自然语言查零件参数、装配关系、备料与 BOM；回答附原图局部截图或可点击来源以便核验；CAD 工作台由 Agent 调用参数化建模工具，按尺寸标注约束从二维图纸重建三维模型</td>
+</tr>
+<tr>
+<td>人在回路</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717230298148175926">得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复</a></td>
+<td>2026-12-10</td>
+<td>掘金（得物技术）</td>
+<td>指出 Text2SQL 的卡点常在翻译之前的口径选择。Schema Linking 召回多张口径不同的候选表时，Agent 暂停并把候选表交给用户选择，用户选定后沿原执行现场恢复；匹配明确时直接选表，找不到表时把缺失线索交回 Agent 继续追问</td>
+</tr>
+<tr>
+<td>视频生成平台</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717555238781616155">30秒视频一次生成！京东云JoyMaaS上线MAGI-2</a></td>
+<td>2026-12-10</td>
+<td>掘金（京东云开发者）</td>
+<td>京东云 JoyMaaS 接入 MAGI-2：480B 总参数、28B 激活的原生音视频生成模型，单次生成 4–30 秒 1080P 视频并同步生成音频，最多 20 份参考素材，支持局部编辑；文中称 1080P 价格 0.5 元&#x2F;秒</td>
+</tr>
+<tr>
+<td>自验证闭环</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202095208923171">建立 AI 自验证闭环：CC Stop Hook、codex review 与 AGY 本地验证循环实战</a></td>
+<td>2026-12-10</td>
+<td>掘金</td>
+<td>对照 Claude Code、Codex CLI 与 Antigravity 文档，拆成三层：规则文件中的测试命令（软约定）、回合结束时的 Stop 钩子门禁、提交前独立 diff 审查；并在演示仓库实测一套跨三家 CLI 共用的拦截脚本</td>
+</tr>
+<tr>
+<td>Agent 权限</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796735">危险写操作交给异步工具循环前：审批存储闸门与未满足条件清单</a></td>
+<td>2026-12-10</td>
+<td>阿里云开发者社区</td>
+<td>基于 Claude 官方文档梳理 async tools 下的生产准入：退款、支付等危险写操作必须校验独立于对话的审批存储，工具入参只接收业务 ID，关键字段从服务端记录读取；列出七道安全闸门与六项否定测试</td>
+</tr>
+<tr>
+<td>Java AI</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796667">Spring AI 记忆总丢？Advisor 链来治</a></td>
+<td>2026-12-10</td>
+<td>阿里云开发者社区</td>
+<td>讲解 Spring AI Advisor 拦截链如何统一处理会话记忆、日志、RAG 与内容过滤，指出手动拼历史导致的会话串台、截断误删系统提示词、逻辑散落和流式后处理失效等问题</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>数据分析 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html">美团本体实践</a></td>
+<td>实体&#x2F;关系&#x2F;口径注册；独立 Verifier；分层评测</td>
+<td>做 Text-to-SQL、指标分析 Agent 的团队</td>
+</tr>
+<tr>
+<td>企业上下文</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717515108726636571">Agentic Context</a></td>
+<td>知识库 &#x2F; Memory &#x2F; Skill &#x2F; 智能语义</td>
+<td>想把个人 Agent 经验沉淀为团队资产的团队</td>
+</tr>
+<tr>
+<td>HITL 设计</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717230298148175926">得物 Text2SQL HITL</a></td>
+<td>暂停点选择；候选卡片；恢复执行现场</td>
+<td>业务口径需要人确认的 Agent 流程</td>
+</tr>
+<tr>
+<td>Agent 自验证</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202095208923171">AI 自验证闭环</a></td>
+<td>Stop Hook；独立 diff 审查</td>
+<td>用编码 Agent 交付、担心漏跑回归的团队</td>
+</tr>
+<tr>
+<td>高风险写操作</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796735">异步工具审批闸门</a></td>
+<td>独立审批存储；参数取自服务端</td>
+<td>让 Agent 触发退款、发布等写操作的团队</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：当天固定来源的增量，不在五个专项的框架发版，而在把业务语义、上下文和人的判断做成可复用、可校验的工程资产。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>语义层</td>
+<td>美团用本体把实体、关系与指标口径固化，语义层消融显著提升完成率</td>
+<td>先把口径和关联关系注册成资产，再让 Agent 生成查询</td>
+</tr>
+<tr>
+<td>幻觉治理</td>
+<td>美团全程落盘 + manifest 状态 + 独立 Verifier；VeKnow 附原图与来源</td>
+<td>生成与复核分离，结论要能回到原始依据</td>
+</tr>
+<tr>
+<td>人在回路</td>
+<td>得物在口径歧义处暂停，明确匹配时不停</td>
+<td>只在业务判断点打断，避免逢选必停</td>
+</tr>
+<tr>
+<td>Loop &#x2F; Harness</td>
+<td>自验证闭环用 Stop 钩子兜底，独立审查收口</td>
+<td>软约定不能保证执行校验，需要宿主层门禁</td>
+</tr>
+<tr>
+<td>专项主题</td>
+<td>Langfuse、LangChain&#x2F;LangGraph、Code Graph、Spring Alibaba AI 无固定来源内当日专题发版</td>
+<td>不要把社区 Spring AI 教程记成 Spring Alibaba AI 更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html">美团本体实践</a></td>
+<td>语义层、防幻觉与评测的完整工程案例</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717515108726636571">Agentic Context</a></td>
+<td>企业级上下文的四类划分</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717230298148175926">得物 Text2SQL HITL</a></td>
+<td>HITL 暂停与恢复的实现细节</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202095208923171">AI 自验证闭环</a></td>
+<td>编码 Agent 的三层验证结构</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717280859510554675">火山引擎 VeKnow</a></td>
+<td>图纸知识图谱与可核验问答</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796735">异步工具审批闸门</a></td>
+<td>高风险写操作的准入清单</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-10 00:00:00 到 2026-12-10 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：美团技术团队、掘金（含阿里云大数据AI技术、字节跳动数据平台、得物技术、京东云开发者账号）、阿里云开发者社区；其余清单内来源已检索但无可核验新增</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>美团</td>
+<td>美团技术团队</td>
+<td>技术文章</td>
+<td>让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>阿里云 Agentic Context 实践：从个人记忆到企业级上下文引擎</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717515108726636571">https://juejin.cn/post/7717515108726636571</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>火山引擎知识引擎 VeKnow：从图纸问答、备料核对到三维建模</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717280859510554675">https://juejin.cn/post/7717280859510554675</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>得物 Text2SQL 的 HITL 实战：从一次选表看暂停与恢复</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717230298148175926">https://juejin.cn/post/7717230298148175926</a></td>
+</tr>
+<tr>
+<td>京东</td>
+<td>掘金</td>
+<td>产品接入</td>
+<td>30秒视频一次生成！京东云JoyMaaS上线MAGI-2</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717555238781616155">https://juejin.cn/post/7717555238781616155</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>建立 AI 自验证闭环：CC Stop Hook、codex review 与 AGY 本地验证循环实战</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202095208923171">https://juejin.cn/post/7717202095208923171</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>危险写操作交给异步工具循环前：审批存储闸门与未满足条件清单</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796735">https://developer.aliyun.com/article/1796735</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>Spring AI 记忆总丢？Advisor 链来治</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1796667">https://developer.aliyun.com/article/1796667</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

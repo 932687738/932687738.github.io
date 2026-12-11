@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-10 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-10</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-10</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 10 日可核验的官方增量，集中在「主动型工作 Agent 走出预览、编码 Agent 把多步工具调用改写成程序执行，以及语音转写与安全治理各自给出可核对的新口径」——Anthropic 宣布 Claude Duet 结束 research preview、取消候补名单，向 150 多个国家的 Pro&#x2F;Max&#x2F;Ultra&#x2F;Team 开放；GitHub Copilot 在 CLI、App、VS Code 与 SDK 中以 public preview 提供 programmatic tool calling，并把图像生成推到 GA；Google DeepMind 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1；Claude Code 2.1.341、OpenClaw 2026.12.7、Langfuse v4.96.0&#x2F;v4.97.0、LangGraph 1.3.1 与 langchain-core 1.9.3 进入上海 12 月 10 日窗口；英国 AISI 发布三份前沿 AI 自愿技术最佳实践草案。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文与政策</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>主动型 Agent（Duet）从候补走向更大范围可用，并把「询问频率、浏览器接管、动作分类器」写成可核对的行为变化；编码 Agent 开始让模型写一段受限 JavaScript 串起多次工具调用，减少往返与 token；语音模型按流式&#x2F;批处理拆分；治理侧由监管机构给出自愿草案，而非新的强制规则</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Duet 的确认次数下降约三分之一、常驻规则与浏览器接管；Copilot <code>run_program</code> 的受限运行环境与默认关闭；Gemini Transcribe 的 1,000 个自定义词与 8 小时批处理；Claude Code 2.1.341 的 <code>customHeadersHelper</code> 与 managed 默认模式修复；Langfuse AI Gateway 虚拟模型的 fallback 与加权路由；AISI 三原则</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Claude Code</strong> v2.1.341 Published 2026-12-09T20:25:55Z（上海 2026-12-10 04:25），写入本日；v2.1.345 已进入上海 12 月 11 日，不写入本日。<strong>Codex</strong> 本日仅有 rust-v0.177.0-alpha.* 预发布，最近稳定版仍为 12-09 的 rust-v0.175.0。<strong>OpenClaw</strong> 稳定版 2026.12.7 Published 2026-12-09T23:57:15Z（上海 07:57）；2026.12.8 已进入上海 12 月 11 日。<strong>Hermes</strong> 本日仅有 canary 预发布，稳定版仍为 12-08 的 v1.0.0。<strong>Spring AI</strong> 最近稳定版仍为 11-20 的 v2.1.0；<strong>Spring Alibaba AI</strong> 最近仍为 11-29 的 v2.1.0.1。<strong>Langfuse</strong> v4.96.0（上海 18:14）与 v4.97.0（上海 23:03）。<strong>LangChain</strong> langchain-core&#x3D;&#x3D;1.9.3（上海 03:30）；langchain 1.6.0 已进入上海 12 月 11 日。<strong>LangGraph</strong> 1.3.1（上海 09:28）与 sdk 0.4.15（上海 08:54）。<strong>Code Graph</strong> colbymchenry&#x2F;codegraph 最近仍为 11-30 的 v1.6.7，codegraph-ai&#x2F;codegraph 最近为 10-06 的 v0.21.0。<strong>Loop Engineering</strong> cobusgreyling&#x2F;loop-engineering 最近仍为 07-20 的 v1.6.0，无独立脚手架发版。<strong>skills</strong> OWASP Agentic Skills Top 10 与 Adversa AI 于 12-10 启动 Agent Skill 安全 CTF，属社区活动，不是官方市场发版</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>主动型 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Work has a new rhythm with Claude Duet</a></td>
+<td>2026-12-10</td>
+<td>官方发布</td>
+<td>Claude Duet 结束 research preview，取消候补名单，向 150 多个国家的 Pro、Max、Ultra、Team 开放，EEA、英国、瑞士后续开放。Duet 是独立应用，定时检查邮件、日历等已连接工具并主动接手任务；默认运行 Claude Opus 5.5；据 Anthropic 介绍，相比预览期在邮件、日历、文档类工作前询问的次数减少约三分之一，用户可设置常驻规则，支付和删除等高风险动作仍需批准；用户可观看并接管其云端浏览器</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">Programmatic tool calling in GitHub Copilot</a></td>
+<td>2026-12-10</td>
+<td>官方发布</td>
+<td>public preview，默认关闭。模型可以写一段短 JavaScript，由 Copilot 通过 <code>run_program</code> 执行，用于串联有依赖的调用、循环、过滤大输出并只返回最终结果，减少模型往返和上下文噪声。程序在 Copilot 运行时内置的受限 JS 环境中本地运行，不能直接访问文件系统、网络或 shell；每次调用仍经过权限提示、hooks 与沙箱设置。支持 Copilot CLI v1.0.123+、Copilot app v1.7.0+、VS Code v1.150.0+、Copilot SDK v2.0.11+</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/">Image generation in GitHub Copilot is generally available</a></td>
+<td>2026-12-10</td>
+<td>官方发布</td>
+<td>在对话中描述所需图片即可生成文件并保存到项目，可在同一对话中继续修改，可选显示 “Made with AI” 水印。使用 GPT Image 2.5 Flare；面向 Copilot Pro&#x2F;Pro+&#x2F;Business&#x2F;Enterprise；图像生成单独计费并计入 AI credits</td>
+</tr>
+<tr>
+<td>语音模型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Accurate, robust transcription for real-world audio</a></td>
+<td>2026-12-10</td>
+<td>官方发布</td>
+<td>Gemini Transcribe Live 1 面向实时流式语音 Agent 与 8kHz 电话线路，支持 88 种语言；Gemini Transcribe 1 面向最长 8 小时的录音，提供词级时间戳，15 分钟以内录音可区分最多 8 位说话人。两者都支持最多 1,000 个自定义词。开发者可在 Gemini API 与 Google AI Studio 使用</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341">Claude Code v2.1.341</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T20:25:55Z（上海 04:25）。新增 <code>customHeadersHelper</code>，可用命令为模型请求附加 HTTP 头，适合需要短期令牌的网关；修复 managed&#x2F;user settings 顶层 <code>&quot;defaultMode&quot;: &quot;default&quot;</code> 时会话以 auto mode 启动的问题；修复关闭遥测时 claude.ai 插件与 skills 不同步、定时任务重复运行、后台会话重启后重复首条提示等问题</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.7">OpenClaw 2026.12.7</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T23:57:15Z（上海 07:57）。补丁版本，178 个 PR、50 位贡献者，聚焦更新、消息、模型与自动化的可靠性，以及安全、Web UI、插件和原生应用修复；同时改进 Google AI Ultra 与 Gemini 订阅在 OpenClaw 中的登录和额度耗尽处理。Control UI Stop 不再删除 Gateway 已排队的后续消息，除非显式 <code>clearQueued</code></td>
+</tr>
+<tr>
+<td>LLM 可观测</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.96.0">Langfuse v4.96.0</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-10T10:14:50Z（上海 18:14）。AI Gateway 增加虚拟模型，支持 fallback 步骤和基于 session 的加权路由；trace transcript 最大字符数可配置；OTLP bytesValue 属性在 TS 与原生摄取中解包；Topics 聚类命名与 refit 稳定性改进</td>
+</tr>
+<tr>
+<td>LLM 可观测</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.97.0">Langfuse v4.97.0</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-10T15:03:32Z（上海 23:03）。Topics 最大输入字符提升到 800k 并跟踪上下文溢出；新增 MCP benchmark run（Harbor）；AI Gateway 去掉 beta 标记；批量导出可选行数上限；Vertex AI 默认模型列表加入 Gemini 4</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.1">LangGraph 1.3.1</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-10T01:28:12Z（上海 09:28）。避免复制已标记的消息写入，跨 superstep 维护消息 ID 索引，并固定 langchain-core 1.9 下的消息 ID 行为</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3">langchain-core 1.9.3</a></td>
+<td>2026-12-10</td>
+<td>开源发布</td>
+<td>Published 2026-12-09T19:30:08Z（上海 03:30）。流结束但没有 finish 信号时抛出 <code>IncompleteStreamError</code>；取消的 <code>agenerate</code> 保留 cancel 消息；模型输入接受单条消息</td>
+</tr>
+<tr>
+<td>政策与标准</td>
+<td><a target="_blank" rel="noopener" href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">UK drives global conversation on AI safety as AISI sets out best practice</a></td>
+<td>2026-12-10</td>
+<td>政策标准</td>
+<td>英国 AI Security Institute 发布三份前沿 AI 开发自愿技术最佳实践的首版草案，围绕三条原则：知道 AI 出错并能介入、对 AI 发展速度保持透明、检查并记录风险。草案不具约束力，面向 G20 前的国际讨论</td>
+</tr>
+<tr>
+<td>基础设施与透明度</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">How much water and electricity does AI use?</a></td>
+<td>2026-12-09（相邻日期&#x2F;中国时间窗口传播）</td>
+<td>官方发布</td>
+<td>OpenAI 基于 2026 年 7 月真实请求估算：典型 ChatGPT&#x2F;Codex 请求的推理用电中位数 0.33 Wh、平均 2.9 Wh；数据中心直接用水中位数 0.002 mL。3 月到 7 月平均每请求用电下降 27%、直接用水下降 49%。官方页面标注 12 月 9 日，12 月 10 日被广泛转述</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>程序化工具调用</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">Copilot programmatic tool calling</a></td>
+<td><code>run_program</code>；受限 JS 环境；默认关闭与各端开启方式</td>
+<td>多步工具调用往返多、上下文膨胀的 Agent 使用者</td>
+</tr>
+<tr>
+<td>主动 Agent 行为边界</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Claude Duet 结束预览</a></td>
+<td>确认频率；常驻规则；动作分类器；浏览器接管</td>
+<td>评估常驻工作 Agent 权限与审批设计的团队</td>
+</tr>
+<tr>
+<td>语音 Agent 选型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Gemini Transcribe 1</a></td>
+<td>流式 vs 批处理；自定义词；多说话人</td>
+<td>做客服电话、会议转写、字幕的研发</td>
+</tr>
+<tr>
+<td>网关鉴权</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341">Claude Code 2.1.341</a></td>
+<td><code>customHeadersHelper</code> 动态请求头</td>
+<td>通过自建网关接入 Claude Code 的平台团队</td>
+</tr>
+<tr>
+<td>模型路由</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.96.0">Langfuse v4.96.0</a></td>
+<td>虚拟模型；fallback；session 加权路由</td>
+<td>需要在网关层做模型降级与分流的团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当天工程侧增量主要是「工具调用的执行方式」（程序化调用）、「主动 Agent 的审批与接管」，以及可观测&#x2F;网关的路由能力；框架本身以小版本修复为主。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>工具调用编排</td>
+<td>Copilot 允许模型写受限程序串联多次工具调用</td>
+<td>可预测的多步流程可以放到受限执行环境里，减少模型往返；权限仍按每次调用检查</td>
+</tr>
+<tr>
+<td>主动 Agent</td>
+<td>Duet 降低确认频率，同时保留高风险动作审批与浏览器接管</td>
+<td>减少打扰不等于取消审批；按动作风险分级设置常驻规则</td>
+</tr>
+<tr>
+<td>流式可靠性</td>
+<td>langchain-core 1.9.3 在缺少 finish 信号时抛错；LangGraph 1.3.1 优化消息写入</td>
+<td>流式消费端要显式处理不完整流，避免把截断结果当完整输出</td>
+</tr>
+<tr>
+<td>网关与可观测</td>
+<td>Langfuse 虚拟模型支持 fallback 与加权路由，AI Gateway 去掉 beta 标记</td>
+<td>模型降级策略可以收敛到网关配置，而不是散落在业务代码里</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>无 cobusgreyling&#x2F;loop-engineering 脚手架发版</td>
+<td>不要把 Harness&#x2F;自验证类中文实践文记成 loop-engineering 官方更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">Claude Duet 结束预览</a></td>
+<td>主动型工作 Agent 的官方产品口径与行为变化</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">Copilot programmatic tool calling</a></td>
+<td>工具调用从逐次往返转向程序化执行的工程细节</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Gemini Transcribe 1</a></td>
+<td>流式与批处理转写的能力边界</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">英国 AISI 最佳实践草案</a></td>
+<td>前沿 AI 自愿治理的三原则</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341">Claude Code 2.1.341</a></td>
+<td>网关动态请求头与 managed 设置修复</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">OpenAI 用水用电估算</a></td>
+<td>单次请求资源消耗的官方口径与局限</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-10 00:00:00 到 2026-12-10 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：claude.com, blog.github.com, blog.google, github.com, gov.uk, openai.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Work has a new rhythm with Claude Duet</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/resources/articles/claude-duet-waitlist-lifted">https://claude.com/resources/articles/claude-duet-waitlist-lifted</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Claude Duet is out of research preview（changelog）</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://claude.com/changelog/claude-duet-out-of-research-preview">https://claude.com/changelog/claude-duet-out-of-research-preview</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Programmatic tool calling in GitHub Copilot</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Image generation in GitHub Copilot is generally available</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/">https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Accurate, robust transcription for real-world audio</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.341</td>
+<td>2026-12-10（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.341">https://github.com/anthropics/claude-code/releases/tag/v2.1.341</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.7</td>
+<td>2026-12-10（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.7">https://github.com/openclaw/openclaw/releases/tag/v2026.12.7</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.96.0</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.96.0">https://github.com/langfuse/langfuse/releases/tag/v4.96.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.97.0</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.97.0">https://github.com/langfuse/langfuse/releases/tag/v4.97.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>LangGraph 1.3.1</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases/tag/1.3.1">https://github.com/langchain-ai/langgraph/releases/tag/1.3.1</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain-core 1.9.3</td>
+<td>2026-12-10（上海窗口）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3">https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>UK drives global conversation on AI safety as AISI sets out best practice</td>
+<td>2026-12-10</td>
+<td><a target="_blank" rel="noopener" href="https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice">https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>How much water and electricity does AI use?</td>
+<td>2026-12-09（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/">https://openai.com/index/how-much-water-and-electricity-does-ai-use/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
