@@ -2,6 +2,91 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-10
+
+### 今日总览
+
+**一句话结论**：12 月 10 日可核验的官方增量，集中在「主动型工作 Agent 走出预览、编码 Agent 把多步工具调用改写成程序执行，以及语音转写与安全治理各自给出可核对的新口径」——Anthropic 宣布 Claude Duet 结束 research preview、取消候补名单，向 150 多个国家的 Pro/Max/Ultra/Team 开放；GitHub Copilot 在 CLI、App、VS Code 与 SDK 中以 public preview 提供 programmatic tool calling，并把图像生成推到 GA；Google DeepMind 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1；Claude Code 2.1.341、OpenClaw 2026.12.7、Langfuse v4.96.0/v4.97.0、LangGraph 1.3.1 与 langchain-core 1.9.3 进入上海 12 月 10 日窗口；英国 AISI 发布三份前沿 AI 自愿技术最佳实践草案。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 主动型 Agent（Duet）从候补走向更大范围可用，并把「询问频率、浏览器接管、动作分类器」写成可核对的行为变化；编码 Agent 开始让模型写一段受限 JavaScript 串起多次工具调用，减少往返与 token；语音模型按流式/批处理拆分；治理侧由监管机构给出自愿草案，而非新的强制规则 |
+| 可直接关注 | Duet 的确认次数下降约三分之一、常驻规则与浏览器接管；Copilot `run_program` 的受限运行环境与默认关闭；Gemini Transcribe 的 1,000 个自定义词与 8 小时批处理；Claude Code 2.1.341 的 `customHeadersHelper` 与 managed 默认模式修复；Langfuse AI Gateway 虚拟模型的 fallback 与加权路由；AISI 三原则 |
+| 专项检索结论 | **Claude Code** v2.1.341 Published 2026-12-09T20:25:55Z（上海 2026-12-10 04:25），写入本日；v2.1.345 已进入上海 12 月 11 日，不写入本日。**Codex** 本日仅有 rust-v0.177.0-alpha.* 预发布，最近稳定版仍为 12-09 的 rust-v0.175.0。**OpenClaw** 稳定版 2026.12.7 Published 2026-12-09T23:57:15Z（上海 07:57）；2026.12.8 已进入上海 12 月 11 日。**Hermes** 本日仅有 canary 预发布，稳定版仍为 12-08 的 v1.0.0。**Spring AI** 最近稳定版仍为 11-20 的 v2.1.0；**Spring Alibaba AI** 最近仍为 11-29 的 v2.1.0.1。**Langfuse** v4.96.0（上海 18:14）与 v4.97.0（上海 23:03）。**LangChain** langchain-core==1.9.3（上海 03:30）；langchain 1.6.0 已进入上海 12 月 11 日。**LangGraph** 1.3.1（上海 09:28）与 sdk 0.4.15（上海 08:54）。**Code Graph** colbymchenry/codegraph 最近仍为 11-30 的 v1.6.7，codegraph-ai/codegraph 最近为 10-06 的 v0.21.0。**Loop Engineering** cobusgreyling/loop-engineering 最近仍为 07-20 的 v1.6.0，无独立脚手架发版。**skills** OWASP Agentic Skills Top 10 与 Adversa AI 于 12-10 启动 Agent Skill 安全 CTF，属社区活动，不是官方市场发版 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 主动型 Agent | [Work has a new rhythm with Claude Duet](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | 2026-12-10 | 官方发布 | Claude Duet 结束 research preview，取消候补名单，向 150 多个国家的 Pro、Max、Ultra、Team 开放，EEA、英国、瑞士后续开放。Duet 是独立应用，定时检查邮件、日历等已连接工具并主动接手任务；默认运行 Claude Opus 5.5；据 Anthropic 介绍，相比预览期在邮件、日历、文档类工作前询问的次数减少约三分之一，用户可设置常驻规则，支付和删除等高风险动作仍需批准；用户可观看并接管其云端浏览器 |
+| AI 编程 | [Programmatic tool calling in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) | 2026-12-10 | 官方发布 | public preview，默认关闭。模型可以写一段短 JavaScript，由 Copilot 通过 `run_program` 执行，用于串联有依赖的调用、循环、过滤大输出并只返回最终结果，减少模型往返和上下文噪声。程序在 Copilot 运行时内置的受限 JS 环境中本地运行，不能直接访问文件系统、网络或 shell；每次调用仍经过权限提示、hooks 与沙箱设置。支持 Copilot CLI v1.0.123+、Copilot app v1.7.0+、VS Code v1.150.0+、Copilot SDK v2.0.11+ |
+| AI 编程 | [Image generation in GitHub Copilot is generally available](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) | 2026-12-10 | 官方发布 | 在对话中描述所需图片即可生成文件并保存到项目，可在同一对话中继续修改，可选显示 “Made with AI” 水印。使用 GPT Image 2.5 Flare；面向 Copilot Pro/Pro+/Business/Enterprise；图像生成单独计费并计入 AI credits |
+| 语音模型 | [Accurate, robust transcription for real-world audio](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) | 2026-12-10 | 官方发布 | Gemini Transcribe Live 1 面向实时流式语音 Agent 与 8kHz 电话线路，支持 88 种语言；Gemini Transcribe 1 面向最长 8 小时的录音，提供词级时间戳，15 分钟以内录音可区分最多 8 位说话人。两者都支持最多 1,000 个自定义词。开发者可在 Gemini API 与 Google AI Studio 使用 |
+| 编码 Agent | [Claude Code v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) | 2026-12-10 | 开源发布 | Published 2026-12-09T20:25:55Z（上海 04:25）。新增 `customHeadersHelper`，可用命令为模型请求附加 HTTP 头，适合需要短期令牌的网关；修复 managed/user settings 顶层 `"defaultMode": "default"` 时会话以 auto mode 启动的问题；修复关闭遥测时 claude.ai 插件与 skills 不同步、定时任务重复运行、后台会话重启后重复首条提示等问题 |
+| Agent 运行时 | [OpenClaw 2026.12.7](https://github.com/openclaw/openclaw/releases/tag/v2026.12.7) | 2026-12-10 | 开源发布 | Published 2026-12-09T23:57:15Z（上海 07:57）。补丁版本，178 个 PR、50 位贡献者，聚焦更新、消息、模型与自动化的可靠性，以及安全、Web UI、插件和原生应用修复；同时改进 Google AI Ultra 与 Gemini 订阅在 OpenClaw 中的登录和额度耗尽处理。Control UI Stop 不再删除 Gateway 已排队的后续消息，除非显式 `clearQueued` |
+| LLM 可观测 | [Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0) | 2026-12-10 | 开源发布 | Published 2026-12-10T10:14:50Z（上海 18:14）。AI Gateway 增加虚拟模型，支持 fallback 步骤和基于 session 的加权路由；trace transcript 最大字符数可配置；OTLP bytesValue 属性在 TS 与原生摄取中解包；Topics 聚类命名与 refit 稳定性改进 |
+| LLM 可观测 | [Langfuse v4.97.0](https://github.com/langfuse/langfuse/releases/tag/v4.97.0) | 2026-12-10 | 开源发布 | Published 2026-12-10T15:03:32Z（上海 23:03）。Topics 最大输入字符提升到 800k 并跟踪上下文溢出；新增 MCP benchmark run（Harbor）；AI Gateway 去掉 beta 标记；批量导出可选行数上限；Vertex AI 默认模型列表加入 Gemini 4 |
+| Agent 框架 | [LangGraph 1.3.1](https://github.com/langchain-ai/langgraph/releases/tag/1.3.1) | 2026-12-10 | 开源发布 | Published 2026-12-10T01:28:12Z（上海 09:28）。避免复制已标记的消息写入，跨 superstep 维护消息 ID 索引，并固定 langchain-core 1.9 下的消息 ID 行为 |
+| Agent 框架 | [langchain-core 1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3) | 2026-12-10 | 开源发布 | Published 2026-12-09T19:30:08Z（上海 03:30）。流结束但没有 finish 信号时抛出 `IncompleteStreamError`；取消的 `agenerate` 保留 cancel 消息；模型输入接受单条消息 |
+| 政策与标准 | [UK drives global conversation on AI safety as AISI sets out best practice](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice) | 2026-12-10 | 政策标准 | 英国 AI Security Institute 发布三份前沿 AI 开发自愿技术最佳实践的首版草案，围绕三条原则：知道 AI 出错并能介入、对 AI 发展速度保持透明、检查并记录风险。草案不具约束力，面向 G20 前的国际讨论 |
+| 基础设施与透明度 | [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) | 2026-12-09（相邻日期/中国时间窗口传播） | 官方发布 | OpenAI 基于 2026 年 7 月真实请求估算：典型 ChatGPT/Codex 请求的推理用电中位数 0.33 Wh、平均 2.9 Wh；数据中心直接用水中位数 0.002 mL。3 月到 7 月平均每请求用电下降 27%、直接用水下降 49%。官方页面标注 12 月 9 日，12 月 10 日被广泛转述 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 程序化工具调用 | [Copilot programmatic tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) | `run_program`；受限 JS 环境；默认关闭与各端开启方式 | 多步工具调用往返多、上下文膨胀的 Agent 使用者 |
+| 主动 Agent 行为边界 | [Claude Duet 结束预览](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | 确认频率；常驻规则；动作分类器；浏览器接管 | 评估常驻工作 Agent 权限与审批设计的团队 |
+| 语音 Agent 选型 | [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) | 流式 vs 批处理；自定义词；多说话人 | 做客服电话、会议转写、字幕的研发 |
+| 网关鉴权 | [Claude Code 2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) | `customHeadersHelper` 动态请求头 | 通过自建网关接入 Claude Code 的平台团队 |
+| 模型路由 | [Langfuse v4.96.0](https://github.com/langfuse/langfuse/releases/tag/v4.96.0) | 虚拟模型；fallback；session 加权路由 | 需要在网关层做模型降级与分流的团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：当天工程侧增量主要是「工具调用的执行方式」（程序化调用）、「主动 Agent 的审批与接管」，以及可观测/网关的路由能力；框架本身以小版本修复为主。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 工具调用编排 | Copilot 允许模型写受限程序串联多次工具调用 | 可预测的多步流程可以放到受限执行环境里，减少模型往返；权限仍按每次调用检查 |
+| 主动 Agent | Duet 降低确认频率，同时保留高风险动作审批与浏览器接管 | 减少打扰不等于取消审批；按动作风险分级设置常驻规则 |
+| 流式可靠性 | langchain-core 1.9.3 在缺少 finish 信号时抛错；LangGraph 1.3.1 优化消息写入 | 流式消费端要显式处理不完整流，避免把截断结果当完整输出 |
+| 网关与可观测 | Langfuse 虚拟模型支持 fallback 与加权路由，AI Gateway 去掉 beta 标记 | 模型降级策略可以收敛到网关配置，而不是散落在业务代码里 |
+| Loop Engineering | 无 cobusgreyling/loop-engineering 脚手架发版 | 不要把 Harness/自验证类中文实践文记成 loop-engineering 官方更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Claude Duet 结束预览](https://claude.com/resources/articles/claude-duet-waitlist-lifted) | 主动型工作 Agent 的官方产品口径与行为变化 |
+| 必读 | [Copilot programmatic tool calling](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) | 工具调用从逐次往返转向程序化执行的工程细节 |
+| 推荐 | [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) | 流式与批处理转写的能力边界 |
+| 推荐 | [英国 AISI 最佳实践草案](https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice) | 前沿 AI 自愿治理的三原则 |
+| 延伸 | [Claude Code 2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) | 网关动态请求头与 managed 设置修复 |
+| 延伸 | [OpenAI 用水用电估算](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) | 单次请求资源消耗的官方口径与局限 |
+
+### 来源清单
+
+- 检索范围：2026-12-10 00:00:00 到 2026-12-10 23:59:59（Asia/Shanghai）
+- 引用域名：claude.com, blog.github.com, blog.google, github.com, gov.uk, openai.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Work has a new rhythm with Claude Duet | 2026-12-10 | https://claude.com/resources/articles/claude-duet-waitlist-lifted |
+| 官方发布 | Claude Duet is out of research preview（changelog） | 2026-12-10 | https://claude.com/changelog/claude-duet-out-of-research-preview |
+| 官方发布 | Programmatic tool calling in GitHub Copilot | 2026-12-10 | https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/ |
+| 官方发布 | Image generation in GitHub Copilot is generally available | 2026-12-10 | https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/ |
+| 官方发布 | Accurate, robust transcription for real-world audio | 2026-12-10 | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ |
+| 开源发布 | Claude Code v2.1.341 | 2026-12-10（上海窗口） | https://github.com/anthropics/claude-code/releases/tag/v2.1.341 |
+| 开源发布 | OpenClaw 2026.12.7 | 2026-12-10（上海窗口） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.7 |
+| 开源发布 | Langfuse v4.96.0 | 2026-12-10 | https://github.com/langfuse/langfuse/releases/tag/v4.96.0 |
+| 开源发布 | Langfuse v4.97.0 | 2026-12-10 | https://github.com/langfuse/langfuse/releases/tag/v4.97.0 |
+| 开源发布 | LangGraph 1.3.1 | 2026-12-10 | https://github.com/langchain-ai/langgraph/releases/tag/1.3.1 |
+| 开源发布 | langchain-core 1.9.3 | 2026-12-10（上海窗口） | https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3 |
+| 政策标准 | UK drives global conversation on AI safety as AISI sets out best practice | 2026-12-10 | https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice |
+| 官方发布 | How much water and electricity does AI use? | 2026-12-09（相邻日期/中国时间窗口传播） | https://openai.com/index/how-much-water-and-electricity-does-ai-use/ |
+
 ## 2026-12-09
 
 ### 今日总览
