@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-11 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-11</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-11</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12 月 11 日固定来源里，没有发现大厂技术团队账号的专题新文；可核验的工程内容主要来自阿里云开发者社区的社区作者文章，集中在「Agent 的权限边界与执行状态判断」「AI 编码后的评审与交付瓶颈」「长耗时 AI 任务的异步化」，以及 UI 测试 Skill、MCP 采集出口排查等实践。阿里云开发者社区当天文章量大，但多数是双十二服务器&#x2F;Token Plan 促销、模型介绍与工具下载教程。掘金当天有 Langfuse&#x2F;LangSmith 选型与 LangGraph 链路追踪的个人文章，以及 DeepSeek Harness 系列教程，未见固定团队账号的专题新文。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里（阿里技术 &#x2F; 阿里云开发者社区 &#x2F; 中间件 &#x2F; 语雀）、腾讯（腾讯云+社区 &#x2F; AlloyTeam &#x2F; 大讲堂 &#x2F; Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX &#x2F; EFE &#x2F; 开发者中心）、美团技术团队、京东（科技开发者 &#x2F; 凹凸）、滴滴、网易传媒、360、有赞</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>社区讨论从「Agent 能不能做」转向「Agent 被授权做了什么、状态字段到底说明什么」；AI 写代码变快后，评审、验收与上下文沉淀成为瓶颈；长耗时生成任务被建议拆成提交与查询两个动作</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Agent 修改生产环境前的补丁核对与写权限回收；百炼 Agents API 中 Invocation <code>completed</code> 只代表投递；操作记录查询需按操作号核对归属；UI 测试 Skill 的「先侦察再执行」纪律</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td><strong>Langfuse</strong>：掘金个人文章《LangSmith vs Langfuse｜LLM 可观测平台选型权衡》（12-11 10:32），属选型对比，非 Langfuse 官方更新。<strong>LangChain&#x2F;LangGraph</strong>：掘金个人文章《LangGraph 多智能体链路追踪：一次配置，全链路可观测》（12-11 17:07），属个人实践。<strong>Code Graph</strong>：固定来源内未发现代码知识图谱专题新文。<strong>Spring Alibaba AI</strong>：固定来源内未发现 spring-ai-alibaba 专题新文。<strong>Loop Engineering</strong>：未发现 loop-engineering 专题新文；阿里云社区《AI 研发效能：写代码快了 10 倍，为什么交付没快起来？》讨论 Agent 长链路缺少中途验收与停止规则，属 Harness&#x2F;工程治理讨论</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队（最新文章为 12-10）、字节跳动技术博客（无可读日期列表）、百度 FEX&#x2F;EFE&#x2F;开发者中心、京东科技开发者&#x2F;凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；腾讯云+社区 12-11 可见内容以个人 RPA 自动化实践为主，未发现高价值团队专题新文；掘金 12-11 检索到的相关文章多为个人作者，未见大厂团队账号专题新文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 权限</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797345">从查日志到改生产，Agent 的权限该在哪里收住？</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>以运维 Agent 修复 CrashLoopBackOff 为例：值班人说「直接修」，执行层收到的却是一份具体补丁，补丁可能顺带改镜像或 ServiceAccount。建议 Agent 先说明改动方案并经确认，提交前核对最终补丁是否超出批准范围，提交后收回写权限、保留读权限观察结果</td>
+</tr>
+<tr>
+<td>Agent 状态</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797661">Agent 自动化任务显示 completed，为什么结果还没出来？从 Invocation 到 Turn 排查执行状态</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>指出百炼 Agents API（Beta）中 Invocation 的 status 是投递记录状态，<code>completed</code> 更接近「触发已送达」而非「Agent 已完成」（作者注明官方未逐值定义，属工程判断）。排查应沿 session_id 查 Session → Turn → Item；SSE 断线后重读状态，不依赖 Last-Event-ID</td>
+</tr>
+<tr>
+<td>Agent 操作记录</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797271">三组测试都通过了，AI 为什么还会把别人的工单号报给你？</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>用虚构客服建单场景说明：超时重试后查询「这个服务台建过哪些单」可能把别人的工单号当成自己的结果。三组测试都通过仍漏掉按操作号核对归属的情况，提示 Agent 查询执行结果时要绑定业务操作编号</td>
+</tr>
+<tr>
+<td>AI 研发效能</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797678">AI 研发效能：写代码快了 10 倍，为什么交付没快起来？</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>引用哈佛研究者对 655 家公司的追踪估算：引入 AI 后新增代码量涨 44%，完成事项数只多约 14%。归纳三个失控点：长链路缺少中途验收与停止规则、人工评审与验收成为瓶颈、上下文散落在个人与聊天记录中；建议把上下文做成团队共享、Agent 可读写的资产</td>
+</tr>
+<tr>
+<td>异步架构</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797336">AI 生成任务为什么不该用同步请求承载？一套可落地的异步架构实践</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>长耗时生成用同步 HTTP 承载时，任一层超时都可能诱发重复提交、重复扣费或结果覆盖。建议拆成提交接口（返回稳定任务标识）与状态查询&#x2F;事件通知，并先定义 CREATED、QUEUED、RUNNING、SUCCEEDED&#x2F;FAILED 及取消请求态与结果态的状态机</td>
+</tr>
+<tr>
+<td>Agent Skills</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797374">写一个让AI“先侦察再执行”的UI测试Skill：SKILL.md目录结构、定位优先级、自愈触发条件一次讲清</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>针对 AI 未看页面就猜选择器导致 UI 自动化脚本全部失败的问题，把「先看页面再动手、定位器按优先级选、失败按条件自愈」固化为 Claude Code Skill，并给出 SKILL.md、references 与脚本的目录结构</td>
+</tr>
+<tr>
+<td>MCP 运维</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797290">60 格「连不上」的来历：在云主机上自建 MCP 采集要先解决出口</a></td>
+<td>2026-12-11</td>
+<td>阿里云开发者社区</td>
+<td>分析云主机采集 MCP 服务连通性时「连不上」的来源：按服务聚集说明是采集机到服务的出口问题，按宿主聚集则是未安装对应 CLI。列出安全组出方向、NAT&#x2F;公网 IP、容器 DNS、代理与 TLS 拦截四个常见卡点及解析、连通、绕开缓存的预检步骤</td>
+</tr>
+<tr>
+<td>LLM 可观测</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717605446487375914">LangSmith vs Langfuse｜LLM 可观测平台选型权衡</a></td>
+<td>2026-12-11</td>
+<td>掘金（个人作者）</td>
+<td>对比 LangSmith 与 Langfuse 两类 LLM 可观测平台的选型权衡，可作为了解两者定位差异的参考；个人文章，非官方更新</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 权限收敛</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797345">Agent 的权限该在哪里收住？</a></td>
+<td>补丁范围核对；提交后收回写权限</td>
+<td>让 Agent 执行生产变更的运维与平台团队</td>
+</tr>
+<tr>
+<td>异步任务状态</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797661">Invocation 到 Turn 排查执行状态</a></td>
+<td>投递状态与执行状态分层</td>
+<td>接入百炼 Agents API 的后端开发者</td>
+</tr>
+<tr>
+<td>长任务异步化</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797336">AI 生成任务异步架构</a></td>
+<td>提交&#x2F;查询拆分；状态机；取消语义</td>
+<td>接入图像、视频等生成模型的业务后端</td>
+</tr>
+<tr>
+<td>Skill 固化流程</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797374">UI 测试 Skill</a></td>
+<td>先侦察再执行；定位优先级；自愈条件</td>
+<td>用 Claude Code 生成 UI 自动化脚本的测试与前端</td>
+</tr>
+<tr>
+<td>MCP 连通性</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797290">自建 MCP 采集出口排查</a></td>
+<td>失败聚集形态；出口四卡点</td>
+<td>在云主机上批量探测 MCP 服务的团队</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：当天固定来源的增量不在五个专项的框架发版，而在社区对 Agent 授权边界、状态语义与 AI 编码后交付瓶颈的工程讨论。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>权限边界</td>
+<td>生产变更前说明方案、提交前核对补丁范围、提交后收回写权限</td>
+<td>用户意图与实际执行内容之间要有独立校验</td>
+</tr>
+<tr>
+<td>状态语义</td>
+<td>Invocation <code>completed</code> 不等于任务完成，需下钻到 Turn 与 Item</td>
+<td>不要用单一状态字段代替整条调用链判断</td>
+</tr>
+<tr>
+<td>结果归属</td>
+<td>查询执行结果需按业务操作号核对</td>
+<td>超时重试场景下，按服务台或时间范围查询容易串单</td>
+</tr>
+<tr>
+<td>交付瓶颈</td>
+<td>AI 增加代码产出，但评审、验收与上下文成为瓶颈</td>
+<td>为 Agent 长链路设置中途验收与停止条件，沉淀共享上下文</td>
+</tr>
+<tr>
+<td>专项主题</td>
+<td>Langfuse、LangChain&#x2F;LangGraph 仅有掘金个人文章；Code Graph、Spring Alibaba AI、Loop Engineering 无固定来源内当日专题新文</td>
+<td>不把个人教程记成专项官方更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797345">从查日志到改生产，Agent 的权限该在哪里收住？</a></td>
+<td>把 Agent 生产变更的授权与核对步骤讲清楚</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797678">AI 研发效能：写代码快了 10 倍，为什么交付没快起来？</a></td>
+<td>AI 编码后评审与上下文瓶颈的数据与分析</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797661">Agent 自动化任务显示 completed，为什么结果还没出来？</a></td>
+<td>Agent 异步任务状态分层排查</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797336">AI 生成任务为什么不该用同步请求承载？</a></td>
+<td>长耗时任务的异步状态机设计</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797271">三组测试都通过了，AI 为什么还会把别人的工单号报给你？</a></td>
+<td>操作记录查询的归属核对</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797374">写一个让AI“先侦察再执行”的UI测试Skill</a></td>
+<td>用 Skill 固化执行纪律</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-11 00:00:00 到 2026-12-11 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里云开发者社区、掘金（个人作者）；其余清单内来源已检索但无可核验的团队级新增</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>从查日志到改生产，Agent 的权限该在哪里收住？</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797345">https://developer.aliyun.com/article/1797345</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>Agent 自动化任务显示 completed，为什么结果还没出来？从 Invocation 到 Turn 排查执行状态</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797661">https://developer.aliyun.com/article/1797661</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>三组测试都通过了，AI 为什么还会把别人的工单号报给你？</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797271">https://developer.aliyun.com/article/1797271</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>AI 研发效能：写代码快了 10 倍，为什么交付没快起来？</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797678">https://developer.aliyun.com/article/1797678</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>AI 生成任务为什么不该用同步请求承载？一套可落地的异步架构实践</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797336">https://developer.aliyun.com/article/1797336</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>写一个让AI“先侦察再执行”的UI测试Skill：SKILL.md目录结构、定位优先级、自愈触发条件一次讲清</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797374">https://developer.aliyun.com/article/1797374</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>60 格「连不上」的来历：在云主机上自建 MCP 采集要先解决出口</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1797290">https://developer.aliyun.com/article/1797290</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>LangSmith vs Langfuse｜LLM 可观测平台选型权衡</td>
+<td>2026-12-11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717605446487375914">https://juejin.cn/post/7717605446487375914</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

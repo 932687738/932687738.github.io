@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-12 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-12</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-12</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：今天四标签×双榜的 32 篇新文章，集中在「AI 编码之后如何评审与保持学习，后端回到消息事务、秒杀与数据架构等基础工程，前端反思 AI 生成代码与设计的质量，开发工具侧则关注性能定位、Agent 配置工程化与重试策略」——后端文章热榜榜首是 why技术 讨论 AI 编码下把 Code Review 转向评审 spec 文档；前端有复杂联动表单从 2000 行删到 300 行、线上白屏排查与前端监控；人工智能有 Agent 三种执行模式的选择、旁人打断语音 AI 的说话人提取方案，以及 AI 生成产品设计的「AI 味」分析；开发工具有 LoRA 数据加载瓶颈定位、MCP 懒加载代理与定时任务重试复盘。收藏热榜四个标签本轮都没有新 URL。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 数 32；跳过已见 88；详情成功 32；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>AI 编码相关热文从「怎么生成」转向「怎么评审、怎么验证、怎么保持工程判断」；后端热文以中间件、缓存、JVM、数据架构等基础主题的实战讲解为主；工具类热文强调按需启动、增量检查与失败时先判断是否该重试</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>spec&#x2F;tickets 文档作为评审对象；RocketMQ 5.x 事务回查的三态处理；ReAct &#x2F; Plan-and-Execute &#x2F; Reflexion 的选择依据；LoRA 训练的数据加载瓶颈定位；定时任务按失败类型决定是否重试</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717548407396532267">Code Review？还Review个球啊！</a></td>
+<td>why技术</td>
+<td>赞 17 &#x2F; 藏 8 &#x2F; 阅 1777</td>
+<td>作者回顾团队全面使用 AI 编码后，逐行评审 AI 代码既耗时、又容易被规范漂亮的代码放松警惕，于是把评审重点从代码转到编码前的 spec 文档和 tickets 文档：spec 相当于施工图纸、唯一真相源，tickets 是实施路径。复杂需求拆成原子需求、各自对应一个 spec；即使只改几行代码也让 AI 同步修正 spec，保证文档与代码一致。作者也区分了需求没对齐与执行出错两类问题，后者要靠验证机制，并提醒按风险等级分配评审成本。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717548407396532267">https://juejin.cn/post/7717548407396532267</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717510365617635363">微软面试题：100个囚徒1个灯泡，没有任何通信，怎么确定所有人都来过？</a></td>
+<td>Fox爱分享</td>
+<td>赞 3 &#x2F; 藏 4 &#x2F; 阅 327</td>
+<td>讲解经典面试题「100 个囚徒与一盏灯」：囚徒事先约定一人作为计数者，其他人一生只开一次灯，计数者看到灯亮就关灯并计数，计到 99 即可宣布所有人都来过。文章从 2 人、3 人情形推演到 100 人，讨论等待时长、灯的初始状态，并把灯泡类比为容量为 1 的信号缓冲，映射到分布式系统中的约束设计。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717510365617635363">https://juejin.cn/post/7717510365617635363</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717195211491590182">选错语言重写半年：Rust 还是 Go ？</a></td>
+<td>RockByte</td>
+<td>赞 1 &#x2F; 藏 2 &#x2F; 阅 268</td>
+<td>不从阵营出发，而是用五个问题判断项目适合 Rust 还是 Go：内存控制的重要性、交付速度、并发处理方式、业务类型和团队画像，并给出打分方法。文中对照 Go 1.27 与 Rust 1.100 的发布说明，例如 Go 1.26 默认启用 Green Tea 垃圾回收器，也讨论两种语言在同一系统中分工共存的可能。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717195211491590182">https://juejin.cn/post/7717195211491590182</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717105756041052202">从数据仓库到 AI 湖仓：数仓、数据湖、湖仓一体、流批一体的演进、技术栈与实战指南</a></td>
+<td>Cosolar</td>
+<td>赞 4 &#x2F; 藏 4 &#x2F; 阅 210</td>
+<td>指出数仓、数据湖、湖仓一体、流批一体不在同一维度：前两者是数据管理范式，湖仓一体是融合方案，流批一体是计算范式的统一，可以与存储选型正交组合。文章梳理从 1990 年代数仓、Hadoop 数据湖、Lambda&#x2F;Kappa 架构到 AI 湖仓的演进，并介绍表格式、计算引擎、OLAP 加速与 Kafka 等技术栈的核心机制与生产坑点。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717105756041052202">https://juejin.cn/post/7717105756041052202</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715365712674553865">基于 Redis 的秒杀系统架构设计方案</a></td>
+<td>想不到一个好的ID</td>
+<td>赞 3 &#x2F; 藏 8 &#x2F; 阅 221</td>
+<td>面向短时极高并发、库存刚性约束的秒杀场景，给出基于 Redis 的分层架构：活动前预热与开关、请求链路中的分层削峰与原子扣减、活动后的对账与库存回补。文章还设计 Redis 数据结构，并用前端答题、令牌、去重、限流、黑名单等分层拦截黄牛与刷单流量。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715365712674553865">https://juejin.cn/post/7715365712674553865</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716179197349576758">Java 和 Lua 的完美结合：实现 Java 程序的动态扩展和脚本自动升级</a></td>
+<td>皮皮林551</td>
+<td>赞 1 &#x2F; 藏 4 &#x2F; 阅 207</td>
+<td>介绍 Java 与 Lua 互相调用的两种方式：在 Java 中通过 LuaJ（Java 实现的 Lua 解释器，含编译器、Lua 虚拟机与 Java 桥接）执行 Lua 脚本，实现动态扩展与脚本自动升级；在 Lua 中通过 LuaJava 访问 Java 对象和方法，以弥补两者各自的不足。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716179197349576758">https://juejin.cn/post/7716179197349576758</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715673873266196506">一行 a+b，JVM 到底做了什么？在浏览器里单步看完</a></td>
+<td>金銀銅鐵</td>
+<td>赞 0 &#x2F; 藏 2 &#x2F; 阅 237</td>
+<td>系列第一篇的零安装动手版：在浏览器中单步执行 <code>SimpleAdder.add</code> 的四条字节码指令，观察局部变量表和操作数栈的变化，并演示方法调用与返回。页面用 JavaScript 按字节码清单模拟栈帧行为，是教学演示而非真正的 JVM 实现。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715673873266196506">https://juejin.cn/post/7715673873266196506</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715617015918870563">钱扣了，消息却没了：RocketMQ 5.x 事务回查状态到底该放哪？</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞 0 &#x2F; 藏 4 &#x2F; 阅 185</td>
+<td>从两次事务消息丢失事故出发，说明事务回查与本地事务天然并发：回查先于本地事务提交到达时，查不到订单不代表已回滚，应返回 UNKNOWN 而不是 ROLLBACK。推荐把事务状态落库，用一张表同时承担事务状态与 Outbox 职责，Checker 保持无状态、只读并做三态翻译，配合 Relay 兜底补偿，适合使用 RocketMQ 事务消息或从 4.x 升级到 5.x 的团队。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715617015918870563">https://juejin.cn/post/7715617015918870563</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489609728">从零搭建并加固个人博客：阿里云轻量服务器 + Hexo + Nginx 全流程实战</a></td>
+<td>webaserker</td>
+<td>赞 0 &#x2F; 藏 3 &#x2F; 阅 187</td>
+<td>记录把 Hexo 博客从 GitHub Pages 迁到阿里云轻量服务器并用 Nginx 托管的全过程，包括域名备案、apt 锁、Node 版本与 npm 源等坑，以及隐藏版本号、安全响应头、SSH 密钥登录等加固。作者特别说明 <code>uname -r</code> 不能判断内核补丁是否到位，应核对软件包版本，并给出五条交叉验证方法。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489609728">https://juejin.cn/post/7715391159489609728</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716753843430326315">如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？</a></td>
+<td>Mh</td>
+<td>赞 5 &#x2F; 藏 14 &#x2F; 阅 468</td>
+<td>作者观察公司开通 Codex 后团队从热衷 AI 编程到习以为常的变化，并以缺少代码评审、角色边界模糊放大问题的事例反思：AI 能提高效率但不能替代工程责任，应把 AI 当放大器而非答案。结论是手写代码与 AI 编程不是二选一，理解问题、判断方案、对质量负责和持续学习的能力仍然重要。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716753843430326315">https://juejin.cn/post/7716753843430326315</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716699532089032730">从零做一个 Vue 组件库（带文档站）</a></td>
+<td>CinseYoung</td>
+<td>赞 4 &#x2F; 藏 6 &#x2F; 阅 370</td>
+<td>针对团队中同一组件被重复实现、复制粘贴分发导致修复困难的问题，给出从零构建 Vue 组件库及文档站的 13 步流程。内容包括判断是否需要组件库、三层结构与目录规划、组件编写、打包发布为标准 ES 模块并附类型声明与编译后的 CSS，以及示例与 CI 保护。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716699532089032730">https://juejin.cn/post/7716699532089032730</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716497307302428712">我让 3 个 AI 写涨薪申请，好通过的版本少要了 1K</a></td>
+<td>kyriewen</td>
+<td>赞 1 &#x2F; 藏 1 &#x2F; 阅 458</td>
+<td>作者用虚构的三年前端画像，让 3 个 AI 撰写涨薪申请，逐句审查后发现共踩了 12 个雷，其中最容易获批的版本主动把诉求从 21K 降到 20K。文章指出申请实际是写给主管和审批人两方看的，AI 稿多在证明过去而没有回答后续价值，修改后仍可能编造数字，并给出可直接改写的句式与沟通时机建议。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716497307302428712">https://juejin.cn/post/7716497307302428712</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716829206076489747">30个字段的联动表单，AI写了2000行Bug，我删到300行才跑通</a></td>
+<td>涛涛ing</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 348</td>
+<td>作者用 AI 生成 30 多个字段的联动表单，得到近 2000 行代码，测试首日提出 15 个 Bug。问题包括受控组件重复渲染、异步校验闪烁和层层嵌套的 <code>useEffect</code>。重构时改用 React Hook Form 管理状态、用 Schema 驱动校验、用 <code>watch</code> 精确收集依赖，代码降到约 300 行，作者认为复杂交互仍需人来做架构设计。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716829206076489747">https://juejin.cn/post/7716829206076489747</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716175879227424778">ew-color-picker 2.0.27 发布：一次交互一个事件、可搜索的色板，以及完整的多语言支持</a></td>
+<td>夕水</td>
+<td>赞 3 &#x2F; 藏 2 &#x2F; 阅 305</td>
+<td>介绍颜色选择器 ew-color-picker 2.0.27：新增 <code>changeComplete</code> 事件，把一次完整交互结束合并为一个事件；色板支持搜索、分组、最近使用和渐变预设；9 个插件的文案接入多语言，支持 <code>locale</code>、<code>messages</code> 与自定义语言包；<code>isClickOutside</code> 支持函数形式。文章附可直接通过 CDN 引入运行的示例。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716175879227424778">https://juejin.cn/post/7716175879227424778</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717177930342662185">本地死活复现不了的线上 Bug，让我扒开了前端监控的底裤</a></td>
+<td>涛涛ing</td>
+<td>赞 4 &#x2F; 藏 1 &#x2F; 阅 302</td>
+<td>从一次线上后台白屏事故讲起：报错为读取 undefined 的 <code>length</code>，本地无法复现。作者追踪后归纳原因包括弱网导致接口返回空数据、AI 生成代码缺少兜底，以及用户环境差异。改进措施包括重写 SourceMap 上传流水线、强制接口兜底，以及补充业务上下文的「黑匣子」记录，强调为弱网和低内存场景留退路。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717177930342662185">https://juejin.cn/post/7717177930342662185</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716851878013796386">用 AI 在小程序里面做了个积分抽奖，奖池里有 666 元大红包</a></td>
+<td>好市民_</td>
+<td>赞 1 &#x2F; 藏 1 &#x2F; 阅 331</td>
+<td>作者为自己的排行榜小程序增加积分与抽奖，用即时回报解决公开榜单冷启动时没人记录的问题：记录公开榜和观看激励视频可获得积分，每日有上限。文章介绍奖池格子与库存、上线前的收支测算、抽奖接口的并发与幂等、通过微信商家转账发放红包的状态机，以及中奖播报中用 <code>codePointAt</code> 处理 emoji 昵称脱敏。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716851878013796386">https://juejin.cn/post/7716851878013796386</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716498203596652586">为什么你用 AI 开发的产品，总是一眼就能被看出来</a></td>
+<td>神鹰手哥_起飞版</td>
+<td>赞 9 &#x2F; 藏 6 &#x2F; 阅 556</td>
+<td>分析 AI 生成页面「一眼 AI」的特征不在配色，而在元素等权重堆满、缺少取舍，并归纳若干「没有」。文章借《Don’t Make Me Think》说明用户是扫读页面的，好设计需要设计者自己承担信息排序；通过同一页面、五种指令、两个模型的对照实验，讨论删减幅度与视觉一致性因模型而异，需要可验证的检查或设计令牌约束。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716498203596652586">https://juejin.cn/post/7716498203596652586</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779586594">让 AI 只听你说话：防旁人打断实战</a></td>
+<td>mr_g</td>
+<td>赞 2 &#x2F; 藏 1 &#x2F; 阅 611</td>
+<td>针对全双工语音 AI 的打断判定只依赖 VAD、无法区分主叫与旁人说话的问题，分析声纹验证路线的两个缺陷：ONNX AveragePool 的 ceil_mode 语义差异，以及短窗嵌入的统计退化，并指出重叠语音是该路线的上限。文章主张用目标说话人提取（TSE）重建主叫语音，介绍 VoxLock 结构、经真实电话链路的评测方法、20ms 帧节拍下的 CPU 实时推理，以及推理异常时直通的降级策略，案例来自开源项目 SmartCall 2.1。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779586594">https://juejin.cn/post/7716606322779586594</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496930676244521">🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍</a></td>
+<td>Sailing</td>
+<td>赞 5 &#x2F; 藏 6 &#x2F; 阅 426</td>
+<td>通过一个 Agent 生成季度经营分析报告时跑了 23 步、Token 消耗翻四倍的案例，对比三种 Agent 执行模式：ReAct 边执行边观察，灵活但容易绕远；Plan-and-Execute 先规划再执行，适合步骤明确的任务，但计划出错或中途变更时难以继续；Reflexion 在失败后根据反馈反思改进，但额外评估与重试会增加成本。作者建议按任务是否动态、步骤是否明确、结果是否可评估来选择，不要把所有模式都叠加。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496930676244521">https://juejin.cn/post/7716496930676244521</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202523476606976">用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱&#x2F;Hooks 定制与避坑实战手册</a></td>
+<td>蝎子莱莱爱打怪</td>
+<td>赞 4 &#x2F; 藏 2 &#x2F; 阅 515</td>
+<td>面向考虑从 Claude Code 转向 Google Antigravity 的开发者，介绍 Antigravity 的 App、<code>agy</code> CLI 与 IDE 等形态、安装认证与套餐，以及 <code>/model</code>、<code>/effort</code> 等命令。文章整理 Gemini 4 各版本的定位与适用场景，并讲解沙箱、Hooks 定制和 <code>/goal</code> 目标模式等实践与避坑点。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202523476606976">https://juejin.cn/post/7717202523476606976</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717120272349265946">我笔记本的 RTX 4070 解锁后，性能翻倍了！</a></td>
+<td>智码星</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 425</td>
+<td>作者在笔记本 RTX 4070 Laptop 上，于系统启动前运行 U 盘中的 EFI 程序后，FP16 矩阵乘从 46.4 提升到 75.2 TFLOPS，BF16、TF32、FP8 也接近翻倍，INT8、FP32、显存带宽不变。文章解释 GeForce 在部分 AI 常用计算路径上默认限制 Tensor Core 速率，并说明制作启动盘的步骤、解锁的边界，以及每次开机都需重新执行。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717120272349265946">https://juejin.cn/post/7717120272349265946</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715701351158398985">不登录、不上传、不订阅：我开源了一个跑在自己电脑上的 AI 办公工作台</a></td>
+<td>Wellijohn</td>
+<td>赞 3 &#x2F; 藏 1 &#x2F; 阅 408</td>
+<td>作者介绍自己开源的本地优先桌面应用 AI Mate（Apache 2.0，v1.6.5，支持 macOS 与 Windows）：无需登录和后端，数据不出本机。功能包括在一个输入框切换多家模型、由 Agent 直接生成 Office 等文件、录音生成会议纪要、文生视频，以及工作流、定时任务与 MCP。文章也记录了踩坑，并说明当前为未签名预览版，需要自行评估安装风险。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715701351158398985">https://juejin.cn/post/7715701351158398985</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717519268204691494">刚刚，Gemini 上线 Nano Banana 3，太带劲了。</a></td>
+<td>沉默王二</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 418</td>
+<td>作者实测 Gemini 桌面版中升级到 Nano Banana 3 的生图能力，介绍对象隔离（选中局部修改）、图层拆分和原生透明背景三项升级，并展示局部替换文字等案例。文章也讨论模型能力提升的原因，如先画草稿再出成品、让生图模型理解图像，并附跑分与定价信息，夹带作者对各家模型的主观评价。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717519268204691494">https://juejin.cn/post/7717519268204691494</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715746128234414114">生产性摩擦：当智能体写代码时仍要保持学习</a></td>
+<td>掘金安东尼</td>
+<td>赞 2 &#x2F; 藏 2 &#x2F; 阅 385</td>
+<td>译介文章讨论：AI 让构建软件更容易，却让评估更难，初级到资深工程师原本在亲手实现系统的过程中形成工程判断。文章提出「生产性摩擦」，即有意识地保留有助于学习的阻力，并给出几种模式：比较权衡备选方案、先预测再动手、讲清方案、信任但核实、核对依据、先做原型再比较。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715746128234414114">https://juejin.cn/post/7715746128234414114</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715389266349817907">DSH+LLM Wiki 个人知识库应用开发实战（二）——DeepSeek Harness 接入 LLM Wiki（实操篇）</a></td>
+<td>大模型真好玩</td>
+<td>赞 4 &#x2F; 藏 2 &#x2F; 阅 342</td>
+<td>系列第二篇实操：介绍如何让 DeepSeek Harness（DSH）自主安装 LLM Wiki，并驱动 <code>/wiki</code> 技能体系，以「人工智能知识库」为例走通 init、ingest、compile、query 全流程，说明 DSH 执行 LLM Wiki 操作的基本原理。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715389266349817907">https://juejin.cn/post/7715389266349817907</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390606894268459">在 RTX 3060 Laptop 上把 LoRA 训练从 14.49 秒&#x2F;步降到 1.44 秒&#x2F;步：一次数据加载瓶颈的定位过程</a></td>
+<td>言少情深</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 227</td>
+<td>记录在 RTX 3060 Laptop（6GB）上用 sd-scripts 训练 LoRA 时，把每步耗时从 14.49 秒降到 1.44 秒的定位过程。作者区分探针与正式训练等测量方法，逐一检验参数配置与 GPU 等待数据等假设，最后定位到数据加载瓶颈；文章还记录一处测量误差，并总结用参数敏感度判断瓶颈位置、用独立证据交叉验证等可迁移经验。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390606894268459">https://juejin.cn/post/7715390606894268459</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390924097208335">MCP 懒加载代理与 Chrome 会话标签组：按需拉起浏览器、容器与标签归组实战</a></td>
+<td>用户9609845792240</td>
+<td>赞 0 &#x2F; 藏 0 &#x2F; 阅 219</td>
+<td>针对 Antigravity CLI（<code>agy</code>）启动时即使不用也会拉起调试版 Chrome 或 Jira Docker 容器的问题，给出两段无第三方依赖的 Python stdio 懒加载代理，按需启动浏览器与容器，并预录只读工具 Schema 以避免冷启动。针对多会话共用一个调试 Chrome 导致标签混乱的问题，用 RPC 脚本和 Chrome MV3 扩展把每个会话打开的标签归入以会话命名的标签组。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390924097208335">https://juejin.cn/post/7715390924097208335</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716516494204780570">同一套 TypeScript 源码，怎么同时跑在 macOS 和 Windows 上</a></td>
+<td>Wellijohn</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 177</td>
+<td>介绍 AI Mate 桌面应用在 macOS 与 Windows 共用一套 TypeScript 源码的做法：只抽象业务需要感知差异、但不应了解细节的能力，最终收敛为六个方法。文章讨论沙箱执行在 macOS 用 Seatbelt、Windows 无等价物时的处理，以及 OCR、图片转码、Python 探测等平台差异，并给出抽象层的验收标准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716516494204780570">https://juejin.cn/post/7716516494204780570</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715514055364149283">从单机配置到跨机工程化：项目级极速门禁、三插件拆分与按需启停实战</a></td>
+<td>用户9609845792240</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 198</td>
+<td>作者把 Antigravity 配置从单机推广到开发机、无桌面 Linux 云主机和多个业务仓后，引入项目级质量门禁：只检查增量改动，博客仓实测 36ms，业务仓四项检查不到 0.9 秒，并分析 <code>Stop</code> Hook 连续触发死循环的原因。随后用探针确认行为，按运行环境把全局配置拆成三个原生插件，为旧终端保留过渡 shim，实现按需启停。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715514055364149283">https://juejin.cn/post/7715514055364149283</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716860704654508083">Claude Code 装不上？v2.1.337 安装配置保姆级教程 + 8 个报错排查</a></td>
+<td>你的上好佳丨</td>
+<td>赞 1 &#x2F; 藏 1 &#x2F; 阅 142</td>
+<td>整理 Claude Code 的安装与配置步骤，列出 Windows PowerShell、winget、原生安装器、npm、Homebrew 五种安装方式，以及安装前的前置检查。文章提醒 API 密钥与订阅的优先级容易导致多花钱，并汇总 8 类常见报错的排查方法；作者核对时最新正式版为 12 月 4 日发布的 v2.1.337，建议以 <code>claude --version</code> 实际输出为准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716860704654508083">https://juejin.cn/post/7716860704654508083</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717218765603717130">从 dbsyncer 到 DBDataSync：一个能把 23 种数据源玩明白的同步中间件</a></td>
+<td>SimonKing</td>
+<td>赞 1 &#x2F; 藏 2 &#x2F; 阅 129</td>
+<td>介绍开源数据同步中间件 DBDataSync（简称 dbs），它与 dbsyncer 有渊源，支持关系型、非关系型数据库、消息队列、文件、HTTP 等异构数据源之间的双向同步，覆盖全量迁移、增量实时同步、订正校验与监控告警。文章演示源码打包、Docker 部署，以及在 Web 控制台添加连接、配置同步任务和查看结果，并指出交互与发布流程仍有不足。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717218765603717130">https://juejin.cn/post/7717218765603717130</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716511949892943907">重试是最贵的默认值：我删掉九成重试分支</a></td>
+<td>青衫烟雨</td>
+<td>赞 0 &#x2F; 藏 1 &#x2F; 阅 149</td>
+<td>作者从一次重复发布事故出发，认为定时任务中最危险的是 catch 块里的重试：重试会带来风控、副作用和状态三笔成本，非幂等动作重试会造成重复写入。文章按「重试是否会让情况更糟」把失败分为瞬时、需要人工、逻辑错误和额度四类，要求熔断状态落盘，并给出当前参数：瞬时错误只重试一次、连续失败两次暂停等人、每天只跑一次。六周内重试从每天十几次降到两次，重复发布为零。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716511949892943907">https://juejin.cn/post/7716511949892943907</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：32</li>
+<li>因 <code>seen_urls</code> 跳过：88（只给数量；不要把已见文再展开成表行）</li>
+<li>同文多标签&#x2F;双榜出现：无（32 条新 URL 均只出现在各自一个文章热榜槽位）</li>
+<li>详情失败：0</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-12（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Code Review？还Review个球啊！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717548407396532267">https://juejin.cn/post/7717548407396532267</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>微软面试题：100个囚徒1个灯泡，没有任何通信，怎么确定所有人都来过？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717510365617635363">https://juejin.cn/post/7717510365617635363</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>选错语言重写半年：Rust 还是 Go ？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717195211491590182">https://juejin.cn/post/7717195211491590182</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>从数据仓库到 AI 湖仓：数仓、数据湖、湖仓一体、流批一体的演进、技术栈与实战指南</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717105756041052202">https://juejin.cn/post/7717105756041052202</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>基于 Redis 的秒杀系统架构设计方案</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715365712674553865">https://juejin.cn/post/7715365712674553865</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Java 和 Lua 的完美结合：实现 Java 程序的动态扩展和脚本自动升级</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716179197349576758">https://juejin.cn/post/7716179197349576758</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>一行 a+b，JVM 到底做了什么？在浏览器里单步看完</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715673873266196506">https://juejin.cn/post/7715673873266196506</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>钱扣了，消息却没了：RocketMQ 5.x 事务回查状态到底该放哪？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715617015918870563">https://juejin.cn/post/7715617015918870563</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>从零搭建并加固个人博客：阿里云轻量服务器 + Hexo + Nginx 全流程实战</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715391159489609728">https://juejin.cn/post/7715391159489609728</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716753843430326315">https://juejin.cn/post/7716753843430326315</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>从零做一个 Vue 组件库（带文档站）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716699532089032730">https://juejin.cn/post/7716699532089032730</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我让 3 个 AI 写涨薪申请，好通过的版本少要了 1K</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716497307302428712">https://juejin.cn/post/7716497307302428712</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>30个字段的联动表单，AI写了2000行Bug，我删到300行才跑通</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716829206076489747">https://juejin.cn/post/7716829206076489747</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>ew-color-picker 2.0.27 发布：一次交互一个事件、可搜索的色板，以及完整的多语言支持</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716175879227424778">https://juejin.cn/post/7716175879227424778</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>本地死活复现不了的线上 Bug，让我扒开了前端监控的底裤</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717177930342662185">https://juejin.cn/post/7717177930342662185</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>用 AI 在小程序里面做了个积分抽奖，奖池里有 666 元大红包</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716851878013796386">https://juejin.cn/post/7716851878013796386</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>为什么你用 AI 开发的产品，总是一眼就能被看出来</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716498203596652586">https://juejin.cn/post/7716498203596652586</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>让 AI 只听你说话：防旁人打断实战</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716606322779586594">https://juejin.cn/post/7716606322779586594</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>🔥🔥Agent 模式选对了吗！ReAct、Plan-and-Execute、Reflexion，选错了成本直接翻倍</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716496930676244521">https://juejin.cn/post/7716496930676244521</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱&#x2F;Hooks 定制与避坑实战手册</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717202523476606976">https://juejin.cn/post/7717202523476606976</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>我笔记本的 RTX 4070 解锁后，性能翻倍了！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717120272349265946">https://juejin.cn/post/7717120272349265946</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>不登录、不上传、不订阅：我开源了一个跑在自己电脑上的 AI 办公工作台</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715701351158398985">https://juejin.cn/post/7715701351158398985</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>刚刚，Gemini 上线 Nano Banana 3，太带劲了。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717519268204691494">https://juejin.cn/post/7717519268204691494</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>生产性摩擦：当智能体写代码时仍要保持学习</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715746128234414114">https://juejin.cn/post/7715746128234414114</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>DSH+LLM Wiki 个人知识库应用开发实战（二）——DeepSeek Harness 接入 LLM Wiki（实操篇）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715389266349817907">https://juejin.cn/post/7715389266349817907</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>在 RTX 3060 Laptop 上把 LoRA 训练从 14.49 秒&#x2F;步降到 1.44 秒&#x2F;步：一次数据加载瓶颈的定位过程</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390606894268459">https://juejin.cn/post/7715390606894268459</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>MCP 懒加载代理与 Chrome 会话标签组：按需拉起浏览器、容器与标签归组实战</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715390924097208335">https://juejin.cn/post/7715390924097208335</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>同一套 TypeScript 源码，怎么同时跑在 macOS 和 Windows 上</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716516494204780570">https://juejin.cn/post/7716516494204780570</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>从单机配置到跨机工程化：项目级极速门禁、三插件拆分与按需启停实战</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7715514055364149283">https://juejin.cn/post/7715514055364149283</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Claude Code 装不上？v2.1.337 安装配置保姆级教程 + 8 个报错排查</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716860704654508083">https://juejin.cn/post/7716860704654508083</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>从 dbsyncer 到 DBDataSync：一个能把 23 种数据源玩明白的同步中间件</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717218765603717130">https://juejin.cn/post/7717218765603717130</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>重试是最贵的默认值：我删掉九成重试分支</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7716511949892943907">https://juejin.cn/post/7716511949892943907</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
