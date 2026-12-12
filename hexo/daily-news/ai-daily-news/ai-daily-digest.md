@@ -2,6 +2,96 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-11
+
+### 今日总览
+
+**一句话结论**：12 月 11 日（上海时间）可核验的增量，集中在「编码与 Agent 工具链的密集小版本，以及 Agent 框架的工具检索与安全策略细化」——Claude Code v2.1.345 增加失败工作流恢复、cryptanalysis 场景的自动模型切换与多项 managed 安全设置；Codex 发布稳定版 rust-v0.177.0（另有 0.177.1、0.176.1 补丁）；OpenClaw 稳定版 2026.12.8 修复 Control UI 卡死与重连丢附件；Hermes Agent 发布 v1.0.1 与 v1.0.2；LangChain 1.6.0 围绕 tool search 增加多种加载方式，LangGraph 1.3.2 与 LangGraph JS 1.7.9 修复中断与 drain 的恢复问题；Hugging Face 发布多 Agent 通信的等预算评测文章与 hf-s3ream 大数据搬运工具。Anthropic 12 月 10 日发布的 Risk Report 更新在 12 月 11 日被广泛转述。OpenAI GPT-6.3 Astra 于美国时间 12 月 11 日发布，按上海时间已进入 12 月 12 日，不写入本日。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文与政策 |
+| 核心趋势 | 编码 Agent 的更新以可靠性、权限与企业登录为主，安全策略更多下沉到 managed settings；Agent 框架把「工具太多」问题交给 tool search（按需加载、按用户检索、embedding 检索）；多 Agent 研究开始用等 token 预算比较「通信」与「独立投票」 |
+| 可直接关注 | Claude Code 2.1.345 的 `permissions.webFetchAllowRulesSkipAsk`、`sandbox.allowManagedExcludedCommandsOnly` 与 cryptanalysis 自动换模型；Codex 0.177.0 经 managed gateway 导出 OpenTelemetry；LangChain 1.6.0 的 tool search 与 `fallback_on`；LangGraph JS 1.7.9 的 interrupt/drain 修复；HF 多 Agent 等预算阶梯评测 |
+| 专项检索结论 | **Claude Code** v2.1.345 Published 2026-12-10T22:04:55Z（上海 12-11 06:04），写入本日；v2.1.346 已进入上海 12 月 12 日。**Codex** 稳定版 rust-v0.177.0（上海 08:32）、rust-v0.176.1（上海 12:46）、rust-v0.177.1（上海 13:52）；0.177.3 已进入上海 12 月 12 日。**OpenClaw** 稳定版 2026.12.8 Published 2026-12-10T21:49:18Z（上海 05:49）；2026.12.9 已进入上海 12 月 12 日。**Hermes** v1.0.1（上海 08:41）与 v1.0.2（上海 16:05）。**Spring AI** 最近稳定版仍为 11-20 的 v2.1.0；**Spring Alibaba AI** 最近仍为 11-29 的 v2.1.0.1。**Langfuse** 本日上海窗口内无新 release；v4.98.0 Published 2026-12-11T21:49:19Z（上海 12-12 05:49）。**LangChain** langchain==1.6.0（上海 05:20）、langchain-core==1.9.4（上海 05:01）、langchain-mistralai==1.2.1（上海 23:17）。**LangGraph** Python 1.3.2（上海 01:48）、sdk 0.4.16、cli 0.5.1（上海 08:26）；JS @langchain/langgraph 1.7.9（上海 20:53）。**Code Graph** colbymchenry/codegraph 最近仍为 11-30 的 v1.6.7，codegraph-ai/codegraph 最近为 10-06 的 v0.21.0。**Loop Engineering** cobusgreyling/loop-engineering 最近仍为 07-20 的 v1.6.0，无独立脚手架发版。**skills** 未发现可核验的官方 skills 市场发版；社区有第三方 skills 合集上榜，不记为官方更新 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 编码 Agent | [Claude Code v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | 2026-12-11 | 开源发布 | Published 2026-12-10T22:04:55Z（上海 06:04）。可在 `/workflows` 中按 `p` 恢复失败或被停止的工作流，已完成的 Agent 不会重跑；被 safeguards 标记为 cryptanalysis 的消息会自动换模型（Fable 5.2 → Fable 5.1，Opus 5.5 → Opus 5）；`/login` 增加 Workforce Identity（Vertex AI）与 Microsoft Entra ID（Foundry）登录；managed settings 新增 `permissions.webFetchAllowRulesSkipAsk` 与 `sandbox.allowManagedExcludedCommandsOnly`；hooks 可收到 `model` 与上下文窗口大小；OpenTelemetry 增加 `canonical_model` 与单次请求成本。修复 Node 18/20 下 `npm install` 装到旧版、MCP 工具过大导致「Prompt is too long」卡住、网关后恢复会话切换模型 ID 等问题 |
+| 编码 Agent | [Codex rust-v0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) | 2026-12-11 | 开源发布 | Published 2026-12-11T00:32:06Z（上海 08:32）。可在 Cloud 中用 `/plugins` 搜索已安装的 ChatGPT 插件并自动补全提及；切换会话、侧边对话与 Command Center 任务时保留实时输出和编辑状态；Vim 模式支持 `3w`、`2dd` 等数字计数；Dot 对话中可查看自动化审核卡片与任务状态；可用现有凭据经 managed gateway 导出 OpenTelemetry 信号。修复自动压缩期间的 steering 消息未进入下一次请求、hook 控制的 shell/patch 参数泄漏到模型元数据、恢复 worker 时沙箱保护丢失等问题 |
+| 编码 Agent | [Codex rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1) / [rust-v0.176.1](https://github.com/openai/codex/releases/tag/rust-v0.176.1) | 2026-12-11 | 开源发布 | 补丁版本，发布页无独立说明。对比提交显示 0.177.1 改进内联音频的上下文 token 估算、服务端解除缓冲时隐藏安全缓冲 UI，并与 0.176.1 一样保留 Linux musl 版本对基线 x86-64 的兼容 |
+| Agent 运行时 | [OpenClaw 2026.12.8](https://github.com/openclaw/openclaw/releases/tag/v2026.12.8) | 2026-12-11 | 开源发布 | Published 2026-12-10T21:49:18Z（上海 05:49）。补丁版本，115 个 PR、37 位贡献者，聚焦原生应用、更新、模型与 Web UI 的可靠性。修复 Control UI 聊天标签页 CPU 占满并断开 Gateway（升级到 Solid 2.0.5）；修复 Gateway 重连时附件消息丢失或卡住，同一账号与 Gateway 的提交按序排队、恢复后发送；已配对的本地浏览器在平台信息变化后可自动刷新元数据并重连 |
+| Agent 平台 | [Hermes Agent v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1) / [v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2) | 2026-12-11 | 开源发布 | v1.0.1（上海 08:41）汇总 v1.0.0 以来约 311 个 PR，包括统一的 MCP 安装状态/禁用/移除、Stable/Canary/Main 更新通道选择、插件安装时的能力授权审查等；完整整理说明将随 v1.1.0 发布。v1.0.2（上海 16:05）补齐 macOS、Windows、Linux 桌面构建，修复切换聊天闪烁、`hermes import` 恢复外部记忆文件的路径限制等 |
+| Agent 框架 | [langchain 1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) | 2026-12-11 | 开源发布 | Published 2026-12-10T21:20:06Z（上海 05:20）。围绕 tool search：新增原生 tool search 模式、`ToolSearchMiddleware` 支持按用户添加可检索工具、search-only 与 dispatch 两种加载方式、用于 tool search 的 embedding retriever 与客户端 tool search middleware；`ModelFallbackMiddleware` 新增 `fallback_on`；修复 `jump_to="tools"` 时重复执行已完成工具调用 |
+| Agent 框架 | [LangGraph 1.3.2](https://github.com/langchain-ai/langgraph/releases/tag/1.3.2) | 2026-12-11 | 开源发布 | Published 2026-12-10T17:48:10Z（上海 01:48）。新增 TranscriptChannel 并接入 Pregel；让 subgraph drain 可安全恢复；要求 langgraph-sdk 0.4.16 及以上；Python SDK 与 stores 的 JSON 依赖由 orjson 换成 meteorjson。同窗口还有 checkpoint-sqlite 3.2.0、checkpoint-postgres 3.3.0、langgraph-cli 0.5.1 |
+| Agent 框架 | [LangGraph JS @langchain/langgraph 1.7.9](https://github.com/langchain-ai/langgraphjs/releases) | 2026-12-11 | 开源发布 | Published 2026-12-11T12:53:12Z（上海 20:53）。同一步中一个任务停在 interrupt、另一个 drain 时，该步现在以 interrupt 结束，恢复时不再跳过 `interruptBefore`/`interruptAfter`；streamEvents v3 的 `run.messages` 只包含 AI 消息 |
+| 多 Agent 研究 | [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2) | 2026-12-11 | 官方博客 | Hugging Face 多 Agent 系列第二部分。在相同生成预算下比较串行单 Agent、四个独立 Agent 多数投票与带留言板的协作团队。在 HiddenBench 上，只传事实的留言板让团队在线索分散或共享时都优于独立投票；共享线索时团队解出 29 题，比独立投票多 11 题，说明共享既能补缺失事实，也能把被忽略的线索重新带回注意 |
+| 数据工程 | [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream) | 2026-12-11 | 官方博客 | 开源工具 hf-s3ream 把 S3 数据复制到 Hugging Face Storage Bucket，复制任务在 HF Jobs 上并行运行，不经过本机。使用 Xet 只上传缺失分块，失败重跑不重复上传；官方测试中 6 小时内复制超过 1,000 TiB、1170 万个文件 |
+| AI 安全治理 | [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) | 2026-12-10（相邻日期/中国时间窗口传播） | 官方发布 | Anthropic 发布两份 Risk Report 更新：自动化 AI 研发带来的灾难性风险由「low」改为「uncertain」；失配风险仍为「low」但较 8 月上升。内部最佳模型称为 Model 7。缓解措施包括把下一次前沿预训练推迟到 1 月、试验新前沿模型用于能力研究前的 14 天等待期、要求最强模型在高限制集群上训练与运行 |
+| 开放模型数据 | [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) | 2026-12-11（上海窗口） | 官方博客 | Published 2026-12-10T19:15:09Z（上海 12-11 03:15）。NVIDIA 介绍 Nemotron 3 与 3.5 背后公开的预训练、SFT 与 RL 数据集，称 7 个模型共有 72 个训练用 Hugging Face 数据集公开，并说明合成数据的生成模型与过滤流程 |
+| 模型生命周期 | [Deprecations（OpenAI API）](https://developers.openai.com/api/docs/deprecations) | 2026-12-11 | 官方文档 | 多家第三方整理指出，gpt-5、gpt-5-mini、gpt-5-nano、gpt-5-pro、o3 与 o3-pro 于 2026-12-11 在 OpenAI API 停止服务，替代型号指向 GPT-6 系列（如 gpt-6.2-sol）。仍在调用这些模型 ID 的应用需要迁移并做回归测试 |
+| Claude 产品 | [Claude changelog](https://claude.com/changelog) | 2026-12-11 | 官方发布 | 12 月 11 日两条：Claude Cowork 中的 Dispatch 已退役，可在限定时间内从 Claude Desktop 保存 Dispatch 数据；Claude 状态页的可用率改为按成功请求占比计算，并按 API 模型类别、claude.ai 与 Claude Code 分别报告 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 企业管控 | [Claude Code 2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | managed settings 的 WebFetch 免询问白名单；仅管理员可排除沙箱命令；企业身份登录 | 为团队统一配置 Claude Code 权限的平台/安全团队 |
+| 工具检索 | [langchain 1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) | tool search 的加载方式；按用户检索；embedding retriever | 工具数量多、上下文被工具定义占满的 Agent 开发者 |
+| 人机中断恢复 | [LangGraph JS 1.7.9](https://github.com/langchain-ai/langgraphjs/releases) | 同一步 interrupt 与 drain 并存时的结束语义 | 使用 interrupt 做人工审批的 LangGraph JS 用户 |
+| 多 Agent 评测 | [HF 多 Agent 通信评测](https://huggingface.co/blog/training-swarms-part-2) | 等 token 预算阶梯；独立投票 vs 留言板 | 评估多 Agent 是否值得通信成本的研究者 |
+| 可观测导出 | [Codex rust-v0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) | 经 managed gateway 导出 OpenTelemetry | 需要统一采集编码 Agent 遥测的企业 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：当天工程侧增量主要来自工具链小版本与框架的工具管理能力，没有新的旗舰模型落在上海 12 月 11 日窗口内；安全与权限配置继续向托管设置集中。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 工具规模 | LangChain 1.6.0 提供多种 tool search 加载方式与按用户检索 | 工具很多时先检索再暴露给模型，可减少上下文占用与误选 |
+| 中断与恢复 | LangGraph 1.3.2 让 subgraph drain 可安全恢复；JS 1.7.9 修正 interrupt 与 drain 的优先级 | 人工审批点与并行任务并存时，要确认恢复路径不会跳过中断 |
+| 托管安全策略 | Claude Code 2.1.345 增加 managed 级别的 WebFetch 与沙箱排除限制，并对 cryptanalysis 请求自动换模型 | 把高风险能力的开关放在管理员策略里，而不是依赖个人配置 |
+| 企业遥测 | Codex 0.177.0 可经 managed gateway 导出 OpenTelemetry；Claude Code 增加 `canonical_model` | 跨供应商统计成本与用量时，需要统一的模型命名 |
+| Loop Engineering | 无 cobusgreyling/loop-engineering 脚手架发版 | 不把 Harness/自验证类实践文记成 loop-engineering 官方更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Claude Code v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345) | 工作流恢复、企业登录与 managed 安全设置的具体变化 |
+| 必读 | [Anthropic Risk Report 更新](https://www.anthropic.com/news/risk-report-updates) | 前沿实验室对自动化 AI 研发风险的最新自评与缓解措施 |
+| 推荐 | [langchain 1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0) | 工具检索与按需加载的实现方向 |
+| 推荐 | [HF 多 Agent 通信评测](https://huggingface.co/blog/training-swarms-part-2) | 用等预算基线判断多 Agent 通信是否有收益 |
+| 延伸 | [Codex rust-v0.177.0](https://github.com/openai/codex/releases/tag/rust-v0.177.0) | 插件搜索、会话切换与遥测导出 |
+| 延伸 | [hf-s3ream](https://huggingface.co/blog/hf-s3ream) | 大规模数据集跨云搬运的并行方案 |
+
+### 来源清单
+
+- 检索范围：2026-12-11 00:00:00 到 2026-12-11 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, huggingface.co, anthropic.com, claude.com, developers.openai.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | Claude Code v2.1.345 | 2026-12-11（上海窗口） | https://github.com/anthropics/claude-code/releases/tag/v2.1.345 |
+| 开源发布 | Codex rust-v0.177.0 | 2026-12-11 | https://github.com/openai/codex/releases/tag/rust-v0.177.0 |
+| 开源发布 | Codex rust-v0.177.1 | 2026-12-11 | https://github.com/openai/codex/releases/tag/rust-v0.177.1 |
+| 开源发布 | Codex rust-v0.176.1 | 2026-12-11 | https://github.com/openai/codex/releases/tag/rust-v0.176.1 |
+| 开源发布 | OpenClaw 2026.12.8 | 2026-12-11（上海窗口） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.8 |
+| 开源发布 | Hermes Agent v1.0.1 | 2026-12-11 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1 |
+| 开源发布 | Hermes Agent v1.0.2 | 2026-12-11 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2 |
+| 开源发布 | langchain 1.6.0 | 2026-12-11（上海窗口） | https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0 |
+| 开源发布 | LangGraph 1.3.2 | 2026-12-11（上海窗口） | https://github.com/langchain-ai/langgraph/releases/tag/1.3.2 |
+| 开源发布 | LangGraph JS @langchain/langgraph 1.7.9 | 2026-12-11 | https://github.com/langchain-ai/langgraphjs/releases |
+| 官方博客 | Swarms, Solos, Messageboards, and Artifactory | 2026-12-11 | https://huggingface.co/blog/training-swarms-part-2 |
+| 官方博客 | Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets | 2026-12-11 | https://huggingface.co/blog/hf-s3ream |
+| 官方发布 | Updating the alignment and AI R&D risk assessments from our August Risk Report | 2026-12-10（相邻日期/中国时间窗口传播） | https://www.anthropic.com/news/risk-report-updates |
+| 官方博客 | The Open Data Behind Nemotron Models | 2026-12-11（上海窗口） | https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models |
+| 官方文档 | Deprecations（OpenAI API） | 2026-12-11 | https://developers.openai.com/api/docs/deprecations |
+| 官方发布 | Claude changelog（Dispatch retired; status page uptime） | 2026-12-11 | https://claude.com/changelog |
+
 ## 2026-12-10
 
 ### 今日总览

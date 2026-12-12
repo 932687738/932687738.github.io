@@ -2,6 +2,83 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-11
+
+### 今日总览
+
+**一句话结论**：12 月 11 日固定来源里，没有发现大厂技术团队账号的专题新文；可核验的工程内容主要来自阿里云开发者社区的社区作者文章，集中在「Agent 的权限边界与执行状态判断」「AI 编码后的评审与交付瓶颈」「长耗时 AI 任务的异步化」，以及 UI 测试 Skill、MCP 采集出口排查等实践。阿里云开发者社区当天文章量大，但多数是双十二服务器/Token Plan 促销、模型介绍与工具下载教程。掘金当天有 Langfuse/LangSmith 选型与 LangGraph 链路追踪的个人文章，以及 DeepSeek Harness 系列教程，未见固定团队账号的专题新文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里（阿里技术 / 阿里云开发者社区 / 中间件 / 语雀）、腾讯（腾讯云+社区 / AlloyTeam / 大讲堂 / Tencent_TEG）、字节跳动技术博客、掘金、百度（FEX / EFE / 开发者中心）、美团技术团队、京东（科技开发者 / 凹凸）、滴滴、网易传媒、360、有赞 |
+| 核心趋势 | 社区讨论从「Agent 能不能做」转向「Agent 被授权做了什么、状态字段到底说明什么」；AI 写代码变快后，评审、验收与上下文沉淀成为瓶颈；长耗时生成任务被建议拆成提交与查询两个动作 |
+| 可直接关注 | Agent 修改生产环境前的补丁核对与写权限回收；百炼 Agents API 中 Invocation `completed` 只代表投递；操作记录查询需按操作号核对归属；UI 测试 Skill 的「先侦察再执行」纪律 |
+| 专项检索结论 | **Langfuse**：掘金个人文章《LangSmith vs Langfuse｜LLM 可观测平台选型权衡》（12-11 10:32），属选型对比，非 Langfuse 官方更新。**LangChain/LangGraph**：掘金个人文章《LangGraph 多智能体链路追踪：一次配置，全链路可观测》（12-11 17:07），属个人实践。**Code Graph**：固定来源内未发现代码知识图谱专题新文。**Spring Alibaba AI**：固定来源内未发现 spring-ai-alibaba 专题新文。**Loop Engineering**：未发现 loop-engineering 专题新文；阿里云社区《AI 研发效能：写代码快了 10 倍，为什么交付没快起来？》讨论 Agent 长链路缺少中途验收与停止规则，属 Harness/工程治理讨论 |
+| 未发现更新 | 美团技术团队（最新文章为 12-10）、字节跳动技术博客（无可读日期列表）、百度 FEX/EFE/开发者中心、京东科技开发者/凹凸实验室、滴滴、网易传媒知乎专栏、360 核心安全博客、有赞、阿里技术（102.alibaba.com）、阿里中间件、语雀·阿里技术干货、腾讯 AlloyTeam、腾讯大讲堂；腾讯云+社区 12-11 可见内容以个人 RPA 自动化实践为主，未发现高价值团队专题新文；掘金 12-11 检索到的相关文章多为个人作者，未见大厂团队账号专题新文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 权限 | [从查日志到改生产，Agent 的权限该在哪里收住？](https://developer.aliyun.com/article/1797345) | 2026-12-11 | 阿里云开发者社区 | 以运维 Agent 修复 CrashLoopBackOff 为例：值班人说「直接修」，执行层收到的却是一份具体补丁，补丁可能顺带改镜像或 ServiceAccount。建议 Agent 先说明改动方案并经确认，提交前核对最终补丁是否超出批准范围，提交后收回写权限、保留读权限观察结果 |
+| Agent 状态 | [Agent 自动化任务显示 completed，为什么结果还没出来？从 Invocation 到 Turn 排查执行状态](https://developer.aliyun.com/article/1797661) | 2026-12-11 | 阿里云开发者社区 | 指出百炼 Agents API（Beta）中 Invocation 的 status 是投递记录状态，`completed` 更接近「触发已送达」而非「Agent 已完成」（作者注明官方未逐值定义，属工程判断）。排查应沿 session_id 查 Session → Turn → Item；SSE 断线后重读状态，不依赖 Last-Event-ID |
+| Agent 操作记录 | [三组测试都通过了，AI 为什么还会把别人的工单号报给你？](https://developer.aliyun.com/article/1797271) | 2026-12-11 | 阿里云开发者社区 | 用虚构客服建单场景说明：超时重试后查询「这个服务台建过哪些单」可能把别人的工单号当成自己的结果。三组测试都通过仍漏掉按操作号核对归属的情况，提示 Agent 查询执行结果时要绑定业务操作编号 |
+| AI 研发效能 | [AI 研发效能：写代码快了 10 倍，为什么交付没快起来？](https://developer.aliyun.com/article/1797678) | 2026-12-11 | 阿里云开发者社区 | 引用哈佛研究者对 655 家公司的追踪估算：引入 AI 后新增代码量涨 44%，完成事项数只多约 14%。归纳三个失控点：长链路缺少中途验收与停止规则、人工评审与验收成为瓶颈、上下文散落在个人与聊天记录中；建议把上下文做成团队共享、Agent 可读写的资产 |
+| 异步架构 | [AI 生成任务为什么不该用同步请求承载？一套可落地的异步架构实践](https://developer.aliyun.com/article/1797336) | 2026-12-11 | 阿里云开发者社区 | 长耗时生成用同步 HTTP 承载时，任一层超时都可能诱发重复提交、重复扣费或结果覆盖。建议拆成提交接口（返回稳定任务标识）与状态查询/事件通知，并先定义 CREATED、QUEUED、RUNNING、SUCCEEDED/FAILED 及取消请求态与结果态的状态机 |
+| Agent Skills | [写一个让AI“先侦察再执行”的UI测试Skill：SKILL.md目录结构、定位优先级、自愈触发条件一次讲清](https://developer.aliyun.com/article/1797374) | 2026-12-11 | 阿里云开发者社区 | 针对 AI 未看页面就猜选择器导致 UI 自动化脚本全部失败的问题，把「先看页面再动手、定位器按优先级选、失败按条件自愈」固化为 Claude Code Skill，并给出 SKILL.md、references 与脚本的目录结构 |
+| MCP 运维 | [60 格「连不上」的来历：在云主机上自建 MCP 采集要先解决出口](https://developer.aliyun.com/article/1797290) | 2026-12-11 | 阿里云开发者社区 | 分析云主机采集 MCP 服务连通性时「连不上」的来源：按服务聚集说明是采集机到服务的出口问题，按宿主聚集则是未安装对应 CLI。列出安全组出方向、NAT/公网 IP、容器 DNS、代理与 TLS 拦截四个常见卡点及解析、连通、绕开缓存的预检步骤 |
+| LLM 可观测 | [LangSmith vs Langfuse｜LLM 可观测平台选型权衡](https://juejin.cn/post/7717605446487375914) | 2026-12-11 | 掘金（个人作者） | 对比 LangSmith 与 Langfuse 两类 LLM 可观测平台的选型权衡，可作为了解两者定位差异的参考；个人文章，非官方更新 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 权限收敛 | [Agent 的权限该在哪里收住？](https://developer.aliyun.com/article/1797345) | 补丁范围核对；提交后收回写权限 | 让 Agent 执行生产变更的运维与平台团队 |
+| 异步任务状态 | [Invocation 到 Turn 排查执行状态](https://developer.aliyun.com/article/1797661) | 投递状态与执行状态分层 | 接入百炼 Agents API 的后端开发者 |
+| 长任务异步化 | [AI 生成任务异步架构](https://developer.aliyun.com/article/1797336) | 提交/查询拆分；状态机；取消语义 | 接入图像、视频等生成模型的业务后端 |
+| Skill 固化流程 | [UI 测试 Skill](https://developer.aliyun.com/article/1797374) | 先侦察再执行；定位优先级；自愈条件 | 用 Claude Code 生成 UI 自动化脚本的测试与前端 |
+| MCP 连通性 | [自建 MCP 采集出口排查](https://developer.aliyun.com/article/1797290) | 失败聚集形态；出口四卡点 | 在云主机上批量探测 MCP 服务的团队 |
+
+### 工程实践归纳
+
+**总体判断**：当天固定来源的增量不在五个专项的框架发版，而在社区对 Agent 授权边界、状态语义与 AI 编码后交付瓶颈的工程讨论。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 权限边界 | 生产变更前说明方案、提交前核对补丁范围、提交后收回写权限 | 用户意图与实际执行内容之间要有独立校验 |
+| 状态语义 | Invocation `completed` 不等于任务完成，需下钻到 Turn 与 Item | 不要用单一状态字段代替整条调用链判断 |
+| 结果归属 | 查询执行结果需按业务操作号核对 | 超时重试场景下，按服务台或时间范围查询容易串单 |
+| 交付瓶颈 | AI 增加代码产出，但评审、验收与上下文成为瓶颈 | 为 Agent 长链路设置中途验收与停止条件，沉淀共享上下文 |
+| 专项主题 | Langfuse、LangChain/LangGraph 仅有掘金个人文章；Code Graph、Spring Alibaba AI、Loop Engineering 无固定来源内当日专题新文 | 不把个人教程记成专项官方更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [从查日志到改生产，Agent 的权限该在哪里收住？](https://developer.aliyun.com/article/1797345) | 把 Agent 生产变更的授权与核对步骤讲清楚 |
+| 推荐 | [AI 研发效能：写代码快了 10 倍，为什么交付没快起来？](https://developer.aliyun.com/article/1797678) | AI 编码后评审与上下文瓶颈的数据与分析 |
+| 推荐 | [Agent 自动化任务显示 completed，为什么结果还没出来？](https://developer.aliyun.com/article/1797661) | Agent 异步任务状态分层排查 |
+| 推荐 | [AI 生成任务为什么不该用同步请求承载？](https://developer.aliyun.com/article/1797336) | 长耗时任务的异步状态机设计 |
+| 延伸 | [三组测试都通过了，AI 为什么还会把别人的工单号报给你？](https://developer.aliyun.com/article/1797271) | 操作记录查询的归属核对 |
+| 延伸 | [写一个让AI“先侦察再执行”的UI测试Skill](https://developer.aliyun.com/article/1797374) | 用 Skill 固化执行纪律 |
+
+### 来源清单
+
+- 检索范围：2026-12-11 00:00:00 到 2026-12-11 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、掘金（个人作者）；其余清单内来源已检索但无可核验的团队级新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 从查日志到改生产，Agent 的权限该在哪里收住？ | 2026-12-11 | https://developer.aliyun.com/article/1797345 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Agent 自动化任务显示 completed，为什么结果还没出来？从 Invocation 到 Turn 排查执行状态 | 2026-12-11 | https://developer.aliyun.com/article/1797661 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 三组测试都通过了，AI 为什么还会把别人的工单号报给你？ | 2026-12-11 | https://developer.aliyun.com/article/1797271 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | AI 研发效能：写代码快了 10 倍，为什么交付没快起来？ | 2026-12-11 | https://developer.aliyun.com/article/1797678 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | AI 生成任务为什么不该用同步请求承载？一套可落地的异步架构实践 | 2026-12-11 | https://developer.aliyun.com/article/1797336 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 写一个让AI“先侦察再执行”的UI测试Skill：SKILL.md目录结构、定位优先级、自愈触发条件一次讲清 | 2026-12-11 | https://developer.aliyun.com/article/1797374 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 60 格「连不上」的来历：在云主机上自建 MCP 采集要先解决出口 | 2026-12-11 | https://developer.aliyun.com/article/1797290 |
+| 字节跳动 | 掘金 | 技术文章 | LangSmith vs Langfuse｜LLM 可观测平台选型权衡 | 2026-12-11 | https://juejin.cn/post/7717605446487375914 |
+
 ## 2026-12-10
 
 ### 今日总览
