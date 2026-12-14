@@ -2,6 +2,134 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-13
+
+### 今日总览
+
+**一句话结论**：OpenAI 公开 12 篇数学新稿（含 abc 猜想与扩展黎曼假设路径）把「通用模型做原创数学」推到台前；产品侧 Astra 继续扩散到 Copilot，Gemini Notebook 升到 Gemini 4，Hermes Agent 放出 v1.0.3 稳定包。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、数学/论文、Claude Code/Codex/Hermes、Langfuse/LangChain、Spring AI/Alibaba AI、Code Graph、Loop Engineering、中文媒体与政策 |
+| 核心趋势 | 1) OpenAI math 仓库连发证明手稿 + 部分 Lean；2) 量子位发布《2026年度AI十大趋势》，强调组织智能与 harness 开放；3) Gemini Notebook 宣称幻觉显著下降；4) Hermes Agent v1.0.3 合并约 372 项变更 |
+| 可直接关注 | 数学证明的独立核验与形式化边界；Astra 进入 IDE/Copilot 的默认模型策略；Notebook/研究工作流的引用准确性；Hermes 升级与 Windows 网关停服步骤 |
+| 专项检索结论 | Claude Code：有周更/沙箱类二手汇总，无单独确认的 12-13 官方重大版本叙事。Codex：随 Copilot 侧 Astra 可用。OpenClaw：无新重大独立发布。Hermes：v1.0.3 稳定版。Spring AI / Spring Alibaba AI：本日无官方 release。Langfuse：无 12-13 新 changelog 帖（最近仍为 12-08/09 一带）。LangChain/LangGraph：无确认单日官方条目。Code Graph：无确认新 release。Loop Engineering：趋势报告把 Harness 开放列为年度主题；无新 scaffold 仓库事件。skills：微软 skill-recorder 等工具继续在中文社区传播（多为相邻日期）。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 科研/数学 | [OpenAI 连发 12 篇数学论文，挑战 abc 猜想与扩展 RH](https://www.jiqizhixin.com/articles/2026-12-13) | 2026-12-13 | 论文/官方研究 | 含 Lean 形式化片段；关注证明可检验性与「人类消化速度」瓶颈 |
+| 产业趋势 | [量子位《2026年度AI十大趋势报告》](https://www.qbitai.com/2026/12/516918.html) | 2026-12-13 | 产业报告 | Harness 开放、真实任务评测、物理 AI、Agent 入口重塑等十条可对照路线图 |
+| 产品扩散 | [GPT-6.3 Astra 进入 GitHub Copilot（Pro+/Max/Business/Enterprise）](https://www.syntorak.com/ai-news/2026-12-13) | 2026-12-13（媒体汇总） | 产品更新 | IDE 默认模型切换需回归测试提示词与工具调用策略 |
+| 研究工具 | [Gemini Notebook 切换 Gemini 4](https://www.syntorak.com/ai-news/2026-12-13) | 2026-12-13（媒体汇总） | 产品更新 | 宣称更少幻觉与更准引用，适合文档研究工作流 A/B |
+| Agent 运行时 | [Hermes Agent v1.0.3](https://www.syntorak.com/ai-news/2026-12-13) | 2026-12-13（媒体汇总） | 开源发布 | 桌面/Store/CLI/Docker/Cloud 统一稳定包；Windows 需先停后台 gateway 再更新 |
+| 治理观点 | [Anthropic Institute：2028 年底多数认知任务或超顶尖人类（若无人减速）](https://www.syntorak.com/ai-news/2026-12-13) | 2026-12-13（媒体汇总） | 工作论文 | 概率判断需当情景推演，不可当确定时间表 |
+| 组织扩张 | [OpenAI 设立上海子公司（供应链，非售卖 ChatGPT）](https://www.syntorak.com/ai-news/2026-12-13) | 2026-12-13（媒体汇总） | 行业动态 | 合规与供应链叙事，对研发栈直接影响有限 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 数学 AI | [机器之心对 OpenAI math 手稿的解读](https://www.jiqizhixin.com/articles/2026-12-13) | abc / Schanuel / 扩展 RH；Lean 验证与人类理解落差 | 关注 AI4Science 的研究与工程人员 |
+| 年度路线 | [2026 AI 十大趋势全文](https://www.qbitai.com/2026/12/516918.html) | 组织智能、真实任务评测、Harness 开放 | 技术管理者与平台架构师 |
+| 编码 Agent 日更 | [AI Coding Agent Changelog · Dec 13](https://pnx-ai-digest.vercel.app/) | 当日多工具变更索引 | 需要扫 changelog 的工具链维护者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：科研侧「模型产出证明」与工程侧「Harness/真实任务评测」同时升温；产品分发则把 Astra 塞进更多 IDE 与办公入口。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| AI4Math | OpenAI 12 篇手稿公开 | 建立外部复现/形式化核验流水线，勿直接当已定理 |
+| Harness | 趋势报告将 Harness 开放列为年度主题 | 把触发、worker、verifier、终止条件产品化 |
+| 运行时稳定 | Hermes v1.0.3 | 跨端更新要处理后台 gateway/进程生命周期 |
+| 研究工作流 | Gemini Notebook→Gemini 4 | 用引用准确率与幻觉率做回归，而不是只看演示 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [OpenAI 数学论文解读｜机器之心](https://www.jiqizhixin.com/articles/2026-12-13) | 厘清声称证明了什么、与 Claude 路径如何交叉 |
+| 必读 | [2026年度AI十大趋势｜量子位](https://www.qbitai.com/2026/12/516918.html) | 把散点新闻收束成可执行的年度主题 |
+| 推荐 | [Syntorak AI news 2026-12-13](https://www.syntorak.com/ai-news/2026-12-13) | 快速覆盖 Claude/ChatGPT/Gemini/Hermes 产品面 |
+
+### 来源清单
+
+- 检索范围：2026-12-13 00:00:00 到 2026-12-13 23:59:59（Asia/Shanghai）
+- 引用域名：jiqizhixin.com, qbitai.com, syntorak.com, langfuse.com, pnx-ai-digest.vercel.app
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 技术媒体 | OpenAI 连发 12 篇数学论文 | 2026-12-13 | https://www.jiqizhixin.com/articles/2026-12-13 |
+| 产业报告 | 2026年度AI十大趋势 | 2026-12-13 | https://www.qbitai.com/2026/12/516918.html |
+| 技术媒体汇总 | AI news 13 December 2026 | 2026-12-13 | https://www.syntorak.com/ai-news/2026-12-13 |
+| 官方 changelog | Langfuse Changelog | 相邻日期 | https://langfuse.com/changelog |
+
+## 2026-12-12
+
+### 今日总览
+
+**一句话结论**：OpenAI 在中国时间窗口内把旗舰 GPT-6.3 Astra 推到 ChatGPT/Codex/API，并用「持久模式」强化长程自治；Anthropic 同步上调自动化 AI 研发风险评级，代理竞争从「对话能力」转向「能否连续干完活」。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商发布、Codex/Claude Code、Agent/MCP/skills、Langfuse/LangChain、Spring AI/Spring Alibaba AI、Code Graph、Loop Engineering、论文与政策、中文可信媒体 |
+| 核心趋势 | 1) GPT-6.3 Astra 强调编码/多模态与更低单任务成本；2) Codex/API 推出持久模式，长任务可不依赖 `/goal` 通宵跑；3) Anthropic 风险报告把 AI R&D 自动化风险调到 uncertain；4) 办公 Agent 插件化（Kimi Work）与 CUDA→ROCm 迁移 harness（AMD MOAT）继续落地 |
+| 可直接关注 | Astra 系统卡与 Preparedness 生化能力门槛；Codex 持久模式的权限/停止策略；Anthropic 风险上调对评测与治理的含义；Agent Skills / harness 工程实践 |
+| 专项检索结论 | Claude Code：官方 changelog 有 12-12 条目，未见独立重大产品叙事。Codex：随 Astra 推送并新增 persistent mode。OpenClaw：媒体称已可试用 Astra，无独立重大 release。Hermes：本日无新稳定版。Spring AI / Spring Alibaba AI：无 12-12 官方 release；CN 侧继续消化 12-03 Spring AI Agent 公告。Langfuse：changelog 最近为 12-08/09（AI Gateway virtual models、更强 dashboard），本日无新帖。LangChain/LangGraph：本日无确认的官方 changelog 单日条目。Code Graph：无确认新 release。Loop Engineering：持久模式/AMOAT 属 harness 实务，无独立 loop-scaffold 新文。skills：社区继续讨论 Skill 数量膨胀与筛选问题。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型发布 | [OpenAI 发布/推送 GPT-6.3 Astra](https://aihot.news/daily/2026-12-12) | 2026-12-11（相邻日期/中国时间窗口传播至 12-12） | 官方产品 | 旗舰切到更快前沿模型；原生音视频输入；编码基准宣称领先且单任务成本显著低于 Claude Fable 5.2 |
+| 工程能力 | [Codex/API 持久模式（persistent mode）](https://aihot.news/daily/2026-12-12) | 2026-12-12（中国时间窗口） | 官方产品 | 可设截止时间或不间断执行至完成；适合大规模迁移、模拟与长程工程任务 |
+| 安全治理 | [Anthropic 更新灾难性风险评估](https://aihot.news/daily/2026-12-12) | 2026-12-12（中国时间窗口） | 官方报告 | 错对齐风险上调为低；AI 研发自动化风险上调为 uncertain，需关注内部 Model 7 预警阈值叙事 |
+| 系统卡 | [GPT-6.3 Astra 系统卡：生化能力 High](https://aihot.news/daily/2026-12-12) | 2026-12-11/12（相邻日期） | 官方安全 | 达 Preparedness Framework 生化 High 但未到 Critical；部署前对照自家红队清单 |
+| 办公 Agent | [Kimi Work 上线 30+ 办公插件与技能录制](https://aihot.news/daily/2026-12-12) | 2026-12-12（中国时间窗口） | 产品更新 | 连接飞书/钉钉/企微/Notion 等，技能录制降低「把流程写成 Skill」的成本 |
+| 迁移 Harness | [AMD MOAT：用编码 Agent 完成 127 个 CUDA→ROCm 移植](https://aihot.news/daily/2026-12-12) | 相邻日期/中国时间窗口传播 | 工程实践 | 用 Claude Code/Codex 驱动迁移编排；验证「Agent + 验证器」在异构算力迁移的可规模化 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 多模型落地页编排 | [OpenRouter：Gemini 4 Neon + Nano Banana 3 + Claude Fable 协作教程](https://aihot.news/daily/2026-12-12) | OpenRouter MCP / OpenDesign MCP 编排调研、透明抠图与前端构建 | 做设计/营销站点的 Agent 工程师 |
+| 可观测性（相邻） | [Langfuse：More powerful dashboards](https://langfuse.com/changelog/2026-12-09-dashboard-widgets-and-agents) | 成本/质量/性能合一；可用 coding agent 维护看板 | LLMOps / 平台组 |
+| AI Gateway（相邻） | [Langfuse：virtual models 路由](https://langfuse.com/changelog/2026-12-08-ai-gateway-virtual-models) | 虚拟模型名负载均衡与可重试错误回退 | 网关与多供应商接入 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：主线从「换更强模型」转向「让模型在 harness 里连续跑完」——持久模式、办公插件、迁移编排都在强化触发→执行→验证闭环。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 长程自治 | Codex/API persistent mode | 截止条件、停止授权与审计日志要先于「通宵跑」上线 |
+| 风险信号 | Anthropic 上调 AI R&D 自动化风险 | 内部评测出现预警频率时，要同步升级人工复核闸门 |
+| Skills 生态 | 社区持续讨论 Skill 过多导致选型失败 | Skill 目录要控制候选数量与 description 区分度 |
+| Harness 迁移 | AMD MOAT 批量 CUDA→HIP | 把迁移步骤、编译验证、PR 规范固化为可复用 loop |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [AIHOT 2026-12-12 日报（Astra/风险/持久模式）](https://aihot.news/daily/2026-12-12) | 汇总当日多源报道，便于回溯官方入口 |
+| 推荐 | [Langfuse Changelog](https://langfuse.com/changelog) | 核对 AI Gateway/Dashboard 相邻更新是否已接入自家栈 |
+| 延伸 | [Anthropic TRACE Act 相关政策讨论摘要](https://aihot.news/daily/2026-12-12) | 开源分发与「受关注实体」定义对微调/量化衍生版本的潜在影响 |
+
+### 来源清单
+
+- 检索范围：2026-12-12 00:00:00 到 2026-12-12 23:59:59（Asia/Shanghai）
+- 引用域名：aihot.news, langfuse.com, openai/anthropic 官方转述聚合, amd.com（ROCm 博客经聚合）
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 技术媒体聚合 | AI 日报｜12月12日：GPT-6.3 Astra | 2026-12-12 | https://aihot.news/daily/2026-12-12 |
+| 官方 changelog | Langfuse Changelog | 相邻日期 | https://langfuse.com/changelog |
+| 技术媒体 | OpenAI GPT-6.3 Astra 报道索引 | 相邻日期/中国时间窗口传播 | https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/ |
+
 ## 2026-12-11
 
 ### 今日总览
@@ -903,3 +1031,4 @@
 | 官方发布 | Step 5 | 2026-12-01 | https://www.stepfun.com/step-5/ |
 | 开源发布 | DR Tulu 2 | 2026-12-01 | https://huggingface.co/blog/allenai/dr-tulu2 |
 | 技术媒体 | White House seeking to codify AI accords | 2026-12-01 | https://www.politico.com/news/2026/12/01/white-house-seeks-to-codify-ai-accords-task-force-vice-chair-says-01186668 |
+

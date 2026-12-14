@@ -2,6 +2,94 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-13
+
+### 今日总览
+
+**一句话结论**：固定来源可收录增量仍然偏薄——掘金有 GitHub 日增榜（security-audit-skill 领跑）；大厂官方博客与云社区技术长文稀少，阿里云侧继续被双 12 促销占据。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 固定中文技术门户与团队博客；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 安全审计类 Agent Skill 登上日增榜；2) 编码 agent 的 skill/上下文工具仍是增长主力；3) 官方大厂博客周末更新少 |
+| 可直接关注 | security-audit-skill 与渗透/审计 agent 工具链；周末用日增榜补雷达，工作日再回扫阿里云/美团长文 |
+| 专项检索结论 | Langfuse：固定来源无 12-13 新文。LangChain/LangGraph：无新固定来源长文。Code Graph：无。Spring Alibaba AI：无。Loop Engineering：无新固定来源文。GitHub 榜单脚本：本轮已成功写入前端四文。 |
+
+### 重要文章与资料
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 生态观测 | [GitHub 今日 star 增长 TOP10｜security-audit-skill 单日 +1,416](https://juejin.cn/post/7718270425839042570) | 2026-12-13 | 掘金 | Cloudflare 安全审计技能领跑；关注 skill 包与自主渗透测试系统热度 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 开源雷达 | [GitHub 日增 TOP10 · security-audit-skill](https://juejin.cn/post/7718270425839042570) | 24h star 增量口径；JS skill/agent 工具占比 | 安全工程与 Agent 工具维护者 |
+
+### 未发现更新
+
+- 阿里云开发者社区 12-13 检索仍以双 12 促销复用为主，未收录。
+- 腾讯云+社区、美团技术团队、字节跳动技术博客、阿里中间件博客本日无确认新长文。
+- Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering 在固定来源内本日无新实践文。
+
+### 来源清单
+
+- 检索范围：2026-12-13 00:00:00 到 2026-12-13 23:59:59（Asia/Shanghai）
+- 引用域名：juejin.cn
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 掘金 | GitHub 今日 star 增长 TOP10｜security-audit-skill | 2026-12-13 | https://juejin.cn/post/7718270425839042570 |
+
+## 2026-12-12
+
+### 今日总览
+
+**一句话结论**：固定来源里可核验的新增偏工程实践与 Agent 基础设施盘点——掘金侧出现 GitHub 日增榜与 LangGraph 可观测性长文；阿里云开发者社区同日大量双 12 促销文已按规则过滤；大厂技术博客本日未见新长文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里云开发者社区、腾讯云+社区、掘金、美团/字节等固定清单内站点；专项：Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering |
+| 核心趋势 | 1) Agent/聊天机器人基础设施继续占据 GitHub 日增讨论；2) LangGraph 多 Agent 追踪链路断裂是高频排障主题；3) Spring AI Agent「类型安全图」解读在掘金持续发酵（相邻日期发文）；4) 纯营销双 12 文占阿里云当日流量但不收录 |
+| 可直接关注 | Supervisor 子图 Trace 贯通配置；Spring AI Agent harness 概念对 Java 团队的迁移路径；用日增榜观察 skill/agent 工具热度 |
+| 专项检索结论 | Langfuse：固定来源无 12-12 新实践长文；官方 changelog 最近为 12-08/09。LangChain/LangGraph：掘金有多智能体链路追踪文（12-11，相邻）。Code Graph：无。Spring Alibaba AI：无当日官方/社区新文。Loop Engineering/Harness：Spring AI Agent 解读强调 model+harness。GitHub 榜单脚本：已在本轮执行。 |
+
+### 重要文章与资料
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 生态观测 | [GitHub 今日 star 增长 TOP10｜LangBot 单日 +1,556](https://juejin.cn/post/7717945752312823835) | 2026-12-12（抓取日；文内标注） | 掘金 | 用日增榜观察 agent 记忆/上下文压缩/安全审计 skill 热度 |
+| 可观测性 | [LangGraph 多智能体链路追踪：一次配置，全链路可观测](https://juejin.cn/post/7717837542981419062) | 2026-12-11（相邻日期/中国时间窗口传播） | 掘金 | Supervisor 子图 Trace 断裂的典型坑与一次配置贯通思路 |
+| Java Agent | [Spring AI Agent 深度解读：当 Agent 变成类型安全的图](https://juejin.cn/post/7717523443017760811) | 2026-12-10（相邻日期） | 掘金 | 对照 Spring 12-03 官方公告，梳理类型安全、图编排与企业级持久化 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 多 Agent 追踪 | [LangGraph 多智能体链路追踪](https://juejin.cn/post/7717837542981419062) | 子图与主流程 Trace 合并；减少每图绑回调 | 平台可观测性 / Agent 框架用户 |
+| Java Agent | [Spring AI Agent 深度解读](https://juejin.cn/post/7717523443017760811) | harness、类型安全图、跨 agent 互操作 | Java/Spring 后端 |
+| 生态雷达 | [GitHub 日增 TOP10 · LangBot](https://juejin.cn/post/7717945752312823835) | 日增 star 口径与 agent 基础设施分布 | 工具选型与开源雷达 |
+
+### 未发现更新
+
+- 阿里云开发者社区 12-12 检索命中多为双 12 云资源/Token Plan 促销，按「过滤纯营销」未收录。
+- 腾讯云+社区、美团技术团队、字节跳动技术博客本日无确认属于 12-12 的高质量新长文。
+- Langfuse / Code Graph / Spring Alibaba AI 在固定来源内本日无新文。
+
+### 来源清单
+
+- 检索范围：2026-12-12 00:00:00 到 2026-12-12 23:59:59（Asia/Shanghai）
+- 引用域名：juejin.cn, developer.aliyun.com（仅用于确认促销过滤）
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 掘金 | GitHub 今日 star 增长 TOP10｜LangBot | 2026-12-12 | https://juejin.cn/post/7717945752312823835 |
+| 掘金 | LangGraph 多智能体链路追踪 | 2026-12-11（相邻） | https://juejin.cn/post/7717837542981419062 |
+| 掘金 | Spring AI Agent 深度解读 | 2026-12-10（相邻） | https://juejin.cn/post/7717523443017760811 |
+
 ## 2026-12-11
 
 ### 今日总览
@@ -794,3 +882,4 @@
 | 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | 阿里云 AgentCore 上新：一站式上下文工程方案，让 Agent 更懂企业业务 | 2026-12-01 | https://juejin.cn/post/7714193142932799526 |
 | 腾讯 | 腾讯云+社区 | 技术文章 | 腾讯云把“记忆”写进 API 字段 | 2026-12-01 | https://cloud.tencent.com/developer/article/2798614 |
 | 腾讯 | 腾讯云+社区 | 技术文章 | 化工大模型今天上线，但真正难的不是模型 | 2026-12-01 | https://cloud.tencent.com/developer/article/2798794 |
+
