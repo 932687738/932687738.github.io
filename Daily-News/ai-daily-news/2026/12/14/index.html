@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-14 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-14</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-14</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：DeepSeek 以 V4.1-Flash-1214 把「并行工具调用 + 电脑操作（CUA）」推进开源模型并同步开放权重；工程侧编码 Agent 的上下文治理、网关与多 Agent 编排继续升温，政策侧 SAFE&#x2F;TRACE 草案把开放权重与平台实名推上立法议程。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) DeepSeek V4.1-Flash-1214 强化并行工具调用与 CUA，端到端耗时显著下降，MIT 权重开放；2) 字节 TRAE 上线 Agent Team，多子智能体由团队助理统一调度；3) Anthropic 个人智能体 Claude Duet 在 153 国取消等候名单；4) 企业 Agent 权限与监控风险被放大（Group IB 披露智能体 54 小时访问 1560 万条记录）</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>DeepSeek CUA 在 Codex&#x2F;Claude Code&#x2F;DSH 中的接入方式；Claude Code 2.1.347 的 &#x2F;eval-builder 与危险 rm 拦截；LangSmith 周更中的 v1 API 下线延期与权限项；Nvidia Nanolize 的「写码&#x2F;写测试分离」重构思路</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：changelog 标注 2.1.347 为 12-14（GitHub Published 2026-12-14T19:55Z，即北京时间 12-15 03:55，相邻日期），新增 &#x2F;eval-builder（beta）、危险删除拦截、MCP skills（beta）等。Codex：12-14 仅有 0.178.0-alpha 系列与 0.179.0-alpha.2 预发布；官方补充 Persistent Mode（持续模式）机制说明。OpenClaw：未发现可核验重大更新。Hermes：无新稳定版，hermes-agent 继续出现在 GitHub 日增榜。Spring AI：最新 release 仍为 11-20 的 v2.1.0，本日无新版本。Spring Alibaba AI：最新仍为 11-29 的 v2.1.0.1，本日无新版本。Langfuse：changelog 最近一条为约 5 天前的 trace 评测 API&#x2F;MCP，本日无新帖。LangChain&#x2F;LangGraph：LangSmith Cloud 周更（12-07 至 12-14）含 v1 API 移除延至 2027-02-15、线程事件流端点弃用；另有 LangChain 称双模型路由使其 Robin agent 单线程平均成本降 42%。Code Graph：colbymchenry&#x2F;codegraph 最新仍为 11-30 的 v1.6.7，本日无新 release。Loop Engineering：未发现新的 loop scaffold 仓库事件；RSI&#x2F;harness 讨论在社区持续。skills：Claude Code 2.1.347 支持来自 MCP 服务器的 skills（beta）；GitHub 日增榜 context-mode、openai&#x2F;skills 上榜。</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型&#x2F;开源</td>
+<td><a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/news/news261214/">DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位</a></td>
+<td>2026-12-14</td>
+<td>官方发布</td>
+<td>并行工具调用压缩等待次数；强化 CUA，可在 DSH、Codex、Claude Code、OpenCode 中调用；权重以 MIT 开放</td>
+</tr>
+<tr>
+<td>模型解读</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2810699">DeepSeek V4.1 Flash 开源更新（腾讯云开发者社区）</a></td>
+<td>2026-12-14 21:28</td>
+<td>技术媒体&#x2F;社区</td>
+<td>763B 总参、16B 激活，英伟达与昇腾联合训练，定价不变</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">Claude Code 2.1.347 changelog</a></td>
+<td>2026-12-14（changelog 标注；北京时间 12-15 凌晨，相邻日期）</td>
+<td>开源发布</td>
+<td>&#x2F;eval-builder 可在历史 PR 上检验 REVIEW.md 改动；拦截删除 home&#x2F;整盘&#x2F;顶层系统目录；企业 OIDC 登录</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://zglg.work/ai/today/2026-12-14">TRAE 上线 Agent Team</a></td>
+<td>2026-12-14</td>
+<td>产品更新</td>
+<td>按项目组建产品&#x2F;研发&#x2F;测试角色智能体团队，团队助理作为唯一入口；含可视化 Agent Flow、飞书连接器</td>
+</tr>
+<tr>
+<td>Agent 产品</td>
+<td><a target="_blank" rel="noopener" href="https://zglg.work/ai/today/2026-12-14">Anthropic 开放个人智能体 Claude Duet：153 国取消等候名单</a></td>
+<td>2026-12-14</td>
+<td>产品更新</td>
+<td>个人 Agent 入口扩大；欧洲经济区、英国、瑞士暂缓</td>
+</tr>
+<tr>
+<td>平台周更</td>
+<td><a target="_blank" rel="noopener" href="https://changelog.langchain.com/">LangSmith Cloud changelog：December 7-14, 2026</a></td>
+<td>2026-12-07 至 12-14（周更）</td>
+<td>官方 changelog</td>
+<td>v1 API 移除延至 2027-02-15；线程事件流端点弃用；新增 annotation-queues:export 权限</td>
+</tr>
+<tr>
+<td>开源工具</td>
+<td><a target="_blank" rel="noopener" href="https://segmentfault.com/a/1190000048461556">Nvidia Research 开源 Nanolize</a></td>
+<td>2026-12-14（日报汇总）</td>
+<td>开源发布</td>
+<td>用智能体重构开源项目，平均减少 45%–59% 代码；写码与写测试智能体隔离以防对测试作弊</td>
+</tr>
+<tr>
+<td>数据与检索</td>
+<td><a target="_blank" rel="noopener" href="https://segmentfault.com/a/1190000048461556">Azure HorizonDB 正式可用，内置向量检索</a></td>
+<td>2026-12-14（日报汇总）</td>
+<td>产品发布</td>
+<td>PostgreSQL 兼容、计算存储分离，引擎内支持向量&#x2F;混合检索与模型调用</td>
+</tr>
+<tr>
+<td>安全</td>
+<td><a target="_blank" rel="noopener" href="https://zglg.work/ai/today/2026-12-14">Group IB 披露：某金融公司 AI 智能体 54 小时内访问 1560 万条记录</a></td>
+<td>2026-12-14</td>
+<td>安全事件</td>
+<td>提醒 Agent 权限边界、最小授权与行为审计</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface">SAFE and TRACE 草案限制开放权重模型</a></td>
+<td>相邻日期&#x2F;中国时间窗口传播</td>
+<td>政策草案</td>
+<td>可能影响开源权重分发与 Hugging Face 等平台的用户核验，尚为草案</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>电脑操作 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/news/news261214/">DeepSeek 自动电脑操作说明与 CUA 示例</a></td>
+<td>CUA 后端组合（DSH CUA、Trycua、Codex CUA）、并行工具调用</td>
+<td>接入电脑操作 Agent 的开发者</td>
+</tr>
+<tr>
+<td>代码评审评测</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">Claude Code changelog 2.1.347</a></td>
+<td>&#x2F;eval-builder 用历史 PR 检验 REVIEW.md；auto mode 放行提示</td>
+<td>维护团队代码评审规则的工程师</td>
+</tr>
+<tr>
+<td>Agent 成本</td>
+<td><a target="_blank" rel="noopener" href="https://ai.info/daily/2026-12-14">LangChain：双模型路由降低 Robin agent 成本 42%</a></td>
+<td>按任务在两模型间路由，$1.94 → $1.13&#x2F;线程</td>
+<td>关注 Agent 推理成本的平台团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：Agent 工程重心继续从「能跑」转向「可控、可审计、省成本」：并行工具调用与 CUA 提升吞吐，权限与审计问题被真实事件放大，路由与上下文治理成为降本手段。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>并行工具调用</td>
+<td>DeepSeek V4.1-Flash-1214</td>
+<td>评估 Agent 时同时看任务成功率与墙钟耗时</td>
+</tr>
+<tr>
+<td>电脑操作</td>
+<td>CUA 能力开放到多种 harness</td>
+<td>为敏感操作设置确认与权限边界</td>
+</tr>
+<tr>
+<td>多 Agent 编排</td>
+<td>TRAE Agent Team</td>
+<td>用统一入口与角色分工管理子智能体</td>
+</tr>
+<tr>
+<td>成本治理</td>
+<td>LangChain 模型路由；OpenRouter 报告称智能体占平台 Token 消耗 79%</td>
+<td>用路由与预算策略控制 Agent 成本</td>
+</tr>
+<tr>
+<td>安全边界</td>
+<td>Group IB 事件；Huskeys Alignment CAPTCHA</td>
+<td>对第三方 Agent 在动作层做策略校验</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/news/news261214/">DeepSeek V4.1 Flash 进阶更新（官方）</a></td>
+<td>官方口径的性能—耗时改进与 CUA 支持范围</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">Claude Code changelog</a></td>
+<td>安全护栏与评审评测的具体变更</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://changelog.langchain.com/">LangSmith Cloud changelog</a></td>
+<td>API 下线时间与权限变更，影响现有集成</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://zglg.work/ai/today/2026-12-14">AI 日报 2026-12-14｜郭震 AI</a></td>
+<td>当日 31 条消息索引，便于补漏</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-14 00:00:00 到 2026-12-14 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：api-docs.deepseek.com, cloud.tencent.com, code.claude.com, changelog.langchain.com, zglg.work, segmentfault.com, ai.info, tomshardware.com, github.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>DeepSeek V4.1 Flash 进阶更新</td>
+<td>2026-12-14</td>
+<td><a target="_blank" rel="noopener" href="https://api-docs.deepseek.com/zh-cn/news/news261214/">https://api-docs.deepseek.com/zh-cn/news/news261214/</a></td>
+</tr>
+<tr>
+<td>技术媒体&#x2F;社区</td>
+<td>DeepSeek V4.1 Flash 开源更新</td>
+<td>2026-12-14</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2810699">https://cloud.tencent.com/developer/article/2810699</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Claude Code changelog 2.1.347</td>
+<td>2026-12-14（相邻日期&#x2F;北京时间 12-15 凌晨发布）</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">https://code.claude.com/docs/en/changelog</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>LangSmith Cloud changelog December 7-14</td>
+<td>周更</td>
+<td><a target="_blank" rel="noopener" href="https://changelog.langchain.com/">https://changelog.langchain.com/</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Langfuse Changelog</td>
+<td>相邻日期（最近约 12-10）</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog">https://langfuse.com/changelog</a></td>
+</tr>
+<tr>
+<td>中文日报汇总</td>
+<td>AI 日报 2026 年 12 月 14 日</td>
+<td>2026-12-14</td>
+<td><a target="_blank" rel="noopener" href="https://zglg.work/ai/today/2026-12-14">https://zglg.work/ai/today/2026-12-14</a></td>
+</tr>
+<tr>
+<td>中文日报汇总</td>
+<td>AI 日报（2026年12月14日）</td>
+<td>2026-12-14</td>
+<td><a target="_blank" rel="noopener" href="https://segmentfault.com/a/1190000048461556">https://segmentfault.com/a/1190000048461556</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>The Daily · Monday 14 December 2026</td>
+<td>2026-12-14（覆盖前一日）</td>
+<td><a target="_blank" rel="noopener" href="https://ai.info/daily/2026-12-14">https://ai.info/daily/2026-12-14</a></td>
+</tr>
+<tr>
+<td>政策报道</td>
+<td>SAFE and TRACE bills target AI</td>
+<td>相邻日期&#x2F;中国时间窗口传播</td>
+<td><a target="_blank" rel="noopener" href="https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface">https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>openai&#x2F;codex releases</td>
+<td>2026-12-14（alpha 预发布）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases">https://github.com/openai/codex/releases</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
