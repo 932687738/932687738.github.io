@@ -2,6 +2,69 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-14
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金贡献了当日 GitHub 日增榜与 LangGraph 多智能体教程，腾讯云开发者社区转述了 DeepSeek V4.1-Flash-1214 开源更新；大厂官方技术博客本日仍少见新长文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 编码 agent 的规则集与上下文工具继续占据 GitHub 日增榜前列（ponytail、context-mode）；2) 掘金出现从 Function Call 到 LangGraph 多智能体的系统教程；3) DeepSeek V4.1-Flash-1214 的 CUA 与并行工具调用被云社区转述 |
+| 可直接关注 | ponytail 规则集对编码 agent 过度实现的约束；LangGraph 教程中的人工审核节点与最大步数；DeepSeek CUA 的框架适配范围 |
+| 专项检索结论 | Langfuse：固定来源无 12-14 新文。LangChain/LangGraph：掘金《Function Call 与 Agent：从工具调用到 LangGraph 多智能体》（2026-12-14）。Code Graph：无固定来源新文。Spring Alibaba AI：无。Loop Engineering：无新固定来源文。GitHub 榜单脚本：本轮已成功写入前端四文。 |
+| 未发现更新 | 阿里云开发者社区检索仍以双 12 促销为主；美团技术团队最近一篇为 12-03；腾讯技术工程、字节技术博客、阿里中间件、百度、京东、滴滴、网易、360、有赞本日无确认新长文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 开源雷达 | [GitHub 今日 star 增长 TOP10｜ponytail 单日 +1,316](https://juejin.cn/post/7718608608766050331) | 2026-12-14 | 掘金 | 编码 agent 工具占前五中四个；ponytail、context-mode、security-audit-skill 领跑 |
+| Agent 工程 | [Function Call 与 Agent：从工具调用到 LangGraph 多智能体](https://juejin.cn/post/7718607495048560675) | 2026-12-14 | 掘金 | 工具 schema 设计、闭环四步、ReAct/Plan-and-Execute 取舍、LangGraph 人工审核节点与安全边界 |
+| 模型更新 | [刚刚，DeepSeek V4.1 Flash 开源更新！能直接操控电脑](https://cloud.tencent.com/developer/article/2810699) | 2026-12-14 21:28 | 腾讯云开发者社区 | 并行工具调用、CUA、MIT 权重开放，定价不变 |
+| 行业观察 | [卡位日｜12 月 14 日科技快讯](https://juejin.cn/post/7718975857603592219) | 2026-12-14 | 掘金 | 芯片位置追踪方案、昇腾出货、推理芯片投资等算力侧动态 |
+| AI 资讯 | [AI 资讯速览：OpenAI 公布数学手稿，研究者追踪算力，MiniMax 接入 DeepSeek](https://juejin.cn/post/7718388156840329267) | 2026-12-14 | 掘金 | 数学手稿核验边界、GPU 追踪估算、MiniMax 订阅接入 DeepSeek Flash |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 工具调用 | [Function Call 与 Agent：从工具调用到 LangGraph 多智能体](https://juejin.cn/post/7718607495048560675) | 只读/写入工具分清单；服务端注入 user_id；最大步数与幂等 | 给业务系统接 Agent 的后端与全栈工程师 |
+| 编码 Agent 治理 | [GitHub 今日 star 增长 TOP10 · ponytail](https://juejin.cn/post/7718608608766050331) | 规则集约束过度实现；上下文输出外置沙箱 | 使用 Claude Code/Codex 的团队 |
+
+### 工程实践归纳
+
+**总体判断**：固定来源的工程内容集中在 Agent 接入规范与编码 agent 工具链；Langfuse、Code Graph、Spring Alibaba AI、Loop Engineering 本日未发现可核验更新，LangChain/LangGraph 有一篇掘金教程。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| LangChain/LangGraph | 掘金教程梳理工具调用到多智能体的路径 | 写入类工具单独审批，流程固定时不必上多智能体 |
+| 编码 agent Skill | ponytail、security-audit-skill 持续上榜 | 用规则集与审计技能约束 agent 产出 |
+| 模型接入 | DeepSeek V4.1-Flash-1214 | 关注并行工具调用对端到端耗时的影响 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Function Call 与 Agent：从工具调用到 LangGraph 多智能体](https://juejin.cn/post/7718607495048560675) | 从事故案例出发讲清工具设计与安全边界 |
+| 推荐 | [GitHub 今日 star 增长 TOP10｜ponytail 单日 +1,316](https://juejin.cn/post/7718608608766050331) | 快速了解 12-14 开源热度分布 |
+| 推荐 | [DeepSeek V4.1 Flash 开源更新](https://cloud.tencent.com/developer/article/2810699) | 固定来源内对当日模型更新的中文梳理 |
+
+### 来源清单
+
+- 检索范围：2026-12-14 00:00:00 到 2026-12-14 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | GitHub 今日 star 增长 TOP10｜ponytail 单日 +1,316 | 2026-12-14 | https://juejin.cn/post/7718608608766050331 |
+| 字节跳动 | 掘金 | 技术文章 | Function Call 与 Agent：从工具调用到 LangGraph 多智能体 | 2026-12-14 | https://juejin.cn/post/7718607495048560675 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | DeepSeek V4.1 Flash 开源更新 | 2026-12-14 | https://cloud.tencent.com/developer/article/2810699 |
+| 字节跳动 | 掘金 | 技术文章 | 卡位日｜12 月 14 日科技快讯 | 2026-12-14 | https://juejin.cn/post/7718975857603592219 |
+| 字节跳动 | 掘金 | 技术文章 | AI 资讯速览：OpenAI 公布数学手稿… | 2026-12-14 | https://juejin.cn/post/7718388156840329267 |
+
 ## 2026-12-13
 
 ### 今日总览

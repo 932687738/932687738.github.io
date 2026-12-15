@@ -2,6 +2,82 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-14
+
+### 今日总览
+
+**一句话结论**：DeepSeek 以 V4.1-Flash-1214 把「并行工具调用 + 电脑操作（CUA）」推进开源模型并同步开放权重；工程侧编码 Agent 的上下文治理、网关与多 Agent 编排继续升温，政策侧 SAFE/TRACE 草案把开放权重与平台实名推上立法议程。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) DeepSeek V4.1-Flash-1214 强化并行工具调用与 CUA，端到端耗时显著下降，MIT 权重开放；2) 字节 TRAE 上线 Agent Team，多子智能体由团队助理统一调度；3) Anthropic 个人智能体 Claude Duet 在 153 国取消等候名单；4) 企业 Agent 权限与监控风险被放大（Group IB 披露智能体 54 小时访问 1560 万条记录） |
+| 可直接关注 | DeepSeek CUA 在 Codex/Claude Code/DSH 中的接入方式；Claude Code 2.1.347 的 /eval-builder 与危险 rm 拦截；LangSmith 周更中的 v1 API 下线延期与权限项；Nvidia Nanolize 的「写码/写测试分离」重构思路 |
+| 专项检索结论 | Claude Code：changelog 标注 2.1.347 为 12-14（GitHub Published 2026-12-14T19:55Z，即北京时间 12-15 03:55，相邻日期），新增 /eval-builder（beta）、危险删除拦截、MCP skills（beta）等。Codex：12-14 仅有 0.178.0-alpha 系列与 0.179.0-alpha.2 预发布；官方补充 Persistent Mode（持续模式）机制说明。OpenClaw：未发现可核验重大更新。Hermes：无新稳定版，hermes-agent 继续出现在 GitHub 日增榜。Spring AI：最新 release 仍为 11-20 的 v2.1.0，本日无新版本。Spring Alibaba AI：最新仍为 11-29 的 v2.1.0.1，本日无新版本。Langfuse：changelog 最近一条为约 5 天前的 trace 评测 API/MCP，本日无新帖。LangChain/LangGraph：LangSmith Cloud 周更（12-07 至 12-14）含 v1 API 移除延至 2027-02-15、线程事件流端点弃用；另有 LangChain 称双模型路由使其 Robin agent 单线程平均成本降 42%。Code Graph：colbymchenry/codegraph 最新仍为 11-30 的 v1.6.7，本日无新 release。Loop Engineering：未发现新的 loop scaffold 仓库事件；RSI/harness 讨论在社区持续。skills：Claude Code 2.1.347 支持来自 MCP 服务器的 skills（beta）；GitHub 日增榜 context-mode、openai/skills 上榜。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型/开源 | [DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位](https://api-docs.deepseek.com/zh-cn/news/news261214/) | 2026-12-14 | 官方发布 | 并行工具调用压缩等待次数；强化 CUA，可在 DSH、Codex、Claude Code、OpenCode 中调用；权重以 MIT 开放 |
+| 模型解读 | [DeepSeek V4.1 Flash 开源更新（腾讯云开发者社区）](https://cloud.tencent.com/developer/article/2810699) | 2026-12-14 21:28 | 技术媒体/社区 | 763B 总参、16B 激活，英伟达与昇腾联合训练，定价不变 |
+| 编码 Agent | [Claude Code 2.1.347 changelog](https://code.claude.com/docs/en/changelog) | 2026-12-14（changelog 标注；北京时间 12-15 凌晨，相邻日期） | 开源发布 | /eval-builder 可在历史 PR 上检验 REVIEW.md 改动；拦截删除 home/整盘/顶层系统目录；企业 OIDC 登录 |
+| 编码 Agent | [TRAE 上线 Agent Team](https://zglg.work/ai/today/2026-12-14) | 2026-12-14 | 产品更新 | 按项目组建产品/研发/测试角色智能体团队，团队助理作为唯一入口；含可视化 Agent Flow、飞书连接器 |
+| Agent 产品 | [Anthropic 开放个人智能体 Claude Duet：153 国取消等候名单](https://zglg.work/ai/today/2026-12-14) | 2026-12-14 | 产品更新 | 个人 Agent 入口扩大；欧洲经济区、英国、瑞士暂缓 |
+| 平台周更 | [LangSmith Cloud changelog：December 7-14, 2026](https://changelog.langchain.com/) | 2026-12-07 至 12-14（周更） | 官方 changelog | v1 API 移除延至 2027-02-15；线程事件流端点弃用；新增 annotation-queues:export 权限 |
+| 开源工具 | [Nvidia Research 开源 Nanolize](https://segmentfault.com/a/1190000048461556) | 2026-12-14（日报汇总） | 开源发布 | 用智能体重构开源项目，平均减少 45%–59% 代码；写码与写测试智能体隔离以防对测试作弊 |
+| 数据与检索 | [Azure HorizonDB 正式可用，内置向量检索](https://segmentfault.com/a/1190000048461556) | 2026-12-14（日报汇总） | 产品发布 | PostgreSQL 兼容、计算存储分离，引擎内支持向量/混合检索与模型调用 |
+| 安全 | [Group IB 披露：某金融公司 AI 智能体 54 小时内访问 1560 万条记录](https://zglg.work/ai/today/2026-12-14) | 2026-12-14 | 安全事件 | 提醒 Agent 权限边界、最小授权与行为审计 |
+| 政策 | [SAFE and TRACE 草案限制开放权重模型](https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface) | 相邻日期/中国时间窗口传播 | 政策草案 | 可能影响开源权重分发与 Hugging Face 等平台的用户核验，尚为草案 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 电脑操作 Agent | [DeepSeek 自动电脑操作说明与 CUA 示例](https://api-docs.deepseek.com/zh-cn/news/news261214/) | CUA 后端组合（DSH CUA、Trycua、Codex CUA）、并行工具调用 | 接入电脑操作 Agent 的开发者 |
+| 代码评审评测 | [Claude Code changelog 2.1.347](https://code.claude.com/docs/en/changelog) | /eval-builder 用历史 PR 检验 REVIEW.md；auto mode 放行提示 | 维护团队代码评审规则的工程师 |
+| Agent 成本 | [LangChain：双模型路由降低 Robin agent 成本 42%](https://ai.info/daily/2026-12-14) | 按任务在两模型间路由，$1.94 → $1.13/线程 | 关注 Agent 推理成本的平台团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：Agent 工程重心继续从「能跑」转向「可控、可审计、省成本」：并行工具调用与 CUA 提升吞吐，权限与审计问题被真实事件放大，路由与上下文治理成为降本手段。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 并行工具调用 | DeepSeek V4.1-Flash-1214 | 评估 Agent 时同时看任务成功率与墙钟耗时 |
+| 电脑操作 | CUA 能力开放到多种 harness | 为敏感操作设置确认与权限边界 |
+| 多 Agent 编排 | TRAE Agent Team | 用统一入口与角色分工管理子智能体 |
+| 成本治理 | LangChain 模型路由；OpenRouter 报告称智能体占平台 Token 消耗 79% | 用路由与预算策略控制 Agent 成本 |
+| 安全边界 | Group IB 事件；Huskeys Alignment CAPTCHA | 对第三方 Agent 在动作层做策略校验 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [DeepSeek V4.1 Flash 进阶更新（官方）](https://api-docs.deepseek.com/zh-cn/news/news261214/) | 官方口径的性能—耗时改进与 CUA 支持范围 |
+| 推荐 | [Claude Code changelog](https://code.claude.com/docs/en/changelog) | 安全护栏与评审评测的具体变更 |
+| 推荐 | [LangSmith Cloud changelog](https://changelog.langchain.com/) | API 下线时间与权限变更，影响现有集成 |
+| 延伸 | [AI 日报 2026-12-14｜郭震 AI](https://zglg.work/ai/today/2026-12-14) | 当日 31 条消息索引，便于补漏 |
+
+### 来源清单
+
+- 检索范围：2026-12-14 00:00:00 到 2026-12-14 23:59:59（Asia/Shanghai）
+- 引用域名：api-docs.deepseek.com, cloud.tencent.com, code.claude.com, changelog.langchain.com, zglg.work, segmentfault.com, ai.info, tomshardware.com, github.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | DeepSeek V4.1 Flash 进阶更新 | 2026-12-14 | https://api-docs.deepseek.com/zh-cn/news/news261214/ |
+| 技术媒体/社区 | DeepSeek V4.1 Flash 开源更新 | 2026-12-14 | https://cloud.tencent.com/developer/article/2810699 |
+| 官方 changelog | Claude Code changelog 2.1.347 | 2026-12-14（相邻日期/北京时间 12-15 凌晨发布） | https://code.claude.com/docs/en/changelog |
+| 官方 changelog | LangSmith Cloud changelog December 7-14 | 周更 | https://changelog.langchain.com/ |
+| 官方 changelog | Langfuse Changelog | 相邻日期（最近约 12-10） | https://langfuse.com/changelog |
+| 中文日报汇总 | AI 日报 2026 年 12 月 14 日 | 2026-12-14 | https://zglg.work/ai/today/2026-12-14 |
+| 中文日报汇总 | AI 日报（2026年12月14日） | 2026-12-14 | https://segmentfault.com/a/1190000048461556 |
+| 日报汇总 | The Daily · Monday 14 December 2026 | 2026-12-14（覆盖前一日） | https://ai.info/daily/2026-12-14 |
+| 政策报道 | SAFE and TRACE bills target AI | 相邻日期/中国时间窗口传播 | https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface |
+| 开源发布 | openai/codex releases | 2026-12-14（alpha 预发布） | https://github.com/openai/codex/releases |
+
 ## 2026-12-13
 
 ### 今日总览
