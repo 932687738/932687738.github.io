@@ -2,6 +2,78 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-15
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金贡献了当日主要技术增量：Langfuse + OpenTelemetry 可观测性实战、Prompt→Loop→Graph 的 AI 工程五层梳理、多 Agent 崩溃恢复分析与 GitHub 日增榜；阿里云开发者社区出现一篇 DeepSeek SuperAgent 设计与实践文章，其余大厂官方博客本日少见新长文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) LLM 可观测性落地：掘金给出 OTel SDK → Collector → Langfuse/Loki 的私有化部署方案；2) Agent 工程方法论：五层模型把 Loop Engineering 定位为「反复做直到真的做对」；3) 多 Agent 可靠性：崩溃恢复依赖运行账本、稳定调用 ID 与外部副作用对账；4) 编码 Agent 工具继续占据 GitHub 日增榜前列（context-mode +1,527） |
+| 可直接关注 | Langfuse 经 OTel Collector 接入与 trace_id 关联日志；多 Agent 恢复时「没有完成记录」不等于「没有执行」；阿里云开发者社区的 SuperAgent 实践；answer-me-with-html 技能的输出 Token 节省口径 |
+| 专项检索结论 | Langfuse：掘金《从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南》（2026-12-15）。LangChain/LangGraph：掘金《langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制》《最简单版：langchain基础之Agent记忆保持》《LangChain4j实战之八：响应流式传输》（均为 2026-12-15）。Code Graph：固定来源无新文。Spring Alibaba AI：固定来源无新文。Loop Engineering：掘金《AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路》（2026-12-15）专章讨论 Loop Engineering。GitHub 榜单脚本：见收尾说明。 |
+| 未发现更新 | 阿里云开发者社区另有多篇双十二促销文，未收录；美团技术团队最近一篇为 12-10；腾讯技术工程、字节技术博客、阿里中间件、百度、京东、滴滴、网易、360、有赞本日无确认新长文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| LLM 可观测性 | [从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南](https://juejin.cn/post/7719179565144129590) | 2026-12-15 | 掘金 | OTel SDK/Exporter、OTLP、Collector 分流到 Langfuse 与 Loki，私有化部署与 trace_id 关联日志的排查顺序 |
+| Loop Engineering | [AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路](https://juejin.cn/post/7719047826731565083) | 2026-12-15 | 掘金 | 把 Prompt、Context、Harness、Loop、Graph 五层作为同一工程的不同尺度，含对比表与术语表 |
+| 多 Agent 可靠性 | [langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制](https://juejin.cn/post/7719180554168877082) | 2026-12-15 | 掘金 | 区分父/子运行记录，已完成子任务可复用，未完成子任务需与外部服务对账，避免重复副作用 |
+| Agent 设计 | [关于 DeepSeek 的 SuperAgent，以及我们的实践](https://developer.aliyun.com/article/1799689) | 2026-12-15 | 阿里云开发者社区 | 阿里云云原生团队介绍 DeepSeek SuperAgent 设计及自身类似 SuperAgent 的技术与产品化探索 |
+| 开源雷达 | [GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527](https://juejin.cn/post/7719049794891251738) | 2026-12-15 | 掘金 | context-mode、hyperframes 领跑；编码 Agent 上下文治理与 AI 工具占前七多数 |
+| Agent Skill | [GitHub 6.9K+ Star！让模型少写 8 倍 Token 的 Agent Skill](https://juejin.cn/post/7719353376879476763) | 2026-12-15 | 掘金 | 模型只写 Markdown 草稿、CLI 负责排版渲染；官方口径输出 Token 约降 8 倍，但账单仅降约 15% |
+| AI 资讯 | [AI 资讯速览：DeepSeek 更新 Flash，OpenAI 推出 Skydive，Gemini 升级智能体](https://juejin.cn/post/7719046676643971115) | 2026-12-15 | 掘金 | 汇总 DeepSeek V4.1-Flash-1214、Skydive 与 Gemini 智能体，并提示官方基准需结合环境验证 |
+| 开发者日报 | [工业智能开发者日报 · 2026-12-15](https://juejin.cn/post/7719161776450797568) | 2026-12-15 | 掘金 | NVIDIA 编码 Agent 研究循环技能、AI 对逆向工程的冲击、LangBot 4.12 插件权限实测 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 可观测性 | [OTel + Langfuse 实战指南](https://juejin.cn/post/7719179565144129590) | Collector 批量缓冲与路由；Langfuse 模型价格需手工配置；按 Collector→落盘→后端顺序排查 | 要把 Agent 调用链接入私有化监控的后端工程师 |
+| Agent 工程方法 | [AI 工程的五层修炼](https://juejin.cn/post/7719047826731565083) | 五层对比、HITL、fan-out/barrier、DAG | 系统学习 Agent 工程概念的开发者 |
+| 可靠性 | [多 Agent 崩溃恢复机制](https://juejin.cn/post/7719180554168877082) | journal 事件、稳定 child ID、可靠工具执行与幂等 | 设计可恢复 Agent 编排的工程师 |
+
+### 工程实践归纳
+
+**总体判断**：固定来源的工程内容集中在 Agent 可观测性、工程方法论与多 Agent 恢复；Langfuse 有一篇实战指南，Loop Engineering 有一篇方法论文章，LangChain 生态有多篇实践文；Code Graph 与 Spring Alibaba AI 本日未发现可核验更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Langfuse | OTel Collector 统一接收并分流 traces/logs | 用标准协议解耦应用与监控后端，日志与 trace 通过 trace_id 关联 |
+| Loop Engineering | 五层模型中 Loop 负责自我迭代与校验 | 把验证与终止条件设计进循环，而非依赖单次提示 |
+| LangChain 生态 | 多 Agent 崩溃恢复分析 | 恢复时以账本证据为准，副作用操作需要幂等或对账 |
+| 编码 Agent Skill | context-mode、answer-me-with-html | 区分输出 Token 节省与实际账单节省 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [从零构建现代 AI 应用可观测性体系…Langfuse 实战指南](https://juejin.cn/post/7719179565144129590) | 从原理到部署和排错的完整链路 |
+| 推荐 | [langchainrust 多 Agent 崩溃恢复机制](https://juejin.cn/post/7719180554168877082) | 清楚界定恢复机制能证明什么、不能保证什么 |
+| 推荐 | [AI 工程的五层修炼](https://juejin.cn/post/7719047826731565083) | 便于团队统一 Agent 工程术语 |
+| 延伸 | [GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527](https://juejin.cn/post/7719049794891251738) | 快速了解 12-15 开源热度分布 |
+
+### 来源清单
+
+- 检索范围：2026-12-15 00:00:00 到 2026-12-15 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南 | 2026-12-15 | https://juejin.cn/post/7719179565144129590 |
+| 字节跳动 | 掘金 | 技术文章 | AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路 | 2026-12-15 | https://juejin.cn/post/7719047826731565083 |
+| 字节跳动 | 掘金 | 技术文章 | langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制 | 2026-12-15 | https://juejin.cn/post/7719180554168877082 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 关于 DeepSeek 的 SuperAgent，以及我们的实践 | 2026-12-15 | https://developer.aliyun.com/article/1799689 |
+| 字节跳动 | 掘金 | 技术文章 | GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527 | 2026-12-15 | https://juejin.cn/post/7719049794891251738 |
+| 字节跳动 | 掘金 | 技术文章 | GitHub 6.9K+ Star！让模型少写 8 倍 Token 的 Agent Skill | 2026-12-15 | https://juejin.cn/post/7719353376879476763 |
+| 字节跳动 | 掘金 | 技术文章 | AI 资讯速览：DeepSeek 更新 Flash，OpenAI 推出 Skydive，Gemini 升级智能体 | 2026-12-15 | https://juejin.cn/post/7719046676643971115 |
+| 字节跳动 | 掘金 | 技术文章 | 工业智能开发者日报 · 2026-12-15 | 2026-12-15 | https://juejin.cn/post/7719161776450797568 |
+
 ## 2026-12-14
 
 ### 今日总览

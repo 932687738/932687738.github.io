@@ -2,6 +2,100 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-15
+
+### 今日总览
+
+**一句话结论**：12-15 的主线是「Agent 从对话走向直接操作电脑与应用」——OpenAI 发布实时操控 Mac 的 Skydive，Google 推出免费的新 Gemini agent 并升级 Gemini Live；同时决策模型（Google Gemini Decision 2、NVIDIA Nemotron 3.5 Decision）成为新的细分赛道，GitHub 在同一天集中发布 Copilot 代码评审、Noodles、PR artifacts 与云端 computer use 等 Agent 能力。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 电脑操作 Agent 提速：OpenAI Skydive 以实时屏幕流代替截图循环，官方称响应比原有 computer use 快 17 倍（默认档）；2) 消费级主动 Agent：Google 新 Gemini agent 可在后台办事、打电话、登录网站，关键动作需用户确认；3) 决策模型细分赛道升温：Gemini Decision 2 与 NVIDIA 开源权重的 Nemotron 3.5 Decision 同日出现；4) GitHub 把 Agent 能力下沉到评审、PR 证据与云端桌面操作 |
+| 可直接关注 | Skydive 的实时屏幕流 + 语音输入与实时安全拦截；GitHub Copilot code review Max/Adaptive 转 GA（2027-01-14 默认切到 Adaptive，影响额度）；LangChain 1.7.0 弃用 agent v3 事件流钩子、PII 脱敏修复；Langfuse 12-15 关于用 trace 驱动自进化 Agent 的客座文章 |
+| 专项检索结论 | Claude Code：changelog 顶部仍为 2.1.347（12-14 标注）；v2.1.348 于 2026-12-15T20:07Z 发布（北京时间 12-16 04:07，属相邻日期），含 UserPromptSubmit hooks 的 attachments 等。Codex：0.179.0-alpha.3（北京时间 12-15 12:06）；稳定版 0.178.0 于 2026-12-15T22:13Z 发布（北京时间 12-16 06:13，相邻日期），新增 /goal 单独运行后发任务、/persistent 切换、Tab 纠偏，新会话默认 GPT-6.3 Astra。OpenClaw：稳定版 v2026.12.12 于北京时间 12-15 21:08 发布（多 Agent 协作、空闲压缩与消息可靠性），另有 2026.12.15-beta.1。Hermes：v1.0.4 发布于北京时间 12-14 23:00，12-15 有 canary；第三方报道桌面版实时语音。Spring AI：最新 release 仍为 11-20 的 v2.1.0；This Week in Spring（12-15）集中介绍实验性的 Spring AI Agent / ModelGraphAgent 类型化 Agent 图。Spring Alibaba AI：最新仍为 11-29 的 v2.1.0.1，12-15 有主分支修复提交，无新版本。Langfuse：v4.99.0 于北京时间 12-15 21:47 发布（临时凭证授权上下文、会话 RBAC 经 ContextResolver 解析、新增 gpt-6.3-astra 定价）；博客发布 H Company 客座文《用 Langfuse traces 驱动自进化 Agent》。LangChain/LangGraph：LangChain 1.7.0 于北京时间 12-15 08:01 发布（弃用 agent v3 事件流钩子，PIIMiddleware 输出脱敏）；langgraph-cli 0.5.2 于北京时间 12-16 01:57 发布（相邻日期）。Code Graph：colbymchenry/codegraph 最新仍为 11-30 的 v1.6.7，未发现新 release。Loop Engineering：Codex 0.178.0 把 /goal、/persistent 带入稳定版；npm 上 taskforce-loop-engineering v0.5.0（12-15）强化目标导向执行与人工输入检查点通知；未发现 loop-engineering 仓库新 release。skills：GitHub 开放 Claude/Copilot 插件相关更新；GitHub Noodles 通过带 MCP server 的插件连接本地 Agent；openai/skills 继续出现在掘金日增榜。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 电脑操作 Agent | [Meet Skydive](https://openai.com/index/meet-skydive/) | 2026-12-14（官方标注；北京时间 12-15 传播） | 官方发布 | 实时屏幕视频流 + 语音/文字指令操作 macOS 应用；官方称默认档响应比原有 computer use 快 17 倍，OSWorld 2.1 单任务约 2 分钟对 11 分钟；配套更快的实时安全拦截 |
+| Agent 产品 | [Google launches new Gemini agent to take on Meta's Muse](https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/) | 2026-12-14 发布，2026-12-15 报道 | 技术媒体 | 新 Agent 标签页整合后台办事、晨间摘要、经密码管理器登录网站；发送消息或购买前需确认；美加澳韩免费开放 |
+| 决策模型 | [Gemini Decision 2: A frontier decision model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | 2026-12-15（北京时间 12-16 凌晨，相邻日期） | 官方发布 | 单请求处理 1–1000 个结构化判断题，支持文本/图像/音频/视频/PDF，256K 上下文，延迟 120–170ms；输入 $0.10/百万 token |
+| 决策模型 | [Nvidia is latest to challenge Jev with its first open weight decision model](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/) | 2026-12-15 | 技术媒体 | Nemotron 3.5 Decision 为 8B 开源权重模型，可后训练定制，用于 Agent 行动前的概率判断与安全检查，低置信度时转交大模型或人工 |
+| AI for Science | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | 2026-12-15 | 官方发布 | Gemini agent 为 AlphaFold 3 补充远缘同源序列，15 个 CASP17 难题平均 TM-score 从 0.66 提到 0.84；免费科研试点已接入 1 万多名研究者 |
+| 开发平台 | [Copilot code review: Max, Adaptive, security scans generally available](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/) | 2026-12-15 | 官方 changelog | Max 跨多模型独立评审后合并结论，Adaptive 按 PR 复杂度选档；12-31 前 Adaptive 自动评审 7 折；2027-01-14 默认改为 Adaptive |
+| 开发平台 | [GitHub Noodles is in technical preview](https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/) | 2026-12-15 | 官方 changelog | 人与编码 Agent 共享的笔记、原型、决策与清单空间，本地 Agent 经带 MCP server 的插件接入 |
+| 开发平台 | [GitHub Copilot now supports computer use in cloud sessions](https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/) | 2026-12-15 | 官方 changelog | 云端沙箱中运行、点击测试桌面应用并回传截图与视频 |
+| 编码 Agent | [Codex CLI 0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) | 相邻日期（北京时间 12-16 06:13） | 开源发布 | /goal、/persistent 持续模式进入稳定版；exec --json 补齐工具调用、hook 与子 Agent 事件；切换/恢复/fork 保留权限 |
+| 个人 Agent | [openclaw 2026.12.12](https://github.com/openclaw/openclaw/releases/tag/v2026.12.12) | 2026-12-15 21:08（北京时间） | 开源发布 | 多 Agent 协作等待与结果去重、长会话空闲自动摘要、断线后消息与定时报告可靠性修复 |
+| LLM 可观测性 | [What can a self-evolving agent learn from Langfuse traces?](https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces) | 2026-12-15 | 官方博客 | 进化 Agent 读取浏览器 Agent 的 trace 定位错误坐标输入，再修改指令并在新运行中验证 |
+| Agent 框架 | [langchain==1.7.0](https://github.com/langchain-ai/langchain/releases) | 2026-12-15 08:01（北京时间） | 开源发布 | 弃用 agent v3 事件流钩子；PIIMiddleware 输出在流式返回或持久化前脱敏 |
+| Java AI | [This Week in Spring - December 15th, 2026](https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026) | 2026-12-15 | 官方博客 | 汇总 Spring AI Agent 实验特性：ModelGraphAgent 类型化图、并行子 Agent、人工介入、崩溃恢复检查点、A2A |
+| 政策 | [Senators Kim and Banks introduce bill to improve visibility into frontier models](https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/) | 2026-12-14 提出，12-15 报道 | 政策 | Frontier Model Visibility Act 拟允许商务部临时叫停闭源前沿模型测试或发布，并增强 NIST 评测能力 |
+| 政策 | [OpenAI proposes a new federal agency for AI oversight](https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/) | 2026-12-15 | 政策 | OpenAI 提议设立针对最强 AI 系统的联邦监管机构并配套国际机构，可设能力上限、检查研发 |
+| 安全 | [AI-assisted hacks hit NASA and dozens of US agencies](https://ai.info/daily/2026-12-15) | 2026-12-15 | 技术媒体 | 约 80 个政府机构遭 AI 辅助入侵，利用微软 IIS 漏洞；另有 Vite 开发服务器漏洞被用于窃取 Claude Code、Codex 登录凭据的报道 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 电脑操作 Agent | [Meet Skydive](https://openai.com/index/meet-skydive/) | 实时屏幕流、语音直入模型、屏幕标注、实时安全栈 | 评估桌面 Agent 的产品与安全工程师 |
+| LLM 可观测性 | [Langfuse：自进化 Agent 与 traces](https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces) | 用 trace 复盘失败、进化 Agent 提改动、回放验证、实验预算约束 | 做 Agent 评测与自动优化的团队 |
+| 代码评审 | [Copilot code review GA 说明](https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/) | 评审档位、额度成本、默认档位切换时间 | GitHub Copilot 管理员 |
+| Java Agent | [This Week in Spring 12-15](https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026) | 类型化 Agent 图、确定性节点、检查点与人工审批 | Java 后端与 Agent 平台开发者 |
+| Loop / Harness | [Codex CLI 0.178.0 release](https://github.com/openai/codex/releases/tag/rust-v0.178.0) | /goal、/persistent、Tab 纠偏、exec 等待目标后续轮次 | 使用 Codex 做长任务循环的开发者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：Agent 工程的焦点从「能否完成」转向「速度、授权与验证」：电脑操作追求实时，消费级 Agent 在关键动作前要求确认，trace 与评测被用于自动改进 Agent。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 电脑操作 | Skydive 实时屏幕流；Copilot 云端 computer use | 评估时同时看响应延迟、任务耗时和人工接管点 |
+| 主动 Agent | Gemini agent 后台办事、登录网站 | 为登录、发送、支付等动作设置显式确认与权限边界 |
+| 决策模型 | Gemini Decision 2、Nemotron 3.5 Decision | 把高频简单判断从大模型拆给低延迟决策模型 |
+| 可观测性驱动优化 | Langfuse traces + 进化 Agent | 把失败 trace、改动与回放结果关联存档，避免重复试验 |
+| 框架稳定性 | LangChain 1.7.0 PII 脱敏；Codex 权限保持 | 升级前核对事件流 API 弃用与中间件输出行为 |
+| 多 Agent | OpenClaw 2026.12.12 子 Agent 等待与去重 | 汇总子任务结果时处理丢失与重复投递 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Meet Skydive](https://openai.com/index/meet-skydive/) | 官方说明实时电脑操作的机制、速度口径与安全设计 |
+| 必读 | [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/) | Agent 辅助科研的多个可量化案例 |
+| 推荐 | [Langfuse 自进化 Agent 客座文](https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces) | trace 驱动的 Agent 改进闭环实例 |
+| 推荐 | [AI 日报（2026年12月15日）｜SegmentFault](https://segmentfault.com/a/1190000048464376) | 中文视角的 28 条当日动态索引 |
+| 延伸 | [Everything That Happened in AI Today · December 15](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/) | 当日产品与行业消息汇总 |
+
+### 来源清单
+
+- 检索范围：2026-12-15 00:00:00 到 2026-12-15 23:59:59（Asia/Shanghai）
+- 引用域名：openai.com, indianexpress.com, blog.google, techcrunch.com, blog.github.com, github.com, langfuse.com, spring.io, kim.senate.gov, nextgov.com, ai.info, segmentfault.com, theneuron.ai, code.claude.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Meet Skydive | 2026-12-14（相邻日期/中国时间窗口传播） | https://openai.com/index/meet-skydive/ |
+| 技术媒体 | Google launches new Gemini agent | 2026-12-15 | https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/ |
+| 官方发布 | Gemini Decision 2 | 2026-12-15（相邻日期，北京时间 12-16 凌晨） | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ |
+| 技术媒体 | Nvidia Nemotron 3.5 Decision | 2026-12-15 | https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/ |
+| 官方发布 | How Gemini 4 is helping scientists accelerate their research | 2026-12-15 | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/ |
+| 官方 changelog | GitHub changelog 2026-12-15 条目 | 2026-12-15 | https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/ |
+| 开源发布 | Codex CLI 0.178.0 | 相邻日期（北京时间 12-16 06:13） | https://github.com/openai/codex/releases/tag/rust-v0.178.0 |
+| 开源发布 | OpenClaw 2026.12.12 | 2026-12-15 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.12 |
+| 开源发布 | Langfuse v4.99.0 | 2026-12-15 | https://github.com/langfuse/langfuse/releases/tag/v4.99.0 |
+| 官方博客 | What can a self-evolving agent learn from Langfuse traces? | 2026-12-15 | https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces |
+| 开源发布 | langchain==1.7.0 | 2026-12-15 | https://github.com/langchain-ai/langchain/releases |
+| 官方博客 | This Week in Spring - December 15th, 2026 | 2026-12-15 | https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026/ |
+| 官方 changelog | Claude Code changelog | 2026-12-14 / 2.1.348 相邻日期 | https://code.claude.com/docs/en/changelog |
+| 政策 | Frontier Model Visibility Act | 2026-12-14 提出，12-15 报道 | https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/ |
+| 政策 | OpenAI proposes a new federal agency for AI oversight | 2026-12-15 | https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/ |
+| 日报汇总 | The Daily · Tuesday 15 December 2026 | 2026-12-15 | https://ai.info/daily/2026-12-15 |
+| 中文日报汇总 | AI 日报（2026年12月15日） | 2026-12-15 | https://segmentfault.com/a/1190000048464376 |
+| 日报汇总 | Everything That Happened in AI Today Tuesday, December 15 | 2026-12-15 | https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/ |
+
 ## 2026-12-14
 
 ### 今日总览
