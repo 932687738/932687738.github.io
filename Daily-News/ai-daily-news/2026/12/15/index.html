@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-15 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-15</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-15</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-15 的主线是「Agent 从对话走向直接操作电脑与应用」——OpenAI 发布实时操控 Mac 的 Skydive，Google 推出免费的新 Gemini agent 并升级 Gemini Live；同时决策模型（Google Gemini Decision 2、NVIDIA Nemotron 3.5 Decision）成为新的细分赛道，GitHub 在同一天集中发布 Copilot 代码评审、Noodles、PR artifacts 与云端 computer use 等 Agent 能力。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 电脑操作 Agent 提速：OpenAI Skydive 以实时屏幕流代替截图循环，官方称响应比原有 computer use 快 17 倍（默认档）；2) 消费级主动 Agent：Google 新 Gemini agent 可在后台办事、打电话、登录网站，关键动作需用户确认；3) 决策模型细分赛道升温：Gemini Decision 2 与 NVIDIA 开源权重的 Nemotron 3.5 Decision 同日出现；4) GitHub 把 Agent 能力下沉到评审、PR 证据与云端桌面操作</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Skydive 的实时屏幕流 + 语音输入与实时安全拦截；GitHub Copilot code review Max&#x2F;Adaptive 转 GA（2027-01-14 默认切到 Adaptive，影响额度）；LangChain 1.7.0 弃用 agent v3 事件流钩子、PII 脱敏修复；Langfuse 12-15 关于用 trace 驱动自进化 Agent 的客座文章</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：changelog 顶部仍为 2.1.347（12-14 标注）；v2.1.348 于 2026-12-15T20:07Z 发布（北京时间 12-16 04:07，属相邻日期），含 UserPromptSubmit hooks 的 attachments 等。Codex：0.179.0-alpha.3（北京时间 12-15 12:06）；稳定版 0.178.0 于 2026-12-15T22:13Z 发布（北京时间 12-16 06:13，相邻日期），新增 &#x2F;goal 单独运行后发任务、&#x2F;persistent 切换、Tab 纠偏，新会话默认 GPT-6.3 Astra。OpenClaw：稳定版 v2026.12.12 于北京时间 12-15 21:08 发布（多 Agent 协作、空闲压缩与消息可靠性），另有 2026.12.15-beta.1。Hermes：v1.0.4 发布于北京时间 12-14 23:00，12-15 有 canary；第三方报道桌面版实时语音。Spring AI：最新 release 仍为 11-20 的 v2.1.0；This Week in Spring（12-15）集中介绍实验性的 Spring AI Agent &#x2F; ModelGraphAgent 类型化 Agent 图。Spring Alibaba AI：最新仍为 11-29 的 v2.1.0.1，12-15 有主分支修复提交，无新版本。Langfuse：v4.99.0 于北京时间 12-15 21:47 发布（临时凭证授权上下文、会话 RBAC 经 ContextResolver 解析、新增 gpt-6.3-astra 定价）；博客发布 H Company 客座文《用 Langfuse traces 驱动自进化 Agent》。LangChain&#x2F;LangGraph：LangChain 1.7.0 于北京时间 12-15 08:01 发布（弃用 agent v3 事件流钩子，PIIMiddleware 输出脱敏）；langgraph-cli 0.5.2 于北京时间 12-16 01:57 发布（相邻日期）。Code Graph：colbymchenry&#x2F;codegraph 最新仍为 11-30 的 v1.6.7，未发现新 release。Loop Engineering：Codex 0.178.0 把 &#x2F;goal、&#x2F;persistent 带入稳定版；npm 上 taskforce-loop-engineering v0.5.0（12-15）强化目标导向执行与人工输入检查点通知；未发现 loop-engineering 仓库新 release。skills：GitHub 开放 Claude&#x2F;Copilot 插件相关更新；GitHub Noodles 通过带 MCP server 的插件连接本地 Agent；openai&#x2F;skills 继续出现在掘金日增榜。</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>电脑操作 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/meet-skydive/">Meet Skydive</a></td>
+<td>2026-12-14（官方标注；北京时间 12-15 传播）</td>
+<td>官方发布</td>
+<td>实时屏幕视频流 + 语音&#x2F;文字指令操作 macOS 应用；官方称默认档响应比原有 computer use 快 17 倍，OSWorld 2.1 单任务约 2 分钟对 11 分钟；配套更快的实时安全拦截</td>
+</tr>
+<tr>
+<td>Agent 产品</td>
+<td><a target="_blank" rel="noopener" href="https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/">Google launches new Gemini agent to take on Meta’s Muse</a></td>
+<td>2026-12-14 发布，2026-12-15 报道</td>
+<td>技术媒体</td>
+<td>新 Agent 标签页整合后台办事、晨间摘要、经密码管理器登录网站；发送消息或购买前需确认；美加澳韩免费开放</td>
+</tr>
+<tr>
+<td>决策模型</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2: A frontier decision model</a></td>
+<td>2026-12-15（北京时间 12-16 凌晨，相邻日期）</td>
+<td>官方发布</td>
+<td>单请求处理 1–1000 个结构化判断题，支持文本&#x2F;图像&#x2F;音频&#x2F;视频&#x2F;PDF，256K 上下文，延迟 120–170ms；输入 $0.10&#x2F;百万 token</td>
+</tr>
+<tr>
+<td>决策模型</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">Nvidia is latest to challenge Jev with its first open weight decision model</a></td>
+<td>2026-12-15</td>
+<td>技术媒体</td>
+<td>Nemotron 3.5 Decision 为 8B 开源权重模型，可后训练定制，用于 Agent 行动前的概率判断与安全检查，低置信度时转交大模型或人工</td>
+</tr>
+<tr>
+<td>AI for Science</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">How Gemini 4 is helping scientists accelerate their research</a></td>
+<td>2026-12-15</td>
+<td>官方发布</td>
+<td>Gemini agent 为 AlphaFold 3 补充远缘同源序列，15 个 CASP17 难题平均 TM-score 从 0.66 提到 0.84；免费科研试点已接入 1 万多名研究者</td>
+</tr>
+<tr>
+<td>开发平台</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/">Copilot code review: Max, Adaptive, security scans generally available</a></td>
+<td>2026-12-15</td>
+<td>官方 changelog</td>
+<td>Max 跨多模型独立评审后合并结论，Adaptive 按 PR 复杂度选档；12-31 前 Adaptive 自动评审 7 折；2027-01-14 默认改为 Adaptive</td>
+</tr>
+<tr>
+<td>开发平台</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/">GitHub Noodles is in technical preview</a></td>
+<td>2026-12-15</td>
+<td>官方 changelog</td>
+<td>人与编码 Agent 共享的笔记、原型、决策与清单空间，本地 Agent 经带 MCP server 的插件接入</td>
+</tr>
+<tr>
+<td>开发平台</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/">GitHub Copilot now supports computer use in cloud sessions</a></td>
+<td>2026-12-15</td>
+<td>官方 changelog</td>
+<td>云端沙箱中运行、点击测试桌面应用并回传截图与视频</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">Codex CLI 0.178.0</a></td>
+<td>相邻日期（北京时间 12-16 06:13）</td>
+<td>开源发布</td>
+<td>&#x2F;goal、&#x2F;persistent 持续模式进入稳定版；exec –json 补齐工具调用、hook 与子 Agent 事件；切换&#x2F;恢复&#x2F;fork 保留权限</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.12">openclaw 2026.12.12</a></td>
+<td>2026-12-15 21:08（北京时间）</td>
+<td>开源发布</td>
+<td>多 Agent 协作等待与结果去重、长会话空闲自动摘要、断线后消息与定时报告可靠性修复</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces">What can a self-evolving agent learn from Langfuse traces?</a></td>
+<td>2026-12-15</td>
+<td>官方博客</td>
+<td>进化 Agent 读取浏览器 Agent 的 trace 定位错误坐标输入，再修改指令并在新运行中验证</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases">langchain&#x3D;&#x3D;1.7.0</a></td>
+<td>2026-12-15 08:01（北京时间）</td>
+<td>开源发布</td>
+<td>弃用 agent v3 事件流钩子；PIIMiddleware 输出在流式返回或持久化前脱敏</td>
+</tr>
+<tr>
+<td>Java AI</td>
+<td><a target="_blank" rel="noopener" href="https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026">This Week in Spring - December 15th, 2026</a></td>
+<td>2026-12-15</td>
+<td>官方博客</td>
+<td>汇总 Spring AI Agent 实验特性：ModelGraphAgent 类型化图、并行子 Agent、人工介入、崩溃恢复检查点、A2A</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/">Senators Kim and Banks introduce bill to improve visibility into frontier models</a></td>
+<td>2026-12-14 提出，12-15 报道</td>
+<td>政策</td>
+<td>Frontier Model Visibility Act 拟允许商务部临时叫停闭源前沿模型测试或发布，并增强 NIST 评测能力</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/">OpenAI proposes a new federal agency for AI oversight</a></td>
+<td>2026-12-15</td>
+<td>政策</td>
+<td>OpenAI 提议设立针对最强 AI 系统的联邦监管机构并配套国际机构，可设能力上限、检查研发</td>
+</tr>
+<tr>
+<td>安全</td>
+<td><a target="_blank" rel="noopener" href="https://ai.info/daily/2026-12-15">AI-assisted hacks hit NASA and dozens of US agencies</a></td>
+<td>2026-12-15</td>
+<td>技术媒体</td>
+<td>约 80 个政府机构遭 AI 辅助入侵，利用微软 IIS 漏洞；另有 Vite 开发服务器漏洞被用于窃取 Claude Code、Codex 登录凭据的报道</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>电脑操作 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/meet-skydive/">Meet Skydive</a></td>
+<td>实时屏幕流、语音直入模型、屏幕标注、实时安全栈</td>
+<td>评估桌面 Agent 的产品与安全工程师</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces">Langfuse：自进化 Agent 与 traces</a></td>
+<td>用 trace 复盘失败、进化 Agent 提改动、回放验证、实验预算约束</td>
+<td>做 Agent 评测与自动优化的团队</td>
+</tr>
+<tr>
+<td>代码评审</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/">Copilot code review GA 说明</a></td>
+<td>评审档位、额度成本、默认档位切换时间</td>
+<td>GitHub Copilot 管理员</td>
+</tr>
+<tr>
+<td>Java Agent</td>
+<td><a target="_blank" rel="noopener" href="https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026">This Week in Spring 12-15</a></td>
+<td>类型化 Agent 图、确定性节点、检查点与人工审批</td>
+<td>Java 后端与 Agent 平台开发者</td>
+</tr>
+<tr>
+<td>Loop &#x2F; Harness</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">Codex CLI 0.178.0 release</a></td>
+<td>&#x2F;goal、&#x2F;persistent、Tab 纠偏、exec 等待目标后续轮次</td>
+<td>使用 Codex 做长任务循环的开发者</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：Agent 工程的焦点从「能否完成」转向「速度、授权与验证」：电脑操作追求实时，消费级 Agent 在关键动作前要求确认，trace 与评测被用于自动改进 Agent。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>电脑操作</td>
+<td>Skydive 实时屏幕流；Copilot 云端 computer use</td>
+<td>评估时同时看响应延迟、任务耗时和人工接管点</td>
+</tr>
+<tr>
+<td>主动 Agent</td>
+<td>Gemini agent 后台办事、登录网站</td>
+<td>为登录、发送、支付等动作设置显式确认与权限边界</td>
+</tr>
+<tr>
+<td>决策模型</td>
+<td>Gemini Decision 2、Nemotron 3.5 Decision</td>
+<td>把高频简单判断从大模型拆给低延迟决策模型</td>
+</tr>
+<tr>
+<td>可观测性驱动优化</td>
+<td>Langfuse traces + 进化 Agent</td>
+<td>把失败 trace、改动与回放结果关联存档，避免重复试验</td>
+</tr>
+<tr>
+<td>框架稳定性</td>
+<td>LangChain 1.7.0 PII 脱敏；Codex 权限保持</td>
+<td>升级前核对事件流 API 弃用与中间件输出行为</td>
+</tr>
+<tr>
+<td>多 Agent</td>
+<td>OpenClaw 2026.12.12 子 Agent 等待与去重</td>
+<td>汇总子任务结果时处理丢失与重复投递</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/meet-skydive/">Meet Skydive</a></td>
+<td>官方说明实时电脑操作的机制、速度口径与安全设计</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">How Gemini 4 is helping scientists accelerate their research</a></td>
+<td>Agent 辅助科研的多个可量化案例</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces">Langfuse 自进化 Agent 客座文</a></td>
+<td>trace 驱动的 Agent 改进闭环实例</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://segmentfault.com/a/1190000048464376">AI 日报（2026年12月15日）｜SegmentFault</a></td>
+<td>中文视角的 28 条当日动态索引</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/">Everything That Happened in AI Today · December 15</a></td>
+<td>当日产品与行业消息汇总</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-15 00:00:00 到 2026-12-15 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：openai.com, indianexpress.com, blog.google, techcrunch.com, blog.github.com, github.com, langfuse.com, spring.io, kim.senate.gov, nextgov.com, ai.info, segmentfault.com, theneuron.ai, code.claude.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Meet Skydive</td>
+<td>2026-12-14（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/meet-skydive/">https://openai.com/index/meet-skydive/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Google launches new Gemini agent</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/">https://indianexpress.com/article/technology/artificial-intelligence/google-new-gemini-agent-to-take-on-muse-what-it-can-do-11006525/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Gemini Decision 2</td>
+<td>2026-12-15（相邻日期，北京时间 12-16 凌晨）</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Nvidia Nemotron 3.5 Decision</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>How Gemini 4 is helping scientists accelerate their research</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>GitHub changelog 2026-12-15 条目</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/">https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Codex CLI 0.178.0</td>
+<td>相邻日期（北京时间 12-16 06:13）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.178.0">https://github.com/openai/codex/releases/tag/rust-v0.178.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.12</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.12">https://github.com/openclaw/openclaw/releases/tag/v2026.12.12</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.99.0</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.99.0">https://github.com/langfuse/langfuse/releases/tag/v4.99.0</a></td>
+</tr>
+<tr>
+<td>官方博客</td>
+<td>What can a self-evolving agent learn from Langfuse traces?</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces">https://langfuse.com/blog/2026-12-15-self-evolving-agent-langfuse-traces</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain&#x3D;&#x3D;1.7.0</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases">https://github.com/langchain-ai/langchain/releases</a></td>
+</tr>
+<tr>
+<td>官方博客</td>
+<td>This Week in Spring - December 15th, 2026</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026/">https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026/</a></td>
+</tr>
+<tr>
+<td>官方 changelog</td>
+<td>Claude Code changelog</td>
+<td>2026-12-14 &#x2F; 2.1.348 相邻日期</td>
+<td><a target="_blank" rel="noopener" href="https://code.claude.com/docs/en/changelog">https://code.claude.com/docs/en/changelog</a></td>
+</tr>
+<tr>
+<td>政策</td>
+<td>Frontier Model Visibility Act</td>
+<td>2026-12-14 提出，12-15 报道</td>
+<td><a target="_blank" rel="noopener" href="https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/">https://www.kim.senate.gov/press_release/senators-kim-and-banks-introduce-bill-to-improve-visibility-into-frontier-models/</a></td>
+</tr>
+<tr>
+<td>政策</td>
+<td>OpenAI proposes a new federal agency for AI oversight</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/">https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>The Daily · Tuesday 15 December 2026</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://ai.info/daily/2026-12-15">https://ai.info/daily/2026-12-15</a></td>
+</tr>
+<tr>
+<td>中文日报汇总</td>
+<td>AI 日报（2026年12月15日）</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://segmentfault.com/a/1190000048464376">https://segmentfault.com/a/1190000048464376</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>Everything That Happened in AI Today Tuesday, December 15</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/">https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

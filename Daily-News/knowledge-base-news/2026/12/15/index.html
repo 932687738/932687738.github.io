@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-15 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-15</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-15</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：固定来源中，掘金贡献了当日主要技术增量：Langfuse + OpenTelemetry 可观测性实战、Prompt→Loop→Graph 的 AI 工程五层梳理、多 Agent 崩溃恢复分析与 GitHub 日增榜；阿里云开发者社区出现一篇 DeepSeek SuperAgent 设计与实践文章，其余大厂官方博客本日少见新长文。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) LLM 可观测性落地：掘金给出 OTel SDK → Collector → Langfuse&#x2F;Loki 的私有化部署方案；2) Agent 工程方法论：五层模型把 Loop Engineering 定位为「反复做直到真的做对」；3) 多 Agent 可靠性：崩溃恢复依赖运行账本、稳定调用 ID 与外部副作用对账；4) 编码 Agent 工具继续占据 GitHub 日增榜前列（context-mode +1,527）</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Langfuse 经 OTel Collector 接入与 trace_id 关联日志；多 Agent 恢复时「没有完成记录」不等于「没有执行」；阿里云开发者社区的 SuperAgent 实践；answer-me-with-html 技能的输出 Token 节省口径</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：掘金《从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南》（2026-12-15）。LangChain&#x2F;LangGraph：掘金《langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制》《最简单版：langchain基础之Agent记忆保持》《LangChain4j实战之八：响应流式传输》（均为 2026-12-15）。Code Graph：固定来源无新文。Spring Alibaba AI：固定来源无新文。Loop Engineering：掘金《AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路》（2026-12-15）专章讨论 Loop Engineering。GitHub 榜单脚本：见收尾说明。</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>阿里云开发者社区另有多篇双十二促销文，未收录；美团技术团队最近一篇为 12-10；腾讯技术工程、字节技术博客、阿里中间件、百度、京东、滴滴、网易、360、有赞本日无确认新长文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719179565144129590">从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>OTel SDK&#x2F;Exporter、OTLP、Collector 分流到 Langfuse 与 Loki，私有化部署与 trace_id 关联日志的排查顺序</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719047826731565083">AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>把 Prompt、Context、Harness、Loop、Graph 五层作为同一工程的不同尺度，含对比表与术语表</td>
+</tr>
+<tr>
+<td>多 Agent 可靠性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719180554168877082">langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>区分父&#x2F;子运行记录，已完成子任务可复用，未完成子任务需与外部服务对账，避免重复副作用</td>
+</tr>
+<tr>
+<td>Agent 设计</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1799689">关于 DeepSeek 的 SuperAgent，以及我们的实践</a></td>
+<td>2026-12-15</td>
+<td>阿里云开发者社区</td>
+<td>阿里云云原生团队介绍 DeepSeek SuperAgent 设计及自身类似 SuperAgent 的技术与产品化探索</td>
+</tr>
+<tr>
+<td>开源雷达</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719049794891251738">GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>context-mode、hyperframes 领跑；编码 Agent 上下文治理与 AI 工具占前七多数</td>
+</tr>
+<tr>
+<td>Agent Skill</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719353376879476763">GitHub 6.9K+ Star！让模型少写 8 倍 Token 的 Agent Skill</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>模型只写 Markdown 草稿、CLI 负责排版渲染；官方口径输出 Token 约降 8 倍，但账单仅降约 15%</td>
+</tr>
+<tr>
+<td>AI 资讯</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719046676643971115">AI 资讯速览：DeepSeek 更新 Flash，OpenAI 推出 Skydive，Gemini 升级智能体</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>汇总 DeepSeek V4.1-Flash-1214、Skydive 与 Gemini 智能体，并提示官方基准需结合环境验证</td>
+</tr>
+<tr>
+<td>开发者日报</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719161776450797568">工业智能开发者日报 · 2026-12-15</a></td>
+<td>2026-12-15</td>
+<td>掘金</td>
+<td>NVIDIA 编码 Agent 研究循环技能、AI 对逆向工程的冲击、LangBot 4.12 插件权限实测</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719179565144129590">OTel + Langfuse 实战指南</a></td>
+<td>Collector 批量缓冲与路由；Langfuse 模型价格需手工配置；按 Collector→落盘→后端顺序排查</td>
+<td>要把 Agent 调用链接入私有化监控的后端工程师</td>
+</tr>
+<tr>
+<td>Agent 工程方法</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719047826731565083">AI 工程的五层修炼</a></td>
+<td>五层对比、HITL、fan-out&#x2F;barrier、DAG</td>
+<td>系统学习 Agent 工程概念的开发者</td>
+</tr>
+<tr>
+<td>可靠性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719180554168877082">多 Agent 崩溃恢复机制</a></td>
+<td>journal 事件、稳定 child ID、可靠工具执行与幂等</td>
+<td>设计可恢复 Agent 编排的工程师</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：固定来源的工程内容集中在 Agent 可观测性、工程方法论与多 Agent 恢复；Langfuse 有一篇实战指南，Loop Engineering 有一篇方法论文章，LangChain 生态有多篇实践文；Code Graph 与 Spring Alibaba AI 本日未发现可核验更新。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Langfuse</td>
+<td>OTel Collector 统一接收并分流 traces&#x2F;logs</td>
+<td>用标准协议解耦应用与监控后端，日志与 trace 通过 trace_id 关联</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>五层模型中 Loop 负责自我迭代与校验</td>
+<td>把验证与终止条件设计进循环，而非依赖单次提示</td>
+</tr>
+<tr>
+<td>LangChain 生态</td>
+<td>多 Agent 崩溃恢复分析</td>
+<td>恢复时以账本证据为准，副作用操作需要幂等或对账</td>
+</tr>
+<tr>
+<td>编码 Agent Skill</td>
+<td>context-mode、answer-me-with-html</td>
+<td>区分输出 Token 节省与实际账单节省</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719179565144129590">从零构建现代 AI 应用可观测性体系…Langfuse 实战指南</a></td>
+<td>从原理到部署和排错的完整链路</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719180554168877082">langchainrust 多 Agent 崩溃恢复机制</a></td>
+<td>清楚界定恢复机制能证明什么、不能保证什么</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719047826731565083">AI 工程的五层修炼</a></td>
+<td>便于团队统一 Agent 工程术语</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719049794891251738">GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527</a></td>
+<td>快速了解 12-15 开源热度分布</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-15 00:00:00 到 2026-12-15 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>从零构建现代 AI 应用可观测性体系：OpenTelemetry、OTLP、Collector 与 Langfuse 实战指南</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719179565144129590">https://juejin.cn/post/7719179565144129590</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>AI 工程的五层修炼：从 Prompt 到 Graph 的进阶之路</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719047826731565083">https://juejin.cn/post/7719047826731565083</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719180554168877082">https://juejin.cn/post/7719180554168877082</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>关于 DeepSeek 的 SuperAgent，以及我们的实践</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1799689">https://developer.aliyun.com/article/1799689</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>GitHub 今日 star 增长 TOP10｜context-mode 单日 +1,527</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719049794891251738">https://juejin.cn/post/7719049794891251738</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>GitHub 6.9K+ Star！让模型少写 8 倍 Token 的 Agent Skill</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719353376879476763">https://juejin.cn/post/7719353376879476763</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>AI 资讯速览：DeepSeek 更新 Flash，OpenAI 推出 Skydive，Gemini 升级智能体</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719046676643971115">https://juejin.cn/post/7719046676643971115</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>工业智能开发者日报 · 2026-12-15</td>
+<td>2026-12-15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719161776450797568">https://juejin.cn/post/7719161776450797568</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
