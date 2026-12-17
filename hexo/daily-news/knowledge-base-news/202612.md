@@ -2,6 +2,94 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-16
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金仍是当日主要技术增量：LangGraph 动态扇出/扇入与持久化中断恢复、Codex 上下文压缩协议实测、MCP/CLI/Skills 分工、RAG 检索层拆解，以及阿里云云原生开源项目 11 月进展和多篇 GitHub 日增榜；阿里云开发者社区有 client-go 标签选择器与 Redis 迁 Tair 实战，其余大厂官方博客本日少见新长文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) LangGraph 工程化：动态并行拆分与汇合、Checkpointer/Interrupt/Stream 支撑可恢复工作流；2) 编码 Agent 上下文治理：Codex 压缩请求的三种协议与网关计费读数辨析；3) Agent 工具分层：CLI 负责确定性执行、MCP 负责接入、Skills 负责方法；4) 数据库面向 Agent 负载：多租户、冷热分层与统一接口成为讨论重点 |
+| 可直接关注 | LangGraph `Send` + Reducer 的 MapReduce 写法；LangGraph 人工审批中断恢复；Codex 本地压缩与原生 v2 压缩的输出 token 差异；阿里云云原生 AgentTeams 串联开发、独立测试与人工审核 |
+| 专项检索结论 | Langfuse：固定来源 12-16 未发现新的 Langfuse 专题文（最近一篇为 12-15 的 OTel + Langfuse 实战指南）。LangChain/LangGraph：掘金《LangGraph 动态扇出与扇入：从并行拆分到结果汇合》《Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出》《给娃做个 AI 陪写作业助手：LangChain4j 入门（十五）：AI评测与幻觉量化》《别只盯着 LangChain4j 1.25.0 新特性！…》（均为 2026-12-16）。Code Graph：固定来源无新文。Spring Alibaba AI：固定来源无新文（掘金 LangChain4j 文章提及 Spring AI Alibaba 2.1.0.1 追平 Spring AI 2.1，无新发布）。Loop Engineering：固定来源 12-16 未发现以 Loop Engineering 为主题的新文；掘金《为什么有的企业数字员工越用越强？看懂 Harness、RAG 和 Skill 背后的 RSI 进化》涉及 Harness 与自进化循环。GitHub 榜单脚本：见收尾说明。 |
+| 未发现更新 | 美团技术团队最近一篇为 12-10；腾讯技术工程、字节技术博客、阿里中间件、百度、京东、滴滴、网易、360、有赞本日无确认新长文；阿里云开发者社区另有多篇服务器促销与选购文，未收录 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| LangGraph 并行 | [LangGraph 动态扇出与扇入：从并行拆分到结果汇合](https://juejin.cn/post/7719517009505009674) | 2026-12-16 | 掘金 | 用 `Send` 按运行时数据开多个并行 worker，用 Reducer/汇合节点合并结果，示例为智能客服多源拉数与工单批量质检 |
+| LangGraph 可靠性 | [Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出](https://juejin.cn/post/7719415435871109156) | 2026-12-16 | 掘金 | Checkpointer + thread_id 保存状态、Interrupt 等待人工审批、Stream 推送执行进度 |
+| LangChain4j 评测 | [给娃做个 AI 陪写作业助手：LangChain4j 入门（十五）：AI评测与幻觉量化](https://juejin.cn/post/7719714858833526793) | 2026-12-16 | 掘金 | 用评测集量化回答准确率与幻觉，替代「我试了几次」式验收 |
+| Java LLM 生态 | [别只盯着 LangChain4j 1.25.0 新特性！Google 订阅额度真香还是真坑？](https://juejin.cn/post/7719373532501688360) | 2026-12-16 | 掘金 | LangChain4j 1.25.0 工具审批、护栏与补偿回滚；多模型切换、降级与第三方订阅额度的数据条款 |
+| 云原生开源 | [阿里云云原生开源项目 11 月最新进展](https://juejin.cn/post/7719716624634576911) | 2026-12-16 | 掘金（阿里云云原生） | AgentTeams 串联开发、独立测试和人工审核；HiRoute 扩展桌面入口与决策模型接入 |
+| 上下文治理 | [Codex 上下文为什么越用越大？我把三种「上下文压缩」协议全测了一遍](https://juejin.cn/post/7719755498036609062) | 2026-12-16 | 掘金 | Responses API 无状态导致每轮重发历史；区分老式 compact、原生 v2 与客户端本地压缩，并纠正 usage 中 input_tokens 的读数 |
+| Agent 工具分层 | [MCP、CLI、Skills 到底怎么分工？用一条 AI 数据采集流程讲清楚](https://juejin.cn/post/7719710713706676233) | 2026-12-16 | 掘金 | CLI 执行、MCP 接入、Skill 方法、任务存储四层拆分，强调重启后能否续跑取决于状态存储 |
+| RAG | [没有向量数据库，RAG 还能跑吗？我把检索这一层从 0 拆到生产](https://juejin.cn/post/7719401527128342582) | 2026-12-16 | 掘金 | 拆解检索层实现与是否必须引入向量数据库的取舍 |
+| RAG | [万字详解企业级 RAG 系统架构](https://juejin.cn/post/7719715292876636194) | 2026-12-16 | 掘金 | 企业级 RAG 的分层架构与工程要点 |
+| Agent 自进化 | [为什么有的企业数字员工越用越强？看懂 Harness、RAG 和 Skill 背后的 RSI 进化](https://juejin.cn/post/7719401527127703606) | 2026-12-16 | 掘金 | 用 Trace 诊断、RAG/Skill 量化评测与人机交互经验反哺构成企业级自进化闭环 |
+| 数据库 | [TiDB CTO 东旭说｜SQL 还是那些 SQL，但面向千万级 Agent，数据库的成本与规模彻底变了](https://juejin.cn/post/7719531869452681257) | 2026-12-16 | 掘金（平凯数据库） | Agent 时代数据库的极致多租户、冷热分层与面向 Agent 的统一接口趋势 |
+| Kubernetes | [client-go实战之十：标签选择（labels.Selector），重要](https://developer.aliyun.com/article/1800359) | 2026-12-16 | 阿里云开发者社区 | 解读 LabelSelector 与 labels.Selector 的区别，并在 List/Watch 中过滤 Pod |
+| 数据库迁移 | [自建 Redis 迁到云数据库 Tair：兼容性怎么评、如何不停机切流、成本账怎么算](https://developer.aliyun.com/article/1800473) | 2026-12-16 | 阿里云开发者社区 | 迁移前补齐基线、核对命令与架构兼容、全量加增量迁移与一致性验证 |
+| 开源雷达 | [GitHub 今日 star 增长 TOP10｜hyperframes 单日 +3,193](https://juejin.cn/post/7719437342502780954) | 2026-12-16 | 掘金 | hyperframes 领跑，编码 Agent 上下文插件与技能集合占多席 |
+| 开发者日报 | [工业智能开发者日报 · 2026-12-16](https://juejin.cn/post/7719706771899973632) | 2026-12-16 | 掘金 | OpenAI 动态调整 NGINX 漏洞利用研究、面向 Agent 的招聘数据集自审 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| LangGraph | [LangGraph 动态扇出与扇入](https://juejin.cn/post/7719517009505009674) | Send、Reducer、与 Command/条件边的边界 | 设计并行 Agent 工作流的开发者 |
+| LangGraph | [LangGraph 持久化、中断恢复与流式输出](https://juejin.cn/post/7719415435871109156) | Checkpointer、Interrupt、Stream | 需要审批与可恢复流程的后端工程师 |
+| 上下文治理 | [Codex 三种上下文压缩协议实测](https://juejin.cn/post/7719755498036609062) | 压缩触发、缓存命中统计口径 | 使用或代理 Codex 的开发者 |
+| Kubernetes | [client-go 标签选择器](https://developer.aliyun.com/article/1800359) | labels.Selector、List/Watch 过滤 | Go 开发 Kubernetes 控制器的工程师 |
+
+### 工程实践归纳
+
+**总体判断**：固定来源的工程内容集中在 LangGraph 并行与可恢复执行、编码 Agent 上下文压缩、Agent 工具分层与 RAG 检索实现；LangChain/LangGraph 专项有多篇实践文，Langfuse、Code Graph 与 Spring Alibaba AI 本日在固定来源内未发现可核验新文，Loop Engineering 仅有相关的 Harness/自进化讨论。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| LangGraph | 动态扇出/扇入与持久化中断 | 并行分支数交给运行时数据决定；关键操作前用 Interrupt 插入人工审批 |
+| 上下文管理 | Codex 压缩协议实测 | 统计成本时把缓存命中部分计入总上下文，区分压缩请求与普通请求 |
+| 工具分层 | MCP、CLI、Skills 分工 | 确定性步骤写成程序，模型只负责判断与异常处理 |
+| 多 Agent 协作 | 阿里云 AgentTeams | 开发、独立测试与人工审核分角色串联 |
+| 数据库 | 面向 Agent 的多租户与接口 | 为大量短生命周期 Agent 数据设计隔离与冷热分层 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Agent 执行中断了怎么办？LangGraph 的持久化、中断恢复与流式输出](https://juejin.cn/post/7719415435871109156) | 覆盖生产 Agent 工作流的恢复、审批与进度展示 |
+| 推荐 | [Codex 上下文为什么越用越大？三种「上下文压缩」协议实测](https://juejin.cn/post/7719755498036609062) | 基于网关日志的实测，纠正常见计费读数误区 |
+| 推荐 | [MCP、CLI、Skills 到底怎么分工？](https://juejin.cn/post/7719710713706676233) | 用一个采集任务说明三层职责边界 |
+| 延伸 | [GitHub 今日 star 增长 TOP10｜hyperframes 单日 +3,193](https://juejin.cn/post/7719437342502780954) | 快速了解 12-16 开源热度分布 |
+
+### 来源清单
+
+- 检索范围：2026-12-16 00:00:00 到 2026-12-16 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | LangGraph 动态扇出与扇入：从并行拆分到结果汇合 | 2026-12-16 | https://juejin.cn/post/7719517009505009674 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出 | 2026-12-16 | https://juejin.cn/post/7719415435871109156 |
+| 字节跳动 | 掘金 | 技术文章 | 给娃做个 AI 陪写作业助手：LangChain4j 入门（十五）：AI评测与幻觉量化 | 2026-12-16 | https://juejin.cn/post/7719714858833526793 |
+| 字节跳动 | 掘金 | 技术文章 | 别只盯着 LangChain4j 1.25.0 新特性！Google 订阅额度真香还是真坑？ | 2026-12-16 | https://juejin.cn/post/7719373532501688360 |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | 阿里云云原生开源项目 11 月最新进展 | 2026-12-16 | https://juejin.cn/post/7719716624634576911 |
+| 字节跳动 | 掘金 | 技术文章 | Codex 上下文为什么越用越大？我把三种「上下文压缩」协议全测了一遍 | 2026-12-16 | https://juejin.cn/post/7719755498036609062 |
+| 字节跳动 | 掘金 | 技术文章 | MCP、CLI、Skills 到底怎么分工？用一条 AI 数据采集流程讲清楚 | 2026-12-16 | https://juejin.cn/post/7719710713706676233 |
+| 字节跳动 | 掘金 | 技术文章 | 没有向量数据库，RAG 还能跑吗？我把检索这一层从 0 拆到生产 | 2026-12-16 | https://juejin.cn/post/7719401527128342582 |
+| 字节跳动 | 掘金 | 技术文章 | 万字详解企业级 RAG 系统架构 | 2026-12-16 | https://juejin.cn/post/7719715292876636194 |
+| 字节跳动 | 掘金 | 技术文章 | 为什么有的企业数字员工越用越强？看懂 Harness、RAG 和 Skill 背后的 RSI 进化 | 2026-12-16 | https://juejin.cn/post/7719401527127703606 |
+| 字节跳动 | 掘金 | 技术文章 | TiDB CTO 东旭说｜SQL 还是那些 SQL，但面向千万级 Agent，数据库的成本与规模彻底变了 | 2026-12-16 | https://juejin.cn/post/7719531869452681257 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | client-go实战之十：标签选择（labels.Selector），重要 | 2026-12-16 | https://developer.aliyun.com/article/1800359 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 自建 Redis 迁到云数据库 Tair：兼容性怎么评、如何不停机切流、成本账怎么算 | 2026-12-16 | https://developer.aliyun.com/article/1800473 |
+| 字节跳动 | 掘金 | 技术文章 | GitHub 今日 star 增长 TOP10｜hyperframes 单日 +3,193 | 2026-12-16 | https://juejin.cn/post/7719437342502780954 |
+| 字节跳动 | 掘金 | 技术文章 | 工业智能开发者日报 · 2026-12-16 | 2026-12-16 | https://juejin.cn/post/7719706771899973632 |
+
 ## 2026-12-15
 
 ### 今日总览
