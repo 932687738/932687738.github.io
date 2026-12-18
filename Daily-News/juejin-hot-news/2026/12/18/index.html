@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-18 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-18</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-18</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：文章热榜四标签共出现 20 条未见 URL，后端关注 Rust 业务建模、MySQL 与 PostgreSQL 选型、DDD 订单实践与 LangGraph 持久化恢复，前端偏浏览器端小模型识别、LangGraph StateGraph 固化执行顺序与 CSS 动画线程分工，AI 侧围绕 Skill 路由自进化、Orca 多 Agent 工作台与协同文档格式兼容，开发工具侧有 qiankun 3.0、桌面自动化 agent-desktop、ApiShow 与云端运行 Claude 等；四个收藏热榜本轮均无新增。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 20；跳过已见 100；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) LangGraph 生产化：用 StateGraph 固化关键执行顺序，用 Checkpointer、Interrupt、Stream 支撑恢复、审批与进度展示；2) 端侧与浏览器推理：4.3MB 的两个 ONNX 小模型在浏览器内完成车牌识别；3) Agent 技能治理：通过归因驱动 Skill description 自进化以减少路由错误；4) 开发工具更新：qiankun 3.0 重写微前端运行时，agent-desktop 用无障碍 API 操作桌面应用</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>LangGraph 持久化、中断恢复与流式输出；Skill 路由 description 自进化闭环；qiankun 3.0 新特性；Orca 基于 git worktree 的多编码 Agent 并行编排</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322375987238">Rust 写业务代码，到底有多舒服？</a></td>
+<td>RockByte</td>
+<td>赞2&#x2F;藏3&#x2F;阅366</td>
+<td>以银行转账为例，从自定义错误类型、anyhow&#x2F;thiserror，逐步过渡到声明式校验和用类型做领域建模，展示 Rust 类型系统如何减少业务逻辑中需要考虑的出错情况。适合想了解 Rust 业务开发生态的后端或移动端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322375987238">https://juejin.cn/post/7719433322375987238</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719776017950539810">那些在一个公司死磕了5-10年的人，最后都怎么样了？</a></td>
+<td>皮皮林551</td>
+<td>赞2&#x2F;藏2&#x2F;阅332</td>
+<td>转述一位在外企服务 10 年的程序员回答，从工作生活平衡、技术氛围、软实力、职业发展、工作环境与薪酬角度讨论长期留任一家公司的得失。偏职场随笔，技术内容较少。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719776017950539810">https://juejin.cn/post/7719776017950539810</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719415435871109156">🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出</a></td>
+<td>Sailing</td>
+<td>赞2&#x2F;藏3&#x2F;阅209</td>
+<td>以库存查询、仓库选择、预留库存流程为例，说明服务重启、人工审批和前端等待三类问题。LangGraph 用 Checkpointer 保存状态、Interrupt 等待人工审批、Stream 推送执行进度，使 Agent 工作流可恢复、可观测。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719415435871109156">https://juejin.cn/post/7719415435871109156</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718976531700154419">从 MySQL 换到 PostgreSQL</a></td>
+<td>稀土蚯蚓</td>
+<td>赞0&#x2F;藏2&#x2F;阅300</td>
+<td>以商品 JSON 属性查询为例，对比 MySQL 与 PostgreSQL 的索引模型差异：MySQL 需借助生成列或函数索引，PostgreSQL 可用更灵活的索引方式。结论是业务简单、读多写少且团队熟悉 MySQL 时继续用 MySQL，需要复杂查询、JSON、地理或向量能力时考虑 PostgreSQL。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718976531700154419">https://juejin.cn/post/7718976531700154419</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718307503159853066">DDD领域驱动设计：电商订单项目实践、代码与架构图解</a></td>
+<td>abigalexy</td>
+<td>赞2&#x2F;藏4&#x2F;阅251</td>
+<td>基于 Java 17、Spring Boot、JPA&#x2F;MyBatis 与消息队列，讲解 DDD 的战略设计（子域、限界上下文、统一语言、上下文映射）与战术设计，并以电商订单项目给出代码与架构图，说明业务规则应归属领域模型而非散落在各层。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718307503159853066">https://juejin.cn/post/7718307503159853066</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719435503519416335">4.3MB两个小模型, 浏览器里认车牌, 不用服务器</a></td>
+<td>半刻维度</td>
+<td>赞6&#x2F;藏7&#x2F;阅419</td>
+<td>用 onnxruntime-web 在浏览器 CPU 上运行检测与识别两个 ONNX 小模型，合计 4.3MB，图片不出浏览器。文章对比云 API 按次收费与本地 PyTorch 环境配置成本，并给出可直接运行的最小代码。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719435503519416335">https://juejin.cn/post/7719435503519416335</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719046676643692587">🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图</a></td>
+<td>Sailing</td>
+<td>赞3&#x2F;藏3&#x2F;阅377</td>
+<td>以按同城仓、区域仓、全国仓顺序查询库存为例，指出仅靠 System Prompt 要求 LLM 按顺序调用工具并不可靠。文章主张把确定性的业务顺序写进 LangGraph StateGraph 流程图，由流程控制下一步，LLM 负责理解与推理。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719046676643692587">https://juejin.cn/post/7719046676643692587</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717597612391563307">别只盯着 Element 和 Ant Design：17 个更有意思的前端组件与工具</a></td>
+<td>尘世中一位迷途小书童</td>
+<td>赞2&#x2F;藏7&#x2F;阅446</td>
+<td>整理 17 个前端组件与工具，涵盖液态玻璃风格 React 组件、动画、着色器、图标、配色、测试与工程清理工具，作为选型收藏清单。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717597612391563307">https://juejin.cn/post/7717597612391563307</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718271827948453928">🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了</a></td>
+<td>PineappleCoder</td>
+<td>赞4&#x2F;藏6&#x2F;阅342</td>
+<td>接续 transform 动画文章，解释 CSS 动画通常比 JS 动画更流畅的原因在于主线程与合成线程的分工：CSS 动画可交给合成线程执行，而 JS 动画受主线程繁忙影响。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718271827948453928">https://juejin.cn/post/7718271827948453928</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717591823287992355">做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关</a></td>
+<td>徐小夕</td>
+<td>赞8&#x2F;藏9&#x2F;阅376</td>
+<td>作者结合三年协同文档研发经验，说明企业导入历史 Word 文档时常遇到编号、标题、图片错乱，格式一致性是协同文档落地的关键。文章介绍 JitWord 4.5 围绕导入导出精度所做的工作。属于产品方经验分享。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717591823287992355">https://juejin.cn/post/7717591823287992355</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719401527127916598">Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化</a></td>
+<td>Cosolar</td>
+<td>赞5&#x2F;藏0&#x2F;阅310</td>
+<td>解读大淘宝技术的 Skill 路由优化实践：按「归因分析 → 定向改写 → 回归验证 → 经验沉淀」闭环改进 Skill description，在 34 条开发请求上命中 31 条（91.18%）。文章分析该方法能说明与不能说明的范围。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719401527127916598">https://juejin.cn/post/7719401527127916598</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718062430715445288">Orca是什么，又不是什么</a></td>
+<td>程序员Oak</td>
+<td>赞2&#x2F;藏3&#x2F;阅428</td>
+<td>介绍 Stably AI 开源（MIT）的 Orca ADE：它不是大模型或普通 IDE，而是多编码 Agent 并行编排工作台。每个 Agent 分配独立 git worktree、终端与浏览器，并行处理同一需求后并排对比 diff，由人工挑选合并。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718062430715445288">https://juejin.cn/post/7718062430715445288</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>7</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507373821992">推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！</a></td>
+<td>狂师</td>
+<td>赞2&#x2F;藏2&#x2F;阅127</td>
+<td>介绍 Vercel Labs 的 agent-desktop（Rust，Apache-2.0）：通过系统无障碍 API 把桌面应用界面转成带引用 ID 的 JSON，Agent 按 ID 点击、输入和读取状态，不依赖截图或像素匹配。形态为 CLI 加 C 库，本身不含模型。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507373821992">https://juejin.cn/post/7719770507373821992</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718975857604247579">ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案</a></td>
+<td>有来技术</td>
+<td>赞1&#x2F;藏1&#x2F;阅166</td>
+<td>ApiShow 是开源的 Swagger UI 替代方案，保留原有注解，在调试接口时于 JSON 返回值旁直接显示字段说明，解决列表返回结果过长时来回翻找输入框的问题。已发布到 Maven 中央仓库与 npm，附 Spring Boot 与 NestJS 接入示例。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718975857604247579">https://juejin.cn/post/7718975857604247579</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718991321624756251">做开源的建议收藏！一重试就消失的 Bug，怎么用观测云抓住它？（附实测脚本）</a></td>
+<td>努力的小雨</td>
+<td>赞0&#x2F;藏1&#x2F;阅153</td>
+<td>针对用户反馈「点了没反应」但重试后又恢复的偶发问题，作者在浏览器插件中加入「复制诊断信息」按钮，把出错时的上下文收集下来，便于事后定位。附实测脚本。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718991321624756251">https://juejin.cn/post/7718991321624756251</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718798343502397440">Windows 安装 Docker Desktop 踩坑记录：从 WSL2、Clash 代理到 Ubuntu 用户初始化</a></td>
+<td>某哈压力大</td>
+<td>赞0&#x2F;藏1&#x2F;阅153</td>
+<td>记录 Windows 11 安装 Docker Desktop 时在 WSL 功能启用、Clash 代理兼容和 Ubuntu 用户初始化环节遇到的问题及排查方法。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718798343502397440">https://juejin.cn/post/7718798343502397440</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717859239301890083">我写了一个零依赖的小工具，把 arXiv 检索结果自动整理成 Markdown 笔记</a></td>
+<td>拾码人</td>
+<td>赞0&#x2F;藏0&#x2F;阅153</td>
+<td>介绍零第三方依赖的命令行工具 research-cli，把 arXiv 检索结果整理成结构化 Markdown 笔记，抓取与写作解耦，减少逐篇复制、归类的重复劳动。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717859239301890083">https://juejin.cn/post/7717859239301890083</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720049581874724898">qiankun 3.0：面向现代浏览器的微前端运行时</a></td>
+<td>Kuitos</td>
+<td>赞1&#x2F;藏0&#x2F;阅105</td>
+<td>qiankun 3.0 面向现代浏览器重写运行时：支持客户端流式渲染与流式 HTML Entry 加载、原生 ESM 沙箱（可直接接入 module 脚本与 Vite 应用）、基于 CSS @scope 的样式隔离、可独立使用的 JS 沙箱，以及官方 React&#x2F;Vue 组件。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720049581874724898">https://juejin.cn/post/7720049581874724898</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719789887487017010">我把 Claude 搬到云上了</a></td>
+<td>大漠_w3cpluscom</td>
+<td>赞0&#x2F;藏1&#x2F;阅153</td>
+<td>作者将 Claude、Codex、Antigravity 部署到云端 Linux，通过一个链接在手机、平板和电脑上随时下发任务，解决本地合盖中断、换设备重配环境和对外展示不便的问题。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719789887487017010">https://juejin.cn/post/7719789887487017010</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718973683704823848">在 Windows 上用 Docker 跑 Gitea：一个局域网 Git 服务的完整落地记录</a></td>
+<td>架构彭鱼宴</td>
+<td>赞0&#x2F;藏1&#x2F;阅137</td>
+<td>说明为何不用裸仓库而选择 Docker + Gitea，给出容器启动命令与 3000&#x2F;2222 端口映射、163 邮箱 SMTP 配置、本地已有仓库推送步骤及后续维护要点。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718973683704823848">https://juejin.cn/post/7718973683704823848</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：20</li>
+<li>因 <code>seen_urls</code> 跳过：100（只给数量；已见文不展开）</li>
+<li>详情失败：0</li>
+<li>同文多标签&#x2F;双榜出现：无</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-18（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Rust 写业务代码，到底有多舒服？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322375987238">https://juejin.cn/post/7719433322375987238</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>那些在一个公司死磕了5-10年的人，最后都怎么样了？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719776017950539810">https://juejin.cn/post/7719776017950539810</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719415435871109156">https://juejin.cn/post/7719415435871109156</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>从 MySQL 换到 PostgreSQL</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718976531700154419">https://juejin.cn/post/7718976531700154419</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>DDD领域驱动设计：电商订单项目实践、代码与架构图解</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718307503159853066">https://juejin.cn/post/7718307503159853066</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>4.3MB两个小模型, 浏览器里认车牌, 不用服务器</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719435503519416335">https://juejin.cn/post/7719435503519416335</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719046676643692587">https://juejin.cn/post/7719046676643692587</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>别只盯着 Element 和 Ant Design：17 个更有意思的前端组件与工具</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717597612391563307">https://juejin.cn/post/7717597612391563307</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718271827948453928">https://juejin.cn/post/7718271827948453928</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717591823287992355">https://juejin.cn/post/7717591823287992355</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719401527127916598">https://juejin.cn/post/7719401527127916598</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Orca是什么，又不是什么</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718062430715445288">https://juejin.cn/post/7718062430715445288</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507373821992">https://juejin.cn/post/7719770507373821992</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718975857604247579">https://juejin.cn/post/7718975857604247579</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>做开源的建议收藏！一重试就消失的 Bug，怎么用观测云抓住它？（附实测脚本）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718991321624756251">https://juejin.cn/post/7718991321624756251</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>Windows 安装 Docker Desktop 踩坑记录：从 WSL2、Clash 代理到 Ubuntu 用户初始化</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718798343502397440">https://juejin.cn/post/7718798343502397440</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>我写了一个零依赖的小工具，把 arXiv 检索结果自动整理成 Markdown 笔记</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7717859239301890083">https://juejin.cn/post/7717859239301890083</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>qiankun 3.0：面向现代浏览器的微前端运行时</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720049581874724898">https://juejin.cn/post/7720049581874724898</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>我把 Claude 搬到云上了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719789887487017010">https://juejin.cn/post/7719789887487017010</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>在 Windows 上用 Docker 跑 Gitea：一个局域网 Git 服务的完整落地记录</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718973683704823848">https://juejin.cn/post/7718973683704823848</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
