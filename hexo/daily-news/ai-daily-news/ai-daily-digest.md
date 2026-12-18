@@ -2,6 +2,96 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-17
+
+### 今日总览
+
+**一句话结论**：12-17 的主线是「前沿模型能力向安全与实时交互两端延伸」——Google DeepMind 发布仅向审核合作伙伴开放的网络安全模型 Gemini Titanium，并推出可同时看、听、说的全双工语音模型 Gemini Live Duplex 1；同时 Replit 收购编码 Agent 公司 Cline，Anthropic 在 changelog 中集中把 Claude Sheets、Whiteboards、Motion 等推向正式可用，工程侧 Claude Code、OpenClaw、Hermes、Langfuse、LangGraph 均有版本更新。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 网络安全模型受限开放：Gemini Titanium 通过新的 Fairwind Beacon 层级向关键基础设施运营方、盟国政府与授权红队提供，Google 称 Chrome 团队借助它发现 140 个此前未知的 Chromium 漏洞；2) 实时语音交互：Gemini Live Duplex 1 将音频、视频与自身语音合成一路流，Gemini Live 1 面向 70 多种语言的生产级语音 Agent；3) 编码 Agent 行业整合：Replit 收购 Cline，Cline 将于 2027-01-15 停止积分与 ClinePass 服务；4) 开源研究模型：Perplexity 以 MIT 许可开放 321B 参数的 Hydra 1 Flash，支持单 Agent 或共享消息板的多 Agent 研究 |
+| 可直接关注 | Claude Code 2.1.349 新增订阅 MCP 服务器事件（Beta）与内置 Claude Platform 插件；Langfuse v4.100.0 与 Topics 自定义 facet；langgraph 1.3.4 弃用 invoke/stream 的 step_timeout；OpenClaw 2026.12.14；Hermes Agent v1.0.6 修复移动端推送；Google 与 FTC 10 亿美元和解后学校可选关闭 AI 的搜索 |
+| 专项检索结论 | Claude Code：v2.1.349（北京时间 12-17 02:15）新增 MCP 服务器事件订阅（Pro/Max/Ultra 可选 Beta）、内置 Claude Platform 插件、MCP/连接器要求认证时弹出登录提示、CLAUDE_CODE_WEB_SEARCH_MODEL 等；v2.1.350（03:45）、v2.1.351（07:15）为缺陷修复与可靠性改进。v2.1.352 于北京时间 12-18 02:35 发布，属次日。Codex：0.179.0-alpha.5.1 于北京时间 12-17 10:05 发布；稳定版 0.179.0 于北京时间 12-18 06:51 发布，属次日。OpenClaw：稳定版 v2026.12.14 于北京时间 12-17 15:45 发布（177 个提交、104 个 PR）；2026.12.15-beta.3 于 12:36 发布，修复大会话存储下 Gateway 启动、一次性 watcher 重复触发、切换模型导致运行时变化等问题，并内置 Codex 0.178.0。Hermes：v1.0.6 于北京时间 12-17 07:03 发布，修复 Hermes Cloud 中继模式下移动端推送断开；canary 版于 15:22 发布。Spring AI：v2.1.1、v2.0.4 于北京时间 12-18 06:08 发布，属次日；12-17 当天尚无新版本。Spring Alibaba AI：最新仍为 11-29 的 v2.1.0.1，12-17 有「结构化输出重试时强制模型调用上限」等提交，无新版本。Langfuse：v4.100.0 于北京时间 12-17 20:56 发布，含 Topics 自定义 facet、Sentiment v2、MCP tools/list 工具数与响应大小记录、AI Gateway 虚拟模型参数配置等；changelog 新增「Create your own facets in Topics」（Beta）。v4.101.0 属北京时间 12-18。LangChain/LangGraph：langgraph 1.3.4 与 checkpoint 4.4.1 于北京时间 12-17 01:53 / 01:15 发布，前者弃用 invoke()/stream() 的 step_timeout，后者修复 legacy lc=1 构造器的 allowed_json_modules；langchain-openai 1.8.11 属北京时间 12-18。Code Graph：colbymchenry/codegraph 最新仍为 11-30 的 v1.6.7，codegraph-ai/codegraph 最新为 10-06 的 v0.21.0，未发现新 release。Loop Engineering：未发现 loop-engineering 仓库新 release（最新仍为 7 月的 v1.6.0）；12-17 有 Prompt Engineering 与 Loop Engineering 对比类文章传播。skills：Cloudflare 新版开源 security-audit 技能在社区传播；Anthropic changelog 12-17 未发现 skills 规范更新。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| AI 安全 | [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | 2026-12-16（相邻日期/中国时间窗口传播） | 官方发布 | 面向防御的网络安全模型，覆盖漏洞发现、利用验证、渗透测试、补丁、恶意软件逆向、安全运营与 AI 红队；SEC-bench Pro pass@1 92.2%；通过 Fairwind Beacon 受限开放 |
+| 语音模型 | [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 2026-12-16（相邻日期/中国时间窗口传播） | 官方发布 | Duplex 1 同时处理音频、视频与自身语音，可在用户说话时回应或打断纠正；Live 1 在 Tau-Bench 3.0 Voice 上任务完成率由 79.2% 升至 88.0%；缓存输入 95% 折扣 |
+| 开源模型 | [Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model](https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/) | 2026-12-16 美国时间（北京时间 12-17） | 技术媒体 | MIT 许可开放权重，面向网络研究，可单 Agent 运行或由多个 Agent 协作并互相核对来源 |
+| 编码 Agent | [Replit Acquires Cline to Accelerate Enterprise AI Software Development](https://replit.com/news/replit-acquires-cline) | 2026-12-16（相邻日期/中国时间窗口传播） | 官方发布 | Replit 迄今最大收购；Cline 团队整体加入，Cline 关闭账号注册并将于 2027-01-15 停止积分与 ClinePass 服务 |
+| 生成模型 | [Tell Your Story With New Muse Image and Video Features](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) | 2026-12-16（12-17 传播） | 官方发布 | Muse Video 2 生成最长 30 秒带同步音频的片段并可拼接多场景，Muse Image 2 改进图像生成与编辑；生成内容带不可见水印 |
+| 产品 | [Changelog：Claude Sheets / Whiteboards / Motion 正式可用等](https://claude.com/changelog) | 2026-12-17 | 官方 changelog | Claude Sheets、Whiteboards 正式可用，Motion 在 Team/Enterprise 正式可用，Claude Data 认证查询与实时共享结束 Beta；Smart Reports MCP 进入 Beta；quick write 听写功能开始 Beta |
+| 编码 Agent | [Claude Code v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) | 2026-12-17 02:15（北京时间） | 开源发布 | 可订阅 MCP 服务器事件；内置 Claude Platform 插件检索 Claude API 文档；修复崩溃恢复后重复执行命令等问题 |
+| 个人 Agent | [openclaw 2026.12.14](https://github.com/openclaw/openclaw/releases/tag/v2026.12.14) | 2026-12-17 15:45（北京时间） | 开源发布 | 稳定版，汇总 177 个提交、104 个 PR、44 位贡献者 |
+| 个人 Agent | [Hermes Agent v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6) | 2026-12-17 07:03（北京时间） | 开源发布 | 修复 Hermes Cloud 配对成功但移动端推送断开的问题；桌面端提示崩溃恢复 |
+| LLM 可观测性 | [Langfuse v4.100.0](https://github.com/langfuse/langfuse/releases/tag/v4.100.0) | 2026-12-17 20:56（北京时间） | 开源发布 | Topics 自定义 facet、MCP tools/list 观测、会话评测项目白名单等 |
+| Agent 框架 | [langgraph 1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | 2026-12-17 01:53（北京时间） | 开源发布 | 弃用 invoke() 与 stream() 的 step_timeout |
+| 硬件标准 | [Anthropic and Arm extend the Model Hardware Standard](https://www.anthropic.com/news) | 2026-12-16（12-17 传播） | 官方发布 | MHS 让 Agent 通过统一接口操作实验仪器、机器人与传感器，按设备设置安全限制；Arm 增加面向设备集群的网络支持 |
+| 政策 | [谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具](https://aihot.news/daily/2026-12-17) | 2026-12-17 | 政策 | Google 与 FTC 就儿童隐私达成和解，学校与家长将可选择不含 AI 概览、AI 模式与 Lens 的搜索；和解仍需法院批准 |
+| 政策 | [四州总检察长起诉 OpenAI、Anthropic 等 AI 公司](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/) | 2026-12-16 提起诉讼（12-17 持续报道） | 政策 | 诉讼进入证据阶段，前 OpenAI、Anthropic 研究人员的宣誓陈述称竞争压力削弱了安全流程；属指控而非认定 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| MCP 事件 | [Claude Code v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) | 订阅 MCP 服务器事件、认证提示 | 在 Claude Code 中集成 MCP 的开发者 |
+| LLM 可观测性 | [Create your own facets in Topics](https://langfuse.com/changelog) | 按业务问题自定义 trace 分组维度 | 需要按产品维度分析 Agent 会话的团队 |
+| Agent 编排 | [langgraph 1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) | step_timeout 弃用，迁移超时控制方式 | 维护 LangGraph 生产工作流的工程师 |
+| 论文 | [Hugging Face Daily Papers 2026-12-17](https://huggingface.co/papers/date/2026-12-17) | Embodied-SafeWorld 具身安全基准、What Matters Right Now? 多轮注意力错位、BOXBOX 长时性能优化的 harness 自改进 | 关注 Agent harness 与安全评测的研究者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：Agent 工程继续围绕「可控执行、可观测与可恢复」演进：LangGraph 调整超时参数，Langfuse 增加 Topics 维度与 MCP 观测，编码 Agent 在崩溃恢复与推送链路上修补可靠性；行业侧 Replit 收购 Cline 显示编码 Agent 公司整合加速。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Agent 编排 | langgraph 1.3.4 弃用 step_timeout | 检查现有代码中的超时参数，提前迁移 |
+| 可观测性 | Langfuse Topics 自定义 facet、MCP tools/list 记录 | 用业务自定义维度聚合 trace，监控 MCP 工具清单规模与响应大小 |
+| MCP 集成 | Claude Code 2.1.349 订阅 MCP 事件 | 让编码 Agent 响应外部系统事件，而不仅是主动调用工具 |
+| 可靠性 | Hermes v1.0.6 推送修复、OpenClaw beta.3 Gateway 启动修复 | 长驻 Agent 网关要覆盖重启后状态与通知链路 |
+| 编码 Agent 生态 | Replit 收购 Cline | 依赖托管编码服务的团队需关注 2027-01 的服务终止时间 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | 了解前沿网络安全模型的能力划分与受限开放方式 |
+| 推荐 | [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) | 全双工语音交互对语音 Agent 设计的影响 |
+| 推荐 | [Replit Acquires Cline](https://replit.com/news/replit-acquires-cline) | 编码 Agent 商业化与整合动向 |
+| 延伸 | [Anthropic Economic Index report: Undercurrents](https://www.anthropic.com/research/economic-index-december-2026-report) | AI 暴露度与生产率、就业、薪酬的关系（12-15 发布，12-17 持续讨论） |
+
+### 来源清单
+
+- 检索范围：2026-12-17 00:00:00 到 2026-12-17 23:59:59（Asia/Shanghai）
+- 引用域名：blog.google, deepmind.google, github.com, claude.com, langfuse.com, replit.com, about.fb.com, anthropic.com, marktechpost.com, theneuron.ai, theairankings.com, ryanhan.ai, aihot.news, huggingface.co
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Advancing frontier cyber defense with Gemini Titanium | 2026-12-16（相邻日期/中国时间窗口传播） | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ |
+| 官方发布 | Gemini Live 1 and Gemini Live Duplex 1 | 2026-12-16（相邻日期/中国时间窗口传播） | https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ |
+| 官方发布 | Replit Acquires Cline | 2026-12-16（相邻日期/中国时间窗口传播） | https://replit.com/news/replit-acquires-cline |
+| 官方发布 | Introducing Muse Image 2 and Muse Video 2 | 2026-12-16（12-17 传播） | https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/ |
+| 官方 changelog | Changelog, Dec 17, 2026 | 2026-12-17 | https://claude.com/changelog |
+| 官方 changelog | Create your own facets in Topics | 2026-12-17 | https://langfuse.com/changelog |
+| 开源发布 | Claude Code v2.1.349 | 2026-12-17 | https://github.com/anthropics/claude-code/releases/tag/v2.1.349 |
+| 开源发布 | Claude Code v2.1.350 / v2.1.351 | 2026-12-17 | https://github.com/anthropics/claude-code/releases |
+| 开源发布 | openclaw 2026.12.14 | 2026-12-17 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.14 |
+| 开源发布 | openclaw 2026.12.15-beta.3 | 2026-12-17 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.15-beta.3 |
+| 开源发布 | Hermes Agent v1.0.6 | 2026-12-17 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6 |
+| 开源发布 | Langfuse v4.100.0 | 2026-12-17 | https://github.com/langfuse/langfuse/releases/tag/v4.100.0 |
+| 开源发布 | langgraph 1.3.4 | 2026-12-17 | https://github.com/langchain-ai/langgraph/releases/tag/1.3.4 |
+| 技术媒体 | Perplexity Releases Hydra 1 Flash | 2026-12-17 | https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/ |
+| 技术媒体 | Everything That Happened in AI Today Thursday, December 17 | 2026-12-17 | https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/ |
+| 日报汇总 | The Daily Debrief — 17 December 2026 | 2026-12-17 | https://theairankings.com/daily/2026-12-17/ |
+| 日报汇总 | AI news, Dec 17, 2026 | 2026-12-17 | https://www.ryanhan.ai/news/2026-12-17 |
+| 中文媒体 | AI 日报｜12月17日 | 2026-12-17 | https://aihot.news/daily/2026-12-17 |
+| 论文 | Hugging Face Daily Papers Dec 17 | 2026-12-17 | https://huggingface.co/papers/date/2026-12-17 |
+
 ## 2026-12-16
 
 ### 今日总览

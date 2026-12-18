@@ -1,6 +1,6 @@
 ---
 title: GitHub 今日热榜
-date: 2026-12-17 08:21:40
+date: 2026-12-18 08:10:23
 categories: GitHub
 tags:
   - 快照
@@ -8,7 +8,7 @@ tags:
 timeline: GitHub
 ---
 
-2026-12-17 抓取的 GitHub Trending 今日榜。仓库下的 Star 与 Fork 是累计值，「今日」一列才是当天新增。
+2026-12-18 抓取的 GitHub Trending 今日榜。仓库下的 Star 与 Fork 是累计值，「今日」一列才是当天新增。
 
 <!-- more -->
 
@@ -16,17 +16,16 @@ timeline: GitHub
 
 | # | 仓库 | 今日 | 简介 |
 | ---: | --- | ---: | --- |
-| 1 | [`openai/plugins`](https://github.com/openai/plugins)<small>JavaScript<br>10078 stars · 1251 forks</small>| 620 | OpenAI 插件 |
-| 2 | [`danieldaeschle/rusty-teams`](https://github.com/danieldaeschle/rusty-teams)<small>Rust<br>2604 stars · 283 forks</small>| 825 | 一款快速的本地 Microsoft Teams 聊天客户端。 |
-| 3 | [`heygen-com/hyperframes`](https://github.com/heygen-com/hyperframes)<small>TypeScript<br>108546 stars · 10135 forks</small>| 2,118 | 开源 AI 视频编辑器：编辑您自己的视频片段，或使用 Claude Code、Codex 或免费的 Studio 应用创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。 |
-| 4 | [`shanraisshan/claude-code-best-practice`](https://github.com/shanraisshan/claude-code-best-practice)<small>HTML<br>71272 stars · 7021 forks</small>| 753 | 从氛围编码到代理工程——实践出真知，让Claude臻于完美 |
-| 5 | [`mattpocock/skills`](https://github.com/mattpocock/skills)<small>Shell<br>349574 stars · 29648 forks</small>| 1,313 | 真正工程师的技能。直接来自我的.agents目录。 |
-| 6 | [`BitterSecurity/Decepticon`](https://github.com/BitterSecurity/Decepticon)<small>Python<br>17912 stars · 3089 forks</small>| 2,614 | 用于红队的自主黑客代理 |
-| 7 | [`Zaneris/passenger`](https://github.com/Zaneris/passenger)<small>C#<br>1887 stars · 136 forks</small>| 523 | 一款基于 Avalonia 构建的开源 C# 和 .NET IDE，适用于 Windows、macOS 和 Linux：一个由 Roslyn 提供支持的编辑器、自带热重载功能的调试器、CPU 和内存性能分析器、用于 Avalonia 和 WPF 的 XAML 工具，以及一个用于编码代理的 MCP 服务器。 |
-| 8 | [`horizon-rust/horizon`](https://github.com/horizon-rust/horizon)<small>Rust<br>14808 stars · 2517 forks</small>| 1,040 | 用 Rust 重写的 Minecraft 26.3。 |
-| 9 | [`jamwithai/production-agentic-rag-course`](https://github.com/jamwithai/production-agentic-rag-course)<small>Python<br>10888 stars · 2353 forks</small>| 173 | 页面上没有仓库简介。 |
-| 10 | [`vllm-project/vllm-ascend`](https://github.com/vllm-project/vllm-ascend)<small>Python<br>3360 stars · 3055 forks</small>| 6 | 适用于华为昇腾的vLLM社区维护硬件插件 |
-| 11 | [`aquasecurity/trivy`](https://github.com/aquasecurity/trivy)<small>Go<br>40479 stars · 1063 forks</small>| 48 | 在容器、Kubernetes、代码仓库、云等中查找漏洞、配置错误、机密、SBOM |
-| 12 | [`gofiber/fiber`](https://github.com/gofiber/fiber)<small>Go<br>40673 stars · 2231 forks</small>| 33 | ⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写 |
+| 1 | [`openai/plugins`](https://github.com/openai/plugins)<small>JavaScript<br>11220 stars · 1338 forks</small>| 1,248 | OpenAI 插件 |
+| 2 | [`mattpocock/skills`](https://github.com/mattpocock/skills)<small>Shell<br>350830 stars · 29743 forks</small>| 1,347 | 真正工程师的技能。直接来自我的.agents目录。 |
+| 3 | [`shanraisshan/claude-code-best-practice`](https://github.com/shanraisshan/claude-code-best-practice)<small>HTML<br>72492 stars · 7099 forks</small>| 1,265 | 从氛围编码到代理工程——实践出真知 |
+| 4 | [`google-gemini/gemini-skills`](https://github.com/google-gemini/gemini-skills)<small>Python<br>5939 stars · 641 forks</small>| 265 | 适用于 Gemini API、SDK 和模型/代理交互的技能 |
+| 5 | [`danieldaeschle/rusty-teams`](https://github.com/danieldaeschle/rusty-teams)<small>Rust<br>3055 stars · 325 forks</small>| 670 | 一款快速的本地 Microsoft Teams 聊天客户端。 |
+| 6 | [`gofiber/fiber`](https://github.com/gofiber/fiber)<small>Go<br>40969 stars · 2250 forks</small>| 385 | ⚡️ 以 Express 为灵感的 Web 框架，使用 Go 编写 |
+| 7 | [`commaai/openpilot`](https://github.com/commaai/openpilot)<small>Python<br>65310 stars · 11575 forks</small>| 218 | openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。 |
+| 8 | [`aquasecurity/trivy`](https://github.com/aquasecurity/trivy)<small>Go<br>40803 stars · 1081 forks</small>| 369 | 在容器、Kubernetes、代码仓库、云端等中查找漏洞、配置错误、密钥、SBOM |
+| 9 | [`Zaneris/passenger`](https://github.com/Zaneris/passenger)<small>C#<br>2151 stars · 151 forks</small>| 386 | 一款适用于 Windows、macOS 和 Linux 的免费开源 C# 和 .NET IDE：支持单步后退调试、热重载、CPU 和内存性能分析器、数据库工具、实时 XAML 预览、Godot 游戏、Aspire 和容器，以及您的 AI 编程代理可使用的工具。 |
+| 10 | [`BitterSecurity/Decepticon`](https://github.com/BitterSecurity/Decepticon)<small>Python<br>19164 stars · 3249 forks</small>| 1,419 | 用于红队的自主黑客代理 |
+| 11 | [`obra/superpowers`](https://github.com/obra/superpowers)<small>Shell<br>339775 stars · 30256 forks</small>| 571 | 一个行之有效的代理技能框架和软件开发方法。 |
 
-同日还有 [全局 Star 榜](/2026/12/17/github/stars-snapshot/)、[本周热榜](/2026/12/17/github/trending-weekly/) 和 [本月热榜](/2026/12/17/github/trending-monthly/)。
+同日还有 [全局 Star 榜](/2026/12/18/github/stars-snapshot/)、[本周热榜](/2026/12/18/github/trending-weekly/) 和 [本月热榜](/2026/12/18/github/trending-monthly/)。

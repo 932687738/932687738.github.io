@@ -2,6 +2,100 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-17
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金仍是当日主要技术增量：Goal Engineering 与 Harness/RSI 自进化讨论、MCP 与 Function Calling 对比、AI 流式渲染与 SSE 乱码排查、Java Agent 框架 AgentScope 修复复盘、百度垂搜多智能体诊断实践，以及 qiankun 3.0 发布；阿里云开发者社区有 PolarDB 读写分离、StarRocks 向量查询、国产芯片推理等实践文，官方团队博客中百度Geek说、vivo互联网技术、京东云开发者通过掘金同步了文章，其余大厂官方博客本日少见新长文。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) Agent 工程范式上移：从 Prompt、Context、Harness 走向 Goal Engineering，强调把人类对「何为好」的判断固化为可复用目标；2) RSI 自进化落地：百度垂搜多智能体诊断系统用自动打分与 A/B 验证把排查经验写回系统，另有文章拆解 RSI 的模型权重与 Harness 两条路线；3) 前端 AI 应用工程化：流式渲染的 Markdown 截断、渲染频率、SSE 断连与取消，以及 Spring AI SSE 中文乱码；4) 工具协议分层：MCP 作为工具接入协议与 Function Calling 的职责区别被系统梳理 |
+| 可直接关注 | 前端流式渲染四个坑与解法；qiankun 3.0 的原生 ESM 沙箱与 CSS @scope 样式隔离；AgentScope v2.0.5 的 119 个修复 PR 反映的五类默认假设；OrgAuth 开源权限底座对 Agent 工具调用的判定闸门 |
+| 专项检索结论 | Langfuse：固定来源 12-17 未发现新的 Langfuse 专题文。LangChain/LangGraph：固定来源 12-17 未发现新的 LangChain/LangGraph 专题长文；掘金 Goal Engineering 一文引用 LangChain 创始人 Harrison Chase 的观点。Code Graph：固定来源无新文。Spring Alibaba AI：固定来源无新发布；掘金有 Spring AI 流式接口中文乱码笔记（Spring AI 1.1.2），以及《读完 AgentScope 这 119 个 PR…》讨论 Java Agent 框架。Loop Engineering：掘金《Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？》《大模型越来越强，我们还需要 Agent 吗？》《模型如何自我改进？拆解 RSI 的模型权重与 Harness 两条路线》讨论 Harness 与目标/循环设计；未发现以 Loop Engineering 为题的新文。GitHub 榜单脚本：见收尾说明。 |
+| 未发现更新 | 美团技术团队最近一篇仍为 12-10；腾讯技术工程、字节技术博客、阿里中间件、滴滴、网易、360、有赞本日无确认新长文；阿里云开发者社区当日大量服务器促销与选购文，未收录 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 工程范式 | [🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？](https://juejin.cn/post/7719813835267784755) | 2026-12-17 | 掘金 | 从 Harrison Chase 关于 goal engineering 的观点出发，讨论如何搭建结构让人类判断沉淀为可反复生效的资产 |
+| Agent 工程范式 | [大模型越来越强，我们还需要 Agent 吗？](https://juejin.cn/post/7719776017950670882) | 2026-12-17 | 掘金 | 回顾 Prompt、Context、Harness Engineering 被模型与平台吸收的过程，讨论开发者能力的迁移方向 |
+| 自进化 | [模型如何自我改进？拆解 RSI 的模型权重与 Harness 两条路线](https://juejin.cn/post/7719750294268248114) | 2026-12-17 | 掘金 | 区分改权重与改 Harness 的自进化路径，提示涨分背后的 Reward Hacking 风险 |
+| 多 Agent 实践 | [基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践](https://juejin.cn/post/7719787604896251931) | 2026-12-17 | 掘金（百度Geek说） | 主控 Agent 调度 10+ 专家 Agent 取证，停止与出错由模型外的确定性代码保证；诊断自动打分，经验经 A/B 验证后写回 |
+| 工具协议 | [MCP 与 Function Calling](https://juejin.cn/post/7720065857040891945) | 2026-12-17 | 掘金 | 解析两者原理、协议交互与区别，结合 Python FastMCP 与 Java Spring Boot 实战 |
+| Java Agent | [读完 AgentScope 这 119 个 PR，我发现 Java 程序员做 Agent 最容易踩的 5 个坑](https://juejin.cn/post/7719818138444021800) | 2026-12-17 | 掘金 | 从 AgentScope v2.0.5 修复归纳：不要默认内存状态仍在、模型 JSON 合法、interrupt 能停一切、上下文装得下历史、路径不会越界 |
+| Spring AI | [Spring AI 流式接口（SSE）中文乱码问题笔记](https://juejin.cn/post/7719789887487393842) | 2026-12-17 | 掘金 | SSE 输出中文乱码源于被覆盖的 charset，而非模型或数据 |
+| 前端 AI | [前端做 AI 应用，90% 的人卡在流式渲染这一关](https://juejin.cn/post/7719961911341056034) | 2026-12-17 | 掘金 | 拆解半截 Markdown、高频渲染、SSE 断连与取消不干净四个问题，并给出代码与实测 |
+| 前端 AI | [AI 对话里的业务 UI：同一份组件，怎么塞进气泡、弹窗和抽屉](https://juejin.cn/post/7719865531159855139) | 2026-12-17 | 掘金 | 消息只携带 content/host/props，容器可替换，业务组件无需为宿主重写 |
+| 前端 AI | [uni-app 2.x 接入微信 AI 能力尝鲜](https://juejin.cn/post/7719811287496687625) | 2026-12-17 | 掘金（vivo互联网技术） | uni-app 2.x + Vue 2 接入微信 AI 能力的可运行代码与踩坑说明 |
+| 编码 Agent | [40 分不是判决：AGENTS.md 检查器的 5 个误判](https://juejin.cn/post/7719821766285213722) | 2026-12-17 | 掘金 | 用极小仓库展示 AGENTS.md 静态检查的边界，附可复现脚本 |
+| Agent 权限 | [AI Agent 的权限到底该怎么管？我们开源了自己的答案](https://juejin.cn/post/7720075108794138675) | 2026-12-17 | 掘金 | 开源组织权限底座 OrgAuth，Agent 调工具按「判定 → 配额 → 执行 → 落账」执行并留审计 |
+| Agent 基础设施 | [当 Agent 成为主流负载：Kubernetes 的“双模编排”答案](https://juejin.cn/post/7720105079424450598) | 2026-12-17 | 掘金（火山引擎Agent社区） | VKE 的 Agent Sandbox（一沙箱一 Pod）与 Agent Substrate（多沙箱共享 Worker），快照挂起释放闲置算力 |
+| LLM 网关 | [01、多模型网关：统一接口、Provider 路由与自动降级容灾](https://juejin.cn/post/7720089043639615524) | 2026-12-17 | 掘金 | 统一接口、按 Provider 路由与自动降级，降低单一厂商依赖 |
+| 向量检索 | [从海量向量检索到 Agent 长期记忆：京东云向量数据库Milvus 的规模化 AI 实践](https://juejin.cn/post/7719787604896268315) | 2026-12-17 | 掘金（京东云开发者） | 向量数据库在样本挖掘、知识检索与 Agent 长期记忆中的规模化实践 |
+| 微前端 | [qiankun 3.0：面向现代浏览器的微前端运行时](https://juejin.cn/post/7720049581874724898) | 2026-12-17 | 掘金 | 重写运行时：流式 HTML Entry、原生 ESM 沙箱、基于 CSS @scope 的样式隔离 |
+| 数据库 | [PolarDB 读写分离加列存只读节点：一套库怎么同时扛交易和报表查询](https://developer.aliyun.com/article/1801070) | 2026-12-17 | 阿里云开发者社区 | 交易与报表负载分离的数据库方案 |
+| 推理工程 | [实测记录：不走 CUDA 翻译层，把 2-Bit 免校准 MoE 推理原生跑到 6 种国产 AI 芯片…的工程复盘](https://developer.aliyun.com/article/1801034) | 2026-12-17 | 阿里云开发者社区 | 低比特 MoE 推理在多种国产 AI 芯片与 AMD ROCm 上的原生适配 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 流式渲染 | [前端做 AI 应用，90% 的人卡在流式渲染这一关](https://juejin.cn/post/7719961911341056034) | 增量 Markdown 解析、渲染节流、SSE 重连、AbortController 取消 | 开发 AI 聊天前端的工程师 |
+| 工具协议 | [MCP 与 Function Calling](https://juejin.cn/post/7720065857040891945) | 函数调用意图、MCP 服务开发 | 接入外部工具的后端与 AI 应用开发者 |
+| 微前端 | [qiankun 3.0](https://juejin.cn/post/7720049581874724898) | ESM 沙箱、CSS @scope、流式加载 | 维护微前端中后台的前端团队 |
+| 多 Agent | [百度垂搜多智能体诊断系统实践](https://juejin.cn/post/7719787604896251931) | 主控-专家调度、确定性控制、自动评测闭环 | 构建运维诊断 Agent 的团队 |
+
+### 工程实践归纳
+
+**总体判断**：固定来源的工程内容集中在 Agent 目标与 Harness 设计、多 Agent 诊断自进化、前端流式渲染与工具协议分层；Loop Engineering 相关讨论以 Goal/Harness/RSI 形式出现，Langfuse、Code Graph、Spring Alibaba AI 本日在固定来源内未发现可核验新文。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 目标工程 | Goal Engineering 讨论 | 把验收标准与「何为好」显式写成可复用目标，而非只优化提示词 |
+| 自进化 | 百度垂搜 RSI 诊断、RSI 两条路线 | 经验写回前先自动评分并做 A/B 验证，防止奖励作弊 |
+| Java Agent | AgentScope v2.0.5 修复复盘 | 对模型输出、会话状态、中断与路径做防御式校验 |
+| Agent 权限 | OrgAuth 开源 | 业务与 Agent 共用判定内核，工具调用前后记录配额与审计 |
+| 前端流式 | 流式渲染与 SSE 乱码 | 取消要同时终止网络与渲染队列；检查响应 charset |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践](https://juejin.cn/post/7719787604896251931) | 有量化指标的多 Agent 生产实践 |
+| 推荐 | [Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？](https://juejin.cn/post/7719813835267784755) | 理解 Agent 工程关注点的演进 |
+| 推荐 | [读完 AgentScope 这 119 个 PR…](https://juejin.cn/post/7719818138444021800) | 从真实修复看 Java Agent 开发的常见假设错误 |
+| 延伸 | [qiankun 3.0：面向现代浏览器的微前端运行时](https://juejin.cn/post/7720049581874724898) | 微前端运行时面向现代浏览器标准的重构 |
+
+### 来源清单
+
+- 检索范围：2026-12-17 00:00:00 到 2026-12-17 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？ | 2026-12-17 | https://juejin.cn/post/7719813835267784755 |
+| 字节跳动 | 掘金 | 技术文章 | 大模型越来越强，我们还需要 Agent 吗？ | 2026-12-17 | https://juejin.cn/post/7719776017950670882 |
+| 字节跳动 | 掘金 | 技术文章 | 模型如何自我改进？拆解 RSI 的模型权重与 Harness 两条路线 | 2026-12-17 | https://juejin.cn/post/7719750294268248114 |
+| 百度 | 掘金（百度Geek说） | 技术文章 | 基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践 | 2026-12-17 | https://juejin.cn/post/7719787604896251931 |
+| 字节跳动 | 掘金 | 技术文章 | MCP 与 Function Calling | 2026-12-17 | https://juejin.cn/post/7720065857040891945 |
+| 字节跳动 | 掘金 | 技术文章 | 读完 AgentScope 这 119 个 PR，我发现 Java 程序员做 Agent 最容易踩的 5 个坑 | 2026-12-17 | https://juejin.cn/post/7719818138444021800 |
+| 字节跳动 | 掘金 | 技术文章 | Spring AI 流式接口（SSE）中文乱码问题笔记 | 2026-12-17 | https://juejin.cn/post/7719789887487393842 |
+| 字节跳动 | 掘金 | 技术文章 | 前端做 AI 应用，90% 的人卡在流式渲染这一关 | 2026-12-17 | https://juejin.cn/post/7719961911341056034 |
+| 字节跳动 | 掘金 | 技术文章 | AI 对话里的业务 UI：同一份组件，怎么塞进气泡、弹窗和抽屉 | 2026-12-17 | https://juejin.cn/post/7719865531159855139 |
+| 字节跳动 | 掘金（vivo互联网技术） | 技术文章 | uni-app 2.x 接入微信 AI 能力尝鲜 | 2026-12-17 | https://juejin.cn/post/7719811287496687625 |
+| 字节跳动 | 掘金 | 技术文章 | 40 分不是判决：AGENTS.md 检查器的 5 个误判 | 2026-12-17 | https://juejin.cn/post/7719821766285213722 |
+| 字节跳动 | 掘金 | 技术文章 | AI Agent 的权限到底该怎么管？我们开源了自己的答案 | 2026-12-17 | https://juejin.cn/post/7720075108794138675 |
+| 字节跳动 | 掘金（火山引擎Agent社区） | 技术文章 | 当 Agent 成为主流负载：Kubernetes 的“双模编排”答案 | 2026-12-17 | https://juejin.cn/post/7720105079424450598 |
+| 字节跳动 | 掘金 | 技术文章 | 01、多模型网关：统一接口、Provider 路由与自动降级容灾 | 2026-12-17 | https://juejin.cn/post/7720089043639615524 |
+| 京东 | 掘金（京东云开发者） | 技术文章 | 从海量向量检索到 Agent 长期记忆：京东云向量数据库Milvus 的规模化 AI 实践 | 2026-12-17 | https://juejin.cn/post/7719787604896268315 |
+| 字节跳动 | 掘金 | 技术文章 | qiankun 3.0：面向现代浏览器的微前端运行时 | 2026-12-17 | https://juejin.cn/post/7720049581874724898 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | PolarDB 读写分离加列存只读节点：一套库怎么同时扛交易和报表查询 | 2026-12-17 | https://developer.aliyun.com/article/1801070 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 实测记录：不走 CUDA 翻译层，把 2-Bit 免校准 MoE 推理原生跑到 6 种国产 AI 芯片（含海光/昇腾/沐曦/天数/摩尔/燧原）与 AMD ROCm 的工程复盘 | 2026-12-17 | https://developer.aliyun.com/article/1801034 |
+
 ## 2026-12-16
 
 ### 今日总览

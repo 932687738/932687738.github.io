@@ -2,6 +2,119 @@
 
 按 Asia/Shanghai 时区汇总掘金文章热榜与收藏热榜（后端 / 前端 / 人工智能 / 开发工具），按文章链接去重并归纳正文。
 
+## 2026-12-18
+
+### 今日总览
+
+**一句话结论**：文章热榜四标签共出现 20 条未见 URL，后端关注 Rust 业务建模、MySQL 与 PostgreSQL 选型、DDD 订单实践与 LangGraph 持久化恢复，前端偏浏览器端小模型识别、LangGraph StateGraph 固化执行顺序与 CSS 动画线程分工，AI 侧围绕 Skill 路由自进化、Orca 多 Agent 工作台与协同文档格式兼容，开发工具侧有 qiankun 3.0、桌面自动化 agent-desktop、ApiShow 与云端运行 Claude 等；四个收藏热榜本轮均无新增。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 文章热榜 + 收藏热榜 × 后端/前端/人工智能/开发工具 |
+| 榜单规模 | 每槽最多 15 条；列表总条数 120；去重后新 URL 20；跳过已见 100；详情失败 0 |
+| 核心趋势 | 1) LangGraph 生产化：用 StateGraph 固化关键执行顺序，用 Checkpointer、Interrupt、Stream 支撑恢复、审批与进度展示；2) 端侧与浏览器推理：4.3MB 的两个 ONNX 小模型在浏览器内完成车牌识别；3) Agent 技能治理：通过归因驱动 Skill description 自进化以减少路由错误；4) 开发工具更新：qiankun 3.0 重写微前端运行时，agent-desktop 用无障碍 API 操作桌面应用 |
+| 可直接关注 | LangGraph 持久化、中断恢复与流式输出；Skill 路由 description 自进化闭环；qiankun 3.0 新特性；Orca 基于 git worktree 的多编码 Agent 并行编排 |
+
+### 后端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 9 | [Rust 写业务代码，到底有多舒服？](https://juejin.cn/post/7719433322375987238) | RockByte | 赞2/藏3/阅366 | 以银行转账为例，从自定义错误类型、anyhow/thiserror，逐步过渡到声明式校验和用类型做领域建模，展示 Rust 类型系统如何减少业务逻辑中需要考虑的出错情况。适合想了解 Rust 业务开发生态的后端或移动端开发者。 | https://juejin.cn/post/7719433322375987238 |
+| 10 | [那些在一个公司死磕了5-10年的人，最后都怎么样了？](https://juejin.cn/post/7719776017950539810) | 皮皮林551 | 赞2/藏2/阅332 | 转述一位在外企服务 10 年的程序员回答，从工作生活平衡、技术氛围、软实力、职业发展、工作环境与薪酬角度讨论长期留任一家公司的得失。偏职场随笔，技术内容较少。 | https://juejin.cn/post/7719776017950539810 |
+| 13 | [🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出](https://juejin.cn/post/7719415435871109156) | Sailing | 赞2/藏3/阅209 | 以库存查询、仓库选择、预留库存流程为例，说明服务重启、人工审批和前端等待三类问题。LangGraph 用 Checkpointer 保存状态、Interrupt 等待人工审批、Stream 推送执行进度，使 Agent 工作流可恢复、可观测。 | https://juejin.cn/post/7719415435871109156 |
+| 14 | [从 MySQL 换到 PostgreSQL](https://juejin.cn/post/7718976531700154419) | 稀土蚯蚓 | 赞0/藏2/阅300 | 以商品 JSON 属性查询为例，对比 MySQL 与 PostgreSQL 的索引模型差异：MySQL 需借助生成列或函数索引，PostgreSQL 可用更灵活的索引方式。结论是业务简单、读多写少且团队熟悉 MySQL 时继续用 MySQL，需要复杂查询、JSON、地理或向量能力时考虑 PostgreSQL。 | https://juejin.cn/post/7718976531700154419 |
+| 15 | [DDD领域驱动设计：电商订单项目实践、代码与架构图解](https://juejin.cn/post/7718307503159853066) | abigalexy | 赞2/藏4/阅251 | 基于 Java 17、Spring Boot、JPA/MyBatis 与消息队列，讲解 DDD 的战略设计（子域、限界上下文、统一语言、上下文映射）与战术设计，并以电商订单项目给出代码与架构图，说明业务规则应归属领域模型而非散落在各层。 | https://juejin.cn/post/7718307503159853066 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 前端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 9 | [4.3MB两个小模型, 浏览器里认车牌, 不用服务器](https://juejin.cn/post/7719435503519416335) | 半刻维度 | 赞6/藏7/阅419 | 用 onnxruntime-web 在浏览器 CPU 上运行检测与识别两个 ONNX 小模型，合计 4.3MB，图片不出浏览器。文章对比云 API 按次收费与本地 PyTorch 环境配置成本，并给出可直接运行的最小代码。 | https://juejin.cn/post/7719435503519416335 |
+| 10 | [🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图](https://juejin.cn/post/7719046676643692587) | Sailing | 赞3/藏3/阅377 | 以按同城仓、区域仓、全国仓顺序查询库存为例，指出仅靠 System Prompt 要求 LLM 按顺序调用工具并不可靠。文章主张把确定性的业务顺序写进 LangGraph StateGraph 流程图，由流程控制下一步，LLM 负责理解与推理。 | https://juejin.cn/post/7719046676643692587 |
+| 14 | [别只盯着 Element 和 Ant Design：17 个更有意思的前端组件与工具](https://juejin.cn/post/7717597612391563307) | 尘世中一位迷途小书童 | 赞2/藏7/阅446 | 整理 17 个前端组件与工具，涵盖液态玻璃风格 React 组件、动画、着色器、图标、配色、测试与工程清理工具，作为选型收藏清单。 | https://juejin.cn/post/7717597612391563307 |
+| 15 | [🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了](https://juejin.cn/post/7718271827948453928) | PineappleCoder | 赞4/藏6/阅342 | 接续 transform 动画文章，解释 CSS 动画通常比 JS 动画更流畅的原因在于主线程与合成线程的分工：CSS 动画可交给合成线程执行，而 JS 动画受主线程繁忙影响。 | https://juejin.cn/post/7718271827948453928 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 人工智能
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 13 | [做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关](https://juejin.cn/post/7717591823287992355) | 徐小夕 | 赞8/藏9/阅376 | 作者结合三年协同文档研发经验，说明企业导入历史 Word 文档时常遇到编号、标题、图片错乱，格式一致性是协同文档落地的关键。文章介绍 JitWord 4.5 围绕导入导出精度所做的工作。属于产品方经验分享。 | https://juejin.cn/post/7717591823287992355 |
+| 14 | [Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化](https://juejin.cn/post/7719401527127916598) | Cosolar | 赞5/藏0/阅310 | 解读大淘宝技术的 Skill 路由优化实践：按「归因分析 → 定向改写 → 回归验证 → 经验沉淀」闭环改进 Skill description，在 34 条开发请求上命中 31 条（91.18%）。文章分析该方法能说明与不能说明的范围。 | https://juejin.cn/post/7719401527127916598 |
+| 15 | [Orca是什么，又不是什么](https://juejin.cn/post/7718062430715445288) | 程序员Oak | 赞2/藏3/阅428 | 介绍 Stably AI 开源（MIT）的 Orca ADE：它不是大模型或普通 IDE，而是多编码 Agent 并行编排工作台。每个 Agent 分配独立 git worktree、终端与浏览器，并行处理同一需求后并排对比 diff，由人工挑选合并。 | https://juejin.cn/post/7718062430715445288 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 开发工具
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 7 | [推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！](https://juejin.cn/post/7719770507373821992) | 狂师 | 赞2/藏2/阅127 | 介绍 Vercel Labs 的 agent-desktop（Rust，Apache-2.0）：通过系统无障碍 API 把桌面应用界面转成带引用 ID 的 JSON，Agent 按 ID 点击、输入和读取状态，不依赖截图或像素匹配。形态为 CLI 加 C 库，本身不含模型。 | https://juejin.cn/post/7719770507373821992 |
+| 8 | [ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案](https://juejin.cn/post/7718975857604247579) | 有来技术 | 赞1/藏1/阅166 | ApiShow 是开源的 Swagger UI 替代方案，保留原有注解，在调试接口时于 JSON 返回值旁直接显示字段说明，解决列表返回结果过长时来回翻找输入框的问题。已发布到 Maven 中央仓库与 npm，附 Spring Boot 与 NestJS 接入示例。 | https://juejin.cn/post/7718975857604247579 |
+| 10 | [做开源的建议收藏！一重试就消失的 Bug，怎么用观测云抓住它？（附实测脚本）](https://juejin.cn/post/7718991321624756251) | 努力的小雨 | 赞0/藏1/阅153 | 针对用户反馈「点了没反应」但重试后又恢复的偶发问题，作者在浏览器插件中加入「复制诊断信息」按钮，把出错时的上下文收集下来，便于事后定位。附实测脚本。 | https://juejin.cn/post/7718991321624756251 |
+| 11 | [Windows 安装 Docker Desktop 踩坑记录：从 WSL2、Clash 代理到 Ubuntu 用户初始化](https://juejin.cn/post/7718798343502397440) | 某哈压力大 | 赞0/藏1/阅153 | 记录 Windows 11 安装 Docker Desktop 时在 WSL 功能启用、Clash 代理兼容和 Ubuntu 用户初始化环节遇到的问题及排查方法。 | https://juejin.cn/post/7718798343502397440 |
+| 12 | [我写了一个零依赖的小工具，把 arXiv 检索结果自动整理成 Markdown 笔记](https://juejin.cn/post/7717859239301890083) | 拾码人 | 赞0/藏0/阅153 | 介绍零第三方依赖的命令行工具 research-cli，把 arXiv 检索结果整理成结构化 Markdown 笔记，抓取与写作解耦，减少逐篇复制、归类的重复劳动。 | https://juejin.cn/post/7717859239301890083 |
+| 13 | [qiankun 3.0：面向现代浏览器的微前端运行时](https://juejin.cn/post/7720049581874724898) | Kuitos | 赞1/藏0/阅105 | qiankun 3.0 面向现代浏览器重写运行时：支持客户端流式渲染与流式 HTML Entry 加载、原生 ESM 沙箱（可直接接入 module 脚本与 Vite 应用）、基于 CSS @scope 的样式隔离、可独立使用的 JS 沙箱，以及官方 React/Vue 组件。 | https://juejin.cn/post/7720049581874724898 |
+| 14 | [我把 Claude 搬到云上了](https://juejin.cn/post/7719789887487017010) | 大漠_w3cpluscom | 赞0/藏1/阅153 | 作者将 Claude、Codex、Antigravity 部署到云端 Linux，通过一个链接在手机、平板和电脑上随时下发任务，解决本地合盖中断、换设备重配环境和对外展示不便的问题。 | https://juejin.cn/post/7719789887487017010 |
+| 15 | [在 Windows 上用 Docker 跑 Gitea：一个局域网 Git 服务的完整落地记录](https://juejin.cn/post/7718973683704823848) | 架构彭鱼宴 | 赞0/藏1/阅137 | 说明为何不用裸仓库而选择 Docker + Gitea，给出容器启动命令与 3000/2222 端口映射、163 邮箱 SMTP 配置、本地已有仓库推送步骤及后续维护要点。 | https://juejin.cn/post/7718973683704823848 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 跨榜重复与去重说明
+
+- 本轮新摘要 URL 数：20
+- 因 `seen_urls` 跳过：100（只给数量；已见文不展开）
+- 详情失败：0
+- 同文多标签/双榜出现：无
+
+### 来源清单
+
+- 快照日：2026-12-18（Asia/Shanghai）
+- 页面：https://juejin.cn/hot/articles 、 https://juejin.cn/hot/collected-articles
+- 抓取：`tools/juejin_hot_fetch.py` → `_staging_latest.json`
+
+| 标签 | 榜单 | 标题 | 链接 |
+| --- | --- | --- | --- |
+| 后端 | 文章热榜 | Rust 写业务代码，到底有多舒服？ | https://juejin.cn/post/7719433322375987238 |
+| 后端 | 文章热榜 | 那些在一个公司死磕了5-10年的人，最后都怎么样了？ | https://juejin.cn/post/7719776017950539810 |
+| 后端 | 文章热榜 | 🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出 | https://juejin.cn/post/7719415435871109156 |
+| 后端 | 文章热榜 | 从 MySQL 换到 PostgreSQL | https://juejin.cn/post/7718976531700154419 |
+| 后端 | 文章热榜 | DDD领域驱动设计：电商订单项目实践、代码与架构图解 | https://juejin.cn/post/7718307503159853066 |
+| 前端 | 文章热榜 | 4.3MB两个小模型, 浏览器里认车牌, 不用服务器 | https://juejin.cn/post/7719435503519416335 |
+| 前端 | 文章热榜 | 🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图 | https://juejin.cn/post/7719046676643692587 |
+| 前端 | 文章热榜 | 别只盯着 Element 和 Ant Design：17 个更有意思的前端组件与工具 | https://juejin.cn/post/7717597612391563307 |
+| 前端 | 文章热榜 | 🧵 CSS 动画凭什么比 JS 动画更流畅？搞懂这两个线程就明白了 | https://juejin.cn/post/7718271827948453928 |
+| 人工智能 | 文章热榜 | 做了三年在线文档，我发现90%的企业都卡在「格式兼容」这一关 | https://juejin.cn/post/7717591823287992355 |
+| 人工智能 | 文章热榜 | Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化 | https://juejin.cn/post/7719401527127916598 |
+| 人工智能 | 文章热榜 | Orca是什么，又不是什么 | https://juejin.cn/post/7718062430715445288 |
+| 开发工具 | 文章热榜 | 推荐一款桌面应用自动化开源项目：做自动化不需要再依赖截图和像素匹配了！ | https://juejin.cn/post/7719770507373821992 |
+| 开发工具 | 文章热榜 | ApiShow 开源了！适用于 Spring Boot 和 NestJS 的 Swagger UI 替代方案 | https://juejin.cn/post/7718975857604247579 |
+| 开发工具 | 文章热榜 | 做开源的建议收藏！一重试就消失的 Bug，怎么用观测云抓住它？（附实测脚本） | https://juejin.cn/post/7718991321624756251 |
+| 开发工具 | 文章热榜 | Windows 安装 Docker Desktop 踩坑记录：从 WSL2、Clash 代理到 Ubuntu 用户初始化 | https://juejin.cn/post/7718798343502397440 |
+| 开发工具 | 文章热榜 | 我写了一个零依赖的小工具，把 arXiv 检索结果自动整理成 Markdown 笔记 | https://juejin.cn/post/7717859239301890083 |
+| 开发工具 | 文章热榜 | qiankun 3.0：面向现代浏览器的微前端运行时 | https://juejin.cn/post/7720049581874724898 |
+| 开发工具 | 文章热榜 | 我把 Claude 搬到云上了 | https://juejin.cn/post/7719789887487017010 |
+| 开发工具 | 文章热榜 | 在 Windows 上用 Docker 跑 Gitea：一个局域网 Git 服务的完整落地记录 | https://juejin.cn/post/7718973683704823848 |
+
 ## 2026-12-17
 
 ### 今日总览
