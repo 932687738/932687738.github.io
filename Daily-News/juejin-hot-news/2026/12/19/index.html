@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-19 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-19</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-19</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：四个文章热榜共出现 19 条未见 URL，四个收藏热榜本轮均无新增。后端关注 Spring Cache 生产治理、分布式定时任务的重复与漏跑、MQTT 5 属性与 ffmpeg 基础；前端有 Goal Engineering 讨论、企业级 RAG 架构、骨架屏封装与 JavaScript&#x2F;Flutter 组件实践；AI 侧围绕 Token 前缀缓存、Skill 与 MCP 分工、Codex 上下文压缩时机、多模态输入的 token 化以及 AI 演示视频的核查；开发工具侧有多 Agent 并行时的屏幕使用、开源 kdev 统一四端架构与软删除下唯一索引冲突。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 19；跳过已见 101；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 后端生产治理：缓存、分布式调度、消息协议属性都强调注解或协议之外的治理规则；2) Agent 上下文与成本：前缀缓存失效、上下文压缩时机、Skill 按需加载与 MCP 工具瘦身；3) AI 能力核查：对 GPT-6.3 演示视频逐条核对被剪掉的条件；4) 前端与多端工程：组件封装、滚动同步，以及 AI 编码时代统一架构的价值</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Spring Boot 4 + Redis 缓存实战；分布式调度的选主、幂等与补偿；一天 6.8 亿 Token 的缓存失效排查；Skill 与 MCP 的分工；Codex 压缩上下文的时机</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719699166540873764">Spring Boot 4 + Redis 缓存实战：别让 @Cacheable 成为线上事故的放大器</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞3&#x2F;藏9&#x2F;阅297</td>
+<td>以商品详情页为例，说明 @Cacheable 只省去查缓存、回源、回填的样板代码，并不会决定业务边界。文章列举自调用绕过代理、Key 不稳定、缺少 TTL、事务边界导致旧值回写、Redis 超时异常外抛等问题，提醒生产环境要显式设计 Key、TTL、序列化、事务与降级。适合准备把 Spring Cache 用于生产的 Java 开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719699166540873764">https://juejin.cn/post/7719699166540873764</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719374224221896723">ffmpeg使用</a></td>
+<td>考虑考虑</td>
+<td>赞3&#x2F;藏7&#x2F;阅266</td>
+<td>介绍 ffmpeg 在 Windows 下的下载与环境变量配置，整理常用命令参数（输入、编码、码率、分辨率、帧率、截取、滤镜等），并给出格式转换、截取片段等基础用法，属于入门速查笔记。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719374224221896723">https://juejin.cn/post/7719374224221896723</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719378925463453732">定时任务重复跑了 3 次：分布式调度的选主、幂等与补偿实战</a></td>
+<td>爱折腾的老李</td>
+<td>赞2&#x2F;藏3&#x2F;阅238</td>
+<td>迁移到 Kubernetes 多副本后，@Scheduled 在每个副本都触发，导致对账报表重复计算；Redis 锁 TTL 短于任务时长时仍会重复，节点被驱逐又造成漏跑且无人知晓。文章给出选主、分片、幂等与补偿扫描的落地做法，核心是用执行记录判断任务是否已执行及是否需要补跑。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719378925463453732">https://juejin.cn/post/7719378925463453732</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719500628791361563">MQTT 协议原理 ｜ 27 个属性，只有 0x26 能自由用</a></td>
+<td>IT规划师</td>
+<td>赞1&#x2F;藏2&#x2F;阅225</td>
+<td>从一个 traceId 通过 User Property 传递后在订阅端消失的案例出发，讲解 MQTT 5 属性段的编码、27 个属性所属的报文类型与默认值，并归纳线上「传了没到」的多种原因，例如对端协议版本不是 5.0。适合排查 MQTT 5 属性丢失问题的后端与物联网开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719500628791361563">https://juejin.cn/post/7719500628791361563</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719813835267784755">🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？</a></td>
+<td>FatMii</td>
+<td>赞3&#x2F;藏5&#x2F;阅1635</td>
+<td>从 LangChain 创始人 Harrison Chase 关于 goal engineering 的观点出发，认为 Prompt 与 Context 工程可能被模型能力吸收，而「何为好」始终由人定义。文章讨论如何搭建结构，让人类判断沉淀为可反复生效的资产。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719813835267784755">https://juejin.cn/post/7719813835267784755</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719715292876636194">万字详解企业级 RAG 系统架构</a></td>
+<td>去伪存真</td>
+<td>赞4&#x2F;藏7&#x2F;阅450</td>
+<td>跟随一份文档从上传入库到问答的全过程，讲解 RAG 如何解析文档、切分内容、建立索引，再从大量资料中检索依据并生成带引用的回答，并回答上传是否等于重新训练、为何已有知识仍答不上来等常见疑问。适合刚接触企业知识库的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719715292876636194">https://juejin.cn/post/7719715292876636194</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719353213670031401">封装通用骨架屏：从占位布局到两种切换写法</a></td>
+<td>Mh</td>
+<td>赞4&#x2F;藏4&#x2F;阅429</td>
+<td>用 Vue 3 封装通用骨架屏，讨论骨架屏与 Loading 的区别、占位尺寸需与真实内容一致以避免加载后跳动、扫光动画不代表进度，以及骨架与真实内容切换的两种写法。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719353213670031401">https://juejin.cn/post/7719353213670031401</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719719911371718683">一个购物车，藏着 JavaScript 的 9 个设计取舍</a></td>
+<td>KCC</td>
+<td>赞4&#x2F;藏4&#x2F;阅325</td>
+<td>从购物车报价回跳、浮点金额少算一分、弹窗关闭后内存增长等九个案例出发，分析事件循环、异步请求顺序、数值精度与内存引用等 JavaScript 设计取舍，以及开发者需要额外加的约束。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719719911371718683">https://juejin.cn/post/7719719911371718683</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376200230">在 Flutter 里做一个时段选择器，比想象中难</a></td>
+<td>JarvanMo</td>
+<td>赞2&#x2F;藏0&#x2F;阅282</td>
+<td>预约类页面需要顶部日期栏、左侧时间列与中间时段网格联动滚动。文章分析三视口同步、已选&#x2F;未选&#x2F;不可用三种状态及原因提示、用 DateTime 作 Map 键的坑等问题。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376200230">https://juejin.cn/post/7719433322376200230</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514255011859">GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</a></td>
+<td>ENCI</td>
+<td>赞10&#x2F;藏3&#x2F;阅553</td>
+<td>作者根据核查机构与媒体记录，逐条核对 GPT-6.3 Astra 的演示视频：生成 3A 城市用了多个工具，猜字主要依赖键盘声，静音读唇准确率有限。文章提醒观看 AI 演示时关注被剪掉的条件，并给出识别夸大宣传的提问。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514255011859">https://juejin.cn/post/7720228514255011859</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376658982">一天 6.8 亿 Token，先修 4 处缓存失效</a></td>
+<td>王中阳讲AI</td>
+<td>赞4&#x2F;藏3&#x2F;阅453</td>
+<td>指出 Agent 多轮工具调用中输入 token 占成本大头，前缀缓存要求前缀字节完全一致。文章拆解系统提示、工具定义、工具输出与历史压缩四处破坏前缀一致性的原因。适合优化 Agent&#x2F;RAG 调用成本的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376658982">https://juejin.cn/post/7719433322376658982</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719329293152026660">设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万</a></td>
+<td>孟健AI编程</td>
+<td>赞4&#x2F;藏2&#x2F;阅444</td>
+<td>对比多个海外 AI 音乐工具站，总结设计精美但流量低的常见原因：首屏内容不聚焦、内页与 SEO 文字缺失、定价选项过多，并给出改进清单。偏独立开发与 SEO 经验。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719329293152026660">https://juejin.cn/post/7719329293152026660</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845704745">静态 UI 已死：把这 13 个动效仓库交给你的智能体</a></td>
+<td>怕浪猫</td>
+<td>赞4&#x2F;藏8&#x2F;阅397</td>
+<td>按 star 整理 13 个前端动效相关开源仓库（如 anime 等），说明各自定位，供借助智能体生成动态界面时选型参考。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845704745">https://juejin.cn/post/7719736821845704745</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718684472343035945">传到 Agent 里的图片、视频、文件，模型到底看见了什么？</a></td>
+<td>雨夜寻晴天</td>
+<td>赞3&#x2F;藏2&#x2F;阅384</td>
+<td>以截图问答答错、同样内容转成文字后答对的实验为例，区分模型层、转换层与工具层，说明模型并不直接「看」图，而是把图像、PDF、视频转换成 token 后推理，因此细节识别可能出错。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718684472343035945">https://juejin.cn/post/7718684472343035945</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718256904188182538">同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP</a></td>
+<td>ZzT</td>
+<td>赞1&#x2F;藏3&#x2F;阅410</td>
+<td>对照 Claude Code、Codex 与 Antigravity 官方文档，拆解 SKILL.md 的三层按需加载与 MCP 工具集瘦身配置，并实测技能常驻开销与单服务定义减负效果，避免把操作手册全部塞进 AGENTS.md。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718256904188182538">https://juejin.cn/post/7718256904188182538</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719030909081600026">使用 Codex，什么时候压缩上下文最合适？</a></td>
+<td>王若风</td>
+<td>赞3&#x2F;藏0&#x2F;阅385</td>
+<td>从 Flutter 构建排错经历出发，讨论继续当前会话、手动 &#x2F;compact 与新开会话的选择。作者建议在排查结束、动手修复之前压缩，并确保摘要保留已验证结论、不可改动之处与原始证据位置。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719030909081600026">https://juejin.cn/post/7719030909081600026</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206215184007206">同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕</a></td>
+<td>有来技术</td>
+<td>赞22&#x2F;藏5&#x2F;阅1249</td>
+<td>分享在 3:2 比例显示器上将屏幕分成四格、分别运行四个编码 Agent 的使用体验，讨论多窗口分区、代码可视行数、反光与多设备连接。作者指出并行使用多个 Agent 后，人工检查代码与确认等待成为主要工作。含显示器产品体验内容。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206215184007206">https://juejin.cn/post/7720206215184007206</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206324656357410">AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样</a></td>
+<td>麦客奥德彪</td>
+<td>赞2&#x2F;藏1&#x2F;阅188</td>
+<td>认为 AI 降低了写代码成本，但读懂、定位与修改代码的成本未降，因此统一架构更重要。介绍开源工具 kdev，让 Android、iOS、Flutter、React Native 使用同一套分层与类名，并通过 MCP 让 AI Agent 直接使用。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206324656357410">https://juejin.cn/post/7720206324656357410</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719526801709465626">RyFrame 里用户已经删了，为什么原来的用户名还不能用？（Rust + MySQL）</a></td>
+<td>Edgarye</td>
+<td>赞1&#x2F;藏0&#x2F;阅146</td>
+<td>软删除只修改 del_flag，而唯一索引 (tenant_id, username) 仍包含旧记录，导致同名新用户通过校验后写入时报重复键。文章给出排查方法，并说明简单把 del_flag 加入唯一索引在多次删除后仍会出问题。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719526801709465626">https://juejin.cn/post/7719526801709465626</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：19</li>
+<li>因 <code>seen_urls</code> 跳过：101（只给数量；不展开已见文）</li>
+<li>同文多标签&#x2F;双榜出现：本轮新 URL 均只出现在单一标签的文章热榜</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-19（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Spring Boot 4 + Redis 缓存实战：别让 @Cacheable 成为线上事故的放大器</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719699166540873764">https://juejin.cn/post/7719699166540873764</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>ffmpeg使用</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719374224221896723">https://juejin.cn/post/7719374224221896723</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>定时任务重复跑了 3 次：分布式调度的选主、幂等与补偿实战</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719378925463453732">https://juejin.cn/post/7719378925463453732</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>MQTT 协议原理 ｜ 27 个属性，只有 0x26 能自由用</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719500628791361563">https://juejin.cn/post/7719500628791361563</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719813835267784755">https://juejin.cn/post/7719813835267784755</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>万字详解企业级 RAG 系统架构</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719715292876636194">https://juejin.cn/post/7719715292876636194</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>封装通用骨架屏：从占位布局到两种切换写法</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719353213670031401">https://juejin.cn/post/7719353213670031401</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>一个购物车，藏着 JavaScript 的 9 个设计取舍</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719719911371718683">https://juejin.cn/post/7719719911371718683</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>在 Flutter 里做一个时段选择器，比想象中难</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376200230">https://juejin.cn/post/7719433322376200230</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>GPT-6.3 封神视频被打假：AI 圈最厉害的技术是剪辑</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514255011859">https://juejin.cn/post/7720228514255011859</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>一天 6.8 亿 Token，先修 4 处缓存失效</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719433322376658982">https://juejin.cn/post/7719433322376658982</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719329293152026660">https://juejin.cn/post/7719329293152026660</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>静态 UI 已死：把这 13 个动效仓库交给你的智能体</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845704745">https://juejin.cn/post/7719736821845704745</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>传到 Agent 里的图片、视频、文件，模型到底看见了什么？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718684472343035945">https://juejin.cn/post/7718684472343035945</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7718256904188182538">https://juejin.cn/post/7718256904188182538</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>使用 Codex，什么时候压缩上下文最合适？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719030909081600026">https://juejin.cn/post/7719030909081600026</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>同时跑 4 个 AI Agent 后，我才发现最先不够用的是屏幕</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206215184007206">https://juejin.cn/post/7720206215184007206</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720206324656357410">https://juejin.cn/post/7720206324656357410</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>RyFrame 里用户已经删了，为什么原来的用户名还不能用？（Rust + MySQL）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719526801709465626">https://juejin.cn/post/7719526801709465626</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
