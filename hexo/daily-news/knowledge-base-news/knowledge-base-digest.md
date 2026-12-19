@@ -2,6 +2,120 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-18
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金与腾讯云开发者社区是 12-18 的主要增量：阿里云云原生在掘金发布 RSI 时代 Agent 架构选型、Agent 成为生产负载的平台要求、Qoder 免重启动态排障等文章；腾讯云开发者社区集中出现 Agent 记忆、Agent Loop、MCP 执行控制、RAG 验收与 GraphRAG 选型等工程文章；阿里云开发者社区有 StarRocks 分析 Agent 日志、AI 记忆系统 POC、Agent 付款授权等文章。掘金另有 Inkling Interaction 拆解、Agent「工具税」实测、Next.js 抓取与 AI 爬虫问题复盘等。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) Agent 进入生产负载：平台需要处理身份权限、安全审计与组织分工，RSI 时代的 Agent 架构选型成为讨论重点；2) 记忆与自进化：长上下文之后 Memory 成为 Agent 分水岭，错误记忆可能比无记忆更有害，医疗 Agent 以「技能笔记本」在不改权重的前提下持续学习；3) 工具与协议治理：MCP 连接层之外缺少执行控制（权限校验、审计、异常拦截）；4) RAG 验收与选型：检索命中不等于答案正确，GraphRAG 是否值得引入需要基于端到端质量评测决策 |
+| 可直接关注 | Qoder × 云监控 Live Debug 免重启排障；Agent 日志用 StarRocks 一张表打通 Trace 与成本归因；Claude Code Agent 执行循环的阶段划分；MCP 执行控制层缺口 |
+| 专项检索结论 | Langfuse：固定来源 12-18 未发现新的 Langfuse 专题文。LangChain/LangGraph：固定来源未发现新的 LangChain/LangGraph 专题长文。Code Graph：未发现以代码知识图谱/CodeGraph 为主题的新文；腾讯云《从文档解析到Agent执行：腾讯乐享AI知识库的技术能力逐层拆解》涉及知识库链路。Spring Alibaba AI：固定来源无新发布；掘金有《Spring AI 工具调用（Tool Calling）：让大模型真正"动手"》（Spring AI，非 Alibaba 专项）；spring-ai-alibaba 仓库 12-18 有若干修复提交，无新 release。Loop Engineering：腾讯云《AI体系面试题：Claude Code 的 Agent 执行循环（Agent Loop）是如何设计与运行的？》拆解 Agent Loop 各阶段；阿里云云原生《RSI 时代下 Agent 架构选型与调优的思考、经验、方法论》涉及自进化与架构；未发现以 Loop Engineering 为题的新文。GitHub 榜单脚本：执行成功，四篇文章已更新。 |
+| 未发现更新 | 美团技术团队最近一篇仍为 12-10；字节技术博客原地址返回 404；有赞技术团队首页未见近期新文；滴滴、网易、360、百度 FEX/EFE 本日未发现可确认的新长文；阿里云开发者社区当日大量服务器促销与选购文，未收录 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 架构 | [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://juejin.cn/post/7720312377870958626) | 2026-12-18 | 掘金（阿里云云原生） | 面向自进化阶段的 Agent 架构选型与调优经验 |
+| Agent 平台 | [阿里云研发副总裁周琦：Agent 成为生产负载，带来新的平台要求](https://juejin.cn/post/7720470660509761570) | 2026-12-18 | 掘金（阿里云云原生） | 存量系统改造、身份权限、安全审计与组织分工是 Agent 落地阻力 |
+| AI 排障 | [Qoder × 云监控 Live Debug丨免重启的 AI 动态智能排障](https://juejin.cn/post/7720318537222815744) | 2026-12-18 | 掘金（阿里云云原生） | 在运行中的 Python 服务放置临时日志点，读取变量后清除，无需重启 |
+| 云原生开源 | [阿里云云原生开源项目最新进展（12.1-12.16）](https://juejin.cn/post/7720312377871400994) | 2026-12-18 | 掘金（阿里云云原生） | 汇总阿里云原生开源项目阶段进展 |
+| 实时交互模型 | [Inkling Interaction 拆解：200ms 微回合和分叉并行解码](https://juejin.cn/post/7720470660509728802) | 2026-12-18 | 掘金 | 解释全双工模型如何自行决定开口时机并边聊边调工具 |
+| Agent 工具治理 | [Vercel 删掉 80% Agent 工具准确率飙到 100%，Anthropic 砍掉 80% 提示词零掉点：实测揭示「工具税」真相](https://juejin.cn/post/7720174859372494888) | 2026-12-18 | 掘金 | 实测多工具带来的 token 静耗，建议收敛工具入口 |
+| Agent 提示 | [Agent 自主性不够，先别急着换模型：弱模型缺四样东西](https://juejin.cn/post/7720174738862456858) | 2026-12-18 | 掘金 | 用定终点、排计划、选工具、做验收四段提示词提升弱模型长任务表现 |
+| 多 Agent 协作 | [我给 Claude、Codex、Gemini 派活的 6 条实战技巧](https://juejin.cn/post/7720416183849664554) | 2026-12-18 | 掘金 | 多厂商 AI 协作的分工经验 |
+| 模型评测 | [如何评估新模型：六家团队的四条最佳实践](https://juejin.cn/post/7720197732008230952) | 2026-12-18 | 掘金（掘金安东尼） | 用真实工作构造评测并按自家标准打分 |
+| 生产 AI 现状 | [2026 年生产环境 AI 现状](https://juejin.cn/post/7720174859372019752) | 2026-12-18 | 掘金（掘金安东尼） | 基于 Vercel AI Gateway 流量复盘模型支出、开源模型与智能体占比 |
+| 推理部署 | [Day 0 实测：8×H20-3e 上用 GPUStack v2.3.0 + vLLM 0.35.0 跑通 DeepSeek-V4.1-Flash-1214](https://juejin.cn/post/7720188244268597248) | 2026-12-18 | 掘金（GPUStack） | 新模型发布当日的国产 GPU 部署实测 |
+| 前端 SEO | [Next.js ?_rsc= 抓取风暴复盘：85% 的抓取预算去哪了](https://juejin.cn/post/7720160295809679369) | 2026-12-18 | 掘金 | RSC 预取请求占用抓取预算的成因与三层修复 |
+| 前端 SEO | [Next.js 总被 AI 抓出空 head？一行配置就能修好](https://juejin.cn/post/7720166575726559286) | 2026-12-18 | 掘金 | 流式 Metadata 导致 AI 爬虫拿到空 head 的修复 |
+| 后端实践 | [大促库存扣减实战：MySQL + RocketMQ 事务消息，怎么做到不超卖、不丢消息、不怕重复？](https://juejin.cn/post/7720228514254929939) | 2026-12-18 | 掘金 | 事务消息在库存链路上的重复、幽灵消息与回查问题 |
+| 后端实践 | [Spring Boot 下单链路复盘：@Transactional 自调用失效、跨服务库存回补与状态机乐观锁](https://juejin.cn/post/7720283755685707814) | 2026-12-18 | 掘金 | 事务自调用失效与乐观锁的典型问题 |
+| 多模态架构 | [不预测下一个词：JEPA 全景拆解，从 I-JEPA 到 H-JEPA](https://juejin.cn/post/7720444547286056975) | 2026-12-18 | 掘金 | 梳理 JEPA 表征学习路线与检验标准 |
+| Agent Loop | [AI体系面试题：Claude Code 的 Agent 执行循环（Agent Loop）是如何设计与运行的？](https://cloud.tencent.com/developer/article/2815012) | 2026-12-18 | 腾讯云开发者社区 | 将 Agent Loop 拆为上下文加载、规划、工具选择、权限门、执行、验证与停止控制 |
+| Agent 记忆 | [上下文涨到两百万 Token 之后，Memory 才是 Agent 的分水岭](https://cloud.tencent.com/developer/article/2814537) | 2026-12-18 | 腾讯云开发者社区 | 长窗口与长期记忆的分工，记忆系统向分层、可演化方向发展 |
+| Agent 记忆 | [为什么给 Agent 加记忆反而变差了：Tree-of-Experience 在金融预测中的经验管理教训](https://cloud.tencent.com/developer/article/2815050) | 2026-12-18 | 腾讯云开发者社区 | 低信噪比环境下错误记忆比无记忆更有害 |
+| Agent 自进化 | [医疗 Agent 上线后怎么“进化“？SkeMex 不改模型权重，靠“技能笔记本“持续学习](https://cloud.tencent.com/developer/article/2815057) | 2026-12-18 | 腾讯云开发者社区 | 不改权重的技能仓库与读写评估治理闭环 |
+| MCP 治理 | [MCP能让Agent连上所有工具，但没人告诉你它能不能“管住“这些工具](https://cloud.tencent.com/developer/article/2815117) | 2026-12-18 | 腾讯云开发者社区 | MCP 缺少执行控制层，建议补充执行前校验与准入评审 |
+| RAG | [RAG 知识库怎么验收？从 240 次 PDF 表格问答看为什么检索命中仍会答错](https://cloud.tencent.com/developer/article/2815254) | 2026-12-18 | 腾讯云开发者社区 | 区分证据完整性与答案准确性，按失败类型复测 |
+| RAG 选型 | [别人都在上GraphRAG，你的团队真的需要吗？这篇论文先给你一个决策框架](https://cloud.tencent.com/developer/article/2815115) | 2026-12-18 | 腾讯云开发者社区 | 基于端到端质量评测比较 Basic、Graph 与 Agentic RAG |
+| 长周期 Agent | [长周期任务与自主执行 Agent](https://cloud.tencent.com/developer/article/2814344) | 2026-12-18 | 腾讯云开发者社区 | 持久化状态、检查点、幂等与人工审批边界 |
+| 企业知识 | [企业 Agent 怎么查知识：知识查询网关 V1 的实现](https://cloud.tencent.com/developer/article/2815192) | 2026-12-18 | 腾讯云开发者社区 | 按身份校验权限并返回带版本与来源引用的知识 |
+| 数据分析 | [Agent 日志为什么适合用 StarRocks 分析？一张表打通 Trace、全文检索与成本归因](https://developer.aliyun.com/article/1801208) | 2026-12-18 | 阿里云开发者社区 | 用一张表统一 Agent Trace、检索与成本分析 |
+| Agent 记忆 | [AI 记忆系统 POC 怎么做？规模、成本、延迟、安全四维指标与测试方法](https://developer.aliyun.com/article/1801140) | 2026-12-18 | 阿里云开发者社区 | 记忆系统 POC 的评估维度 |
+| Agent 授权 | [代理可以提出付款建议，谁来确认它有权执行？](https://developer.aliyun.com/article/1801172) | 2026-12-18 | 阿里云开发者社区 | Agent 执行付款类动作前的授权确认 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent Loop | [Claude Code 的 Agent 执行循环](https://cloud.tencent.com/developer/article/2815012) | 权限门、执行、验证与停止控制 | 设计编码 Agent 运行时的工程师 |
+| RAG 验收 | [RAG 知识库怎么验收？](https://cloud.tencent.com/developer/article/2815254) | 证据完整性、答案准确性、失败分类 | 负责企业知识库验收的团队 |
+| 成本优化 | [Agent「工具税」实测](https://juejin.cn/post/7720174859372494888) | 工具定义的 token 静耗、入口收敛 | Agent 平台与调用层开发者 |
+| 动态排障 | [Qoder × 云监控 Live Debug](https://juejin.cn/post/7720318537222815744) | 运行时临时日志点、免重启排查 | 后端与运维工程师 |
+
+### 工程实践归纳
+
+**总体判断**：固定来源的工程内容集中在 Agent 生产化的平台与权限要求、记忆系统的有效性边界、MCP 执行控制缺口以及 RAG 验收与选型；Loop Engineering 以 Agent Loop 拆解和 RSI 架构讨论的形式出现，Langfuse、LangChain/LangGraph、Code Graph、Spring Alibaba AI 本日在固定来源内未发现可核验新文。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Agent 平台化 | Agent 成为生产负载 | 先补齐身份权限、审计与流程衔接，再扩大 Agent 自主范围 |
+| 记忆系统 | Memory 分水岭、Tree-of-Experience、SkeMex | 记忆写入需要评估价值并治理有害经验 |
+| 工具治理 | MCP 执行控制缺口、工具税 | 工具调用前做权限校验，减少无关工具定义 |
+| RAG | 验收与 GraphRAG 选型 | 用端到端答案质量而非检索命中率验收 |
+| 前端 SEO | Next.js RSC 预取与流式 Metadata | 关注 AI 爬虫与预取请求对抓取预算的影响 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://juejin.cn/post/7720312377870958626) | 大厂团队对 Agent 架构演进的系统思考 |
+| 推荐 | [MCP能让Agent连上所有工具，但没人告诉你它能不能“管住“这些工具](https://cloud.tencent.com/developer/article/2815117) | 理解 MCP 工具链的治理缺口 |
+| 推荐 | [RAG 知识库怎么验收？从 240 次 PDF 表格问答看为什么检索命中仍会答错](https://cloud.tencent.com/developer/article/2815254) | 有量化案例的知识库验收方法 |
+| 延伸 | [为什么给 Agent 加记忆反而变差了](https://cloud.tencent.com/developer/article/2815050) | 记忆系统的适用条件 |
+
+### 来源清单
+
+- 检索范围：2026-12-18 00:00:00 到 2026-12-18 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | RSI 时代下 Agent 架构选型与调优的思考、经验、方法论 | 2026-12-18 | https://juejin.cn/post/7720312377870958626 |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | 阿里云研发副总裁周琦：Agent 成为生产负载，带来新的平台要求 | 2026-12-18 | https://juejin.cn/post/7720470660509761570 |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | Qoder × 云监控 Live Debug丨免重启的 AI 动态智能排障 | 2026-12-18 | https://juejin.cn/post/7720318537222815744 |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | 阿里云云原生开源项目最新进展（12.1-12.16） | 2026-12-18 | https://juejin.cn/post/7720312377871400994 |
+| 字节跳动 | 掘金 | 技术文章 | Inkling Interaction 拆解：200ms 微回合和分叉并行解码 | 2026-12-18 | https://juejin.cn/post/7720470660509728802 |
+| 字节跳动 | 掘金 | 技术文章 | Vercel 删掉 80% Agent 工具准确率飙到 100%…实测揭示「工具税」真相 | 2026-12-18 | https://juejin.cn/post/7720174859372494888 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 自主性不够，先别急着换模型：弱模型缺四样东西 | 2026-12-18 | https://juejin.cn/post/7720174738862456858 |
+| 字节跳动 | 掘金 | 技术文章 | 我给 Claude、Codex、Gemini 派活的 6 条实战技巧 | 2026-12-18 | https://juejin.cn/post/7720416183849664554 |
+| 字节跳动 | 掘金 | 技术文章 | 如何评估新模型：六家团队的四条最佳实践 | 2026-12-18 | https://juejin.cn/post/7720197732008230952 |
+| 字节跳动 | 掘金 | 技术文章 | 2026 年生产环境 AI 现状 | 2026-12-18 | https://juejin.cn/post/7720174859372019752 |
+| 字节跳动 | 掘金（GPUStack） | 技术文章 | Day 0 实测：8×H20-3e 上用 GPUStack v2.3.0 + vLLM 0.35.0 跑通 DeepSeek-V4.1-Flash-1214 | 2026-12-18 | https://juejin.cn/post/7720188244268597248 |
+| 字节跳动 | 掘金 | 技术文章 | Next.js ?_rsc= 抓取风暴复盘：85% 的抓取预算去哪了 | 2026-12-18 | https://juejin.cn/post/7720160295809679369 |
+| 字节跳动 | 掘金 | 技术文章 | Next.js 总被 AI 抓出空 head？一行配置就能修好 | 2026-12-18 | https://juejin.cn/post/7720166575726559286 |
+| 字节跳动 | 掘金 | 技术文章 | 大促库存扣减实战：MySQL + RocketMQ 事务消息 | 2026-12-18 | https://juejin.cn/post/7720228514254929939 |
+| 字节跳动 | 掘金 | 技术文章 | Spring Boot 下单链路复盘 | 2026-12-18 | https://juejin.cn/post/7720283755685707814 |
+| 字节跳动 | 掘金 | 技术文章 | 不预测下一个词：JEPA 全景拆解 | 2026-12-18 | https://juejin.cn/post/7720444547286056975 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | Claude Code 的 Agent 执行循环（Agent Loop） | 2026-12-18 | https://cloud.tencent.com/developer/article/2815012 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 上下文涨到两百万 Token 之后，Memory 才是 Agent 的分水岭 | 2026-12-18 | https://cloud.tencent.com/developer/article/2814537 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 为什么给 Agent 加记忆反而变差了 | 2026-12-18 | https://cloud.tencent.com/developer/article/2815050 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 医疗 Agent 上线后怎么进化？SkeMex | 2026-12-18 | https://cloud.tencent.com/developer/article/2815057 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | MCP 能不能“管住”这些工具 | 2026-12-18 | https://cloud.tencent.com/developer/article/2815117 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | RAG 知识库怎么验收？ | 2026-12-18 | https://cloud.tencent.com/developer/article/2815254 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 别人都在上GraphRAG，你的团队真的需要吗？ | 2026-12-18 | https://cloud.tencent.com/developer/article/2815115 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 长周期任务与自主执行 Agent | 2026-12-18 | https://cloud.tencent.com/developer/article/2814344 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 企业 Agent 怎么查知识：知识查询网关 V1 的实现 | 2026-12-18 | https://cloud.tencent.com/developer/article/2815192 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Agent 日志为什么适合用 StarRocks 分析？ | 2026-12-18 | https://developer.aliyun.com/article/1801208 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | AI 记忆系统 POC 怎么做？ | 2026-12-18 | https://developer.aliyun.com/article/1801140 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 代理可以提出付款建议，谁来确认它有权执行？ | 2026-12-18 | https://developer.aliyun.com/article/1801172 |
+
 ## 2026-12-17
 
 ### 今日总览

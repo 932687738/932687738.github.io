@@ -2,6 +2,91 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-18
+
+### 今日总览
+
+**一句话结论**：12-18 的主线是「开放权重模型与 AI 科研智能体同时升温」——Mistral 以预览版发布开源权重的 Mistral 5 Nano（95B 总参 / 7B 激活）与 Flash（422B / 24B 激活），Anthropic 发布 Claude Conjectures 生物学猜想目录并提供最高 1 亿美元资助供科学家验证；语音侧 Thinking Machines 的 Inkling Interaction 与 Meta 的 Muse Realtime Voice 接续全双工交互路线；工程侧 Claude Code、Codex、OpenClaw、Hermes、Spring AI、Langfuse 与 LangChain 均有版本更新，政策侧美国四州起诉多家 AI 公司要求暂停高风险模型。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 开放权重：Mistral 5 预览版主打单卡可跑的 Nano 与对标中国开源模型的 Flash，HN 对其实测表现有质疑；2) AI 科研：Anthropic 的 Claude 智能体从公开基因组/蛋白质数据中产生大量候选发现，精选约 270 条公开成目录，并以资助推动湿实验验证；3) 全双工语音：Inkling Interaction 与 Muse Realtime Voice 都强调「边听边说、后台继续做事」；4) 安全与治理：OpenAI 展示 GPT-6 Cyber 在攻击中根据目标实时内存调整利用方式；美国四州 12-16 起诉并申请禁令，要求在独立验证安全前暂停高风险模型的训练与发布 |
+| 可直接关注 | Claude Code v2.1.352 的 /code-review --stack 与 MCP 工具参数级 deny/ask 规则；Codex 0.179.0 的沙箱重试需单独审批；OpenClaw 2026.12.15 的 ACP 中途纠偏（steering）；Spring AI 2.1.1 的 Bedrock guardrails 与现代 STDIO MCP 客户端；langchain-openai 1.8.11 支持流式自定义工具调用增量 |
+| 专项检索结论 | Claude Code：v2.1.352 于北京时间 12-18 02:35 发布，新增 /code-review --stack（一次评审堆叠分支并按分支归类问题）、设置文件中对 MCP 工具单个参数的 deny/ask 规则、pluginRedirects 托管设置、/diff 支持多仓库、sandbox.network.allowLocalPorts、Google Cloud 上 Claude 模型的 /fast、OTEL_LOG_TOOL_NAMES、/claude-api 技能支持 Rust 等。Claude changelog 12-18 条目：自托管 Claude Code Agent Proxy 进入 Beta、浏览器任务保存登录（Beta）、Team 计划查找验证码、安全表单输入 PIN/API Key、Project tags 正式可用、auto mode 将于 2027-02-16 变更（部分条目可能跨北京时间日期）。Codex：稳定版 0.179.0 于北京时间 12-18 06:51 发布，新增 Ctrl+X o 隐藏侧栏、Vim 风格复制、固定 Cloud 任务、无沙箱重试需单独审批、通过符号链接访问目录时保留只读限制等；0.180.0-alpha.4/5 于 12:07/12:19 发布。OpenClaw：稳定版 v2026.12.15 于北京时间 12-18 16:53 发布，iPhone 侧边聊天、ACP 智能体运行中可接收纠偏、Settings → Models 下载本地模型、Gateway 重启后接回已完成子任务结果等；2026.12.18-beta.1 于 15:57 发布。Hermes：v1.0.7 于北京时间 12-18 15:05 发布，汇总 v1.0.6 以来 148 个合并 PR 的补丁版。Spring AI：v2.1.1 与 v2.0.4 于北京时间 12-18 06:08 发布，2.1.1 为 Bedrock Converse 增加 guardrails、MCP 客户端新增现代 STDIO 连接并修复多项 MCP 问题；2.0.4 为缺陷修复。Spring Alibaba AI：无新 release，12-18 有 graph ANY_OF 取消等待、agent 重试计数、admin 字符串转义等提交。Langfuse：v4.101.0 于北京时间 12-18 06:32 发布，新增 Langfuse Cloud 印度（IN）区域、Reports Markdown 导出、保留工具调用旁的顶层文本等；changelog 最新仍为 12-17 的 Topics 自定义 facet。LangChain/LangGraph：langchain-openai 1.8.11 于北京时间 12-18 07:52 发布，支持流式输出 Responses API 自定义工具调用输入增量与持久化 reasoning 输出项；langchain-fireworks 1.8.2 于 22:50 发布；langgraph 1.3.5 于北京时间 12-19 00:12 发布，属次日。Code Graph：colbymchenry/codegraph 与 codegraph-ai/codegraph 未发现 12-18 新 release。Loop Engineering：cobusgreyling/loop-engineering 未发现新 release；HF 当日论文 Recurva 提出以嵌套循环显式实现递归自我改进，可作为 loop 研究参考。skills：anthropics/skills 未发现新 release；未发现 Agent Skills 专项重大发布。 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 开放权重模型 | [Mistral 5（Mistral 5 Nano 与 Flash 预览版）](https://mistral.ai/news/mistral-5/) | 2026-12-17（12-18 传播） | 官方发布 | Nano 95B（7B 激活）可在单张 Hopper GPU 运行，Flash 422B（24B 激活），为本地与私有化部署提供新的开源权重选择 |
+| AI 科研 | [Anthropic Claude Conjectures](https://www.anthropic.com/conjectures) | 2026-12-17（12-18 传播） | 官方发布 | 多智能体从公开生物数据中挖掘候选发现并公开目录，最高 1 亿美元资助验证；提示「生成廉价、验证昂贵」的科研 Agent 分工 |
+| 实时语音 | [Thinking Machines Inkling Interaction](https://thinkingmachines.ai/news/inkling-interaction/) | 2026-12-17（12-18 传播） | 官方发布 | 同时听说看并可将任务交给后台智能体，展示全双工语音 Agent 的交互设计 |
+| 实时语音 | [Meta Muse Realtime Voice 开放开发者使用](https://ai.info/daily/2026-12-18) | 2026-12-18 | 官方发布（日报汇总） | 语音模型保持对话，由文本模型承担复杂任务；通过 Meta Model API、LiveKit、Pipecat 开放 |
+| AI 安全 | [OpenAI：Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | 2026-12-18 | 官方发布 | 模型在攻击过程中读取目标实时内存并调整利用路径，提示高难度漏洞的可利用性评估需要更新 |
+| 编码 Agent | [Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 2026-12-18 | 开源发布 | 堆叠分支评审、MCP 参数级权限规则、插件重定向，利于团队治理编码 Agent |
+| 编码 Agent | [OpenAI Codex 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | 2026-12-18 | 开源发布 | 无沙箱重试需单独审批、符号链接路径保留只读限制，强化沙箱边界 |
+| Agent 平台 | [OpenClaw 2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15) | 2026-12-18 | 开源发布 | 运行中纠偏、子任务结果恢复、委托可信 Agent 启动工作会话 |
+| Java AI | [Spring AI v2.1.1](https://github.com/spring-projects/spring-ai/releases/tag/v2.1.1) | 2026-12-18 | 开源发布 | Bedrock guardrails 与现代 STDIO MCP 客户端支持 |
+| 政策监管 | [美国四州起诉 AI 公司要求暂停高风险模型](https://ai.info/daily/2026-12-18) | 2026-12-16（12-18 传播） | 政策标准 | 罗德岛、肯塔基、新墨西哥、新罕布什尔州总检察长提起诉讼并申请初步禁令，涉及 OpenAI、Anthropic、Google、SpaceX、Meta |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 编码 Agent 评审 | [Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 堆叠分支评审、MCP 参数级权限、OpenTelemetry 工具名记录 | 在团队中落地 Claude Code 的工程负责人 |
+| 沙箱安全 | [Codex 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | 提权重试审批、符号链接下的只读限制 | 使用 Codex CLI 的开发者 |
+| Java MCP | [Spring AI v2.1.1](https://github.com/spring-projects/spring-ai/releases/tag/v2.1.1) | 现代 STDIO MCP 客户端/服务端、JSON mapper 集成 | Java Agent/MCP 开发者 |
+| 本地推理 | [llama.cpp releases](https://github.com/ggml-org/llama.cpp/releases) | 12-18 有 b13432–b13435 等构建；日报提到 llama.cpp 1.2.0 增加模型支持与服务模式 | 本地部署开源模型的工程师 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：Agent 工程继续向「可治理的执行」推进：编码 Agent 增加参数级权限与沙箱审批，OpenClaw 支持运行中纠偏与委托授权，LangChain 集成层跟进新模型的 reasoning 与工具调用流式输出。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Claude Code | v2.1.352：/code-review --stack、MCP 参数级 deny/ask、pluginRedirects | 权限规则细化到工具参数；组织可把插件重定向到审核过的市场副本 |
+| Codex | 0.179.0：无沙箱重试单独审批、MCP 临时启动失败后恢复工具 | 失败重试不能隐式放宽沙箱 |
+| OpenClaw | 2026.12.15：ACP 中途纠偏、重启后接回子任务结果 | 长任务需要可恢复状态与运行中干预通道 |
+| LangChain | langchain-openai 1.8.11：流式自定义工具调用输入增量、持久化 reasoning 输出项 | 流式 Agent UI 需要处理工具参数的增量拼接 |
+| Langfuse | v4.101.0：Reports Markdown 导出、IN 区域 | 可观测报告可直接导出分享 |
+| 自进化研究 | Recurva：嵌套循环的显式递归自我改进 | 区分任务性能提升与改进机制本身的提升 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Mistral 5 发布说明](https://mistral.ai/news/mistral-5/) | 了解非中国开源权重模型的最新规格与许可 |
+| 推荐 | [Anthropic Claude Conjectures](https://www.anthropic.com/conjectures) | 多智能体科研流水线与验证资助模式 |
+| 推荐 | [Claude Code v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352) | 编码 Agent 的评审与权限治理细节 |
+| 延伸 | [HF Daily Papers 2026-12-18：AASIST4](https://huggingface.co/papers/2612.23279) | 跨语言语音深伪检测的大规模研究 |
+
+### 来源清单
+
+- 检索范围：2026-12-18 00:00:00 到 2026-12-18 23:59:59（Asia/Shanghai）
+- 引用域名：mistral.ai, anthropic.com, thinkingmachines.ai, openai.com, github.com, claude.com, langfuse.com, ai.info, theairankings.com, ryanhan.ai, aihot.news, huggingface.co
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Mistral 5 | 2026-12-17（12-18 传播） | https://mistral.ai/news/mistral-5/ |
+| 官方发布 | Claude Conjectures | 2026-12-17（12-18 传播） | https://www.anthropic.com/conjectures |
+| 官方发布 | Inkling Interaction | 2026-12-17（12-18 传播） | https://thinkingmachines.ai/news/inkling-interaction/ |
+| 官方发布 | Dynamic Weird Machine Programming | 2026-12-18 | https://openai.com/index/dynamic-weird-machine-programming |
+| 官方 changelog | Claude changelog Dec 18, 2026 | 2026-12-18 | https://claude.com/changelog |
+| 开源发布 | Claude Code v2.1.352 | 2026-12-18 | https://github.com/anthropics/claude-code/releases/tag/v2.1.352 |
+| 开源发布 | Codex 0.179.0 | 2026-12-18 | https://github.com/openai/codex/releases/tag/rust-v0.179.0 |
+| 开源发布 | OpenClaw 2026.12.15 | 2026-12-18 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.15 |
+| 开源发布 | Hermes Agent v1.0.7 | 2026-12-18 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.7 |
+| 开源发布 | Spring AI v2.1.1 / v2.0.4 | 2026-12-18 | https://github.com/spring-projects/spring-ai/releases |
+| 开源发布 | Langfuse v4.101.0 | 2026-12-18 | https://github.com/langfuse/langfuse/releases/tag/v4.101.0 |
+| 开源发布 | langchain-openai 1.8.11 | 2026-12-18 | https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11 |
+| 日报汇总 | The Daily · Friday 18 December 2026 | 2026-12-18 | https://ai.info/daily/2026-12-18 |
+| 日报汇总 | The Daily Debrief — 18 December 2026 | 2026-12-18 | https://theairankings.com/daily/2026-12-18/ |
+| 日报汇总 | AI news, Friday, December 18, 2026 | 2026-12-18 | https://www.ryanhan.ai/news/2026-12-18 |
+| 中文媒体 | AI 日报｜12月18日 | 2026-12-18 | https://aihot.news/daily/2026-12-18 |
+| 论文 | Hugging Face Daily Papers Dec 18 | 2026-12-18 | https://huggingface.co/papers/date/2026-12-18 |
+
 ## 2026-12-17
 
 ### 今日总览
