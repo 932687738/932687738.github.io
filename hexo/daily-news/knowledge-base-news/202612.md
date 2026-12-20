@@ -2,6 +2,93 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-19
+
+### 今日总览
+
+**一句话结论**：固定来源中，掘金与腾讯云开发者社区是 12-19 的主要增量：掘金集中出现 Agent 编排分级、多 Agent 对话 Runtime、Claude Code Agent Teams 排障、MCP tool_search 实测、Langfuse 回归测试、RAG 召回评估等工程文章；腾讯云开发者社区出现 Agent 五层架构全景、SuperAgent 上下文与权限边界、Netflix 智能体隔离/观测/控制、Agent shell 输出瘦身等文章。阿里云开发者社区当日多为促销、运维与数据恢复类文章，技术增量有限。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 多 Agent 编排需要区分机制：同样叫「AgentTeam」，实际可能是派活等结果、共享会话或控制权移交，SuperAgent 的重点是划分上下文与权限边界而非多开 Agent；2) Agent 运行与恢复：研究会话结束后按时继续、冷恢复演练、个人 Agent 接入 Lark 群消息，强调任务准入、持久化与副作用控制；3) 评测与回归：Langfuse 追踪工具调用并结合数据库核验实际结果，指出通过率上升也可能伴随重复建单；RAG 用 recall@k / MRR 量化召回；4) 工具与上下文成本：Codex 的 tool_search 按需加载 MCP 工具在换用其他模型后可能失效；Agent 的 shell 输出可以做「无损瘦身」以节省 token |
+| 可直接关注 | 用 Langfuse 给发布流程加回归测试；Claude Code Agent Teams 分工核对跨模块 Bug；编排四级模型；隔离、观测与控制 AI 智能体 |
+| 专项检索结论 | Langfuse：掘金《Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试》（12-19）用 Langfuse 追踪工具调用，再查数据库验证实际结果。LangChain/LangGraph：固定来源未发现新的 LangChain/LangGraph 专题长文。Code Graph：未发现以代码知识图谱/CodeGraph 为主题的新文。Spring Alibaba AI：固定来源无新发布；spring-ai-alibaba 仓库最新 release 仍为 11 月底的 v2.1.0.1，12-19 无新提交。Loop Engineering：掘金《编排的四级：从一次调用到一群 agent，每级两条道》《Agent 不必一直在线思考：我们怎样让研究在对话结束后按时继续？》涉及编排与定时继续执行；腾讯云《智能体机器人执行操作任务时，真的需要每一步都调用大模型吗？》涉及执行循环；未发现以 Loop Engineering 为题的新文。 |
+| 未发现更新 | 美团技术团队最近一篇仍为 12-10；有赞技术团队首页未见近期新文；滴滴、网易、360、百度 FEX/EFE、京东相关来源本日未发现可确认的新长文；阿里云开发者社区 12-19 大量促销、数据库恢复与运维文，未收录 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 编排 | [编排的四级：从一次调用到一群 agent，每级两条道](https://juejin.cn/post/7720814686639374387) | 2026-12-19 | 掘金 | 区分派活等结果、共享会话、控制权移交等机制，避免被「AgentTeam」命名混淆 |
+| 多 Agent | [当两个 Agent 开始直接对话：有界多空协作的 Runtime 设计](https://juejin.cn/post/7720594378989486106) | 2026-12-19 | 掘金 | 提出消息、保存消息、消息进入对方模型请求是三件事，需要分别记录 |
+| 编码 Agent | [列表 2 笔，导出 3 笔？用 Claude Code Agent Teams 组队查 Bug](https://juejin.cn/post/7720503508433616936) | 2026-12-19 | 掘金 | 主会话带多个独立上下文队友分工查前端、后端与测试差异，并用钩子拦截未通过测试的验收 |
+| MCP | [以为接了 Codex 就能靠 tool_search 躺平？换个国产模型，现实很骨感](https://juejin.cn/post/7720533743165177897) | 2026-12-19 | 掘金 | 130+ MCP 工具按需加载依赖模型与网关能力，换模型后需实测 |
+| 可观测/评测 | [Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试](https://juejin.cn/post/7720468462959869993) | 2026-12-19 | 掘金 | 通过率提升可能掩盖重复写操作，需追踪工具调用并核验数据库结果 |
+| RAG 评估 | [RAG 召回率别用眼睛扫——20 条标注 + recall@k / MRR 评估器](https://juejin.cn/post/7720544832405815359) | 2026-12-19 | 掘金 | 用小规模标注与 recall@k/MRR 量化召回，别名表将 recall@1 从 0.80 提升到 0.90 |
+| Agent 定时任务 | [Agent 不必一直在线思考：我们怎样让研究在对话结束后按时继续？](https://juejin.cn/post/7720601703237566514) | 2026-12-19 | 掘金 | 从用户确认、任务准入到有限运行、报告持久化与失败恢复 |
+| Hook 兼容 | [从 Claude、Pi 到 Codex：我们如何在自己的 Agent Runtime 中实现多生态 Hook？](https://juejin.cn/post/7720607429012095014) | 2026-12-19 | 掘金 | 同名 Hook 的输入、退出码和效果可能不同，需按生态适配并拒绝不支持组合 |
+| Agent 架构 | [2026 Agent 技术全景：从“会说话”到“会干活”，五层架构正在收敛](https://cloud.tencent.com/developer/article/2815507) | 2026-12-19 | 腾讯云开发者社区 | 从 Runtime、Skills 等五层梳理 Agent 生态的依赖与成熟度 |
+| 多 Agent 架构 | [SuperAgent 架构：不是多开几个 Agent， 而是给上下文和权限划边界](https://cloud.tencent.com/developer/article/2815721) | 2026-12-19 | 腾讯云开发者社区 | 单 Agent 挂载全部工具带来上下文重发、串行延迟与中间结果争抢窗口 |
+| Agent 安全 | [隔离、观测与控制 AI 智能体](https://cloud.tencent.com/developer/article/2815385) | 2026-12-19 | 腾讯云开发者社区 | 安全智能体需要唯一身份、全栈可观测与可强制执行的关键策略 |
+| 上下文优化 | [Tokenless：给 Agent 的 shell 输出做"无损瘦身"](https://cloud.tencent.com/developer/article/2815638) | 2026-12-19 | 腾讯云开发者社区 | 压缩 git log、构建与测试输出，减少 token 消耗与注意力稀释 |
+| 模型解读 | [Google 两款新模型解读与选型指引](https://juejin.cn/post/7720601703238041650) | 2026-12-19 | 掘金 | 解读 Google 新模型并给出选型参考 |
+| 人工确认 | [4 个 Agent 并行，人工确认先分 3 档](https://juejin.cn/post/7720539858326781962) | 2026-12-19 | 掘金 | 并行 Agent 的瓶颈转移到人工确认，按批签、证据包与越权拦截分级 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 回归测试 | [用Langfuse给发布流程加一道回归测试](https://juejin.cn/post/7720468462959869993) | 故障注入、工具调用追踪、数据库结果核验 | 负责 Agent 发布质量的工程师 |
+| 多 Agent 协作 | [Claude Code Agent Teams 组队查 Bug](https://juejin.cn/post/7720503508433616936) | 角色分工、证据交换、计划审批、钩子验收 | 使用 Claude Code 排查跨模块问题的开发者 |
+| RAG 评估 | [RAG 召回率别用眼睛扫](https://juejin.cn/post/7720544832405815359) | 标注集、recall@k、MRR、查询侧别名扩展 | 搭建知识库检索的工程师 |
+| 恢复演练 | [个人 Agent 的冷恢复演练：从 PostgreSQL 备份找回原来的报告](https://juejin.cn/post/7720563847578239014) | 逻辑备份覆盖范围、关闭外部副作用、按原身份读回 | 运维个人/团队 Agent 的开发者 |
+
+### 工程实践归纳
+
+**总体判断**：12-19 固定来源的工程文章围绕多 Agent 编排的机制区分、Agent 的可恢复运行、以及用追踪与数据库核验补足评测通过率；Langfuse 有专题实践，LangChain/LangGraph、Code Graph、Spring Alibaba AI 未发现专题新文，Loop Engineering 仅有编排与定时继续执行相关讨论。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 编排 | 编排四级与 SuperAgent 边界 | 先明确协作机制，再决定上下文与权限如何切分 |
+| 评测 | Langfuse 回归测试；Fundlix Eval 证据链 | 评测要绑定候选版本与原始输出，并核验副作用 |
+| 工具加载 | Codex tool_search 跨模型实测 | 按需加载工具的能力不一定跨模型成立 |
+| 人工监督 | 人工确认分 3 档 | 并行度提高后，确认流程本身需要分级设计 |
+| 上下文 | Tokenless 压缩 shell 输出 | 进入上下文前先压缩无信息量的命令输出 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试](https://juejin.cn/post/7720468462959869993) | 说明通过率与真实副作用可能背离 |
+| 推荐 | [编排的四级：从一次调用到一群 agent，每级两条道](https://juejin.cn/post/7720814686639374387) | 为多 Agent 编排术语提供机制层面的区分 |
+| 推荐 | [SuperAgent 架构：不是多开几个 Agent， 而是给上下文和权限划边界](https://cloud.tencent.com/developer/article/2815721) | 分析单 Agent 工具膨胀的结构性成本 |
+| 延伸 | [隔离、观测与控制 AI 智能体](https://cloud.tencent.com/developer/article/2815385) | 企业环境中智能体安全的身份、观测与策略要求 |
+
+### 来源清单
+
+- 检索范围：2026-12-19 00:00:00 到 2026-12-19 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 编排的四级：从一次调用到一群 agent，每级两条道 | 2026-12-19 | https://juejin.cn/post/7720814686639374387 |
+| 字节跳动 | 掘金 | 技术文章 | 当两个 Agent 开始直接对话：有界多空协作的 Runtime 设计 | 2026-12-19 | https://juejin.cn/post/7720594378989486106 |
+| 字节跳动 | 掘金 | 技术文章 | 列表 2 笔，导出 3 笔？用 Claude Code Agent Teams 组队查 Bug | 2026-12-19 | https://juejin.cn/post/7720503508433616936 |
+| 字节跳动 | 掘金 | 技术文章 | 以为接了 Codex 就能靠 tool_search 躺平？换个国产模型，现实很骨感 | 2026-12-19 | https://juejin.cn/post/7720533743165177897 |
+| 字节跳动 | 掘金 | 技术文章 | Agent超时重试，工单建了两次：用Langfuse给发布流程加一道回归测试 | 2026-12-19 | https://juejin.cn/post/7720468462959869993 |
+| 字节跳动 | 掘金 | 技术文章 | RAG 召回率别用眼睛扫——20 条标注 + recall@k / MRR 评估器 | 2026-12-19 | https://juejin.cn/post/7720544832405815359 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 不必一直在线思考：我们怎样让研究在对话结束后按时继续？ | 2026-12-19 | https://juejin.cn/post/7720601703237566514 |
+| 字节跳动 | 掘金 | 技术文章 | 从 Claude、Pi 到 Codex：我们如何在自己的 Agent Runtime 中实现多生态 Hook？ | 2026-12-19 | https://juejin.cn/post/7720607429012095014 |
+| 字节跳动 | 掘金 | 技术文章 | Google 两款新模型解读与选型指引 | 2026-12-19 | https://juejin.cn/post/7720601703238041650 |
+| 字节跳动 | 掘金 | 技术文章 | 4 个 Agent 并行，人工确认先分 3 档 | 2026-12-19 | https://juejin.cn/post/7720539858326781962 |
+| 字节跳动 | 掘金 | 技术文章 | 个人 Agent 的冷恢复演练：从 PostgreSQL 备份找回原来的报告 | 2026-12-19 | https://juejin.cn/post/7720563847578239014 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 2026 Agent 技术全景：从“会说话”到“会干活”，五层架构正在收敛 | 2026-12-19 | https://cloud.tencent.com/developer/article/2815507 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | SuperAgent 架构：不是多开几个 Agent， 而是给上下文和权限划边界 | 2026-12-19 | https://cloud.tencent.com/developer/article/2815721 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 隔离、观测与控制 AI 智能体 | 2026-12-19 | https://cloud.tencent.com/developer/article/2815385 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | Tokenless：给 Agent 的 shell 输出做"无损瘦身" | 2026-12-19 | https://cloud.tencent.com/developer/article/2815638 |
+
 ## 2026-12-18
 
 ### 今日总览
