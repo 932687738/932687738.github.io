@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-19 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-19</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-19</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-19 的主线是「模型能力继续外溢，但对 AI 研发能力本身的约束开始显性化」——Google 的 Gemini Helium 以更低延迟和成本面向高并发与并行子智能体，Meta 以 Apache 2.0 开源 30B 稠密多模态模型 Muse Glimmer 1.5，OpenAI 的 GPT-Live-1.2 把全双工视频带进 ChatGPT 默认语音；与此同时 Anthropic 宣布从下一个 Opus 模型起阻止用 Claude 做 LLM 预训练研究，OpenAI 则量化了研究者对编码 Agent 研究设计决策的理解程度；工程侧 Claude Code v2.1.353 让「来自 MCP 服务器的 Skills」正式可用，OpenClaw 发布稳定版 2026.12.16。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 高性价比工作模型：Gemini Helium 面向高并发工作流、并行子智能体，默认思考档匹配 Gemini Hydrogen 最高智能分且输出 token 减少 40% 以上；第三方评测指出其幻觉率高于前代，适合由其他环节核验事实；2) 本地开源多模态：Muse Glimmer 1.5（30B 稠密）强调单张消费级 GPU 上的 Agentic 与编码能力，llama.cpp 当日已加入相关适配；3) 全双工多模态交互：GPT-Live-1.2 可同时听、说、看，成为 Plus&#x2F;Pro&#x2F;Business&#x2F;Enterprise 的 ChatGPT 默认语音模型并进入 API；4) AI 研发治理：Anthropic 将对下一个 Opus 模型阻止 LLM 预训练研究（数据、tokenizer、架构、优化器、scaling），拦截可见并可回退到早期模型；OpenAI 调查显示研究者在其评为最重要的决策上只有 51% 能选对 Agent 实际做了什么（随机基线 33%）</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Claude Code v2.1.353 的 MCP Skills 正式可用、ctrl+x d 拒绝被拦截的站点或命令、find -prune -delete 误删修复；OpenClaw 2026.12.16 的定时任务在 Gateway 重启后恢复且不重复已成功写入；LangGraph prebuilt 1.2.0 让 ToolNode 在运行工具的 config 中带上工具调用名；OpenAI《How we built Intelligent UI》的服务端编译 + 客户端运行时 + 原生渲染方案</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：v2.1.353 于北京时间 12-19 04:34 发布，来自 MCP 服务器的 Skills 正式可用；claude -p –output-format json 增加 earlier_results；新增 ctrl+x d；Ghostty&#x2F;kitty 全屏记录显示图片缩略图；claude doctor 增加 Claude in Chrome 策略与沙箱路径告警；修复 2.1.352 引入的托管 sandbox 非法值导致沙箱开启并拦截所有站点的回归，以及 find 同时使用 -prune 与 -delete 会删除被剪枝目录文件的问题（此类命令改为拒绝）。Codex：12-19 仅有 0.180.0-alpha.7（01:34）与 alpha.8（06:17）预发布，无稳定版更新。OpenClaw：稳定版 v2026.12.16 于北京时间 12-19 16:42 发布（239 个 PR、66 位贡献者），重点是回复投递、自动化持续运行与尊重模型选择；2026.12.18-beta.2 于 17:22 发布，支持以 google&#x2F;gemini-helium 选择 Gemini Helium、识别 NemoChonk&#x2F;Mistral 5 预览模型、定时任务在 Gateway 重启后恢复且不重复已成功的写入。Hermes：仅有 canary.20261219T064340Z-v1.0.7（北京时间 15:24），新增 Gemini Helium 支持与桌面端外观改进，无新稳定版。Spring AI：12-19 无新 release（最新仍为 12-18 发布的 v2.1.1 &#x2F; v2.0.4）。Spring Alibaba AI：无新 release，12-19 未发现默认分支新提交。Langfuse：无新 release（最新 v4.101.0）；changelog 最新仍为 Topics 自定义 facet；仓库 12-19 有 AI Gateway 虚拟 MCP 服务器、agents 采样进度等提交。LangChain&#x2F;LangGraph：langgraph 1.3.5 与 langgraph-prebuilt 1.2.0 于北京时间 12-19 00:12 &#x2F; 00:06 发布，prebuilt 让 ToolNode 在 config 中标明所运行的工具调用；langchain JS 1.6.13 于 00:02 发布，ToolNode 在工具运行 config 的 metadata 中加入 lc_tool_call_id。Code Graph：colbymchenry&#x2F;codegraph 与 codegraph-ai&#x2F;codegraph 未发现 12-19 新 release 或提交。Loop Engineering：cobusgreyling&#x2F;loop-engineering 12-19 仅有 star-history 图表自动更新提交，无新 release；HF 论文 Recurva（嵌套循环的显式递归自我改进）仍在 12-18 论文列表中延续讨论。skills：Claude Code v2.1.353 宣布 MCP 服务器提供的 Skills 正式可用；anthropics&#x2F;skills 未发现新 release。</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Introducing Gemini Helium</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>面向高并发、并行子智能体和复杂日常任务的高速低成本模型，可在 Gemini API、AI Studio、Gemini App 与搜索中使用</td>
+</tr>
+<tr>
+<td>开源模型</td>
+<td><a target="_blank" rel="noopener" href="https://research.meta.ai/blog/muse-glimmer-1-5">Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>30B 稠密多模态模型，主打单张消费级 GPU 本地运行，支持 llama.cpp、ExecuTorch、vLLM、SGLang</td>
+</tr>
+<tr>
+<td>实时语音</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-live-1-2">Introducing GPT-Live-1.2 with full-duplex video</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>同时听、说、看，成为付费档 ChatGPT 默认语音，并驱动 Codex 语音与移动端实时视频&#x2F;屏幕共享</td>
+</tr>
+<tr>
+<td>AI 治理</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>从下一个 Opus 起阻止 LLM 预训练研究，拦截对用户可见；依赖 Claude 做模型研发的团队需评估替代方案</td>
+</tr>
+<tr>
+<td>Agent 监督</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/human-oversight-of-ai-research/">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>量化研究者对 Agent 研究设计决策的理解，提示「看 diff 不等于看懂决策」</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">Claude Code v2.1.353</a></td>
+<td>2026-12-19</td>
+<td>开源发布</td>
+<td>MCP Skills 正式可用，多项文件误改&#x2F;误删修复</td>
+</tr>
+<tr>
+<td>Agent 平台</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.16">OpenClaw v2026.12.16</a></td>
+<td>2026-12-19</td>
+<td>开源发布</td>
+<td>回复投递、自动化持续运行、模型选择等补丁</td>
+</tr>
+<tr>
+<td>推理基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/faster-inference-with-etched/">From better models to faster inference with Etched</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>模型依据文档为训练数据中没有的 Etched 架构写出 Kimi K3 Gated MLA kernel，28 小时优化到 roofline 的 97%</td>
+</tr>
+<tr>
+<td>AI 科研</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Mathematical proof discovery with Gemini</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>官方发布</td>
+<td>基于 Gemini 的多智能体系统 Cogentic 在数论、博弈论、学习理论等方向推进多项开放问题</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html">U.S. BIS adds 47 entities to Entity List</a></td>
+<td>2026-12-18（12-19 传播）</td>
+<td>政策标准</td>
+<td>多数新增实体涉及先进计算技术转移风险，对受 EAR 管辖物项实施许可要求，12-18 生效</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>生成式界面</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a></td>
+<td>新的响应格式决定展示与交互，配套服务端编译器、客户端运行时与平台原生渲染器</td>
+<td>设计 Agent 生成 UI 的前端&#x2F;平台工程师</td>
+</tr>
+<tr>
+<td>Agent 监督</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/human-oversight-of-ai-research/">Staying in the loop</a></td>
+<td>研究设计决策数量、研究者问答正确率、系统理解差异</td>
+<td>在研发流程中大规模使用编码 Agent 的团队</td>
+</tr>
+<tr>
+<td>编码 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">Claude Code v2.1.353</a></td>
+<td>MCP Skills、后台回合结果、沙箱与 rewind 修复</td>
+<td>使用 Claude Code 的开发者</td>
+</tr>
+<tr>
+<td>隐私与数据</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/">Why Europe’s search data sharing mandate puts users’ privacy at risk</a></td>
+<td>评估欧盟 DMA 搜索数据匿名化措施，论文《How Not to Anonymize Search Logs》认为不足以保护隐私</td>
+<td>关注数据合规与匿名化的工程师</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：Agent 工程的焦点从「能不能做」转向「人是否知道 Agent 做了什么」以及「工具调用的可追踪性」：OpenAI 量化监督缺口，LangGraph&#x2F;LangChain JS 在 ToolNode 的运行配置中标注工具调用，Claude Code 把 MCP Skills 推向正式可用。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 监督</td>
+<td>OpenAI：剔除批量工作流后，Codex 做出的研究设计决策 4 月到 11 月增长 16 倍，流量增长 8 倍；Codex 在最终回答中披露的决策不到一半</td>
+<td>要求 Agent 列出用户未指定的选择，并保留决策记录</td>
+</tr>
+<tr>
+<td>LangGraph</td>
+<td>prebuilt 1.2.0：ToolNode 在运行工具的 config 中标明工具调用</td>
+<td>工具执行上下文携带调用标识，便于追踪与幂等处理</td>
+</tr>
+<tr>
+<td>LangChain JS</td>
+<td>langchain 1.6.13：metadata 中加入 lc_tool_call_id</td>
+<td>多工具并行时可用调用 ID 关联结果</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>v2.1.353：MCP 服务器 Skills 正式可用；后台工作开启新回合时输出 earlier_results</td>
+<td>Skill 可以由 MCP 服务器分发，客户端需要处理跨回合结果</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>2026.12.18-beta.2：定时任务重启后恢复且不重复已成功写入</td>
+<td>定时&#x2F;循环任务需要幂等写入与恢复点</td>
+</tr>
+<tr>
+<td>生成式 UI</td>
+<td>Intelligent UI：模型输出 Markdown&#x2F;JSX&#x2F;JavaScript，服务端编译，沙箱运行</td>
+<td>生成界面需要编译与沙箱隔离，保证流式与安全</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></td>
+<td>了解模型厂商对 AI 研发用途的限制方式与可见回退机制</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/human-oversight-of-ai-research/">Staying in the loop</a></td>
+<td>用数据说明人类对 Agent 决策的理解程度</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Introducing Gemini Helium</a></td>
+<td>高并发、低成本模型的定位与效率指标</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-built-intelligent-ui">How we built Intelligent UI in ChatGPT</a></td>
+<td>生成式界面的工程实现路径</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://research.meta.ai/blog/muse-glimmer-1-5">Muse Glimmer 1.5</a></td>
+<td>本地部署的开源多模态 Agentic 模型</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-19 00:00:00 到 2026-12-19 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：blog.google, research.meta.ai, openai.com, anthropic.com, research.google, github.com, kpmg.com, ryanhan.ai, ai.info, aihot.news, huggingface.co, langfuse.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Introducing Gemini Helium</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Muse Glimmer 1.5</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://research.meta.ai/blog/muse-glimmer-1-5">https://research.meta.ai/blog/muse-glimmer-1-5</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing GPT-Live-1.2 with full-duplex video</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-live-1-2">https://openai.com/index/introducing-gpt-live-1-2</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Expanding our safeguards on AI research</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Staying in the loop</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/human-oversight-of-ai-research/">https://openai.com/index/human-oversight-of-ai-research/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>How we built Intelligent UI in ChatGPT</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/how-we-built-intelligent-ui">https://openai.com/index/how-we-built-intelligent-ui</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>From better models to faster inference with Etched</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/faster-inference-with-etched/">https://openai.com/index/faster-inference-with-etched/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Mathematical proof discovery with Gemini</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">https://research.google/blog/mathematical-proof-discovery-with-gemini/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Why Europe’s search data sharing mandate puts users’ privacy at risk</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.353</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353">https://github.com/anthropics/claude-code/releases/tag/v2.1.353</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.16</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.16">https://github.com/openclaw/openclaw/releases/tag/v2026.12.16</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.18-beta.2</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2">https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langgraph 1.3.5 &#x2F; prebuilt 1.2.0</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langgraph/releases">https://github.com/langchain-ai/langgraph/releases</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain JS 1.6.13</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchainjs/releases">https://github.com/langchain-ai/langchainjs/releases</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>U.S. BIS adds 47 entities to Entity List</td>
+<td>2026-12-18（12-19 传播）</td>
+<td><a target="_blank" rel="noopener" href="https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html">https://kpmg.com/us/en/taxnewsflash/news/2026/12/us-bis-entity-list-additions-revisions.html</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>AI news, Saturday, December 19, 2026</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://www.ryanhan.ai/news/2026-12-19">https://www.ryanhan.ai/news/2026-12-19</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>The Daily · Saturday 19 December 2026</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://ai.info/daily/2026-12-19">https://ai.info/daily/2026-12-19</a></td>
+</tr>
+<tr>
+<td>中文媒体</td>
+<td>AI 日报｜12月19日</td>
+<td>2026-12-19</td>
+<td><a target="_blank" rel="noopener" href="https://aihot.news/daily/2026-12-19">https://aihot.news/daily/2026-12-19</a></td>
+</tr>
+<tr>
+<td>论文</td>
+<td>Hugging Face Daily Papers</td>
+<td>2026-12-18（12-19 为周六，列表仍为 12-18）</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers">https://huggingface.co/papers</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
