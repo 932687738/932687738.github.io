@@ -2,6 +2,82 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-20
+
+### 今日总览
+
+**一句话结论**：12-20（周日）的主线是「AI 数学推理成果与 AI 研发治理争论继续发酵」——OpenAI 发布由其内部模型生成的 Birch–Swinnerton–Dyer 秩猜想（弱形式）证明手稿与 Lean 形式化，外部独立核验仍在进行；Anthropic 从下一个 Opus 起阻止 LLM 预训练研究的决定在 12-20 引发 NVIDIA 等方面的公开反对；工程侧 Hermes Agent v1.0.8 汇总 416 个 PR，Google Cloud 的 Spanner Code Graph 以代码图谱降低编码 Agent 的 token 消耗，Anthropic 开源的形式化验证语言 Rattle 获得中文社区解读；政策侧美国参议院一致通过 AI 芯片出口管制法案。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) AI 数学推理：OpenAI 称内部模型证明了 BSD 猜想的秩部分（对 ℚ 上所有椭圆曲线），并同时声称相关曲线及其对称幂的 Riemann 假设、Tate–Shafarevich 群有限性；材料含 Lean 形式化，但 OpenAI 自称是「原始研究数据」，尚无同行评审；2) AI 研发治理争论：Anthropic 的预训练研究限制在 12-20 被 NVIDIA 等方面公开批评，部分研究者担心限制波及正常研究；3) 可验证代码：Rattle 用依赖类型把前置/后置条件写进函数签名，目标是把验证结果带到 x86-64 Linux 可执行文件，仓库声明为研究预览、未做安全审计；4) Agent 上下文成本：Spanner Code Graph 作为开源代码图谱索引器与 MCP 工具，官方称大型多文件仓库上编码 Agent 最多可少用约 50% token |
+| 可直接关注 | Hermes Agent v1.0.8 的跨 Agent 共享项目、定时任务错峰启动、webhook 合并事件与 shell hook 唤醒空闲会话；Spanner Code Graph 的代码图谱 + MCP 接入方式；Rattle 的 requires/ensures 契约设计；ODFuse（掘金编译解读）按观察依赖合并工具调用步骤的思路 |
+| 专项检索结论 | Claude Code：最新仍为 v2.1.353（北京时间 12-19），12-20 无新版本。Codex：12-20 北京时间窗口内无 release；0.180.0-alpha.11/12/13 均在北京时间 12-21 00:39 之后发布，归入次日。OpenClaw：最新仍为 2026.12.18-beta.2（12-19）；12-20 社区报道回顾其 12-14 至 12-20 更新测试周。Hermes：v1.0.8 于北京时间 12-20 16:07 发布。Spring AI：最新 v2.1.1 / v2.0.4（12-18 北京时间），12-20 无新版本。Spring Alibaba AI：最新仍为 v2.1.0.1（11-29），无新发布。Langfuse：最新 v4.101.0（12-18 北京时间）；第三方记录显示 12-20 有 API 端点变更（+7 个端点、2 个修改），未见对应 GitHub release。LangChain/LangGraph：12-20 无新 release，最近为 langgraph 1.3.5 与 langchain JS 1.6.13（12-19 北京时间）。Code Graph：Spanner Code Graph（spannercg）在 12-19/12-20 传播，最新 release v0.1.19（12-17）；colbymchenry/codegraph 最新仍为 v1.6.7（11-30）。Loop Engineering：cobusgreyling/loop-engineering 12-20 仅有依赖版本更新提交；中文社区出现 Loop Engineering 综述类文章。skills：未发现 12-20 的重大 skills 发布。Orca（多 Agent 开发环境）v1.4.316 于北京时间 12-20 17:59 发布 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| AI 数学 | [Add December 19 mathematics manuscripts and Lean formalizations（openai/math #10）](https://github.com/openai/math/pull/10) | 2026-12-20 | 开源发布 | 内部模型生成的 BSD 秩猜想等数学手稿与 Lean 形式化公开，可作为「AI 生成证明 + 形式化验证」流程的观察样本 |
+| AI 数学 | [Lean exports of OpenAI's proofs of weak BSD and related results](https://math.mit.edu/~drew/openai-bsd/) | 2026-12-20（北京时间 12-21 更新） | 第三方核验 | MIT 研究者整理 Lean 导出与检查结果，说明外部核验进展；结论仍需同行评审 |
+| AI 治理 | [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) | 2026-12-20 | 技术媒体 | 报道 Anthropic 限制用途的理由与外界反应，依赖 Claude 做模型研发的团队需关注可用模型范围 |
+| 可验证代码 | [Anthropic releases Rattle, a language for proving code down to the bytes](https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification) | 2026-12-17 发布（12-20 传播） | 开源发布 | 类 Rust 的依赖类型语言，面向人与 AI 编写的系统程序做机器检查 |
+| Agent 平台 | [Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) | 2026-12-20 | 开源发布 | 汇总 v1.0.7 以来 416 个 PR，涉及跨 Agent 共享项目、定时任务错峰、webhook 队列与性能改进 |
+| Code Graph | [Cut AI coding agent token costs with code graphs on Spanner](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | 2026-12-18（12-19/12-20 传播） | 官方发布 | 用代码图谱减少编码 Agent 盲目搜索文件的 token 开销 |
+| 政策监管 | [Senate passes chip curbs targeting Nvidia at 11th hour](https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266) | 2026-12-20 | 政策标准 | 参议院一致通过 AI 芯片出口管制法案，众议院可能最快周一表决，影响先进算力出口 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 形式化验证 | [anthropics/rattle](https://github.com/anthropics/rattle) | requires/ensures 契约、依赖类型、验证延伸到机器码；研究预览且未审计 | 关注 AI 生成代码正确性验证的工程师 |
+| 代码图谱 | [Accelerate AI coding agents with Spanner Code Graphs](https://codelabs.developers.google.com/spannercg-code-graphs-ai-agents) | 代码图谱索引、MCP 接入、减少重复文本搜索 | 在大型仓库中部署编码 Agent 的平台团队 |
+| Agent 效率 | [Agent 前沿拆解：给工具调用画依赖图（ODFuse 编译解读）](https://juejin.cn/post/7720962766127251490) | 按观察依赖合并或推迟工具调用步骤，作者自报步骤减少 27%–78% | 优化工具调用型 Agent 成本的开发者 |
+| Agent 平台 | [Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) | 跨 Agent 共享项目、错峰定时任务、shell hook 唤醒会话 | 使用 Hermes 的个人与团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-20 框架层面没有新的 LangChain/LangGraph/Langfuse 版本发布，工程信号主要来自 Hermes Agent 补丁、代码图谱降低上下文成本，以及工具调用步骤编排的研究解读。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Hermes Agent | v1.0.8：定时任务可错峰启动，webhook 可为单次运行排队不同事件，shell hook 可唤醒空闲会话 | 定时与事件驱动的 Agent 需要控制并发启动与事件合并 |
+| Code Graph | Spanner Code Graph 通过代码图谱为编码 Agent 提供仓库上下文 | 用结构化索引替代反复 grep 与整文件读取 |
+| 工具调用编排 | ODFuse 按观察依赖重排工具调用步骤（论文 12-17 提交，数据为作者自报） | 输入已就绪的操作可合并到同一步，减少模型往返 |
+| 多 Agent 协作 | Orca v1.4.316 发布；掘金多篇文章讨论并行编码 Agent 的分支合并约定 | 并行 worker 完成通知与代码合并时机需要明确约定 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [openai/math #10](https://github.com/openai/math/pull/10) | 了解 AI 生成数学证明与 Lean 形式化的公开材料 |
+| 推荐 | [Anthropic 开源 Rattle，如何验证到 x86 机器码？](https://cloud.tencent.com/developer/article/2816303) | 用具体例子解释内存安全与功能正确需要分别证明 |
+| 推荐 | [Cut AI coding agent token costs with code graphs on Spanner](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) | 代码图谱降低 Agent 上下文成本的官方说明 |
+| 延伸 | [Hermes Agent v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) | 个人 Agent 平台的调度与会话改进 |
+
+### 来源清单
+
+- 检索范围：2026-12-20 00:00:00 到 2026-12-20 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, math.mit.edu, cnbc.com, thenextweb.com, cloud.google.com, codelabs.developers.google.com, politico.com, juejin.cn, cloud.tencent.com, aii.news, syntorak.com, aienews.org
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | openai/math #10：December 19 mathematics manuscripts and Lean formalizations | 2026-12-20 | https://github.com/openai/math/pull/10 |
+| 第三方核验 | Lean exports of OpenAI's proofs of weak BSD | 2026-12-20（北京时间 12-21 更新） | https://math.mit.edu/~drew/openai-bsd/ |
+| 技术媒体 | Anthropic to block Claude from being used to pretrain new AI models | 2026-12-20 | https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html |
+| 技术媒体 | Anthropic releases Rattle | 2026-12-20 | https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification |
+| 开源发布 | anthropics/rattle | 2026-12-17（相邻日期） | https://github.com/anthropics/rattle |
+| 开源发布 | Hermes Agent v1.0.8 | 2026-12-20 | https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8 |
+| 官方发布 | Cut AI coding agent token costs with code graphs on Spanner | 2026-12-18（相邻日期/传播） | https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner |
+| 政策标准 | Senate passes chip curbs targeting Nvidia | 2026-12-20 | https://www.politico.com/news/2026/12/20/senate-passes-chip-curbs-targeting-nvidia-at-11th-hour-01222266 |
+| 中文社区 | Anthropic 开源 Rattle，如何验证到 x86 机器码？ | 2026-12-20 | https://cloud.tencent.com/developer/article/2816303 |
+| 中文社区 | Agent 前沿拆解：给工具调用画依赖图（ODFuse） | 2026-12-20 | https://juejin.cn/post/7720962766127251490 |
+| 日报汇总 | AI briefing, Sunday, 20 December 2026 | 2026-12-20 | https://aii.news/briefing/2026-12-20 |
+| 日报汇总 | AI news, 20 December 2026 | 2026-12-20 | https://www.syntorak.com/ai-news/2026-12-20 |
+| 日报汇总 | AI News, December 20, 2026 | 2026-12-20 | https://aienews.org/digest/2026-12-20/ |
+
 ## 2026-12-19
 
 ### 今日总览
