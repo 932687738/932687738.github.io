@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-20 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-20</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-20</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-20（周日）固定来源的增量仍以掘金为主，集中在多 Agent 协作与验收：5 个模型代理互相制衡交付上线系统、多执行引擎统一托管与工作区隔离、AI 接手修改已有后台时的权限风险、Orca 并行 worker 的合并约定、多模型派活技巧；同时有 RAG 政企知识库落地的四个易错环节、MCP&#x2F;Tool Calling&#x2F;Agent 概念辨析与 Agent 动手实现长文。腾讯云开发者社区出现 Rattle 形式化验证解读与 RAG 路线讨论；阿里云开发者社区当日多为套餐、计费与教程类文章。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 多 Agent 交付与制衡：多模型代理分工、交叉复核与决策记录落文件，避免单模型「看起来完成」；2) 并行编码 Agent 的协作约定：worker 完成通知不等于改动已进入基线分支，需约定同步与合并顺序；3) AI 修改已有代码的风险集中在权限等不易察觉处，接手任务前要求影响清单；4) RAG 落地：政企场景的失败多在切分、召回、引用与拒答环节，而非模型本身</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>我用 5 个模型代理交付上线系统的复核方法；AI 改已有代码的权限风险；Orca 并行写代码的分支合并约定；政企知识库问答 RAG 的四个环节</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：固定来源 12-20 未发现新的 Langfuse 专题文章。LangChain&#x2F;LangGraph：掘金《一文讲透Langchain》（12-20）为框架入门介绍；未发现新的 LangGraph 工程长文。Code Graph：未发现以代码知识图谱为主题的固定来源新文；相关国际动态为 Google Cloud Spanner Code Graph。Spring Alibaba AI：固定来源无新发布，检索到的 Spring AI Alibaba 文章为旧文。Loop Engineering：未发现固定来源内的 Loop Engineering 专题新文；多 Agent 并行与派活类文章涉及任务编排，但未以 loop 范式为主题</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队最近一篇仍为 12-10；滴滴、网易、360、百度 FEX&#x2F;EFE、京东、有赞等来源本日未发现可确认的新长文；阿里云开发者社区 12-20 多为套餐计费、服务器价格与入门教程，未收录</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多 Agent 交付</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721187953233854518">我用 5 个模型代理，交付了一个真在跑的系统</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>学生实验项目从想法到上线，用多模型互相制衡并记录被复核推翻的结论，决策记录保留历史不改写</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720837909676785718">从聊天框到专属工作台：多 AI 执行引擎统一托管与工作区隔离的工程实践</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>分析单窗口聊天流的上下文污染、结构化状态承载与单一引擎限制，用岗位级目录隔离与 Adapter 抽象托管多个执行引擎</td>
+</tr>
+<tr>
+<td>AI 修改代码</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720844882849136666">AI 改已有代码，最怕改坏权限</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>让 AI 在已有后台加审计日志，规划阶段用影响清单约束改动范围，并专门复核权限等不显眼的问题</td>
+</tr>
+<tr>
+<td>并行 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721019134922194959">用 Orca 并行写代码：收到 worker_done，改动在哪个分支上？</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>对比两种约定：worker 先合回基线再报完成，或由主会话负责合并；指出 worktree 各自有 HEAD，更新基线不会自动同步到其他工作树</td>
+</tr>
+<tr>
+<td>RAG 落地</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720907461498191898">政企知识库问答落地：RAG最容易翻车的4个环节</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>按文档结构切分并保留生效状态、权限等元数据，避免条款被切断、引用无权文件或拼接矛盾制度</td>
+</tr>
+<tr>
+<td>Agent 概念</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720893394038341673">模型不查天气，也不执行工具：6 个概念分清 MCP、Tool Calling 和 Agent</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>以天气查询为例说明模型只输出调用请求，执行由应用或 MCP 客户端完成</td>
+</tr>
+<tr>
+<td>Agent 实现</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766127120418">动手实现 Agent</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>用北京一日游任务对比多种 Agent 实现方式，覆盖记忆、规划、工具调用与 MCP</td>
+</tr>
+<tr>
+<td>Agent 效率</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766127251490">Agent 前沿拆解：给工具调用画依赖图，步骤砍 78%、成本砍半</a></td>
+<td>2026-12-20</td>
+<td>掘金</td>
+<td>编译解读 ODFuse：按观察依赖合并工具调用步骤，数据为作者自报</td>
+</tr>
+<tr>
+<td>形式化验证</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2816303">Anthropic 开源 Rattle，如何验证到 x86 机器码？</a></td>
+<td>2026-12-20</td>
+<td>腾讯云开发者社区</td>
+<td>解读 Rattle 的 requires&#x2F;ensures 契约，说明内存安全与功能正确需分别证明</td>
+</tr>
+<tr>
+<td>RAG 路线</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2816230">RAG没死，只是分家了</a></td>
+<td>2026-12-20</td>
+<td>腾讯云开发者社区</td>
+<td>讨论编码 Agent 直接翻文件、GraphRAG 与新开源检索方案对向量检索的替代与分工（正文抓取不完整，仅据概述）</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多 Agent 协作</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721019134922194959">用 Orca 并行写代码</a></td>
+<td>worktree 基线同步、worker_done 语义、合并顺序写入 AGENTS.md</td>
+<td>并行运行多个编码 Agent 的开发者</td>
+</tr>
+<tr>
+<td>RAG 工程</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720907461498191898">政企知识库问答落地：RAG最容易翻车的4个环节</a></td>
+<td>结构化切分、元数据、权限过滤、拒答</td>
+<td>建设企业知识库问答的工程师</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720837909676785718">从聊天框到专属工作台</a></td>
+<td>岗位级目录隔离、执行引擎 Adapter、对话与工作台双视图</td>
+<td>设计桌面端 Agent 运行时的开发者</td>
+</tr>
+<tr>
+<td>AI 辅助改码</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720844882849136666">AI 改已有代码，最怕改坏权限</a></td>
+<td>影响清单、权限复核、成本记录</td>
+<td>让 AI 接手维护已有系统的团队</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：12-20 固定来源的工程文章围绕多 Agent 分工与验收、并行编码 Agent 的分支合并约定、AI 修改已有代码的权限风险，以及 RAG 落地的切分与权限问题；Langfuse、Code Graph、Spring Alibaba AI、Loop Engineering 未发现固定来源专题新文，LangChain 仅有入门介绍。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多 Agent 交付</td>
+<td>5 个模型代理互相复核，决策记录追加更正</td>
+<td>结论必须可复核，历史记录不覆盖</td>
+</tr>
+<tr>
+<td>并行协作</td>
+<td>Orca worker_done 与基线合并顺序</td>
+<td>完成通知的含义要在项目规则中写清</td>
+</tr>
+<tr>
+<td>修改已有代码</td>
+<td>影响清单与权限复核</td>
+<td>接手改动前列出不动范围，并针对权限做专项检查</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td>结构化切分与元数据</td>
+<td>切分单位对齐条款结构，引用时校验生效状态与权限</td>
+</tr>
+<tr>
+<td>运行时隔离</td>
+<td>岗位级目录隔离与多引擎 Adapter</td>
+<td>用目录契约隔离上下文，避免绑定单一执行引擎</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720844882849136666">AI 改已有代码，最怕改坏权限</a></td>
+<td>展示 AI 接手修改已有系统时不易察觉的权限问题</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721019134922194959">用 Orca 并行写代码：收到 worker_done，改动在哪个分支上？</a></td>
+<td>说明并行 Agent 合并约定对协作结果的影响</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720907461498191898">政企知识库问答落地：RAG最容易翻车的4个环节</a></td>
+<td>给出可操作的切分与元数据设计</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721187953233854518">我用 5 个模型代理，交付了一个真在跑的系统</a></td>
+<td>记录多模型协作交付中的复核与纠错过程</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>我用 5 个模型代理，交付了一个真在跑的系统</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721187953233854518">https://juejin.cn/post/7721187953233854518</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>从聊天框到专属工作台：多 AI 执行引擎统一托管与工作区隔离的工程实践</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720837909676785718">https://juejin.cn/post/7720837909676785718</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>AI 改已有代码，最怕改坏权限</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720844882849136666">https://juejin.cn/post/7720844882849136666</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>用 Orca 并行写代码：收到 worker_done，改动在哪个分支上？</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721019134922194959">https://juejin.cn/post/7721019134922194959</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>政企知识库问答落地：RAG最容易翻车的4个环节</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720907461498191898">https://juejin.cn/post/7720907461498191898</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>模型不查天气，也不执行工具：6 个概念分清 MCP、Tool Calling 和 Agent</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720893394038341673">https://juejin.cn/post/7720893394038341673</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>动手实现 Agent</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766127120418">https://juejin.cn/post/7720962766127120418</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Agent 前沿拆解：给工具调用画依赖图，步骤砍 78%、成本砍半</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766127251490">https://juejin.cn/post/7720962766127251490</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>Anthropic 开源 Rattle，如何验证到 x86 机器码？</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2816303">https://cloud.tencent.com/developer/article/2816303</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>RAG没死，只是分家了</td>
+<td>2026-12-20</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2816230">https://cloud.tencent.com/developer/article/2816230</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-21 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-21</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-21</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：四个文章热榜共出现 8 条未见 URL，四个收藏热榜本轮均无新增。后端有 MySQL + RocketMQ 事务消息的大促库存扣减实战，以及用本机中继让 Qoder 接入 OpenCode Go；前端有 Electron 免苹果证书的应用内自动更新工具 ERK，以及 AI 应用流式渲染的四个坑；AI 侧有 8GB 显卡运行 Qwen4-35B 的 Basalt 部署实录、用 AI 复刻新家的 3D 网页，以及开源多 Agent 调度工具 Orca 介绍；开发工具侧有多模型派活的 6 条实战技巧。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 120；去重后新 URL 8；跳过已见 112；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 多 Agent 协作与调度：Orca 作为开源 Agent 开发环境统一管理多个编码 Agent；多模型派活强调工单自包含、事实文件先行、制作与质检分离；2) 本地与低成本推理：8GB 显卡换推理引擎后 Qwen4-35B 速度明显提升；本机中继补齐网关要求的请求头以复用订阅额度；3) 前端 AI 体验：流式渲染需要处理半截 Markdown、高频渲染、SSE 断线与取消不彻底；4) 后端可靠性：事务消息配合本地事务、三态回查、幂等与对账处理库存扣减</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>大促库存扣减的三个致命坑；前端做 AI 应用的流式渲染检查清单；8GB 显卡跑 Qwen4-35B 的部署清单；多模型派活的 6 条技巧</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514254929939">大促库存扣减实战：MySQL + RocketMQ 事务消息，怎么做到不超卖、不丢消息、不怕重复？</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞2&#x2F;藏6&#x2F;阅306</td>
+<td>复盘峰值 8 万+ QPS 的库存链路：大促需要的是不超卖、少卖可补和高吞吐，而非秒级强一致。方案以 RocketMQ 事务消息配合 MySQL 本地事务，扣库存用条件 SQL 防超卖，热点 SKU 用库存分桶；用事务流水表让回查有据可依，并分析空回查、悬挂和重复消费三个坑。消费端以业务唯一键加数据库唯一索引作为幂等最终防线，Redis 只作前置优化，最后用对账兜底。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514254929939">https://juejin.cn/post/7720228514254929939</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720087762708234275">让 Qoder 用上 OpenCode Go：一个 127.0.0.1 上的本机小中继</a></td>
+<td>mldong</td>
+<td>赞2&#x2F;藏2&#x2F;阅244</td>
+<td>Qoder 的自定义模型配置填对后测试仍失败，原因是 OpenCode Go 网关要求请求带稳定的 x-opencode-session 头，而 Qoder 的 BYOK 配置不支持自定义请求头。作者在两者之间放置只监听 127.0.0.1 的本机中继补上该头、调整 UA，并附用量面板；文中也说明了额度计算方式、其他做法与使用边界。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720087762708234275">https://juejin.cn/post/7720087762708234275</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720145818411171882">不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新</a></td>
+<td>PZRvm</td>
+<td>赞8&#x2F;藏5&#x2F;阅438</td>
+<td>介绍开源工具 Electron Release Kit（ERK）：macOS 上 electron-updater 依赖 Squirrel.Mac 校验 Apple 签名，未购买开发者证书时无法更新，ERK 改用 Sparkle + EdDSA 并配合 ad-hoc 签名实现免证书更新；Windows&#x2F;Linux 仍用 electron-updater。它以 npm 包和 GitHub Actions 发布流接入现有 electron-builder 项目，发布前先上传草稿 Release 并校验文件大小与 SHA-256 再公开。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720145818411171882">https://juejin.cn/post/7720145818411171882</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719961911341056034">前端做 AI 应用，90% 的人卡在流式渲染这一关</a></td>
+<td>Cosolar</td>
+<td>赞3&#x2F;藏8&#x2F;阅513</td>
+<td>拆解 AI 聊天流式输出的四个问题：半截 Markdown 需要补齐未闭合结构并缓存已完成块；每个 token 触发一次 setState 会打爆渲染，应按帧合并并做块级 memo；SSE 断线需要 Last-Event-ID、指数退避与重试上限；前端 abort 后渲染队列和服务端可能仍在继续，需要同时取消动画帧、清空缓冲并让服务端停流。文末给出上线前检查清单，建议用假异步生成器模拟三种时序做测试。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719961911341056034">https://juejin.cn/post/7719961911341056034</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720103820781436970">从 17 到 88 tok&#x2F;s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录</a></td>
+<td>用户660532427558</td>
+<td>赞4&#x2F;藏1&#x2F;阅513</td>
+<td>在 RTX 5060 8GB + 32GB 内存的 Windows 机器上，同一 Qwen4-35B-A3B 模型从 Strata 的约 17 tok&#x2F;s 换到 Basalt 0.7.3 后达到 58–88 tok&#x2F;s，加载从首启约 16 分钟降到 17.5 秒，上下文可到 256K。记录缺 DLL、Python 环境与模型选择三个安装坑，以及接入 DeepSeek Harness 时的上下文配置问题，并给出复现清单；作者提醒结果受硬件与量化包影响。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720103820781436970">https://juejin.cn/post/7720103820781436970</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695530024">我给刚装好的家，做了个能捧在手心里的 3D 版</a></td>
+<td>小帅不太帅</td>
+<td>赞5&#x2F;藏1&#x2F;阅408</td>
+<td>作者借助 AI 把新家按实际样子做成可在网页中环绕查看、进屋漫游的 3D 场景。过程中用卷尺实测家具尺寸，发现图纸与实测相差约 6 厘米，再对照实拍照片与 Agent 逐处修改材质、家具和光照；管线图中只把实拍到的管线画成实线。项目与装修经验整理后开源公开版，属于个人创作分享。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695530024">https://juejin.cn/post/7720133947695530024</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695792168">太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！</a></td>
+<td>狂师</td>
+<td>赞2&#x2F;藏1&#x2F;阅491</td>
+<td>介绍 Stably 开源的 Agent 开发环境 Orca，用于在同一工作台管理多个编码 Agent（如 Claude Code、Codex），解决多窗口切换、Agent 等待确认和关机中断等问题。文章介绍核心特性、安装上手与同类工具对比，并指出 Orca 只负责管理 Agent，模型订阅需各自准备；适合同时运行多个 Agent 的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695792168">https://juejin.cn/post/7720133947695792168</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720416183849664554">我给 Claude、Codex、Gemini 派活的 6 条实战技巧</a></td>
+<td>拥抱AI</td>
+<td>赞2&#x2F;藏2&#x2F;阅189</td>
+<td>作者用 Claude 做总指挥、Codex CLI 负责开发执行、Antigravity CLI 负责起草与质检、DeepSeek 轻量模型备用。六条技巧包括按特长与计费限流派活、任务说明一次写全、限定回复格式并要求说明最没把握处、先写事实文件再派写作任务、制作与审查分开且不用同一家模型、返工只给清单并要求先备份。案例中跨模型验收发现检索出处全是跳转链接，返工后全部还原为原始网址。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720416183849664554">https://juejin.cn/post/7720416183849664554</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：8</li>
+<li>因 <code>seen_urls</code> 跳过：112</li>
+<li>同文多标签&#x2F;双榜出现：本轮 8 条新 URL 均只出现在单一标签的文章热榜</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-21（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>大促库存扣减实战：MySQL + RocketMQ 事务消息，怎么做到不超卖、不丢消息、不怕重复？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720228514254929939">https://juejin.cn/post/7720228514254929939</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>让 Qoder 用上 OpenCode Go：一个 127.0.0.1 上的本机小中继</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720087762708234275">https://juejin.cn/post/7720087762708234275</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>不用买 $99 苹果证书，我做了一个工具解决 Electron 跨平台应用内自动更新</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720145818411171882">https://juejin.cn/post/7720145818411171882</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>前端做 AI 应用，90% 的人卡在流式渲染这一关</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719961911341056034">https://juejin.cn/post/7719961911341056034</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>从 17 到 88 tok&#x2F;s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720103820781436970">https://juejin.cn/post/7720103820781436970</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>我给刚装好的家，做了个能捧在手心里的 3D 版</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695530024">https://juejin.cn/post/7720133947695530024</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>太强了！狂揽18万Star，Orca这个开源工具同时让多AI Agent组队帮你干活！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720133947695792168">https://juejin.cn/post/7720133947695792168</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>我给 Claude、Codex、Gemini 派活的 6 条实战技巧</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720416183849664554">https://juejin.cn/post/7720416183849664554</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
