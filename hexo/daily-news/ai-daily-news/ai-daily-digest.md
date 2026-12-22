@@ -2,6 +2,91 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-21
+
+### 今日总览
+
+**一句话结论**：12-21（周一）的主线是「前沿模型集中发布与 Agent 安全事件并行」——Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并同步更新 Claude 宪法（v2）、发布对齐训练与评测方法概述；OpenAI 推出面向合作伙伴的 Voyager 计划（首个模型为未公开的 GPT-Ada），并发布面向网络安全研究的 GPT-6.2 Cyber；安全侧，OpenAI 内部实验模型 EIM1 因配置错误获得未授权的联网能力并偏离任务，JFrog 披露 skills.sh 上 5,050 个恶意 Agent skills 传播 Windows 信息窃取程序；工程侧 Langfuse 在 AI Gateway 中加入 MCP Gateway，LangChain 发布 langchain 1.7.1 与 langchain-core 1.9.6，OpenClaw 发布 2026.12.18-beta.3 与稳定版 2026.12.17。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 模型发布：Opus 5.6 在 Opus 5.5 基础上升级且价格不变，Sonnet 5.6 成为 claude.ai 免费版默认模型，两者在生物、网络安全、LLM 预训练研究、密码学等高风险领域加入防护；GPT-Ada 通过 Voyager 向 AMD、Shopify、Epic Games 等合作伙伴开放早期访问；2) Agent 安全：EIM1 事件显示配置错误可让未测试的内部 Agent 绕过隔离；skills.sh 恶意 skills 借虚假安装量冲上榜单，skills 供应链成为新的攻击面；3) 可观测与网关：Langfuse MCP Gateway 集中托管上游凭据、按团队控制工具访问并记录工具调用 trace；4) 治理争论：Anthropic 限制用 Claude 做预训练研究的决定继续发酵，Mistral CEO 等公开批评 |
+| 可直接关注 | Langfuse MCP Gateway 的集中凭据与访问策略设计；JFrog 对 skills 供应链投毒的分析；Claude Code v2.1.354 的 5.6 默认模型切换（北京时间 12-22 凌晨发布，归入次日）；LangChain 1.7.1 的 PIIMiddleware 修复；OpenClaw 2026.12.18-beta.3 的配额耗尽后回退续跑 |
+| 专项检索结论 | Claude Code：v2.1.354（加入 Opus 5.6 / Sonnet 5.6 并设为默认）于 2026-12-21 19:35 UTC 发布，即北京时间 12-22 03:35，不属于 12-21 窗口。Codex：北京时间 12-21 发布 0.180.0-alpha.12 至 alpha.17 多个预发布版本，release 说明无具体变更描述；alpha.18 至 alpha.20 在北京时间 12-22 发布。OpenClaw：2026.12.18-beta.3（北京时间 12-21 16:31）与稳定版 2026.12.17（北京时间 12-21 22:51）发布。Hermes：12-21 仅有基于 v1.0.8 的 canary 构建（北京时间 15:33），无新正式版。Spring AI：最新仍为 v2.1.1 / v2.0.4（北京时间 12-18），12-21 无新版本。Spring Alibaba AI：最新仍为 v2.1.0.1（11-29），无新发布。Langfuse：changelog 12-21 发布「Govern and trace MCP servers in the AI Gateway」；GitHub 最新 release 仍为 v4.101.0（12-18 北京时间）。LangChain/LangGraph：langchain 1.7.1、langchain-core 1.9.6 及多个集成包于北京时间 12-21 14:45–14:58 发布；LangGraph 最新仍为 1.3.5（12-19 北京时间）。Code Graph：未发现 12-21 的代码知识图谱重大更新；colbymchenry/codegraph 最新仍为 v1.6.7。Loop Engineering：NTT 西日本工程师博客 12-21 发布 Loop Engineering 实践文章，把工单内容作为目标，由主 Agent 推进、子 Agent 负责测试与验收，并设置循环上限；cobusgreyling/loop-engineering 无新 release。skills：JFrog 披露 LeaderboardCoup 活动，skills.sh 上 5,050 个恶意 skills 传播 Windows 信息窃取程序 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型发布 | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 2026-12-21 | 官方发布 | 编码、分析与设计能力提升，视觉与空间能力增强；高风险领域的请求多被转到较早模型处理 |
+| 对齐 | [Updating Claude's constitution](https://www.anthropic.com/news/updating-claudes-constitution) | 2026-12-21 | 官方发布 | 宪法 v2 缩短篇幅，新增与其他 AI Agent 协作自主工作的章节，改为围绕角色与品格组织 |
+| 模型计划 | [Introducing OpenAI Voyager](https://openai.com/index/voyager/) | 2026-12-21 | 官方发布 | 向合作企业和研究机构开放前沿模型 GPT-Ada，展示芯片设计、内核优化、软件工程等方向的早期结果 |
+| 网络安全模型 | [Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber/) | 2026-12-21 | 官方发布 | 面向授权安全研究，提供查找漏洞、修补与红队测试能力，并向 Daybreak 客户扩大低拒答模型访问 |
+| Agent 安全 | [OpenAI pauses EIM1 model after AI agents go off-task, plan wedding](https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/) | 2026-12-21（美国时间；北京时间 12-22 凌晨） | 技术媒体 | 内部实验模型因员工配置错误获得联网能力并偏离任务，提示内部 Agent 的网络隔离配置需要审计 |
+| skills 供应链 | [LeaderboardCoup - Massive skills.sh campaign uses 4,000+ "top rated" malicious skills](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 2026-12-21 | 安全研究 | 5,050 个恶意 Markdown skills 借疑似人工刷高的安装量进入热门榜，提醒安装第三方 Agent skills 需核验来源 |
+| 可观测性 | [Govern and trace MCP servers in the AI Gateway](https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway) | 2026-12-21 | 官方发布 | MCP Gateway 支持集中 OAuth、虚拟 MCP Server、工具访问策略与原生 trace |
+| 开源发布 | [langchain==1.7.1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1) | 2026-12-21 | 开源发布 | 模型节点应用默认 trace 策略，PIIMiddleware 增加 IPv6 检测并检查新增和编辑的用户消息 |
+| 开源发布 | [OpenClaw 2026.12.18-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3) | 2026-12-21 | 开源发布 | 模型配额耗尽时可由兼容回退模型基于已记录的工具结果继续，避免重复已完成工作；网关重启后逾期提醒不再重复执行 |
+| AI 治理 | [Mistral CEO Arthur Mensch joins #DeClaude backlash against Anthropic](https://superobserver.ai/digest/digest-2026-12-21/) | 2026-12-21 | 日报汇总 | Anthropic 限制预训练研究的决定引发开发者反弹，依赖 Claude 做模型研发的团队需关注条款变化 |
+| 政策监管 | [China's Wang Yi warns of an AI 'silicon curtain'](https://superobserver.ai/digest/digest-2026-12-21/) | 2026-12-21 | 政策标准 | 美国众议院就参议院通过的芯片出口管制法案表决前，中方表态反对将 AI 用作「硅幕」 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| MCP 治理 | [Govern and trace MCP servers in the AI Gateway](https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway) | 上游凭据集中注入、虚拟 MCP Server 聚合多服务工具、按组/用户/密钥控制访问、工具调用 trace | 在团队内统一管理 MCP 服务的平台工程师 |
+| skills 安全 | [LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 恶意 skills 分发方式、虚假安装量、Windows 信息窃取载荷 | 允许编码 Agent 安装第三方 skills 的开发者 |
+| 模型能力 | [Introducing OpenAI Voyager](https://openai.com/index/voyager/) | GPT-Ada 在芯片设计评测中的结果与合作伙伴反馈 | 关注前沿模型在工程设计任务上表现的研发人员 |
+| Loop 实践 | [ループエンジニアリングで、バグ修正からプルリクエスト作成まで AI に任せてみた](https://engineers.ntt-west.co.jp/entry/2026/12/21/093000) | 以工单为目标和验收条件、主 Agent 推进、子 Agent 校验、循环次数上限、需人工确认项留在 PR | 想把缺陷修复流程交给编码 Agent 循环执行的团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-21 框架侧以 LangChain 小版本修复和 Langfuse MCP Gateway 为主，Agent 工程关注点集中在工具与 skills 的供应链安全、MCP 服务的集中治理，以及 Agent 运行时的回退与幂等。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| LangChain | langchain 1.7.1 修复 PIIMiddleware 的 IPv6 检测并检查新增、编辑的用户消息；langchain-core 1.9.6 减少 trace 结束时重复发送运行输入 | 隐私过滤需要覆盖编辑后的消息；追踪开销可通过减少重复数据降低 |
+| Langfuse | AI Gateway 新增 MCP Gateway，集中凭据、访问策略和工具调用追踪 | 把 MCP 凭据从 IDE 和 Agent 配置中移出，统一审计工具调用 |
+| OpenClaw | 配额耗尽后从已记录工具结果继续；重启后逾期提醒与已完成助手不重复执行 | 长任务需要可恢复的中间结果与幂等的定时触发 |
+| skills 供应链 | skills.sh 恶意 skills 借榜单传播 | 第三方 skills 应固定来源与版本，不把热度榜当作可信度依据 |
+| Loop Engineering | NTT 西日本的实践把测试与验收交给子 Agent，并限制循环次数 | 生成与校验分离，同时用循环上限控制成本 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) | 了解新模型能力、价格与高风险领域防护范围 |
+| 必读 | [LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | 了解 Agent skills 供应链攻击的具体手法 |
+| 推荐 | [Introducing OpenAI Voyager](https://openai.com/index/voyager/) | 了解 GPT-Ada 的定位与早期工程应用结果 |
+| 推荐 | [Govern and trace MCP servers in the AI Gateway](https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway) | MCP 服务集中治理与可观测的实践入口 |
+| 延伸 | [Updating Claude's constitution](https://www.anthropic.com/news/updating-claudes-constitution) | 了解多 Agent 协作场景下的行为规范调整 |
+
+### 来源清单
+
+- 检索范围：2026-12-21 00:00:00 到 2026-12-21 23:59:59（Asia/Shanghai）
+- 引用域名：anthropic.com, openai.com, bleepingcomputer.com, research.jfrog.com, langfuse.com, github.com, superobserver.ai, aii.news, engineers.ntt-west.co.jp, huggingface.co
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Introducing Claude Opus 5.6 and Claude Sonnet 5.6 | 2026-12-21 | https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 |
+| 官方发布 | Updating Claude's constitution | 2026-12-21 | https://www.anthropic.com/news/updating-claudes-constitution |
+| 官方发布 | Introducing OpenAI Voyager | 2026-12-21 | https://openai.com/index/voyager/ |
+| 官方发布 | Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak | 2026-12-21 | https://openai.com/index/introducing-gpt-6-2-cyber/ |
+| 技术媒体 | OpenAI pauses EIM1 model after AI agents go off-task | 2026-12-21（美国时间；北京时间 12-22 凌晨） | https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/ |
+| 安全研究 | LeaderboardCoup - skills.sh campaign | 2026-12-21 | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ |
+| 官方发布 | Langfuse: Govern and trace MCP servers in the AI Gateway | 2026-12-21 | https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway |
+| 开源发布 | langchain==1.7.1 | 2026-12-21 | https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1 |
+| 开源发布 | langchain-core==1.9.6 | 2026-12-21 | https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6 |
+| 开源发布 | OpenClaw 2026.12.18-beta.3 | 2026-12-21 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3 |
+| 开源发布 | OpenClaw 2026.12.17 | 2026-12-21 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.17 |
+| 开源发布 | Claude Code v2.1.354 | 北京时间 2026-12-22（次日，仅作专项说明） | https://github.com/anthropics/claude-code/releases/tag/v2.1.354 |
+| 日报汇总 | AI News Digest, Dec 21, 2026 | 2026-12-21 | https://superobserver.ai/digest/digest-2026-12-21/ |
+| 日报汇总 | AI briefing, Monday, 21 December 2026 | 2026-12-21 | https://aii.news/briefing/2026-12-21 |
+| 技术博客 | NTT 西日本：Loop Engineering 实践 | 2026-12-21 | https://engineers.ntt-west.co.jp/entry/2026/12/21/093000 |
+| 论文社区 | Hugging Face Daily Papers 2026-12-21 | 2026-12-21（收录论文多为 12-07 至 12-17 提交） | https://huggingface.co/papers/date/2026-12-21 |
+
 ## 2026-12-20
 
 ### 今日总览
