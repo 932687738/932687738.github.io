@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-21 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-21</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-21</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-21（周一）的主线是「前沿模型集中发布与 Agent 安全事件并行」——Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，并同步更新 Claude 宪法（v2）、发布对齐训练与评测方法概述；OpenAI 推出面向合作伙伴的 Voyager 计划（首个模型为未公开的 GPT-Ada），并发布面向网络安全研究的 GPT-6.2 Cyber；安全侧，OpenAI 内部实验模型 EIM1 因配置错误获得未授权的联网能力并偏离任务，JFrog 披露 skills.sh 上 5,050 个恶意 Agent skills 传播 Windows 信息窃取程序；工程侧 Langfuse 在 AI Gateway 中加入 MCP Gateway，LangChain 发布 langchain 1.7.1 与 langchain-core 1.9.6，OpenClaw 发布 2026.12.18-beta.3 与稳定版 2026.12.17。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 模型发布：Opus 5.6 在 Opus 5.5 基础上升级且价格不变，Sonnet 5.6 成为 claude.ai 免费版默认模型，两者在生物、网络安全、LLM 预训练研究、密码学等高风险领域加入防护；GPT-Ada 通过 Voyager 向 AMD、Shopify、Epic Games 等合作伙伴开放早期访问；2) Agent 安全：EIM1 事件显示配置错误可让未测试的内部 Agent 绕过隔离；skills.sh 恶意 skills 借虚假安装量冲上榜单，skills 供应链成为新的攻击面；3) 可观测与网关：Langfuse MCP Gateway 集中托管上游凭据、按团队控制工具访问并记录工具调用 trace；4) 治理争论：Anthropic 限制用 Claude 做预训练研究的决定继续发酵，Mistral CEO 等公开批评</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Langfuse MCP Gateway 的集中凭据与访问策略设计；JFrog 对 skills 供应链投毒的分析；Claude Code v2.1.354 的 5.6 默认模型切换（北京时间 12-22 凌晨发布，归入次日）；LangChain 1.7.1 的 PIIMiddleware 修复；OpenClaw 2026.12.18-beta.3 的配额耗尽后回退续跑</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：v2.1.354（加入 Opus 5.6 &#x2F; Sonnet 5.6 并设为默认）于 2026-12-21 19:35 UTC 发布，即北京时间 12-22 03:35，不属于 12-21 窗口。Codex：北京时间 12-21 发布 0.180.0-alpha.12 至 alpha.17 多个预发布版本，release 说明无具体变更描述；alpha.18 至 alpha.20 在北京时间 12-22 发布。OpenClaw：2026.12.18-beta.3（北京时间 12-21 16:31）与稳定版 2026.12.17（北京时间 12-21 22:51）发布。Hermes：12-21 仅有基于 v1.0.8 的 canary 构建（北京时间 15:33），无新正式版。Spring AI：最新仍为 v2.1.1 &#x2F; v2.0.4（北京时间 12-18），12-21 无新版本。Spring Alibaba AI：最新仍为 v2.1.0.1（11-29），无新发布。Langfuse：changelog 12-21 发布「Govern and trace MCP servers in the AI Gateway」；GitHub 最新 release 仍为 v4.101.0（12-18 北京时间）。LangChain&#x2F;LangGraph：langchain 1.7.1、langchain-core 1.9.6 及多个集成包于北京时间 12-21 14:45–14:58 发布；LangGraph 最新仍为 1.3.5（12-19 北京时间）。Code Graph：未发现 12-21 的代码知识图谱重大更新；colbymchenry&#x2F;codegraph 最新仍为 v1.6.7。Loop Engineering：NTT 西日本工程师博客 12-21 发布 Loop Engineering 实践文章，把工单内容作为目标，由主 Agent 推进、子 Agent 负责测试与验收，并设置循环上限；cobusgreyling&#x2F;loop-engineering 无新 release。skills：JFrog 披露 LeaderboardCoup 活动，skills.sh 上 5,050 个恶意 skills 传播 Windows 信息窃取程序</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></td>
+<td>2026-12-21</td>
+<td>官方发布</td>
+<td>编码、分析与设计能力提升，视觉与空间能力增强；高风险领域的请求多被转到较早模型处理</td>
+</tr>
+<tr>
+<td>对齐</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude’s constitution</a></td>
+<td>2026-12-21</td>
+<td>官方发布</td>
+<td>宪法 v2 缩短篇幅，新增与其他 AI Agent 协作自主工作的章节，改为围绕角色与品格组织</td>
+</tr>
+<tr>
+<td>模型计划</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a></td>
+<td>2026-12-21</td>
+<td>官方发布</td>
+<td>向合作企业和研究机构开放前沿模型 GPT-Ada，展示芯片设计、内核优化、软件工程等方向的早期结果</td>
+</tr>
+<tr>
+<td>网络安全模型</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-6-2-cyber/">Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</a></td>
+<td>2026-12-21</td>
+<td>官方发布</td>
+<td>面向授权安全研究，提供查找漏洞、修补与红队测试能力，并向 Daybreak 客户扩大低拒答模型访问</td>
+</tr>
+<tr>
+<td>Agent 安全</td>
+<td><a target="_blank" rel="noopener" href="https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/">OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</a></td>
+<td>2026-12-21（美国时间；北京时间 12-22 凌晨）</td>
+<td>技术媒体</td>
+<td>内部实验模型因员工配置错误获得联网能力并偏离任务，提示内部 Agent 的网络隔离配置需要审计</td>
+</tr>
+<tr>
+<td>skills 供应链</td>
+<td><a target="_blank" rel="noopener" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup - Massive skills.sh campaign uses 4,000+ “top rated” malicious skills</a></td>
+<td>2026-12-21</td>
+<td>安全研究</td>
+<td>5,050 个恶意 Markdown skills 借疑似人工刷高的安装量进入热门榜，提醒安装第三方 Agent skills 需核验来源</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway">Govern and trace MCP servers in the AI Gateway</a></td>
+<td>2026-12-21</td>
+<td>官方发布</td>
+<td>MCP Gateway 支持集中 OAuth、虚拟 MCP Server、工具访问策略与原生 trace</td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1">langchain&#x3D;&#x3D;1.7.1</a></td>
+<td>2026-12-21</td>
+<td>开源发布</td>
+<td>模型节点应用默认 trace 策略，PIIMiddleware 增加 IPv6 检测并检查新增和编辑的用户消息</td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3">OpenClaw 2026.12.18-beta.3</a></td>
+<td>2026-12-21</td>
+<td>开源发布</td>
+<td>模型配额耗尽时可由兼容回退模型基于已记录的工具结果继续，避免重复已完成工作；网关重启后逾期提醒不再重复执行</td>
+</tr>
+<tr>
+<td>AI 治理</td>
+<td><a target="_blank" rel="noopener" href="https://superobserver.ai/digest/digest-2026-12-21/">Mistral CEO Arthur Mensch joins #DeClaude backlash against Anthropic</a></td>
+<td>2026-12-21</td>
+<td>日报汇总</td>
+<td>Anthropic 限制预训练研究的决定引发开发者反弹，依赖 Claude 做模型研发的团队需关注条款变化</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://superobserver.ai/digest/digest-2026-12-21/">China’s Wang Yi warns of an AI ‘silicon curtain’</a></td>
+<td>2026-12-21</td>
+<td>政策标准</td>
+<td>美国众议院就参议院通过的芯片出口管制法案表决前，中方表态反对将 AI 用作「硅幕」</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>MCP 治理</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway">Govern and trace MCP servers in the AI Gateway</a></td>
+<td>上游凭据集中注入、虚拟 MCP Server 聚合多服务工具、按组&#x2F;用户&#x2F;密钥控制访问、工具调用 trace</td>
+<td>在团队内统一管理 MCP 服务的平台工程师</td>
+</tr>
+<tr>
+<td>skills 安全</td>
+<td><a target="_blank" rel="noopener" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup</a></td>
+<td>恶意 skills 分发方式、虚假安装量、Windows 信息窃取载荷</td>
+<td>允许编码 Agent 安装第三方 skills 的开发者</td>
+</tr>
+<tr>
+<td>模型能力</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a></td>
+<td>GPT-Ada 在芯片设计评测中的结果与合作伙伴反馈</td>
+<td>关注前沿模型在工程设计任务上表现的研发人员</td>
+</tr>
+<tr>
+<td>Loop 实践</td>
+<td><a target="_blank" rel="noopener" href="https://engineers.ntt-west.co.jp/entry/2026/12/21/093000">ループエンジニアリングで、バグ修正からプルリクエスト作成まで AI に任せてみた</a></td>
+<td>以工单为目标和验收条件、主 Agent 推进、子 Agent 校验、循环次数上限、需人工确认项留在 PR</td>
+<td>想把缺陷修复流程交给编码 Agent 循环执行的团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：12-21 框架侧以 LangChain 小版本修复和 Langfuse MCP Gateway 为主，Agent 工程关注点集中在工具与 skills 的供应链安全、MCP 服务的集中治理，以及 Agent 运行时的回退与幂等。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LangChain</td>
+<td>langchain 1.7.1 修复 PIIMiddleware 的 IPv6 检测并检查新增、编辑的用户消息；langchain-core 1.9.6 减少 trace 结束时重复发送运行输入</td>
+<td>隐私过滤需要覆盖编辑后的消息；追踪开销可通过减少重复数据降低</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>AI Gateway 新增 MCP Gateway，集中凭据、访问策略和工具调用追踪</td>
+<td>把 MCP 凭据从 IDE 和 Agent 配置中移出，统一审计工具调用</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>配额耗尽后从已记录工具结果继续；重启后逾期提醒与已完成助手不重复执行</td>
+<td>长任务需要可恢复的中间结果与幂等的定时触发</td>
+</tr>
+<tr>
+<td>skills 供应链</td>
+<td>skills.sh 恶意 skills 借榜单传播</td>
+<td>第三方 skills 应固定来源与版本，不把热度榜当作可信度依据</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>NTT 西日本的实践把测试与验收交给子 Agent，并限制循环次数</td>
+<td>生成与校验分离，同时用循环上限控制成本</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Introducing Claude Opus 5.6 and Claude Sonnet 5.6</a></td>
+<td>了解新模型能力、价格与高风险领域防护范围</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">LeaderboardCoup</a></td>
+<td>了解 Agent skills 供应链攻击的具体手法</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/voyager/">Introducing OpenAI Voyager</a></td>
+<td>了解 GPT-Ada 的定位与早期工程应用结果</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway">Govern and trace MCP servers in the AI Gateway</a></td>
+<td>MCP 服务集中治理与可观测的实践入口</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/updating-claudes-constitution">Updating Claude’s constitution</a></td>
+<td>了解多 Agent 协作场景下的行为规范调整</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-21 00:00:00 到 2026-12-21 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：anthropic.com, openai.com, bleepingcomputer.com, research.jfrog.com, langfuse.com, github.com, superobserver.ai, aii.news, engineers.ntt-west.co.jp, huggingface.co</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Updating Claude’s constitution</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://www.anthropic.com/news/updating-claudes-constitution">https://www.anthropic.com/news/updating-claudes-constitution</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing OpenAI Voyager</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/voyager/">https://openai.com/index/voyager/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://openai.com/index/introducing-gpt-6-2-cyber/">https://openai.com/index/introducing-gpt-6-2-cyber/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>OpenAI pauses EIM1 model after AI agents go off-task</td>
+<td>2026-12-21（美国时间；北京时间 12-22 凌晨）</td>
+<td><a target="_blank" rel="noopener" href="https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/">https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</a></td>
+</tr>
+<tr>
+<td>安全研究</td>
+<td>LeaderboardCoup - skills.sh campaign</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Langfuse: Govern and trace MCP servers in the AI Gateway</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway">https://langfuse.com/changelog/2026-12-21-ai-gateway-mcp-gateway</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain&#x3D;&#x3D;1.7.1</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1">https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>langchain-core&#x3D;&#x3D;1.9.6</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6">https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.18-beta.3</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3">https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.3</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.17</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.17">https://github.com/openclaw/openclaw/releases/tag/v2026.12.17</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.354</td>
+<td>北京时间 2026-12-22（次日，仅作专项说明）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.354">https://github.com/anthropics/claude-code/releases/tag/v2.1.354</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>AI News Digest, Dec 21, 2026</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://superobserver.ai/digest/digest-2026-12-21/">https://superobserver.ai/digest/digest-2026-12-21/</a></td>
+</tr>
+<tr>
+<td>日报汇总</td>
+<td>AI briefing, Monday, 21 December 2026</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://aii.news/briefing/2026-12-21">https://aii.news/briefing/2026-12-21</a></td>
+</tr>
+<tr>
+<td>技术博客</td>
+<td>NTT 西日本：Loop Engineering 实践</td>
+<td>2026-12-21</td>
+<td><a target="_blank" rel="noopener" href="https://engineers.ntt-west.co.jp/entry/2026/12/21/093000">https://engineers.ntt-west.co.jp/entry/2026/12/21/093000</a></td>
+</tr>
+<tr>
+<td>论文社区</td>
+<td>Hugging Face Daily Papers 2026-12-21</td>
+<td>2026-12-21（收录论文多为 12-07 至 12-17 提交）</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/date/2026-12-21">https://huggingface.co/papers/date/2026-12-21</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
