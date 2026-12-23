@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-22 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-22</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-22</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-22（周二）固定来源的新增仍以掘金为主，主线集中在 Agent 的写入安全与运行可靠性：生产级 Agent 写入的幂等与审批、多 AI 任务共享机器资源的锁设计、Redis List 充当消息队列导致的消息丢失；知识库侧则围绕 RAG 文本切分与表格&#x2F;跨页制度检索调优。阿里云侧发布 Kafka Streaming Agent（用 SQL 让业务事件触发 Agent）、百炼 Harness Sandbox 与后量子密码迁移规划；腾讯云开发者社区发布混元 Hy Image 3.5 正式版与 WorkBuddy 企业版 AICC 机密计算模型。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) Agent 写入安全：退款等写操作需要条件审批、确定性幂等键与外部回执对账，避免超时重试造成重复扣款；2) 多 Agent 资源协调：共享浏览器、手机等资源时，锁要能回答「谁占着」，并具备 fail-fast、TTL 与僵尸判定；3) 知识库检索质量：固定字数切分会截断表格与跨页制度，应按文档结构切分并保留表头与章节路径；4) 事件驱动 Agent：Kafka 流任务内用 Agent SQL 过滤消息、调用 Agent 并把结果写回 Topic</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>生产级 AI Agent 写入防重复扣款；多 AI 任务共享机器的锁设计；知识库表格与跨页制度检索调优；阿里云 Kafka Streaming Agent；Spark SQL 变更影响分析中的三类依赖</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：固定来源 12-22 未发现 Langfuse 专题新文。LangChain&#x2F;LangGraph：固定来源 12-22 未发现以 LangChain&#x2F;LangGraph 为主题的新长文。Code Graph：固定来源 12-22 未发现以代码知识图谱为主题的新文；掘金《从列血缘到变更影响分析：Spark SQL 中容易漏掉的三类依赖》涉及 SQL 依赖与影响分析，但不是面向 Agent 的代码图谱。Spring Alibaba AI：固定来源 12-22 未发现新发布或新专题文章。Loop Engineering：固定来源 12-22 未发现 Loop Engineering 专题新文；掘金《钉钉周报自动化：cron + Skill + 脚本 + DWS 四层分离实践》与《规则腐化：长期运行的 AI 智能体如何让你的指令变僵》涉及定时触发与长期运行 Agent 的规则维护，但未以 loop 范式为主题</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队 RSS 最近一篇仍为 12-10；有赞技术团队 RSS 最新仍为 2022 年文章；滴滴、网易、360、百度 FEX&#x2F;EFE、京东等来源本日未发现可确认的新长文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 写入安全</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721949187684417586">生产级 AI Agent 写入如何防重复扣款：条件审批、确定性幂等键与外部回执对账</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>复盘开源项目 dsh-app-sdk 中越权写入、提示注入绕过审核、自我审批与超时重试重复扣款四类故障及协议层解法</td>
+</tr>
+<tr>
+<td>多 Agent 协调</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649524661665855">两个 AI 任务抢一台机器：锁必须 fail-fast、带 TTL、能判僵尸</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>用目录锁（mkdir）管理共享浏览器、手机、渲染机，强调持有者标识、拿不到即报错、过期与存活判定</td>
+</tr>
+<tr>
+<td>模型评测与限制</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721664752874979362">Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>整理 Opus 5.6 的基准成绩与被转交旧模型的请求类别，便于选型时自测</td>
+</tr>
+<tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649901454000164">Kimi K3.2 Flash 发布：首款 Flash 模型，把 1M 上下文做到 2 元&#x2F;百万 token</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>汇总 Kimi K3.2 Flash 的规格、定价、芯片适配与官方承认的限制</td>
+</tr>
+<tr>
+<td>消息队列</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721928464186015782">我用 List 当消息队列推了 50 万条，消费端一崩消息全没了</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>复盘 Redis List 简易队列在消费端重启后丢消息的事故</td>
+</tr>
+<tr>
+<td>数据血缘</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721731099979087908">从列血缘到变更影响分析：Spark SQL 中容易漏掉的三类依赖</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>说明 WHERE 条件等依赖会改变结果名单，回归时应先核对业务主键集合</td>
+</tr>
+<tr>
+<td>RAG 切分</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722000163207987238">浅聊RAG的文本切分（Chunking）与使用</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>从边界、上下文保留、检索单元三个层次梳理切分设计</td>
+</tr>
+<tr>
+<td>知识库调优</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721966125294059529">知识库一遇到 Excel 表格和跨页制度就胡说？记一次检索准确率调优实战</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>分析固定字数硬切导致表格丢表头、制度跨页断裂的问题及调优思路</td>
+</tr>
+<tr>
+<td>自动化实践</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722000163207954470">钉钉周报自动化：cron + Skill + 脚本 + DWS 四层分离实践</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>在本机用定时任务、Skill、脚本与钉钉工具分层完成每周周报生成</td>
+</tr>
+<tr>
+<td>构建可靠性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721673014405677099">Surefire 实测：2 个测试只跑了 1 个，构建却成功</a></td>
+<td>2026-12-22</td>
+<td>掘金</td>
+<td>文件名不匹配默认 include 时测试被跳过但构建成功，提醒核对实际执行条数</td>
+</tr>
+<tr>
+<td>Agent 基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182947882">阿里云 Kafka 推出 Streaming Agent：消息一到，AI 开工！</a></td>
+<td>2026-12-22</td>
+<td>掘金（阿里云云原生）</td>
+<td>在 Kafka 流任务中用 Agent SQL 筛选事件、调用 Agent，并把结果写回 Topic 供业务系统消费</td>
+</tr>
+<tr>
+<td>Agent 沙箱</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803835">阿里云百炼上线Harness Sandbox：一个模板拉起云端沙箱</a></td>
+<td>2026-12-22</td>
+<td>阿里云开发者社区</td>
+<td>云端安全沙箱支持代码执行、浏览器操作与文件处理，预置多种 Harness 模板，兼容 E2B 协议</td>
+</tr>
+<tr>
+<td>编码 Agent 评测</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803348">DeeperSWE：把 coding agent 的熟题挖深，模型分数一口气掉 30 分</a></td>
+<td>2026-12-22</td>
+<td>阿里云开发者社区</td>
+<td>SWE-Carve 不改题面只移除测试依赖的支撑代码，五个前沿模型 Pass@1 下降 17.2–32.8 个百分点</td>
+</tr>
+<tr>
+<td>安全</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803796">阿里云公布后量子密码迁移规划：四条行动路线，企业现在该做什么</a></td>
+<td>2026-12-22</td>
+<td>阿里云开发者社区</td>
+<td>针对「先存储、后解密」风险给出迁移路线，ESA 默认混合后量子密钥交换，KMS 支持后量子签名密钥</td>
+</tr>
+<tr>
+<td>多模态模型</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2818202">腾讯混元 Hy Image 3.5 正式版上线：综合能力较 preview 提升 30%，2K 出图 0.2 元&#x2F;张</a></td>
+<td>2026-12-22</td>
+<td>腾讯云开发者社区</td>
+<td>正式版新增组图与透明图，给出 TokenHub 计价</td>
+</tr>
+<tr>
+<td>数据安全</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2818080">企业 AI 的下一道门槛是数据使用安全：从 WorkBuddy 上线 AICC 模型说起</a></td>
+<td>2026-12-22</td>
+<td>腾讯云开发者社区</td>
+<td>机密计算保护推理链路，资料可交范围仍以企业数据分级为准，可凭远程证明报告举证</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 写入</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721949187684417586">生产级 AI Agent 写入如何防重复扣款</a></td>
+<td>条件审批、确定性幂等键、外部回执对账</td>
+<td>让 Agent 调用写接口的后端工程师</td>
+</tr>
+<tr>
+<td>并发控制</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649524661665855">两个 AI 任务抢一台机器</a></td>
+<td>目录锁、fail-fast、TTL、僵尸判定</td>
+<td>多 Agent 共用本地资源的开发者</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721966125294059529">知识库一遇到 Excel 表格和跨页制度就胡说？</a></td>
+<td>表格按结构切分、保留表头、处理制度版本</td>
+<td>搭建企业知识库的工程师</td>
+</tr>
+<tr>
+<td>事件驱动</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182947882">阿里云 Kafka 推出 Streaming Agent</a></td>
+<td>Agent SQL、规则先行过滤、结果回写 Topic</td>
+<td>设计事件驱动 AI 流程的架构师</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：12-22 固定来源的工程文章集中在 Agent 写操作的幂等与审批、多 Agent 共享资源的锁、RAG 切分与检索质量，以及消息与数据链路的可靠性；Langfuse、LangChain&#x2F;LangGraph、Code Graph、Spring Alibaba AI、Loop Engineering 未发现固定来源专题新文。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 写入</td>
+<td>超时重试可能导致重复扣款</td>
+<td>写操作使用确定性幂等键，并以外部回执对账确认结果</td>
+</tr>
+<tr>
+<td>资源锁</td>
+<td>多 AI 会话争用浏览器与手机</td>
+<td>锁需记录持有者、快速失败、可过期且只允许持有者释放</td>
+</tr>
+<tr>
+<td>RAG 切分</td>
+<td>固定字数切分破坏表格与制度上下文</td>
+<td>按文档结构切分，保留表头、章节路径与版本信息</td>
+</tr>
+<tr>
+<td>消息可靠性</td>
+<td>Redis List 队列在消费端重启后丢消息</td>
+<td>需要可靠投递的场景使用带确认机制的队列</td>
+</tr>
+<tr>
+<td>构建</td>
+<td>测试被跳过但构建成功</td>
+<td>发版前核对实际执行的测试条数</td>
+</tr>
+<tr>
+<td>事件驱动 Agent</td>
+<td>Kafka 流任务直接触发 Agent</td>
+<td>能用规则确定的先过滤，再交给模型处理</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721949187684417586">生产级 AI Agent 写入如何防重复扣款</a></td>
+<td>给出 Agent 写操作的具体防护设计</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649524661665855">两个 AI 任务抢一台机器：锁必须 fail-fast、带 TTL、能判僵尸</a></td>
+<td>从真实并发冲突推导锁的必要属性</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721966125294059529">知识库一遇到 Excel 表格和跨页制度就胡说？</a></td>
+<td>展示知识库检索错误的常见根因</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803348">DeeperSWE：把 coding agent 的熟题挖深</a></td>
+<td>了解编码 Agent 评测难度的构造方法</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-22 00:00:00 到 2026-12-22 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>生产级 AI Agent 写入如何防重复扣款</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721949187684417586">https://juejin.cn/post/7721949187684417586</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>两个 AI 任务抢一台机器：锁必须 fail-fast、带 TTL、能判僵尸</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649524661665855">https://juejin.cn/post/7721649524661665855</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721664752874979362">https://juejin.cn/post/7721664752874979362</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Kimi K3.2 Flash 发布：首款 Flash 模型</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649901454000164">https://juejin.cn/post/7721649901454000164</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>我用 List 当消息队列推了 50 万条，消费端一崩消息全没了</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721928464186015782">https://juejin.cn/post/7721928464186015782</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>从列血缘到变更影响分析：Spark SQL 中容易漏掉的三类依赖</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721731099979087908">https://juejin.cn/post/7721731099979087908</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>浅聊RAG的文本切分（Chunking）与使用</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722000163207987238">https://juejin.cn/post/7722000163207987238</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>知识库一遇到 Excel 表格和跨页制度就胡说？</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721966125294059529">https://juejin.cn/post/7721966125294059529</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>钉钉周报自动化：cron + Skill + 脚本 + DWS 四层分离实践</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722000163207954470">https://juejin.cn/post/7722000163207954470</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Surefire 实测：2 个测试只跑了 1 个，构建却成功</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721673014405677099">https://juejin.cn/post/7721673014405677099</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>掘金（阿里云云原生）</td>
+<td>技术文章</td>
+<td>阿里云 Kafka 推出 Streaming Agent：消息一到，AI 开工！</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182947882">https://juejin.cn/post/7721944568182947882</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>阿里云百炼上线Harness Sandbox：一个模板拉起云端沙箱</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803835">https://developer.aliyun.com/article/1803835</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>DeeperSWE：把 coding agent 的熟题挖深，模型分数一口气掉 30 分</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803348">https://developer.aliyun.com/article/1803348</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>阿里云公布后量子密码迁移规划</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1803796">https://developer.aliyun.com/article/1803796</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>腾讯混元 Hy Image 3.5 正式版上线</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2818202">https://cloud.tencent.com/developer/article/2818202</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>企业 AI 的下一道门槛是数据使用安全：从 WorkBuddy 上线 AICC 模型说起</td>
+<td>2026-12-22</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2818080">https://cloud.tencent.com/developer/article/2818080</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
