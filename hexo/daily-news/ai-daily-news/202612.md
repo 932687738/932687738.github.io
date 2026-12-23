@@ -2,6 +2,81 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-22
+
+### 今日总览
+
+**一句话结论**：12-22（周二）的主线是「模型能力继续上探，安全与治理约束同步收紧」——月之暗面发布首款 Flash 模型 Kimi K3.2 Flash（1M 上下文、原生图像/视频输入，API 定价每百万输入 0.30 美元）；Google DeepMind 公布内置安全监督 Agent 的早期评估，在 Gemini 3.8 Flash 的 Gray Swan 测试中把成功的提示注入降低近 3 倍；OpenAI 宣布所有涉及推理的研究任务必须先有获批的安全论证（safety case），并更新面向金融行业的 ChatGPT for Financial Services；Mistral 成立面向科学发现的 Mistral Discovery 团队；工程侧 Claude Code 在北京时间 12-22 凌晨发布 v2.1.354，引入 Opus 5.6 / Sonnet 5.6 并设为默认，Langfuse 发布 v4.102.0 与 v4.103.0。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 低成本模型：Kimi K3.2 Flash 以明显低于旗舰的价格面向文档处理、信息抽取、分类和实时助手等高频场景，官方建议与 K3.1 Pro 搭配作为并行子 Agent；2) Agent 安全：DeepMind 的监督 Agent 在动作执行前审查，规则与 Google 安全工具结合选择性 AI 推理，内部生产流量中近 99% 的动作不受打断；OpenAI 把安全论证变成研究任务的强制前置条件，并由 Control Room 自动执行；3) 行业化产品：OpenAI 为金融服务加入 Company Screeners、更精确的金融检索、LSEG 一致预期与 Grata 私有公司数据；Claude 项目之间可互相发消息（Beta）；4) 开放科学：Mistral Discovery 以开放、主权的前沿模型服务科研，合作方包括 CNRS、INRIA、CERN |
+| 可直接关注 | Claude Code v2.1.354 的 5.6 默认模型、effort 重置与数据保留要求；Langfuse v4.103.0 的组织审计日志导出与代码评估器增强；DeepMind 监督 Agent 的「执行前审查」设计；OpenAI 安全论证的三个核心问题（对齐、边界防护、运行中监控）；Kimi K3.2 Flash 的 Pro 编排 + Flash 执行分工 |
+| 专项检索结论 | Claude Code：v2.1.354（2026-12-21 19:35 UTC，即北京时间 12-22 03:35）加入 Opus 5.6 / Sonnet 5.6 并在多数套餐设为默认；v2.1.355（北京时间 12-22 13:55）为缺陷修复与可靠性改进；v2.1.356 于北京时间 12-23 02:45 发布，不属本日窗口。Codex：北京时间 12-22 发布 0.180.0-alpha.18 至 alpha.27 等预发布版本，release 说明无具体变更描述；0.180.0-alpha.28 起在北京时间 12-23 凌晨发布。OpenClaw：gateway-only 的 extended-stable 版 2026.11.34 于北京时间 12-22 07:55 发布（更安全的重置、Google AI Ultra 登录、GPT-6.3 Astra 路由）；稳定版 2026.12.18 与 2026.12.21-beta.1 在北京时间 12-23 凌晨发布。Hermes：12-22 仅有基于 v1.0.8 的 canary 构建（北京时间 15:29），无新正式版。Spring AI：最新仍为 v2.1.1 / v2.0.4（北京时间 12-18），本日无新版本。Spring Alibaba AI：最新 release 仍为 v2.1.0.1（11-29）；主分支北京时间 12-22 10:07 前后合入多项 Agent/Graph 修复（并行工具超时上报、LoopAgent 钩子与 END 跳转、GraphFlux 错误时停止执行等），未发版。Langfuse：GitHub 发布 v4.102.0（北京时间 12-22 20:38）与 v4.103.0（北京时间 12-22 22:15）。LangChain/LangGraph：langchain-anthropic 1.9.3（支持 Opus 5.6 / Sonnet 5.6）于北京时间 12-23 00:07 发布，LangGraph 1.3.6 于北京时间 12-23 02:54 发布，均不属本日窗口；本日窗口内未见 LangChain 主线新版本。Code Graph：未发现 12-22 的代码知识图谱重大更新；colbymchenry/codegraph 最新仍为 v1.6.7（11-30）。Loop Engineering：未发现 12-22 的 Loop Engineering 专题重大更新；cobusgreyling/loop-engineering 仅有自动 triage 与 star-history 提交，无新 release。skills：本日未发现新的 skills 重大发布；12-21 披露的 skills.sh 恶意 skills 事件在 12-22 被多家媒体跟进报道 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型与产品 | [Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work](https://www.kimi.ai/blog/kimi-k3-2-flash) | 2026-12-22 | 官方发布 | 1M 上下文、原生图像/视频输入；API 定价每百万输入 0.30 美元、输出 1.20 美元，缓存输入 0.006 美元；官方承认在高难度任务上仍弱于 K3.1 Pro 与其他前沿模型，API 与权重将在未来数周开放 |
+| Agent 安全 | [DeepMind brings real-time security to AI agents](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/) | 2026-12-22（DeepMind 原文 12-21） | 官方发布 | 内置安全监督 Agent 在动作执行前审查，结合规则代码、Open Source Insights 与选择性 AI 推理；Gemini 3.8 Flash 的 Gray Swan 测试中成功提示注入降低近 3 倍，Google 内部实际工作流近 99% 动作不被打断 |
+| AI 安全治理 | [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) | 2026-12-22 | 官方发布 | 所有涉及推理的研究任务须被已批准的安全论证覆盖，由 Control Room 自动执行；安全论证回答检查点对齐、工作负载边界防护、运行中监控三个问题，并公开一份脱敏的前沿训练安全论证 |
+| 企业 AI | [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates/) | 2026-12-22 | 官方发布 | 新增 Company Screeners、更精确的金融检索、LSEG 一致预期与 Grata 私有公司数据；OpenAI 称 GPT-6.3 Astra 在 56 项内部投行任务上平均 50.9%，高于 Claude Fable 5.2 的 46.8% |
+| 科学研究 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery) | 2026-12-22 | 官方发布 | 约十二名科学家组成的研究团队，面向基础研究、物理模拟与科学推理，强调可复现与开放工具，合作方包括 CNRS、INRIA、CERN |
+| AI 编程 | [Claude Code v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354) | 2026-12-22（北京时间 03:35） | 开源发布 | 加入 Opus 5.6 / Sonnet 5.6 并设为默认，effort 默认 medium，默认 Opus 要求数据保留（除非组织确认可用零数据保留），新增连接器文件传输与 sandbox.filesystem.ask 等 |
+| 产品功能 | [Projects can now message each other](https://claude.com/changelog/projects-can-message-each-other) | 2026-12-22 | 官方发布 | Pro、Max、Ultra 套餐 Beta：允许一个项目向其他项目发消息，首次发送需用户授权；同日 Claude Duet 可选择模型与 effort 级别 |
+| 可观测性 | [Langfuse v4.103.0](https://github.com/langfuse/langfuse/releases/tag/v4.103.0) | 2026-12-22（北京时间 22:15） | 开源发布 | 组织审计日志导出到 blob 存储（含 UI 与 Public API），代码评估器增加 session starter、contract 与 completions，AI Gateway 的 MCP 访问策略中普通词仅匹配工具名 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 模型选型 | [Kimi K3.2 Flash 技术博客](https://www.kimi.ai/blog/kimi-k3-2-flash) | Pro 负责编排与拆解，Flash 子 Agent 并行做代码探索、实现与测试 | 构建多 Agent 编码或高并发处理流程的开发者 |
+| Agent 安全 | [DeepMind 实时安全监督](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/) | 执行前审查、规则优先、选择性调用 AI 推理以控制延迟 | 设计 Agent 权限与防护层的工程师 |
+| 安全治理 | [OpenAI 安全论证更新](https://openai.com/index/openai-safety-cases-update/) | 用结构化论证与预先定义的停止条件管理高风险任务 | 负责模型训练与部署治理的团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-22 的工程侧以开发工具的模型切换与可观测性增强为主，Agent 安全从模型层扩展到执行前审查与研究流程治理。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Claude Code | v2.1.354 切换默认模型并重置 effort 设置 | 升级后检查 `/effort`、默认模型环境变量及企业/云平台的模型可用性 |
+| Langfuse | v4.102.0 增加评估规则的 Session 范围与 AI Gateway 的 MCP 执行统计；v4.103.0 增加组织审计日志导出 | 评估可按会话聚合，MCP 网关调用可纳入监控与审计 |
+| Agent 防护 | DeepMind 监督 Agent 在动作执行前审查 | 防护层放在执行路径上，规则能判定的不调用模型 |
+| Spring Alibaba AI | 主分支修复 LoopAgent 初始化与 END 跳转、并行工具超时上报等 | 循环型 Agent 需关注钩子执行顺序与超时上报 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) | 展示安全论证如何嵌入日常研究流程及其成本 |
+| 推荐 | [DeepMind brings real-time security to AI agents](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/) | 了解执行前安全监督的效果与代价数据 |
+| 推荐 | [Meet Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) | 了解低成本模型与旗舰模型的分工方式 |
+| 延伸 | [Mistral Discovery](https://mistral.ai/news/mistral-discovery) | 了解开放模型在科学研究中的定位 |
+
+### 来源清单
+
+- 检索范围：2026-12-22 00:00:00 到 2026-12-22 23:59:59（Asia/Shanghai）
+- 引用域名：kimi.ai, blog.google, deepmind.google, openai.com, mistral.ai, claude.com, github.com, juejin.cn
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work | 2026-12-22 | https://www.kimi.ai/blog/kimi-k3-2-flash |
+| 官方发布 | DeepMind brings real-time security to AI agents | 2026-12-22（DeepMind 原文 12-21） | https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/ |
+| 官方发布 | Bringing real-time security oversight to AI agents | 2026-12-21 | https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ |
+| 官方发布 | An update on OpenAI's approach to safety cases | 2026-12-22 | https://openai.com/index/openai-safety-cases-update/ |
+| 官方发布 | The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra | 2026-12-22 | https://openai.com/index/chatgpt-financial-services-updates/ |
+| 官方发布 | Mistral Discovery: Frontier AI in the hands of scientists | 2026-12-22 | https://mistral.ai/news/mistral-discovery |
+| 官方发布 | Projects can now message each other | 2026-12-22 | https://claude.com/changelog/projects-can-message-each-other |
+| 开源发布 | Claude Code v2.1.354 | 2026-12-22（北京时间） | https://github.com/anthropics/claude-code/releases/tag/v2.1.354 |
+| 开源发布 | Claude Code v2.1.355 | 2026-12-22（北京时间） | https://github.com/anthropics/claude-code/releases/tag/v2.1.355 |
+| 开源发布 | OpenClaw v2026.11.34 | 2026-12-22（北京时间） | https://github.com/openclaw/openclaw/releases/tag/v2026.11.34 |
+| 开源发布 | Langfuse v4.102.0 | 2026-12-22（北京时间） | https://github.com/langfuse/langfuse/releases/tag/v4.102.0 |
+| 开源发布 | Langfuse v4.103.0 | 2026-12-22（北京时间） | https://github.com/langfuse/langfuse/releases/tag/v4.103.0 |
+
 ## 2026-12-21
 
 ### 今日总览
