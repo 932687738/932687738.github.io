@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-24 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-24</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-24</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：本轮四个文章热榜共出现 28 条未见 URL，四个收藏热榜本轮均无新增。后端集中在支付系统设计、Redis 连接泄漏导致应用卡死、Java 并发（ConcurrentHashMap、volatile 计数）、FastAPI 线程池内存增长、多篇 MySQL 慢查询与深分页优化，以及 Agent 的 Function Call 原理和 Hono 框架；前端包括前端转后端的学习路径、大厂与小公司的能力差异、中后台权限系统设计、Tiptap 排版编辑器、WebGL 圣诞页面、Vue3 灰色补全、首屏依赖瘦身与 uni-app 接入微信 AI 能力；AI 侧有 AI 漫剧生产平台设计、并行管理编码 Agent 的 Orca、GPT-Ada 解读、Skydive 额度测算与 Skills&#x2F;MCP 推荐；开发工具侧有 SQL 客户端盘点、Android Studio 设备 IP 插件、Windows 五合一桌面工具、SQLite 传输任务队列与 segno 二维码批量生成。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 115；去重后新 URL 28；跳过已见 87；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 后端性能排障：Redis 连接未释放导致应用卡死、每批新建线程池导致推理服务内存持续增长、多篇从执行计划入手优化慢查询与深分页；2) 并发基础：volatile 只保证可见性、延迟写回可让计数器倒退，提醒业务开发补齐并发基础；3) 前端工程治理：权限判断应从角色硬编码改为权限点，首屏体积膨胀多来自全量引入的依赖；4) AI 工程与工具：Function Call 中模型只表达调用意图、程序负责执行，并行编码 Agent 需要隔离的工作区与控制台</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Redis 连接泄漏排查；volatile 计数实验；MySQL 慢查询与深分页优化；中后台权限系统设计；首屏 JS 依赖瘦身；Orca 并行 Agent 控制台</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721965067367170084">支付系统就该这么设计（万能通用），稳的一批！</a></td>
+<td>皮皮林551</td>
+<td>赞4&#x2F;藏9&#x2F;阅238</td>
+<td>从交易核心与支付核心两个大系统出发梳理通用支付系统的组成与交互。交易核心连接业务系统与底层支付，抽象基础交易类型并处理多表聚合与订单关联；支付核心把多种支付类型抽象为充值、提现、退款、转账四种形态，集成多种支付工具并编排支付指令，以支持插件式开发。适合需要了解支付链路整体设计的后端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721965067367170084">https://juejin.cn/post/7721965067367170084</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721580598590963775">同事乱用 Redis 卡爆，我真是醉了…</a></td>
+<td>皮皮林551</td>
+<td>赞3&#x2F;藏2&#x2F;阅254</td>
+<td>记录 sandbox 环境 API 持续一周间歇性卡死、所有接口无响应的排查过程，依次使用 top、jstack、Tomcat 远程 debug 与 arthas 定位。结论指向 Redis 连接使用不当：通过连接工厂直接获取的连接未释放会耗尽连接池，且此类问题往往没有错误日志。作者建议用 execute 回调执行 scan 等命令，或用完后释放连接，避免使用 keys，并合理配置连接池。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721580598590963775">https://juejin.cn/post/7721580598590963775</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721967598472478755">工作十年，面试却栽在 ConcurrentHashMap 上：我们到底沉淀了什么？</a></td>
+<td>潜龙勿用之化骨龙</td>
+<td>赞5&#x2F;藏4&#x2F;阅203</td>
+<td>由一位十年 Java 后端在面试中答不出 ConcurrentHashMap 与 HashMap 区别及线程安全实现切入，讨论长期只做 CRUD 导致基础能力退化的问题。文章随后梳理 JUC 并发工具包的内容，适合想系统回顾 Java 并发基础的后端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721967598472478755">https://juejin.cn/post/7721967598472478755</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597181100066">两个线程各自增 10 万次，为什么 volatile 计数器只数到 89801？</a></td>
+<td>小鱼AICoding</td>
+<td>赞0&#x2F;藏10&#x2F;阅186</td>
+<td>在 JDK 17 单 JVM 实验中，两个线程对共享的 volatile int 各执行 10 万次自增，结果低于 20 万，第四轮甚至只有 89801。文章用五轮数据、字节码和线程交错图说明 volatile 保证可见性但不保证自增原子性，且一次延迟写回可能让计数器倒退，因此结果可能低于单线程的 10 万。附可运行代码。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597181100066">https://juejin.cn/post/7720565597181100066</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720230280657846323">每批新建线程池，我的 FastAPI 内存涨到 3.8 GB</a></td>
+<td>ENCI</td>
+<td>赞1&#x2F;藏4&#x2F;阅221</td>
+<td>无感考勤的 FastAPI 推理服务启动时内存 33.5 MB，运行几天后涨到 3841.5 MB，白天每处理一张照片约增加 0.6 MB。原因不是 CUDA，而是后台每批都新建线程池，在新建的短命线程中执行 PyTorch CUDA 推理时，PyTorch 会为每个新线程保留一份不归还的状态。文章附 60 次推理对照实验与验收标准。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720230280657846323">https://juejin.cn/post/7720230280657846323</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721566370794389523">MySQL 亿级数据慢查询优化：从 23 秒到 0.04 秒的真实实战案例（附 EXPLAIN 深度剖析）</a></td>
+<td>用户7962929504619</td>
+<td>赞2&#x2F;藏3&#x2F;阅195</td>
+<td>以亿级订单表的深分页查询为例，还原一条 23.45 秒的慢查询优化到 0.04 秒的过程。文章结合 EXPLAIN 执行计划分析问题，并总结生产环境中常见的 8 类索引失效场景。适合处理大数据量查询的后端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721566370794389523">https://juejin.cn/post/7721566370794389523</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766126743586">MySQL 慢查询优化实战：从 8000 万行订单表，到索引、深分页与安全上线</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞1&#x2F;藏7&#x2F;阅212</td>
+<td>大促期间订单列表 P99 从 200ms 升到 4s，翻到第 50 页超时。文章强调慢查询不一定是缺索引，函数、隐式转换、回表、深分页、锁和连接池都可能是原因；建议线上雪崩时先限流和降级，再按定位、EXPLAIN、索引设计、Java 配合与上线的顺序排查。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766126743586">https://juejin.cn/post/7720962766126743586</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721611660502302754">你真的了解 Agent 中的 Function Call 吗？</a></td>
+<td>一旅人</td>
+<td>赞1&#x2F;藏2&#x2F;阅204</td>
+<td>以「明天去北京要带伞吗」为例说明：模型训练后产生的天气预报需要借助工具获取。文章解释 Function Calling 中模型如何表达调用意图、由程序执行函数，以及模型如何学会选择工具、为什么还要专门训练在不需要时不调用工具。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721611660502302754">https://juejin.cn/post/7721611660502302754</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182259754">Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？</a></td>
+<td>前端小小栈</td>
+<td>赞0&#x2F;藏1&#x2F;阅178</td>
+<td>介绍基于 Web 标准 API 构建的轻量框架 Hono：零依赖，只依赖 Request、Response、fetch 等标准接口，同一套代码可运行在 Cloudflare Workers、Deno、Bun、Fastly Compute、AWS Lambda 等运行时。文章还提到其对 Agent 优先开发体验的支持。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182259754">https://juejin.cn/post/7721944568182259754</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721748634094125097">MySQL 慢查询实战：一条 8 秒的订单 SQL，如何一步步压到 40ms？</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞1&#x2F;藏2&#x2F;阅154</td>
+<td>以 200 万行订单表翻到第 10001 页耗时 8 秒的可复现场景为例，演示慢 SQL 排查：先读真实执行计划，再处理索引失效、深分页、排序与回表。文章最后讨论 MySQL 9.7 的 Hypergraph Optimizer 是否值得开启。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721748634094125097">https://juejin.cn/post/7721748634094125097</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721590941194567730">一个前端工程师的 Java 后端学习之旅</a></td>
+<td>Lsx_</td>
+<td>赞8&#x2F;藏5&#x2F;阅655</td>
+<td>作者认为要用好 AI 辅助开发，需要懂后端的分层、事务与中间件，才能把需求描述清楚并审查 AI 生成的代码。学习方法是先让 AI 扫描项目并排出学习优先级，再按优先级补齐后端知识。适合计划借助 AI 扩展到后端的前端工程师。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721590941194567730">https://juejin.cn/post/7721590941194567730</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722305708806176806">为什么大厂前端出来，在小公司反而干不下去？</a></td>
+<td>ErpanOmer</td>
+<td>赞9&#x2F;藏7&#x2F;阅598</td>
+<td>通过一位大厂高级前端入职小公司四个月后离职的案例，分析缺乏基建、流程错位以及重视结果而轻视规范带来的冲突。文章认为大厂与小公司需要的能力模型不同，建议先用结果换取信任，再推动规范建设。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722305708806176806">https://juejin.cn/post/7722305708806176806</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721330782039752746">我把项目里的 <code>v-if=&quot;role === &#39;admin&#39;&quot;</code> 全删了：中后台权限系统，别让 AI 给你写成一锅粥</a></td>
+<td>涛涛ing</td>
+<td>赞5&#x2F;藏6&#x2F;阅552</td>
+<td>接手的中后台项目把角色名硬编码在大量组件的条件判断中，不同页面分别使用 role、permissions 等不同判断方式。文章讨论如何把权限判断从角色硬编码改为统一的权限点控制，避免 AI 生成代码时把权限逻辑写散。适合维护中后台权限的前端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721330782039752746">https://juejin.cn/post/7721330782039752746</a></td>
+</tr>
+<tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721932225416773641">我用 Tiptap 做了一款万能排版编辑器</a></td>
+<td>Moment</td>
+<td>赞2&#x2F;藏3&#x2F;阅478</td>
+<td>从论文只改两句话就导致表格、插图分页错乱的经历出发，说明含分页、分栏、跨页表格、公式的文档在局部修改后容易连锁错位。文章介绍基于 Tiptap 构建排版编辑器的思路，面向需要稳定版式的长文档场景。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721932225416773641">https://juejin.cn/post/7721932225416773641</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721920019420299318">分享4 个高颜值 WebGL 3D 圣诞网页（附技术拆解与开源源码）</a></td>
+<td>海拥</td>
+<td>赞4&#x2F;藏4&#x2F;阅354</td>
+<td>整理 4 个浏览器中运行的 WebGL&#x2F;Three.js 圣诞互动页面，包括极光圣诞树、摄像头手势交互、粒子渲染与 3D 贺卡等效果，并附合集页与开源出处。作者从图形学角度拆解实现方式，并记录把一个 17.8 MB 单文件项目瘦身约 95% 的过程。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721920019420299318">https://juejin.cn/post/7721920019420299318</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507374002216">Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳</a></td>
+<td>程序员付杰</td>
+<td>赞2&#x2F;藏4&#x2F;阅394</td>
+<td>在工单输入框中实现 AI 灰色补全：停止输入约 400ms 后请求建议，输入变化时用 AbortController 取消过期请求，结果返回时校验内容是否变化，只在光标位于末尾时显示，按 Tab 采纳。文章还处理中文输入法与灰字对齐，并通过后端代理保护 API Key。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507374002216">https://juejin.cn/post/7719770507374002216</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721681300860518442">我把首屏 JS 从 2.1MB 砍到 380KB：不是换框架，是删依赖</a></td>
+<td>涛涛ing</td>
+<td>赞5&#x2F;藏1&#x2F;阅314</td>
+<td>一个业务代码不到 800 行的营销活动页，main.js 达到 2.1MB（gzip 后 700 多 KB）。Bundle 分析发现全量引入 lodash、moment、antd、图标库、未使用的图表库、重复的 react 和只用于弹窗淡入的动画库，其中不少由 AI 生成代码引入。文章介绍通过删减和按需引入依赖降低首屏体积。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721681300860518442">https://juejin.cn/post/7721681300860518442</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719811287496687625">uni-app 2.x 接入微信 AI 能力尝鲜</a></td>
+<td>vivo互联网技术</td>
+<td>赞2&#x2F;藏2&#x2F;阅399</td>
+<td>介绍 2026 年起微信灰度内测的小程序 AI Agent 能力：用户在微信对话中提问，AI 调用小程序提供的 Skill，直接返回答案或可跳转到对应页面的卡片。文章基于 uni-app 2.x + Vue 2 的接入经验，提供可运行代码与踩坑说明。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719811287496687625">https://juejin.cn/post/7719811287496687625</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720834968252284928">从零设计一个AI漫剧生产平台：96个页面背后的技术思考</a></td>
+<td>雨中飘荡的记忆</td>
+<td>赞7&#x2F;藏6&#x2F;阅699</td>
+<td>作者在制作儿童漫剧时发现，难点不在生成单张图片，而在人物一致性、剧情连贯、分镜、配音同步与剪辑等环节的串联。为此设计了漫剧生产平台 MangaAtlas，规划 20 个业务模块和 96 个页面，并分享产品设计与初步技术方案。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720834968252284928">https://juejin.cn/post/7720834968252284928</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721562177899954185">🔥🔥Orca 已经把“AI 代理”做成了开源控制台</a></td>
+<td>Sailing</td>
+<td>赞5&#x2F;藏3&#x2F;阅559</td>
+<td>文章认为编码 Agent 的单兵能力已够用，瓶颈在并行：同时尝试多种方案、分工修 bug 与写测试、离开电脑后继续运行长任务。手工组合 tmux 与 worktree 脚本在并发较多时容易互相覆盖文件、弄乱 git 状态。Orca 是面向并行管理多个编码 Agent 的开源控制台。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721562177899954185">https://juejin.cn/post/7721562177899954185</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722023331121135656">GPT-Ada 再次论证了大睡理论的合理性</a></td>
+<td>陈大鱼头</td>
+<td>赞3&#x2F;藏0&#x2F;阅542</td>
+<td>介绍 OpenAI 于 12 月 21 日公布的面向工程开发与科学研究的模型 GPT-Ada，提到 70 个 Agent 两天写出一个 JS 引擎、Higgsfield 用 45 小时做出一款游戏等案例。作者以调侃口吻讨论普通用户暂时无法使用该模型。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722023331121135656">https://juejin.cn/post/7722023331121135656</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845983273">Skydive 真有 26 倍那么牛：最快档一周只够用 2.7 小时</a></td>
+<td>ENCI</td>
+<td>赞2&#x2F;藏1&#x2F;阅453</td>
+<td>核对 OpenAI 于 12 月 14 日在 macOS ChatGPT 桌面版推出的 Skydive（语音操控屏幕操作）的宣传倍数与额度。作者指出 26 倍只对应最快档，该档每周约 2.7 小时，并据此测算成本，认为这轮改进主要是延迟而非能力，长流程不宜急于采用。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845983273">https://juejin.cn/post/7719736821845983273</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721960987288944666">2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位</a></td>
+<td>蝎子莱莱爱打怪</td>
+<td>赞1&#x2F;藏6&#x2F;阅526</td>
+<td>汇总 15 个高星 Skills 与 6 个实测 MCP，涉及查询最新文档、浏览器调试、多数据库直连与远程 SSH 运维等。作者强调 Skill 并非越多越好：全局安装几十个技能会增加每轮上下文开销，并可能导致误触发不相关技能。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721960987288944666">https://juejin.cn/post/7721960987288944666</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722066770673221658">7 款值得使用的 SQL 客户端工具：从经典到现代化</a></td>
+<td>大数据技术派</td>
+<td>赞1&#x2F;藏0&#x2F;阅93</td>
+<td>盘点 7 款 SQL 客户端，从 DBeaver、Navicat 等经典工具到界面更现代、SQL 编辑更顺手或带 AI 辅助功能的新工具，帮助按数据库兼容性与使用习惯选择。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722066770673221658">https://juejin.cn/post/7722066770673221658</a></td>
+</tr>
+<tr>
+<td>7</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721911418714914831">AndroidStudio Device IP Labels Plugin</a></td>
+<td>guodongAndroid</td>
+<td>赞0&#x2F;藏0&#x2F;阅96</td>
+<td>Android Studio 升级后，通过 adb connect 连接的多台设备在设备选择器中显示序列号，难以区分。作者借助 AI 编写插件，在设备选择器中显示 ADB TCP&#x2F;IP 设备的完整 IP 与端口，并提供项目地址与下载。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721911418714914831">https://juejin.cn/post/7721911418714914831</a></td>
+</tr>
+<tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722478165332066314">我给 Windows 写了个免费开源五合一工具：剪贴板、截图标注、贴图、录屏，解压即用</a></td>
+<td>阿康zz</td>
+<td>赞0&#x2F;藏0&#x2F;阅59</td>
+<td>介绍 Windows 原生绿色便携工具 PastePlus v0.22.0，不使用 Electron，把剪贴板历史、截图标注、屏幕贴图、本地 OCR 与录屏整合到一个免费开源工具中，解压即用，减少多个托盘小工具带来的内存占用与快捷键冲突。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722478165332066314">https://juejin.cn/post/7722478165332066314</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722053023636013083">用 SQLite 做传输任务队列：崩溃恢复、幂等与并发控制</a></td>
+<td>用户52737002599</td>
+<td>赞0&#x2F;藏0&#x2F;阅37</td>
+<td>手机到电脑的文件传输可能因拔线、锁屏或关机中断，内存状态会随进程丢失。文章用 SQLite 作为本地任务队列，将任务、分片与结果分为三层表结构，讨论崩溃恢复、幂等与并发控制的设计要点。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722053023636013083">https://juejin.cn/post/7722053023636013083</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722015328830586895">用纯 Python 批量生成可印刷的商品售后卡二维码：segno 1.6.6 实测与避坑</a></td>
+<td>用户1197707948073</td>
+<td>赞0&#x2F;藏0&#x2F;阅32</td>
+<td>实测纯 Python 二维码库 segno 1.6.6，用示例数据批量生成二维码并用 zxing-cpp 回验。文章讨论导出位图过小导致印刷发虚、留白被裁导致扫码失败等问题，以及格式选择、Micro QR 与中文参数链接的注意点。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722015328830586895">https://juejin.cn/post/7722015328830586895</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：28</li>
+<li>因 <code>seen_urls</code> 跳过：87（只给数量；不要把已见文再展开成表行）</li>
+<li>同文多标签&#x2F;双榜出现：本轮 28 条新 URL 均只出现在一个标签的文章热榜中，无跨榜重复</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-24（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>支付系统就该这么设计（万能通用），稳的一批！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721965067367170084">https://juejin.cn/post/7721965067367170084</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>同事乱用 Redis 卡爆，我真是醉了…</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721580598590963775">https://juejin.cn/post/7721580598590963775</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>工作十年，面试却栽在 ConcurrentHashMap 上：我们到底沉淀了什么？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721967598472478755">https://juejin.cn/post/7721967598472478755</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>两个线程各自增 10 万次，为什么 volatile 计数器只数到 89801？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597181100066">https://juejin.cn/post/7720565597181100066</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>每批新建线程池，我的 FastAPI 内存涨到 3.8 GB</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720230280657846323">https://juejin.cn/post/7720230280657846323</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>MySQL 亿级数据慢查询优化：从 23 秒到 0.04 秒的真实实战案例（附 EXPLAIN 深度剖析）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721566370794389523">https://juejin.cn/post/7721566370794389523</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>MySQL 慢查询优化实战：从 8000 万行订单表，到索引、深分页与安全上线</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720962766126743586">https://juejin.cn/post/7720962766126743586</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>你真的了解 Agent 中的 Function Call 吗？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721611660502302754">https://juejin.cn/post/7721611660502302754</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>Hono：下一代超轻量多运行时 Web 框架，与传统框架有何不同？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721944568182259754">https://juejin.cn/post/7721944568182259754</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>MySQL 慢查询实战：一条 8 秒的订单 SQL，如何一步步压到 40ms？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721748634094125097">https://juejin.cn/post/7721748634094125097</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>一个前端工程师的 Java 后端学习之旅</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721590941194567730">https://juejin.cn/post/7721590941194567730</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>为什么大厂前端出来，在小公司反而干不下去？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722305708806176806">https://juejin.cn/post/7722305708806176806</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我把项目里的 <code>v-if=&quot;role === &#39;admin&#39;&quot;</code> 全删了：中后台权限系统，别让 AI 给你写成一锅粥</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721330782039752746">https://juejin.cn/post/7721330782039752746</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我用 Tiptap 做了一款万能排版编辑器</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721932225416773641">https://juejin.cn/post/7721932225416773641</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>分享4 个高颜值 WebGL 3D 圣诞网页（附技术拆解与开源源码）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721920019420299318">https://juejin.cn/post/7721920019420299318</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Vue3 实现输入框 AI 灰色补全（Ghost Text）：防抖、AbortController 取消与 Tab 采纳</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719770507374002216">https://juejin.cn/post/7719770507374002216</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>我把首屏 JS 从 2.1MB 砍到 380KB：不是换框架，是删依赖</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721681300860518442">https://juejin.cn/post/7721681300860518442</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>uni-app 2.x 接入微信 AI 能力尝鲜</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719811287496687625">https://juejin.cn/post/7719811287496687625</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>从零设计一个AI漫剧生产平台：96个页面背后的技术思考</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720834968252284928">https://juejin.cn/post/7720834968252284928</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>🔥🔥Orca 已经把“AI 代理”做成了开源控制台</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721562177899954185">https://juejin.cn/post/7721562177899954185</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>GPT-Ada 再次论证了大睡理论的合理性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722023331121135656">https://juejin.cn/post/7722023331121135656</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Skydive 真有 26 倍那么牛：最快档一周只够用 2.7 小时</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7719736821845983273">https://juejin.cn/post/7719736821845983273</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>2026 年 12 月最新 Skill 推荐：15 个高星 Skills + 6 个实测 MCP，编程办公一步到位</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721960987288944666">https://juejin.cn/post/7721960987288944666</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>7 款值得使用的 SQL 客户端工具：从经典到现代化</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722066770673221658">https://juejin.cn/post/7722066770673221658</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>AndroidStudio Device IP Labels Plugin</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721911418714914831">https://juejin.cn/post/7721911418714914831</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>我给 Windows 写了个免费开源五合一工具：剪贴板、截图标注、贴图、录屏，解压即用</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722478165332066314">https://juejin.cn/post/7722478165332066314</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>用 SQLite 做传输任务队列：崩溃恢复、幂等与并发控制</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722053023636013083">https://juejin.cn/post/7722053023636013083</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>用纯 Python 批量生成可印刷的商品售后卡二维码：segno 1.6.6 实测与避坑</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722015328830586895">https://juejin.cn/post/7722015328830586895</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
