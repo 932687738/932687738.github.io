@@ -2,6 +2,105 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-24
+
+### 今日总览
+
+**一句话结论**：12-24（周四）固定来源的新增仍以掘金和阿里云、腾讯云为主，主线集中在检索与知识库质量、Agent 框架分层，以及 Skills 安全：BM25 与向量检索需要混合召回，企业知识库评测容易只覆盖单点事实题；掘金用源码把 LangChain、LangGraph 与 Deep Agents 拆成三层栈；Skills 侧有技能包安全扫描复盘和 skills.sh 的 LeaderboardCoup 投毒事件。阿里云开发者社区发布百炼 Connector、Agent Context 记忆管理，以及 GLM-5.4 权重与许可证解读；腾讯云开发者社区发布混元 Hy4.1 flash，并有 Ollama + LangGraph 本地 Agent 教程。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 检索质量：关键词路与语义路盲区互补，只做向量相似会漏掉内部代号、型号和精确数字；2) 知识库评测：常见自动出题偏单点事实，企业真实提问里全局了解、对比和列举占比更高；3) Agent 分层：LangChain 负责模型与工具接口，LangGraph 负责确定性编排，Deep Agents 负责规划、上下文卸载和子代理；4) Skills 安全：技能说明会被 Agent 当作指令执行，上传包需要扫描提示注入和 hooks，而不只检查 SKILL.md 格式 |
+| 可直接关注 | LangChain / LangGraph / Deep Agents 三层分工；BM25 与向量混合检索；企业知识库 Agentic RAG 的评测边界；技能包安全扫描；Redis SET 报 MISCONF 但 PING 正常的写入故障 |
+| 专项检索结论 | Langfuse：固定来源 12-24 未发现以 Langfuse 为主题的新文。LangChain/LangGraph：掘金《别再三选一了：用真实源码拆解 LangChain、LangGraph 与 Deep Agents》；腾讯云开发者社区《从零上手本地 AI Agent：用 Ollama + LangGraph 跑通结构化输出与第一个工作流》（正文未完整读取，依据概述）；掘金另有 Spring Boot 4.1 + Spring AI 2.0 接入本地 Ollama 的实践。Code Graph：固定来源 12-24 未发现以代码知识图谱为主题的新文。Spring Alibaba AI：固定来源 12-24 未发现 spring-ai-alibaba 新发布或专题文章；Spring AI 相关的是接入 Ollama 的实践，不是 Spring Alibaba AI。Loop Engineering：固定来源 12-24 未发现以 Loop Engineering 为主题的专题新文；远程 MCP 用 cron 定时拉取日报，属于定时触发实践，但未以 loop 范式为主题 |
+| 未发现更新 | 美团技术团队 RSS 最近一篇仍为 12-10；有赞、滴滴、网易、360、百度 FEX/EFE、京东等来源本日未发现可确认的新长文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| LangChain / LangGraph | [别再三选一了：用真实源码拆解 LangChain、LangGraph 与 Deep Agents](https://juejin.cn/post/7722318003694616611) | 2026-12-24 | 掘金 | 说明三者是上下层工程栈：Deep Agents 编译后仍是 LangGraph 图，并按任务类型给出选型 |
+| 混合检索 | [为什么 BM25 和向量检索必须一起上](https://juejin.cn/post/7722370345894395946) | 2026-12-24 | 掘金 | 对比关键词路与语义路的结构性盲区，讨论 RRF 与加权融合 |
+| RAG 检索 | [上了 RAG 还搜不到：问题不在模型，在你只做了第一层](https://juejin.cn/post/7722404483695771690) | 2026-12-24 | 掘金 | 指出把语义相似当成检索会漏掉内部代号、型号和版本号 |
+| 知识库评测 | [企业知识库全开Agentic RAG值不值：多耗3.3倍输入token，FiQA上分数反而略低](https://juejin.cn/post/7722371130856292387) | 2026-12-24 | 掘金 | 说明自动出题偏单点事实，真实专家题和对话题召回更低，并给出自测清单 |
+| 知识库落地 | [企业知识库为什么建不起来？问题往往不在工具，在任务](https://juejin.cn/post/7722430327532175375) | 2026-12-24 | 掘金 | 认为文档是给人看的，需要切成 AI 能用的任务包，否则问答会对不上 |
+| Skills 安全 | [AI 技能包安全扫描的实战复盘](https://juejin.cn/post/7722421172714799113) | 2026-12-24 | 掘金 | 企业内部技能市场上架前，除格式校验外还要检查 SKILL.md 指令注入和插件 hooks |
+| Skills 安全 | [Agent Skills 成了投毒入口：skills.sh 的 LeaderboardCoup 事件，和一份本机排查清单](https://juejin.cn/post/7722500900120772617) | 2026-12-24 | 掘金 | 复盘 12-21 JFrog 披露的 skills.sh 目录攻击，并给出本机排查清单 |
+| Agent Skills | [AI 编程防“修 A 坏 B”实践：用只读子 Agent 与零依赖 Python 脚本设计工程化 Agent Skills（Ainward Skills）](https://juejin.cn/post/7722465315921149987) | 2026-12-24 | 掘金 | 用只读子 Agent 做审查，减少同一会话自审导致的横向回归 |
+| Agent Skills | [vuejs-ai/skills 实测：给 AI 注入 Vue3 最佳实践](https://juejin.cn/post/7722759344156491826) | 2026-12-24 | 掘金 | 实测社区 Vue3 skills 的内容结构和安装过程，包括 GitHub 直连失败后的本地安装 |
+| MCP | [不用开桌面客户端也能用 MCP：用 Python 标准库 + cron 每天把 AI 日报推到手机](https://juejin.cn/post/7722332039303970852) | 2026-12-24 | 掘金 | 远程 MCP 是普通 HTTP 接口，可用标准库和 cron 定时调用，注意响应是 SSE 不能直接当 JSON 解析 |
+| Redis | [Redis 明明 PING 得通，为什么 SET 却报 MISCONF？](https://juejin.cn/post/7722361902844739584) | 2026-12-24 | 掘金 | RDB 无法落盘时 Redis 会禁用修改类命令，但 PING 和读取仍正常 |
+| Spring Boot | [Spring Boot 4.x 启动链路全拆解：从 run() 到 Ready，别再只会背“创建容器”](https://juejin.cn/post/7722383366544818230) | 2026-12-24 | 掘金 | 区分 run() 启动编排与 refresh() 容器刷新，指出 Runner 跑完才算 Ready |
+| Spring AI | [Spring Boot 4.1 + Spring AI 2.0 接入本地 Ollama：从非流式到 SSE 流式](https://juejin.cn/post/7722686769473142799) | 2026-12-24 | 掘金 | 记录 Spring Boot 4.1.4 与 Spring AI 2.0.4 调用本地 Ollama，并从普通接口做到 SSE |
+| 模型开源 | [780GB 的「开源自由」：GLM-5.4 权重放出，先把许可证第 2 条读完](https://developer.aliyun.com/article/1804990) | 2026-12-24 | 阿里云开发者社区 | 解读 Loop Transformer、自托管硬件成本和商用许可中的安全审查红线 |
+| Agent 记忆 | [落库、整理、遗忘、取回，阿里云 Agent Context 每一环都管记忆数据](https://developer.aliyun.com/article/1804827) | 2026-12-24 | 阿里云开发者社区 | 面向 Agent 的上下文数据库，覆盖写入、去重消歧、遗忘与恢复（正文未能完整读取，依据简介） |
+| Agent 连接 | [阿里云百炼 Connector 能干什么？解决 Agent 跨系统授权难题](https://developer.aliyun.com/article/1805195) | 2026-12-24 | 阿里云开发者社区 | 作为 Agent 与企业系统之间的连接与治理层，支持 MCP 等协议、权限管控和调用审计（正文未能完整读取，依据简介） |
+| 安全日报 | [Fnet 云网安 261224](https://developer.aliyun.com/article/1804755) | 2026-12-24 | 阿里云开发者社区 | 汇总 Ivanti ITSM 云环境因共享集成凭据被访问而暂停，以及相关处置建议 |
+| 模型发布 | [腾讯混元发布并开源新一代flash模型Hy4.1 flash](https://cloud.tencent.com/developer/article/2820650) | 2026-12-24 | 腾讯云开发者社区 | 办公、前端编程和电脑操作提升，API 同步上线 TokenHub，价格不变 |
+| LangGraph | [从零上手本地 AI Agent：用 Ollama + LangGraph 跑通结构化输出与第一个工作流](https://cloud.tencent.com/developer/article/2820615) | 2026-12-24 | 腾讯云开发者社区 | 用 Pydantic 固定本地模型输出，再用 LangGraph 搭最小工作流（正文未能完整读取，依据概述） |
+| 工程化 | [推动智能体工程化能力向前，阿里云云原生七项成果入选 InfoQ 年度榜单](https://juejin.cn/post/7722541376538689579) | 2026-12-24 | 掘金（阿里云云原生） | AgentCore、AgentBridge、AI 网关、AgentLoop 实践及 RocketMQ、Higress 入选年度榜单 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 框架 | [别再三选一了：用真实源码拆解 LangChain、LangGraph 与 Deep Agents](https://juejin.cn/post/7722318003694616611) | 三层栈、StateGraph、Checkpointer、子代理隔离 | 在做 Agent 框架选型的工程师 |
+| 检索 | [为什么 BM25 和向量检索必须一起上](https://juejin.cn/post/7722370345894395946) | 混合召回、RRF、加权融合 | 做知识库检索的工程师 |
+| Skills | [AI 技能包安全扫描的实战复盘](https://juejin.cn/post/7722421172714799113) | 技能包格式之外的指令注入与 hooks 检查 | 运营内部技能市场的团队 |
+| Spring AI | [Spring Boot 4.1 + Spring AI 2.0 接入本地 Ollama](https://juejin.cn/post/7722686769473142799) | 本地模型调用、SSE 流式返回 | Java 侧接入本地模型的开发者 |
+
+### 工程实践归纳
+
+**总体判断**：12-24 固定来源的工程文章集中在混合检索、知识库评测、Agent 框架分层和 Skills 安全；Langfuse、Code Graph、Spring Alibaba AI 与 Loop Engineering 未发现固定来源专题新文，LangChain/LangGraph 有源码拆解和本地工作流教程。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 检索 | 向量相似不能覆盖精确词和编号 | 关键词与向量并行召回，再做融合排序 |
+| 知识库 | 自动评测题偏窄，文档结构不适合直接问答 | 用真实问题类型评测，并把文档整理成任务可用的知识 |
+| Agent 分层 | Deep Agents、LangChain、LangGraph 分工不同 | 简单工具调用不必上图编排，长任务才需要规划和上下文卸载 |
+| Skills 安全 | 技能文件会被当作指令执行 | 上架审核要覆盖提示注入和 hooks，审查与编写会话分开 |
+| Redis | PING 正常但写入失败 | MISCONF 指向持久化失败，排查磁盘而不是只看连通性 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [别再三选一了：用真实源码拆解 LangChain、LangGraph 与 Deep Agents](https://juejin.cn/post/7722318003694616611) | 用源码说明三层 Agent 栈如何协作 |
+| 推荐 | [企业知识库全开Agentic RAG值不值](https://juejin.cn/post/7722371130856292387) | 说明评测题型会高估知识库效果 |
+| 推荐 | [Agent Skills 成了投毒入口：skills.sh 的 LeaderboardCoup 事件](https://juejin.cn/post/7722500900120772617) | 给出技能目录投毒的排查思路 |
+| 延伸 | [780GB 的「开源自由」：GLM-5.4 权重放出，先把许可证第 2 条读完](https://developer.aliyun.com/article/1804990) | 同时看架构、部署成本和许可限制 |
+
+### 来源清单
+
+- 检索范围：2026-12-24 00:00:00 到 2026-12-24 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 别再三选一了：用真实源码拆解 LangChain、LangGraph 与 Deep Agents | 2026-12-24 | https://juejin.cn/post/7722318003694616611 |
+| 字节跳动 | 掘金 | 技术文章 | 为什么 BM25 和向量检索必须一起上 | 2026-12-24 | https://juejin.cn/post/7722370345894395946 |
+| 字节跳动 | 掘金 | 技术文章 | 上了 RAG 还搜不到：问题不在模型，在你只做了第一层 | 2026-12-24 | https://juejin.cn/post/7722404483695771690 |
+| 字节跳动 | 掘金 | 技术文章 | 企业知识库全开Agentic RAG值不值 | 2026-12-24 | https://juejin.cn/post/7722371130856292387 |
+| 字节跳动 | 掘金 | 技术文章 | 企业知识库为什么建不起来？问题往往不在工具，在任务 | 2026-12-24 | https://juejin.cn/post/7722430327532175375 |
+| 字节跳动 | 掘金 | 技术文章 | AI 技能包安全扫描的实战复盘 | 2026-12-24 | https://juejin.cn/post/7722421172714799113 |
+| 字节跳动 | 掘金 | 技术文章 | Agent Skills 成了投毒入口：skills.sh 的 LeaderboardCoup 事件 | 2026-12-24 | https://juejin.cn/post/7722500900120772617 |
+| 字节跳动 | 掘金 | 技术文章 | AI 编程防“修 A 坏 B”实践 | 2026-12-24 | https://juejin.cn/post/7722465315921149987 |
+| 字节跳动 | 掘金 | 技术文章 | vuejs-ai/skills 实测：给 AI 注入 Vue3 最佳实践 | 2026-12-24 | https://juejin.cn/post/7722759344156491826 |
+| 字节跳动 | 掘金 | 技术文章 | 不用开桌面客户端也能用 MCP | 2026-12-24 | https://juejin.cn/post/7722332039303970852 |
+| 字节跳动 | 掘金 | 技术文章 | Redis 明明 PING 得通，为什么 SET 却报 MISCONF？ | 2026-12-24 | https://juejin.cn/post/7722361902844739584 |
+| 字节跳动 | 掘金 | 技术文章 | Spring Boot 4.x 启动链路全拆解 | 2026-12-24 | https://juejin.cn/post/7722383366544818230 |
+| 字节跳动 | 掘金 | 技术文章 | Spring Boot 4.1 + Spring AI 2.0 接入本地 Ollama | 2026-12-24 | https://juejin.cn/post/7722686769473142799 |
+| 阿里巴巴 | 掘金（阿里云云原生） | 技术文章 | 推动智能体工程化能力向前，阿里云云原生七项成果入选 InfoQ 年度榜单 | 2026-12-24 | https://juejin.cn/post/7722541376538689579 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 780GB 的「开源自由」：GLM-5.4 权重放出，先把许可证第 2 条读完 | 2026-12-24 | https://developer.aliyun.com/article/1804990 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 落库、整理、遗忘、取回，阿里云 Agent Context 每一环都管记忆数据 | 2026-12-24 | https://developer.aliyun.com/article/1804827 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里云百炼 Connector 能干什么？解决 Agent 跨系统授权难题 | 2026-12-24 | https://developer.aliyun.com/article/1805195 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Fnet 云网安 261224 | 2026-12-24 | https://developer.aliyun.com/article/1804755 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 腾讯混元发布并开源新一代flash模型Hy4.1 flash | 2026-12-24 | https://cloud.tencent.com/developer/article/2820650 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 从零上手本地 AI Agent：用 Ollama + LangGraph 跑通结构化输出与第一个工作流 | 2026-12-24 | https://cloud.tencent.com/developer/article/2820615 |
+
+
 ## 2026-12-23
 
 ### 今日总览

@@ -2,6 +2,81 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-24
+
+### 今日总览
+
+**一句话结论**：12-24（周四）的主线是「编码 Agent 的定时与审批继续产品化，模型侧则把声音生成和办公/电脑操作能力推到付费产品里」——GitHub 为 Copilot for JetBrains 增加 cron 定时自动化、MCP elicitation 与远程会话；Claude Code v2.1.358 改进 Windows Git Bash 中目标未写明的 `rm` 在 auto mode 下的检查；OpenAI 向付费 ChatGPT 与 Codex 开放声音生成；腾讯混元发布并开源 Hy4.1 flash，强化办公、前端编程与电脑操作。工程侧 Langfuse 发布 v4.105.0，OpenClaw 发布 2026.12.21-beta.3；Codex 当日只有 0.181.0 alpha，没有新的稳定版。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 定时与远程 Agent：Copilot for JetBrains 可用 cron 调度自动化，并可从远程连接两端启动会话；2) 审批细节：Claude Code 对 Windows Git Bash 中未写出目标的 `rm` 改为检查，而不是直接询问或拒绝；3) 多模态产品：OpenAI 声音生成面向付费计划，覆盖音效、环境声、器乐与语音，暂不提供 API；4) 国产 Flash：Hy4.1 flash 把 WorkBuddy Harness 引入强化学习，办公文档、前端编程与电脑操作提升，API 价格不变 |
+| 可直接关注 | Copilot for JetBrains 的 cron 自动化与 MCP elicitation；Claude Code v2.1.358 的 Windows auto mode；Langfuse v4.105.0 的 MCP tasks、会话转录评测与 AI Gateway 按轮次归组；OpenClaw beta.3 的 shell 审批与只读请求跨重启保持；Things 的本地与云端 MCP |
+| 专项检索结论 | Claude Code：v2.1.358 于北京时间 12-24 11:55 发布，Windows auto mode 会检查 Git Bash 中目标未写出的 `rm`（例如 `cd out && rm -rf *`）。Codex：北京时间 12-24 仅有 0.181.0-alpha.11 至 alpha.16 等预发布，稳定版仍是 12-23 的 0.180.0；声音生成进入 Codex，但帮助中心说明当前不提供 API。OpenClaw：2026.12.21-beta.3 于北京时间 12-24 17:58 发布，shell 审批绑定实际程序与脚本，只读请求在 Gateway 重启后仍保持只读。Hermes：v1.1.1 的 GitHub 发布时间是北京时间 12-25 04:49，不计入 12-24；当日北京时间下午有 v1.1.0 的 canary。Spring AI：最新 release 仍为 12-18 的 v2.1.1，未发现 12-24 新版本。Spring Alibaba AI：最新 release 仍为 11-29 的 v2.1.0.1。Langfuse：v4.105.0 于北京时间 12-24 18:26 发布。LangChain/LangGraph：langgraph 最新仍为 1.3.6（北京时间 12-23），langchain 最新仍为 langchain-anthropic 1.9.3。Code Graph：colbymchenry/codegraph 最新仍为 11-30 的 v1.6.7，未发现 12-24 可核验更新。Loop Engineering：cobusgreyling/loop-engineering 最新 release 仍为 8 月；GitHub 为 Copilot for JetBrains 增加 cron 触发，属于定时 loop 的产品化。Boris Cherny 称自己约 95% 的工作在 Claude Code 云端 Projects 中完成，The Decoder 于 12-24 报道，原帖为 12-23。skills：掘金当日有 vuejs-ai/skills 实测与 skills.sh 投毒复盘，官方 skills 市场未见 12-24 新发布 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 开发者工具 | [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/) | 2026-12-24 | 官方发布 | 预览版可用 cron 调度自动化并停止运行；支持把 inline chat 转到 Copilot Chat、MCP elicitation、远程会话，以及代理主机排除内部地址 |
+| AI 编程 | [Claude Code v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) | 2026-12-24（北京时间 11:55） | 开源发布 | Windows auto mode 会检查 Git Bash 里目标没有写出来的 `rm`，而不是直接询问或拒绝 |
+| 产品功能 | [Generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | 2026-12-24 | 官方发布 | 付费计划可在网页和桌面端用文本生成并叠加音效、环境声、器乐和语音；不支持歌曲演唱、声音克隆和音频输入，当前不提供 API |
+| 模型发布 | [腾讯混元发布并开源新一代flash模型Hy4.1 flash](https://cloud.tencent.com/developer/article/2820650) | 2026-12-24 | 官方/社区发布 | 办公、前端编程和电脑操作提升，API 价格保持每百万输入 0.5 元、输出 2 元；OSWorld 2.1 任务成功率 74.9%，较上一版提升 6.8 个百分点 |
+| 可观测性 | [Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0) | 2026-12-24（北京时间 18:26） | 开源发布 | MCP 以 tasks 提供批量评测和 topic 快照；新增会话转录评测载荷；AI Gateway 按轮次归组 Claude Code 与 Codex 请求，并避免 Claude Code 重发被 guardrail 拦截的请求 |
+| Agent 工具 | [OpenClaw 2026.12.21-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3) | 2026-12-24（北京时间 17:58） | 开源发布 | shell 审批覆盖独立赋值和算术循环；只读请求跨 Gateway 重启保持只读；捆绑 Codex CLI/ACP 0.180.0；可向支持音频的 Codex 会话发送麦克风录音 |
+| MCP | [Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/) | 2026-12-24 | 技术媒体 | Things 公开测试 MCP：Mac 本地服务器可读写数据，云端服务器可创建和编辑待办但不能读取已有数据 |
+| 政策 | [Sam Altman proposes a new federal agency](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) | 2026-12-23 美西 / 2026-12-24 北京时间（相邻日期/中国时间窗口传播） | 政策标准 | 提议联邦机构只覆盖最强实验室和可能造成灾难性危害的系统，要求共同能力上限，越过上限前须满足 safety case |
+| Loop / 工作方式 | [How Claude Code's creator Boris Cherny changed the way he works](https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/) | 2026-12-24（原帖 12-23，相邻日期） | 技术媒体 | 约 95% 工作在云端 Projects，auto mode 可长时间少监督运行；更大任务和定时维护替代逐步提示 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Copilot 自动化 | [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/) | cron trigger、停止运行、MCP elicitation、No proxy for | 在 JetBrains 里使用 Copilot Agent 的开发者 |
+| 声音生成 | [Generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | 文本生成立体声音频、付费计划、Work 模式、无 API | 要给视频、动画或游戏加声音的使用者 |
+| 可观测性 | [Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0) | MCP tasks、session-transcript eval、按 turn 归组网关请求 | 维护 Agent 追踪和评测的团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-24 的工程增量主要在 IDE 定时自动化、审批检查和可观测性，而不是新的 LangChain/LangGraph 稳定版。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 定时自动化 | Copilot for JetBrains 预览 cron 触发，并可停止正在运行的自动化 | 定时任务要能查看运行详情并主动停止 |
+| 审批 | Claude Code 检查未写出删除目标的命令；OpenClaw 把 shell 审批绑定到实际程序和脚本 | 审批应看到展开后的真实命令，而不是只看表面字符串 |
+| MCP | Things 区分本地可读写与云端只写；Copilot for JetBrains 支持 elicitation | 给 Agent 的工具权限应按读写和交互输入分开设计 |
+| 可观测性 | Langfuse 把 Claude Code/Codex 网关请求按轮次归组，并单独统计 MCP 调用 | 编码 Agent 的追踪应按 turn 聚合，避免把工具调用和模型调用混在一起 |
+| 框架版本 | LangGraph、LangChain、Spring AI、Spring Alibaba AI、Code Graph 当日无新稳定发布 | 不要把前几日版本误记为当日更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Automations cron trigger and more in Copilot for JetBrains](https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/) | 官方列出定时自动化、远程会话和 MCP 交互的具体行为 |
+| 推荐 | [Langfuse v4.105.0](https://github.com/langfuse/langfuse/releases/tag/v4.105.0) | 能看到 MCP tasks、评测和网关归组的当日变更 |
+| 推荐 | [Generating sound in ChatGPT and Codex](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) | 明确可用范围和不支持的能力 |
+| 延伸 | [Sam Altman proposes a new federal agency](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/) | 了解能力上限与 safety case 的政策提议，注意这是提议而非规则 |
+
+### 来源清单
+
+- 检索范围：2026-12-24 00:00:00 到 2026-12-24 23:59:59（Asia/Shanghai）
+- 引用域名：blog.github.com, github.com, help.openai.com, cloud.tencent.com, techcrunch.com, the-decoder.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Automations cron trigger and more in Copilot for JetBrains | 2026-12-24 | https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/ |
+| 开源发布 | Claude Code v2.1.358 | 2026-12-24（北京时间） | https://github.com/anthropics/claude-code/releases/tag/v2.1.358 |
+| 官方发布 | Generating sound in ChatGPT and Codex | 2026-12-24 | https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex |
+| 官方发布 | 腾讯混元发布并开源新一代flash模型Hy4.1 flash | 2026-12-24 | https://cloud.tencent.com/developer/article/2820650 |
+| 开源发布 | Langfuse v4.105.0 | 2026-12-24（北京时间） | https://github.com/langfuse/langfuse/releases/tag/v4.105.0 |
+| 开源发布 | OpenClaw 2026.12.21-beta.3 | 2026-12-24（北京时间） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3 |
+| 技术媒体 | Popular to-do app Things now works with ChatGPT and Claude | 2026-12-24 | https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/ |
+| 政策标准 | Sam Altman proposes a new federal agency | 2026-12-23 至 12-24（相邻日期/中国时间窗口传播） | https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ |
+| 技术媒体 | How Claude Code's creator Boris Cherny changed the way he works with his own tool | 2026-12-24（原帖 12-23，相邻日期） | https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/ |
+
+
 ## 2026-12-23
 
 ### 今日总览

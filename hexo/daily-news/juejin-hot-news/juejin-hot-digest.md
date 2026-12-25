@@ -2,6 +2,119 @@
 
 按 Asia/Shanghai 时区汇总掘金文章热榜与收藏热榜（后端 / 前端 / 人工智能 / 开发工具），按文章链接去重并归纳正文。
 
+## 2026-12-25
+
+### 今日总览
+
+**一句话结论**：本轮四个文章热榜共出现 20 条未见 URL，四个收藏热榜本轮均无新增。后端集中在 WorkBuddy 整理 Obsidian 知识库、超时关单的消息队列与幂等、外链图片本地化的 SSRF 防护、Go/Rust 同构后台，以及 Spring Boot 与 Spring 的区别和 TapNow 视频模型；前端包括数字校园 3D 大屏、WebGPU 从零写 3D 游戏、Flutter 与 Blender 界面、Vue3 依赖注入与插槽、script setup 辅助函数，以及 Next.js 对 AI 爬虫返回空 head 和 `?_rsc=` 抓取风暴；AI 侧有 FDE 岗位解释、用 Rattle 讨论 Agent 代码验收，以及 Codex 如何组装每次请求的上下文；开发工具侧有先让 AI 交方案再改多端代码、Flutter 版本选择，以及 pywinauto 控件级桌面自动化。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 文章热榜 + 收藏热榜 × 后端/前端/人工智能/开发工具 |
+| 榜单规模 | 每槽最多 15 条；列表总条数 112；去重后新 URL 20；跳过已见 92；详情失败 0 |
+| 核心趋势 | 1) 后端可靠性：超时关单不能只靠延迟消息直接改状态，外链下载要防 SSRF 并钉住解析到的 IP；2) 前端可抓取性：浏览器里正常的 Next.js 页面，可能给 AI 爬虫空 head，App Router 的 `?_rsc=` 请求也会吃掉抓取预算；3) Agent 验收：测试通过不等于线上行为一致，跨端改动应先审方案再让模型写代码；4) 上下文与知识整理：Codex 每次请求的输入由指令、工具定义和历史组装，个人笔记库可以用 Agent 补双链和专题目录 |
+| 可直接关注 | 超时关单的幂等与支付竞态；外链图片 SSRF 防护；Next.js 空 head 与 RSC 抓取；Codex 上下文组装；先方案后编码的多端改动 |
+
+### 后端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 3 | [彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库](https://juejin.cn/post/7722320860983820339) | cxuanAI | 赞2/藏2/阅305 | 作者发现 366 篇 Obsidian 笔记里有 365 篇没有被其他笔记引用，孤立率 99.7%。随后让 WorkBuddy 整理这些笔记，生成 10 个专题目录，并把散落在不同月份的文章串起来。文章按 LLM Wiki 的思路演示给旧稿加双链、做表格和白板、微信入库、每周巡检和找选题。适合想把个人笔记从按时间堆放改成可关联知识库的人。 | https://juejin.cn/post/7722320860983820339 |
+| 5 | [订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战](https://juejin.cn/post/7722265167367045183) | Rain的Java大神之路 | 赞2/藏7/阅263 | 超时关单不只是发一条延迟消息。完整流程包括到期触发、可靠投递、只关闭待支付订单、释放库存和优惠券，以及消息丢失、重复、晚到和支付回调撞车时的补偿。文章对比 RabbitMQ、RocketMQ、Kafka 的实现，并强调消费幂等、状态机仲裁和扫表兜底。适合做订单、交易和支付的后端开发者。 | https://juejin.cn/post/7722265167367045183 |
+| 12 | [牛批，TapNow 一下子发俩视频模型，卷麻了啊](https://juejin.cn/post/7721661866740564018) | cxuanAI | 赞2/藏1/阅187 | 文章梳理 12 月视频模型密集发布，指出 Kling 4.5 Preview 与 HappyWan Prime 都把 TapNow 作为首发或联合首发平台。TapNow 随后把两个模型接入 CreativeOS 2.0，并上线 Sota Arena 做维度打分和用例参考，以及围绕可灵的 Animation Studio。偏产品观察，适合关注视频生成工具入口的读者。 | https://juejin.cn/post/7721661866740564018 |
+| 13 | [面试官问我「Spring Boot 和 Spring 有什么区别」，我把天聊死了三次后，终于总结出了满分打法](https://juejin.cn/post/7721587175415119915) | Rain的Java大神之路 | 赞0/藏1/阅237 | 文章认为 Spring 和 Spring Boot 不是新旧版本，而是两层东西。只回答“Boot 简化配置、内置 Tomcat”会被看成背八股。作者按定位、原理、代码和踩坑四层展开，并联系配置写了却不生效的问题。适合准备 Java 面试，或说不清 Boot 底层逻辑的开发者。 | https://juejin.cn/post/7721587175415119915 |
+| 14 | [把外链图片搬回自家服务器：SSRF 防护、IP 钉扎与总截止时间](https://juejin.cn/post/7720915913461776394) | badhope | 赞0/藏1/阅181 | 服务器代下载用户提供的外链图片时，简单的 `requests.get` 可能被用来访问本机、内网或云元数据地址。文章以 Harbor 0.15.1 的 `url_safety.py` 为例，列出攻击面，并说明第一版漏掉了落在 100.64.0.0/10 的阿里云元数据地址。防护包括地址校验、IP 钉扎、内容嗅探和总截止时间。适合做内容导入或图片本地化的后端开发者。 | https://juejin.cn/post/7720915913461776394 |
+| 15 | [同一套架构，两种语言：GoWind 与 RushWind 让 Go/Rust 不必二选一](https://juejin.cn/post/7720835450597179443) | 喵个咪 | 赞0/藏1/阅187 | 换语言的成本主要在契约、分层、鉴权、租户、审计和运维约定，而不只是语法。文章介绍同一套中后台架构的 Go 实现 GoWind Admin 和 Rust 实现 RushWind Admin，契约树与三套前端保持同步，并用差分台架比对双栈行为。适合评估平台是否要同时维护两种语言实现的团队。 | https://juejin.cn/post/7720835450597179443 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 前端
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 3 | [我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏](https://juejin.cn/post/7722404239180300338) | 柳杉 | 赞10/藏10/阅1034 | 以南昌大学共青学院数字校园为例，把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，从资料整理做到三维建模和浏览器交互。图书馆场景把入座率图表、相机定位和室内借书、选座、翻页连在一起。适合做 3D 可视化大屏的前端开发者。 | https://juejin.cn/post/7722404239180300338 |
+| 9 | [WebGPU 从零写 3D 游戏：不用引擎和素材](https://juejin.cn/post/7721580598591111231) | 然燃 | 赞5/藏6/阅415 | 介绍浏览器里的雨夜港口 3D FPS 项目 Cordon，不用 Three.js，也不依赖现成的模型、贴图素材。文章用来观察 WebGPU 在浏览器中的能力上限。适合想直接接触 WebGPU 渲染流程的前端开发者。 | https://juejin.cn/post/7721580598591111231 |
+| 10 | [Flutter：忘掉 Material Design，考虑下Blender 。](https://juejin.cn/post/7721175831317921843) | JarvanMo | 赞3/藏1/阅349 | 从 Blender 的界面出发，讨论它为什么不像常见的 Material Design 应用，以及这种专业工具界面的组织方式。文章把 Blender 当作 Flutter 界面设计的对照，而不是只复用 Material 组件。适合关注跨端界面风格的 Flutter 开发者。 | https://juejin.cn/post/7721175831317921843 |
+| 11 | [第十一节: vue3 依赖注入一篇讲透：provide、inject 和 hasInjectionContext 怎么用](https://juejin.cn/post/7720470660510892066) | 程序员付杰 | 赞3/藏3/阅308 | 讲解 Vue 3 用 provide/inject 避免 props 逐级透传，并补充 hasInjectionContext、InjectionKey 和应用级 app.provide。示例基于 Vue 3.5。适合组件层级较深、需要跨层传配置的 Vue 开发者。 | https://juejin.cn/post/7720470660510892066 |
+| 12 | [Next.js 总被 AI 抓出空 head？一行配置就能修好](https://juejin.cn/post/7720166575726559286) | 科马斯全球增长 | 赞1/藏0/阅287 | 浏览器里标题、描述和 canonical 都在，但用 GPTBot、OAI-SearchBot、PerplexityBot 等 UA 抓取时，`<head>` 可能几乎是空的。问题出现在 Next.js 15.2 及 16。文章给出用 curl 核对爬虫响应的方法，并说明一行配置可以修复。适合做 SEO 或希望被 AI 搜索收录的 Next.js 站点。 | https://juejin.cn/post/7720166575726559286 |
+| 13 | [既然有组件了，尤雨溪为什么还要设计插槽？](https://juejin.cn/post/7722404239179726898) | Mh | 赞2/藏3/阅303 | 用采购订单列表对比只用组件和改用插槽的写法，说明插槽让父级决定局部内容，而不必把所有单元格显示逻辑写死在表格组件里。文章还讨论插槽解决的问题和实现方式。适合想理解 Vue 插槽设计动机的前端开发者。 | https://juejin.cn/post/7722404239179726898 |
+| 14 | [第十二节: script setup 里的五个小帮手：useAttrs、useSlots、useModel、useTemplateRef、useId](https://juejin.cn/post/7721249845851619363) | 程序员付杰 | 赞3/藏2/阅271 | script setup 没有 setup 的 context 参数，因此用这五个函数获取透传属性、插槽、双向绑定、模板引用和稳定 id。useModel 需要 Vue 3.4+，useTemplateRef 和 useId 需要 3.5+。适合封装组件的 Vue 开发者。 | https://juejin.cn/post/7721249845851619363 |
+| 15 | [Next.js ?_rsc= 抓取风暴复盘：85% 的抓取预算去哪了](https://juejin.cn/post/7720160295809679369) | Leilongmei | 赞1/藏2/阅296 | 一个 Next.js 15 App Router、全量 SSG、6 语种站点上线后，Search Console 显示单日 Googlebot 发起 7601 次 `?_rsc=` 请求，占当日抓取量 85%，而有效 URL 只有 426 个。这些 RSC 请求不会被索引，却消耗新站抓取配额。适合使用 App Router 做 SEO 站的开发者。 | https://juejin.cn/post/7720160295809679369 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 人工智能
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 13 | [这一年我们听到了好多陌生词汇，那 FDE 又又又是什么？](https://juejin.cn/post/7721249845852569635) | 白小纯2025 | 赞5/藏5/阅558 | 解释 FDE（Forward Deployed Engineer）这个岗位缩写，并把它放在过去一年 LLM、RAG、Agent、MCP、Skills、Context Engineering 等新词之后。文章讨论这个角色和普通开发岗位的差别。适合想了解 AI 落地岗位变化的读者。 | https://juejin.cn/post/7721249845852569635 |
+| 14 | [人类不再逐行看代码，拿什么验收：从 Rattle 看黑灯软件工厂的信任基线](https://juejin.cn/post/7721232857575161892) | Cosolar | 赞3/藏1/阅569 | 文章引用 Anthropic 将 Messages API 从 Python 迁到 Rust 的例子：测试通过约 98%，但线上真实请求只有约四分之一得到相同结果。由此讨论代码主要由 Agent 编写、人不再逐行阅读时，验收应建立在什么证据上，并结合 12 月 17 日开源的 Rattle。适合负责 AI 编码交付和发布判断的工程师。 | https://juejin.cn/post/7721232857575161892 |
+| 15 | [拆解桌面Agent三：Codex 如何组装模型每次看到的上下文](https://juejin.cn/post/7720810996856766491) | 三雒 | 赞3/藏2/阅525 | 延续 Agent Loop 的拆解，说明每次请求前 Codex 如何把基础指令、工具定义和历史输入组装成模型这一步能看到的全部内容，以及这些输入如何随任务更新、装不下时如何压缩。适合想理解编码 Agent 上下文构造的开发者。 | https://juejin.cn/post/7720810996856766491 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 开发工具
+
+#### 文章热榜
+
+| 排名 | 标题 | 作者 | 热度/互动 | 内容摘要 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 2 | [AI 要改四端 20 多个文件，我先不让它写代码](https://juejin.cn/post/7722428624025042979) | 麦客奥德彪 | 赞2/藏0/阅105 | 跨 Android、iOS、Flutter、React Native 改功能时，如果直接让 AI 写完再看，开发者很难判断存储方式和是否破坏原有页面。作者改为先让模型阅读现有架构并提交方案，确认后再改代码，并用开源工具 kdev 演示。适合用编码 Agent 做多端改动的开发者。 | https://juejin.cn/post/7722428624025042979 |
+| 5 | [Flutter版本选择指南：生产首选3.47.9，CocoaPods只读后该收口了 | 2026年12月](https://juejin.cn/post/7722698530830549030) | 程序员老刘 | 赞0/藏0/阅87 | 作者认为生产环境首选已稳定 55 天的 Flutter 3.47.9，而 3.50 在 12 月连续发布多个补丁。CocoaPods trunk 已在 2026 年 12 月 2 日转为只读，依赖迁移需要收口。适合维护 Flutter iOS 依赖和版本升级的团队。 | https://juejin.cn/post/7722698530830549030 |
+| 6 | [Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！](https://juejin.cn/post/7722361902844329984) | 狂师 | 赞0/藏1/阅89 | 对比坐标级自动化和控件级自动化：前者依赖界面位置，后者按控件名操作。pywinauto 通过 Win32 API 和 UI Automation 识别并操作 Windows 控件，界面移动后仍可定位。适合做 Windows 桌面自动化测试的开发者。 | https://juejin.cn/post/7722361902844329984 |
+
+#### 收藏热榜
+
+本槽无新增。
+
+### 跨榜重复与去重说明
+
+- 本轮新摘要 URL 数：20
+- 因 `seen_urls` 跳过：92（只给数量；不要把已见文再展开成表行）
+- 同文多标签/双榜出现：本轮 20 条新 URL 均只出现在一个标签的文章热榜，没有跨榜重复
+
+### 来源清单
+
+- 快照日：2026-12-25（Asia/Shanghai）
+- 页面：https://juejin.cn/hot/articles 、 https://juejin.cn/hot/collected-articles
+- 抓取：`tools/juejin_hot_fetch.py` → `_staging_latest.json`
+
+| 标签 | 榜单 | 标题 | 链接 |
+| --- | --- | --- | --- |
+| 后端 | 文章热榜 | 彻底成功！我用 WorkBuddy + Obsidian 搭了一套个人专属知识库 | https://juejin.cn/post/7722320860983820339 |
+| 后端 | 文章热榜 | 订单 30 分钟未支付自动关闭：RabbitMQ、RocketMQ、Kafka 三套方案与幂等实战 | https://juejin.cn/post/7722265167367045183 |
+| 后端 | 文章热榜 | 牛批，TapNow 一下子发俩视频模型，卷麻了啊 | https://juejin.cn/post/7721661866740564018 |
+| 后端 | 文章热榜 | 面试官问我「Spring Boot 和 Spring 有什么区别」 | https://juejin.cn/post/7721587175415119915 |
+| 后端 | 文章热榜 | 把外链图片搬回自家服务器：SSRF 防护、IP 钉扎与总截止时间 | https://juejin.cn/post/7720915913461776394 |
+| 后端 | 文章热榜 | 同一套架构，两种语言：GoWind 与 RushWind 让 Go/Rust 不必二选一 | https://juejin.cn/post/7720835450597179443 |
+| 前端 | 文章热榜 | 我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏 | https://juejin.cn/post/7722404239180300338 |
+| 前端 | 文章热榜 | WebGPU 从零写 3D 游戏：不用引擎和素材 | https://juejin.cn/post/7721580598591111231 |
+| 前端 | 文章热榜 | Flutter：忘掉 Material Design，考虑下Blender 。 | https://juejin.cn/post/7721175831317921843 |
+| 前端 | 文章热榜 | 第十一节: vue3 依赖注入一篇讲透 | https://juejin.cn/post/7720470660510892066 |
+| 前端 | 文章热榜 | Next.js 总被 AI 抓出空 head？一行配置就能修好 | https://juejin.cn/post/7720166575726559286 |
+| 前端 | 文章热榜 | 既然有组件了，尤雨溪为什么还要设计插槽？ | https://juejin.cn/post/7722404239179726898 |
+| 前端 | 文章热榜 | 第十二节: script setup 里的五个小帮手 | https://juejin.cn/post/7721249845851619363 |
+| 前端 | 文章热榜 | Next.js ?_rsc= 抓取风暴复盘：85% 的抓取预算去哪了 | https://juejin.cn/post/7720160295809679369 |
+| 人工智能 | 文章热榜 | 这一年我们听到了好多陌生词汇，那 FDE 又又又是什么？ | https://juejin.cn/post/7721249845852569635 |
+| 人工智能 | 文章热榜 | 人类不再逐行看代码，拿什么验收：从 Rattle 看黑灯软件工厂的信任基线 | https://juejin.cn/post/7721232857575161892 |
+| 人工智能 | 文章热榜 | 拆解桌面Agent三：Codex 如何组装模型每次看到的上下文 | https://juejin.cn/post/7720810996856766491 |
+| 开发工具 | 文章热榜 | AI 要改四端 20 多个文件，我先不让它写代码 | https://juejin.cn/post/7722428624025042979 |
+| 开发工具 | 文章热榜 | Flutter版本选择指南：生产首选3.47.9，CocoaPods只读后该收口了 | https://juejin.cn/post/7722698530830549030 |
+| 开发工具 | 文章热榜 | Windows 桌面自动化怎么做？pywinauto 控件级操作从装到跑通一篇讲完！ | https://juejin.cn/post/7722361902844329984 |
+
+
 ## 2026-12-24
 
 ### 今日总览
