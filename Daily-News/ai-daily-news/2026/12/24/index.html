@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-24 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-24</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-24</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-24（周四）的主线是「编码 Agent 的定时与审批继续产品化，模型侧则把声音生成和办公&#x2F;电脑操作能力推到付费产品里」——GitHub 为 Copilot for JetBrains 增加 cron 定时自动化、MCP elicitation 与远程会话；Claude Code v2.1.358 改进 Windows Git Bash 中目标未写明的 <code>rm</code> 在 auto mode 下的检查；OpenAI 向付费 ChatGPT 与 Codex 开放声音生成；腾讯混元发布并开源 Hy4.1 flash，强化办公、前端编程与电脑操作。工程侧 Langfuse 发布 v4.105.0，OpenClaw 发布 2026.12.21-beta.3；Codex 当日只有 0.181.0 alpha，没有新的稳定版。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 定时与远程 Agent：Copilot for JetBrains 可用 cron 调度自动化，并可从远程连接两端启动会话；2) 审批细节：Claude Code 对 Windows Git Bash 中未写出目标的 <code>rm</code> 改为检查，而不是直接询问或拒绝；3) 多模态产品：OpenAI 声音生成面向付费计划，覆盖音效、环境声、器乐与语音，暂不提供 API；4) 国产 Flash：Hy4.1 flash 把 WorkBuddy Harness 引入强化学习，办公文档、前端编程与电脑操作提升，API 价格不变</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Copilot for JetBrains 的 cron 自动化与 MCP elicitation；Claude Code v2.1.358 的 Windows auto mode；Langfuse v4.105.0 的 MCP tasks、会话转录评测与 AI Gateway 按轮次归组；OpenClaw beta.3 的 shell 审批与只读请求跨重启保持；Things 的本地与云端 MCP</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：v2.1.358 于北京时间 12-24 11:55 发布，Windows auto mode 会检查 Git Bash 中目标未写出的 <code>rm</code>（例如 <code>cd out &amp;&amp; rm -rf *</code>）。Codex：北京时间 12-24 仅有 0.181.0-alpha.11 至 alpha.16 等预发布，稳定版仍是 12-23 的 0.180.0；声音生成进入 Codex，但帮助中心说明当前不提供 API。OpenClaw：2026.12.21-beta.3 于北京时间 12-24 17:58 发布，shell 审批绑定实际程序与脚本，只读请求在 Gateway 重启后仍保持只读。Hermes：v1.1.1 的 GitHub 发布时间是北京时间 12-25 04:49，不计入 12-24；当日北京时间下午有 v1.1.0 的 canary。Spring AI：最新 release 仍为 12-18 的 v2.1.1，未发现 12-24 新版本。Spring Alibaba AI：最新 release 仍为 11-29 的 v2.1.0.1。Langfuse：v4.105.0 于北京时间 12-24 18:26 发布。LangChain&#x2F;LangGraph：langgraph 最新仍为 1.3.6（北京时间 12-23），langchain 最新仍为 langchain-anthropic 1.9.3。Code Graph：colbymchenry&#x2F;codegraph 最新仍为 11-30 的 v1.6.7，未发现 12-24 可核验更新。Loop Engineering：cobusgreyling&#x2F;loop-engineering 最新 release 仍为 8 月；GitHub 为 Copilot for JetBrains 增加 cron 触发，属于定时 loop 的产品化。Boris Cherny 称自己约 95% 的工作在 Claude Code 云端 Projects 中完成，The Decoder 于 12-24 报道，原帖为 12-23。skills：掘金当日有 vuejs-ai&#x2F;skills 实测与 skills.sh 投毒复盘，官方 skills 市场未见 12-24 新发布</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开发者工具</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">Automations cron trigger and more in Copilot for JetBrains</a></td>
+<td>2026-12-24</td>
+<td>官方发布</td>
+<td>预览版可用 cron 调度自动化并停止运行；支持把 inline chat 转到 Copilot Chat、MCP elicitation、远程会话，以及代理主机排除内部地址</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358">Claude Code v2.1.358</a></td>
+<td>2026-12-24（北京时间 11:55）</td>
+<td>开源发布</td>
+<td>Windows auto mode 会检查 Git Bash 里目标没有写出来的 <code>rm</code>，而不是直接询问或拒绝</td>
+</tr>
+<tr>
+<td>产品功能</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">Generating sound in ChatGPT and Codex</a></td>
+<td>2026-12-24</td>
+<td>官方发布</td>
+<td>付费计划可在网页和桌面端用文本生成并叠加音效、环境声、器乐和语音；不支持歌曲演唱、声音克隆和音频输入，当前不提供 API</td>
+</tr>
+<tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2820650">腾讯混元发布并开源新一代flash模型Hy4.1 flash</a></td>
+<td>2026-12-24</td>
+<td>官方&#x2F;社区发布</td>
+<td>办公、前端编程和电脑操作提升，API 价格保持每百万输入 0.5 元、输出 2 元；OSWorld 2.1 任务成功率 74.9%，较上一版提升 6.8 个百分点</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.105.0">Langfuse v4.105.0</a></td>
+<td>2026-12-24（北京时间 18:26）</td>
+<td>开源发布</td>
+<td>MCP 以 tasks 提供批量评测和 topic 快照；新增会话转录评测载荷；AI Gateway 按轮次归组 Claude Code 与 Codex 请求，并避免 Claude Code 重发被 guardrail 拦截的请求</td>
+</tr>
+<tr>
+<td>Agent 工具</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3">OpenClaw 2026.12.21-beta.3</a></td>
+<td>2026-12-24（北京时间 17:58）</td>
+<td>开源发布</td>
+<td>shell 审批覆盖独立赋值和算术循环；只读请求跨 Gateway 重启保持只读；捆绑 Codex CLI&#x2F;ACP 0.180.0；可向支持音频的 Codex 会话发送麦克风录音</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">Popular to-do app Things now works with ChatGPT and Claude</a></td>
+<td>2026-12-24</td>
+<td>技术媒体</td>
+<td>Things 公开测试 MCP：Mac 本地服务器可读写数据，云端服务器可创建和编辑待办但不能读取已有数据</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman proposes a new federal agency</a></td>
+<td>2026-12-23 美西 &#x2F; 2026-12-24 北京时间（相邻日期&#x2F;中国时间窗口传播）</td>
+<td>政策标准</td>
+<td>提议联邦机构只覆盖最强实验室和可能造成灾难性危害的系统，要求共同能力上限，越过上限前须满足 safety case</td>
+</tr>
+<tr>
+<td>Loop &#x2F; 工作方式</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/">How Claude Code’s creator Boris Cherny changed the way he works</a></td>
+<td>2026-12-24（原帖 12-23，相邻日期）</td>
+<td>技术媒体</td>
+<td>约 95% 工作在云端 Projects，auto mode 可长时间少监督运行；更大任务和定时维护替代逐步提示</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Copilot 自动化</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">Automations cron trigger and more in Copilot for JetBrains</a></td>
+<td>cron trigger、停止运行、MCP elicitation、No proxy for</td>
+<td>在 JetBrains 里使用 Copilot Agent 的开发者</td>
+</tr>
+<tr>
+<td>声音生成</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">Generating sound in ChatGPT and Codex</a></td>
+<td>文本生成立体声音频、付费计划、Work 模式、无 API</td>
+<td>要给视频、动画或游戏加声音的使用者</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.105.0">Langfuse v4.105.0</a></td>
+<td>MCP tasks、session-transcript eval、按 turn 归组网关请求</td>
+<td>维护 Agent 追踪和评测的团队</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：12-24 的工程增量主要在 IDE 定时自动化、审批检查和可观测性，而不是新的 LangChain&#x2F;LangGraph 稳定版。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定时自动化</td>
+<td>Copilot for JetBrains 预览 cron 触发，并可停止正在运行的自动化</td>
+<td>定时任务要能查看运行详情并主动停止</td>
+</tr>
+<tr>
+<td>审批</td>
+<td>Claude Code 检查未写出删除目标的命令；OpenClaw 把 shell 审批绑定到实际程序和脚本</td>
+<td>审批应看到展开后的真实命令，而不是只看表面字符串</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>Things 区分本地可读写与云端只写；Copilot for JetBrains 支持 elicitation</td>
+<td>给 Agent 的工具权限应按读写和交互输入分开设计</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td>Langfuse 把 Claude Code&#x2F;Codex 网关请求按轮次归组，并单独统计 MCP 调用</td>
+<td>编码 Agent 的追踪应按 turn 聚合，避免把工具调用和模型调用混在一起</td>
+</tr>
+<tr>
+<td>框架版本</td>
+<td>LangGraph、LangChain、Spring AI、Spring Alibaba AI、Code Graph 当日无新稳定发布</td>
+<td>不要把前几日版本误记为当日更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">Automations cron trigger and more in Copilot for JetBrains</a></td>
+<td>官方列出定时自动化、远程会话和 MCP 交互的具体行为</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.105.0">Langfuse v4.105.0</a></td>
+<td>能看到 MCP tasks、评测和网关归组的当日变更</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">Generating sound in ChatGPT and Codex</a></td>
+<td>明确可用范围和不支持的能力</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">Sam Altman proposes a new federal agency</a></td>
+<td>了解能力上限与 safety case 的政策提议，注意这是提议而非规则</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-24 00:00:00 到 2026-12-24 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：blog.github.com, github.com, help.openai.com, cloud.tencent.com, techcrunch.com, the-decoder.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Automations cron trigger and more in Copilot for JetBrains</td>
+<td>2026-12-24</td>
+<td><a target="_blank" rel="noopener" href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Claude Code v2.1.358</td>
+<td>2026-12-24（北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.358">https://github.com/anthropics/claude-code/releases/tag/v2.1.358</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Generating sound in ChatGPT and Codex</td>
+<td>2026-12-24</td>
+<td><a target="_blank" rel="noopener" href="https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex">https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>腾讯混元发布并开源新一代flash模型Hy4.1 flash</td>
+<td>2026-12-24</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2820650">https://cloud.tencent.com/developer/article/2820650</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.105.0</td>
+<td>2026-12-24（北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.105.0">https://github.com/langfuse/langfuse/releases/tag/v4.105.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw 2026.12.21-beta.3</td>
+<td>2026-12-24（北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3">https://github.com/openclaw/openclaw/releases/tag/v2026.12.21-beta.3</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Popular to-do app Things now works with ChatGPT and Claude</td>
+<td>2026-12-24</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>Sam Altman proposes a new federal agency</td>
+<td>2026-12-23 至 12-24（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>How Claude Code’s creator Boris Cherny changed the way he works with his own tool</td>
+<td>2026-12-24（原帖 12-23，相邻日期）</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/">https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
