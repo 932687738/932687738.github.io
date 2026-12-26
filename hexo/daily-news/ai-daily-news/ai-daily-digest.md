@@ -2,6 +2,76 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-25
+
+### 今日总览
+
+**一句话结论**：12-25（周五，圣诞）的主线是「模型路线与开源权重继续推进，安全与治理争议同步升温」——马斯克称 xAI 的 Grok 4.8 改用 1.8T 参数循环模型，并将在圣诞后至少放出 beta；蚂蚁 inclusionAI 以 MIT 协议开源 560B 总参 / 25B 激活的 Ling-3.3-flash；阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜。工程侧 Hermes Agent v1.1.1 于北京时间 12-25 04:49 发布，修复移动端对接 v1.1.0 网关的登录问题；Codex 当日只有 0.181.0 alpha 预发布。论文侧 RSIBench 在北京时间 12-25 02:59 提交，检验 Agent 能否改进自身 harness 并泛化到留出任务。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 循环架构：Musk 称 1.8T 循环模型在内部测试中明显优于 1.7T 非循环模型，3.6T 循环模型已开始训练，约 20 天完成；该说法未经独立验证；2) 国产开源 Flash：Ling-3.3-flash 支持文本、图像、视频与 1M 上下文，官方称 Artificial Analysis Intelligence Index v5.1.1 得分 41，较 Ling-3.2-flash 的 30 提升 11 分；3) 隐私裁决：荷兰法院认定 Meta 眼镜违反 GDPR，自 2027-01-18 起每天可处 10 万欧元罚款，上限 1000 万欧元；4) 自改进评测：RSIBench 强调 harness 改进必须在留出任务上评估，GPT-5.5 在 Science 训练任务上提升，但留出任务下降 8.33 个百分点 |
+| 可直接关注 | Hermes Agent v1.1.1 的移动端登录修复；RSIBench 的留出集评估方法；Ling-3.3-flash 的部署门槛（8×H200/B200 或 4×GB300）；荷兰法院对录音用于 AI 训练的限制 |
+| 专项检索结论 | Claude Code：最新 release 仍为 v2.1.358（北京时间 12-24 11:55），未发现 12-25 新版本。Codex：北京时间 12-25 仅有 0.181.0-alpha.17 至 alpha.22 预发布，release 说明只有版本标题；稳定版仍是 12-23 的 0.180.0。OpenClaw：v2026.12.24-beta.1（北京时间 12-26 03:32）与稳定版 v2026.12.21（北京时间 12-26 07:17）都落在 12-26，不计入 12-25。Hermes：v1.1.1 于北京时间 12-25 04:49 发布；同日 15:36 另有 v1.1.1 canary。Spring AI：最新 release 仍为 12-18 的 v2.1.1。Spring Alibaba AI：最新 release 仍为 11-29 的 v2.1.0.1。Langfuse：最新 release 仍为 12-24 的 v4.105.0，changelog 最近条目为约 3 天前的 MCP guardrails。LangChain/LangGraph：博客最新为 12-23 的文章；langgraph 最新仍为 1.3.6，langchain 最新仍为 langchain-anthropic 1.9.3。Code Graph：colbymchenry/codegraph 最新仍为 11-30 的 v1.6.7，codegraph-ai/codegraph 最新仍为 10-06 的 v0.21.0。Loop Engineering：cobusgreyling/loop-engineering 最新 release 仍为 7 月；RSIBench 把「Agent 反复修订自身 harness」作为递归自我改进的一种 loop，属于相邻的 harness/loop 研究。skills：未发现官方 skills 市场 12-25 新发布；掘金当日有 Cinetic 技能实测与 Skills 对比文章 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型路线 | [Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas](https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms) | 2026-12-25 | 技术媒体（转述 Musk 帖文） | Grok 4.8 改用 1.8T 循环模型并进入 RL；3.6T 循环模型开始训练。未公布基准、模型卡、价格或确切日期 |
+| 模型发布 | [Ant Group's inclusionAI open-sources Ling-3.3-flash under MIT](https://news.littlewolflabs.com/posts/2026-12-25-inclusionai-ling-3-3-flash-open-weights) | 2026-12-25（中文报道 21:58；英文报道为太平洋时间 12-25 12:20，即北京时间 12-26 04:20） | 开源发布 | 560B 总参、25B 激活、1M 上下文，原生多模态；权重在 Hugging Face 与 ModelScope，API 称即将推出 |
+| 模型卡 | [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) | 2026-12-25 | 官方模型卡 | hybrid-linear MoE，72 层，512 路由专家选 8 加 1 共享专家；给出相对 Ling-3.2-flash 的多项提升 |
+| Agent 工具 | [Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) | 2026-12-25（北京时间 04:49） | 开源发布 | 修复已发布移动端对接 v1.1.0 网关的登录：Android 登录失败，iOS 在首个 access token 过期后卡住；升级网关即可，无需更新 App |
+| 政策 | [Dutch court orders Meta to stop selling its AI smart glasses immediately](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/) | 2026-12-25（首批报道 12-24，相邻日期/中国时间窗口传播） | 政策标准 | 禁止在荷兰销售，并禁止处理荷兰居民录音或将其用于 AI 训练；法院认为仅去除人脸像素不足以匿名化 |
+| 论文 | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | 2026-12-25（北京时间 02:59；arXiv 标注 12-24） | 论文原文 | 固定模型权重，让 Agent 根据任务轨迹修订 Pi harness；7 个模型、100 个任务，用留出集上的 RSI lift 衡量 |
+| 行业 | [ByteDance's former AI chief Wu Yonghui has left the company, now in the US: source](https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source) | 2026-12-25 | 技术媒体 | 前字节 AI 负责人已离职并在美国，属于人事变动，技术增量有限 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 开源模型部署 | [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) | SGLang/vLLM 部署、投机解码草稿模型、1M 上下文的显存要求 | 评估自托管多模态 MoE 的团队 |
+| Agent 版本修复 | [Hermes Agent v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) | 登录 id 改由响应头返回；经代理改写 User-Agent 的网关间连接可能需要重新登录 | 运行 Hermes 网关和移动端的使用者 |
+| 自改进评测 | [RSIBench](https://arxiv.org/abs/2612.41450) | 训练任务上接受 harness 修订，最终在留出任务上计算 RSI lift | 研究 Agent harness 与自我改进的工程师 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-25 的工程增量主要是 Hermes 的兼容性修复和 RSIBench 对 harness 自我改进的留出集评估；LangChain、LangGraph、Langfuse、Spring AI 与 Code Graph 当日没有新的稳定发布。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 兼容性 | Hermes v1.1.1 把 v1.1.0 新增的登录 id 从响应体移到响应头，恢复移动端登录 | 协议字段位置变化也会破坏旧客户端，发布前要覆盖移动端与网关的组合 |
+| Harness 自改进 | RSIBench 显示不同模型的 harness 改进差异很大，训练任务上的提升不一定能泛化 | 评估 Agent 自我修改时，应保留留出任务，避免只看训练任务分数 |
+| 预发布 | Codex 当日连续发布 0.181.0-alpha.17 至 alpha.22，但没有变更说明 | 预发布没有说明时，不要推断具体功能变化 |
+| 框架版本 | LangChain、LangGraph、Langfuse、Spring AI、Spring Alibaba AI、Code Graph 当日无新稳定发布 | 不要把前几日版本误记为当日更新 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://arxiv.org/abs/2612.41450) | 给出可复用的 harness 自我改进评估设计，并说明训练提升与留出表现可能相反 |
+| 推荐 | [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) | 官方模型卡列出架构、评测口径和部署要求；部分分数为厂商自报 |
+| 推荐 | [Dutch court orders Meta to stop selling its AI smart glasses immediately](https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/) | 了解可穿戴设备录音、指示灯与 GDPR 合法性基础的裁决要点 |
+| 延伸 | [Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas](https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms) | 了解循环模型路线的公开表态，注意缺少独立基准 |
+
+### 来源清单
+
+- 检索范围：2026-12-25 00:00:00 到 2026-12-25 23:59:59（Asia/Shanghai）
+- 引用域名：economictimes.indiatimes.com, news.littlewolflabs.com, huggingface.co, github.com, the-decoder.com, arxiv.org, scmp.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 技术媒体 | Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas | 2026-12-25 | https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms |
+| 技术媒体 | Ant Group's inclusionAI open-sources Ling-3.3-flash under MIT | 2026-12-25 | https://news.littlewolflabs.com/posts/2026-12-25-inclusionai-ling-3-3-flash-open-weights |
+| 官方发布 | inclusionAI/Ling-3.3-flash | 2026-12-25 | https://huggingface.co/inclusionAI/Ling-3.3-flash |
+| 开源发布 | Hermes Agent v1.1.1 | 2026-12-25（北京时间） | https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1 |
+| 政策标准 | Dutch court orders Meta to stop selling its AI smart glasses immediately | 2026-12-25（首批报道 12-24，相邻日期/中国时间窗口传播） | https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/ |
+| 论文原文 | RSIBench: Can AI Agents Improve Their Own Harnesses? | 2026-12-25（北京时间） | https://arxiv.org/abs/2612.41450 |
+| 技术媒体 | ByteDance's former AI chief Wu Yonghui has left the company, now in the US: source | 2026-12-25 | https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source |
+
+
 ## 2026-12-24
 
 ### 今日总览
