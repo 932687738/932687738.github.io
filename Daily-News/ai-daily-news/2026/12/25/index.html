@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-25 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-25</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-25</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-25（周五，圣诞）的主线是「模型路线与开源权重继续推进，安全与治理争议同步升温」——马斯克称 xAI 的 Grok 4.8 改用 1.8T 参数循环模型，并将在圣诞后至少放出 beta；蚂蚁 inclusionAI 以 MIT 协议开源 560B 总参 &#x2F; 25B 激活的 Ling-3.3-flash；阿姆斯特丹法院裁定 Meta 立即停止在荷兰销售 AI 智能眼镜。工程侧 Hermes Agent v1.1.1 于北京时间 12-25 04:49 发布，修复移动端对接 v1.1.0 网关的登录问题；Codex 当日只有 0.181.0 alpha 预发布。论文侧 RSIBench 在北京时间 12-25 02:59 提交，检验 Agent 能否改进自身 harness 并泛化到留出任务。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP、Spring AI&#x2F;Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 循环架构：Musk 称 1.8T 循环模型在内部测试中明显优于 1.7T 非循环模型，3.6T 循环模型已开始训练，约 20 天完成；该说法未经独立验证；2) 国产开源 Flash：Ling-3.3-flash 支持文本、图像、视频与 1M 上下文，官方称 Artificial Analysis Intelligence Index v5.1.1 得分 41，较 Ling-3.2-flash 的 30 提升 11 分；3) 隐私裁决：荷兰法院认定 Meta 眼镜违反 GDPR，自 2027-01-18 起每天可处 10 万欧元罚款，上限 1000 万欧元；4) 自改进评测：RSIBench 强调 harness 改进必须在留出任务上评估，GPT-5.5 在 Science 训练任务上提升，但留出任务下降 8.33 个百分点</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Hermes Agent v1.1.1 的移动端登录修复；RSIBench 的留出集评估方法；Ling-3.3-flash 的部署门槛（8×H200&#x2F;B200 或 4×GB300）；荷兰法院对录音用于 AI 训练的限制</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Claude Code：最新 release 仍为 v2.1.358（北京时间 12-24 11:55），未发现 12-25 新版本。Codex：北京时间 12-25 仅有 0.181.0-alpha.17 至 alpha.22 预发布，release 说明只有版本标题；稳定版仍是 12-23 的 0.180.0。OpenClaw：v2026.12.24-beta.1（北京时间 12-26 03:32）与稳定版 v2026.12.21（北京时间 12-26 07:17）都落在 12-26，不计入 12-25。Hermes：v1.1.1 于北京时间 12-25 04:49 发布；同日 15:36 另有 v1.1.1 canary。Spring AI：最新 release 仍为 12-18 的 v2.1.1。Spring Alibaba AI：最新 release 仍为 11-29 的 v2.1.0.1。Langfuse：最新 release 仍为 12-24 的 v4.105.0，changelog 最近条目为约 3 天前的 MCP guardrails。LangChain&#x2F;LangGraph：博客最新为 12-23 的文章；langgraph 最新仍为 1.3.6，langchain 最新仍为 langchain-anthropic 1.9.3。Code Graph：colbymchenry&#x2F;codegraph 最新仍为 11-30 的 v1.6.7，codegraph-ai&#x2F;codegraph 最新仍为 10-06 的 v0.21.0。Loop Engineering：cobusgreyling&#x2F;loop-engineering 最新 release 仍为 7 月；RSIBench 把「Agent 反复修订自身 harness」作为递归自我改进的一种 loop，属于相邻的 harness&#x2F;loop 研究。skills：未发现官方 skills 市场 12-25 新发布；掘金当日有 Cinetic 技能实测与 Skills 对比文章</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型路线</td>
+<td><a target="_blank" rel="noopener" href="https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms">Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas</a></td>
+<td>2026-12-25</td>
+<td>技术媒体（转述 Musk 帖文）</td>
+<td>Grok 4.8 改用 1.8T 循环模型并进入 RL；3.6T 循环模型开始训练。未公布基准、模型卡、价格或确切日期</td>
+</tr>
+<tr>
+<td>模型发布</td>
+<td><a target="_blank" rel="noopener" href="https://news.littlewolflabs.com/posts/2026-12-25-inclusionai-ling-3-3-flash-open-weights">Ant Group’s inclusionAI open-sources Ling-3.3-flash under MIT</a></td>
+<td>2026-12-25（中文报道 21:58；英文报道为太平洋时间 12-25 12:20，即北京时间 12-26 04:20）</td>
+<td>开源发布</td>
+<td>560B 总参、25B 激活、1M 上下文，原生多模态；权重在 Hugging Face 与 ModelScope，API 称即将推出</td>
+</tr>
+<tr>
+<td>模型卡</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/inclusionAI/Ling-3.3-flash">inclusionAI&#x2F;Ling-3.3-flash</a></td>
+<td>2026-12-25</td>
+<td>官方模型卡</td>
+<td>hybrid-linear MoE，72 层，512 路由专家选 8 加 1 共享专家；给出相对 Ling-3.2-flash 的多项提升</td>
+</tr>
+<tr>
+<td>Agent 工具</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1">Hermes Agent v1.1.1</a></td>
+<td>2026-12-25（北京时间 04:49）</td>
+<td>开源发布</td>
+<td>修复已发布移动端对接 v1.1.0 网关的登录：Android 登录失败，iOS 在首个 access token 过期后卡住；升级网关即可，无需更新 App</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">Dutch court orders Meta to stop selling its AI smart glasses immediately</a></td>
+<td>2026-12-25（首批报道 12-24，相邻日期&#x2F;中国时间窗口传播）</td>
+<td>政策标准</td>
+<td>禁止在荷兰销售，并禁止处理荷兰居民录音或将其用于 AI 训练；法院认为仅去除人脸像素不足以匿名化</td>
+</tr>
+<tr>
+<td>论文</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.41450">RSIBench: Can AI Agents Improve Their Own Harnesses?</a></td>
+<td>2026-12-25（北京时间 02:59；arXiv 标注 12-24）</td>
+<td>论文原文</td>
+<td>固定模型权重，让 Agent 根据任务轨迹修订 Pi harness；7 个模型、100 个任务，用留出集上的 RSI lift 衡量</td>
+</tr>
+<tr>
+<td>行业</td>
+<td><a target="_blank" rel="noopener" href="https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source">ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source</a></td>
+<td>2026-12-25</td>
+<td>技术媒体</td>
+<td>前字节 AI 负责人已离职并在美国，属于人事变动，技术增量有限</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开源模型部署</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/inclusionAI/Ling-3.3-flash">inclusionAI&#x2F;Ling-3.3-flash</a></td>
+<td>SGLang&#x2F;vLLM 部署、投机解码草稿模型、1M 上下文的显存要求</td>
+<td>评估自托管多模态 MoE 的团队</td>
+</tr>
+<tr>
+<td>Agent 版本修复</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1">Hermes Agent v1.1.1</a></td>
+<td>登录 id 改由响应头返回；经代理改写 User-Agent 的网关间连接可能需要重新登录</td>
+<td>运行 Hermes 网关和移动端的使用者</td>
+</tr>
+<tr>
+<td>自改进评测</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.41450">RSIBench</a></td>
+<td>训练任务上接受 harness 修订，最终在留出任务上计算 RSI lift</td>
+<td>研究 Agent harness 与自我改进的工程师</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：12-25 的工程增量主要是 Hermes 的兼容性修复和 RSIBench 对 harness 自我改进的留出集评估；LangChain、LangGraph、Langfuse、Spring AI 与 Code Graph 当日没有新的稳定发布。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>兼容性</td>
+<td>Hermes v1.1.1 把 v1.1.0 新增的登录 id 从响应体移到响应头，恢复移动端登录</td>
+<td>协议字段位置变化也会破坏旧客户端，发布前要覆盖移动端与网关的组合</td>
+</tr>
+<tr>
+<td>Harness 自改进</td>
+<td>RSIBench 显示不同模型的 harness 改进差异很大，训练任务上的提升不一定能泛化</td>
+<td>评估 Agent 自我修改时，应保留留出任务，避免只看训练任务分数</td>
+</tr>
+<tr>
+<td>预发布</td>
+<td>Codex 当日连续发布 0.181.0-alpha.17 至 alpha.22，但没有变更说明</td>
+<td>预发布没有说明时，不要推断具体功能变化</td>
+</tr>
+<tr>
+<td>框架版本</td>
+<td>LangChain、LangGraph、Langfuse、Spring AI、Spring Alibaba AI、Code Graph 当日无新稳定发布</td>
+<td>不要把前几日版本误记为当日更新</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.41450">RSIBench: Can AI Agents Improve Their Own Harnesses?</a></td>
+<td>给出可复用的 harness 自我改进评估设计，并说明训练提升与留出表现可能相反</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/inclusionAI/Ling-3.3-flash">inclusionAI&#x2F;Ling-3.3-flash</a></td>
+<td>官方模型卡列出架构、评测口径和部署要求；部分分数为厂商自报</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">Dutch court orders Meta to stop selling its AI smart glasses immediately</a></td>
+<td>了解可穿戴设备录音、指示灯与 GDPR 合法性基础的裁决要点</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms">Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas</a></td>
+<td>了解循环模型路线的公开表态，注意缺少独立基准</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-25 00:00:00 到 2026-12-25 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：economictimes.indiatimes.com, news.littlewolflabs.com, huggingface.co, github.com, the-decoder.com, arxiv.org, scmp.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>技术媒体</td>
+<td>Elon Musk says Grok 4.8 will use 1.8T looped model, beta shortly after Christmas</td>
+<td>2026-12-25</td>
+<td><a target="_blank" rel="noopener" href="https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms">https://economictimes.indiatimes.com/tech/technology/elon-musk-says-grok-4-8-will-use-1-8t-looped-model-beta-shortly-after-christmas/articleshow/137033235.cms</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Ant Group’s inclusionAI open-sources Ling-3.3-flash under MIT</td>
+<td>2026-12-25</td>
+<td><a target="_blank" rel="noopener" href="https://news.littlewolflabs.com/posts/2026-12-25-inclusionai-ling-3-3-flash-open-weights">https://news.littlewolflabs.com/posts/2026-12-25-inclusionai-ling-3-3-flash-open-weights</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>inclusionAI&#x2F;Ling-3.3-flash</td>
+<td>2026-12-25</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/inclusionAI/Ling-3.3-flash">https://huggingface.co/inclusionAI/Ling-3.3-flash</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes Agent v1.1.1</td>
+<td>2026-12-25（北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1">https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>Dutch court orders Meta to stop selling its AI smart glasses immediately</td>
+<td>2026-12-25（首批报道 12-24，相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/">https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>RSIBench: Can AI Agents Improve Their Own Harnesses?</td>
+<td>2026-12-25（北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.41450">https://arxiv.org/abs/2612.41450</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>ByteDance’s former AI chief Wu Yonghui has left the company, now in the US: source</td>
+<td>2026-12-25</td>
+<td><a target="_blank" rel="noopener" href="https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source">https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

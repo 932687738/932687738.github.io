@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-26 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-26</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-26</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：本轮四个文章热榜共出现 13 条未见 URL，四个收藏热榜本轮均无新增。后端有 Rust 对建模方式的影响、MemoraX W1 记忆写入模型、Akamai 基于 WebAssembly 的 Agent Sandbox，以及 2 人团队放弃 K8s 的轻量容器底座；前端有 AI 接入后交付增加但加班上升的团队数据、多标签页共享 WebSocket、DocumentFragment 批量插入，以及 3D Tiles 的 LOD 按需加载；AI 侧有 2026 年度事件核实、手搓 MiniGPT 的训练与消融、Seedance 2.6 动作戏实测，以及 CodeBuddy 更名 WorkBuddy Code；开发工具侧有 21MB 的原生 macOS 只读代码审阅器 Loffo。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 110；去重后新 URL 13；跳过已见 97；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) Agent 执行隔离：完整容器或 MicroVM 隔离强但冷启动慢，Wasm 路线试图把启动压到毫秒级并由运行时强制安全边界；2) 记忆写入：长期记忆不能只靠摘要，需要保留时间、状态、主体和来源；3) 效率与产能：团队接入 AI 后交付需求增加 58%，但晚间下班天数、评审时长和提测打回率同步上升；4) 轻量工具：读代码和审 Diff 不必每次启动完整编辑器，只读审阅器可以把已审标记绑定到内容版本</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Akamai Agent Sandbox 的双层隔离；MemoraX W1 的五字段写入协议；WebSocket 连接管理与 ack；AI 接入后的交付与加班数据；Loffo 的版本绑定已审标记</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722382025471541299">写了 4 年 Rust，我感觉回不去了</a></td>
+<td>RockByte</td>
+<td>赞8&#x2F;藏3&#x2F;阅561</td>
+<td>作者回顾从 2022 年接触 Rust 后的变化，重点讲和类型与乘积类型的区别。enum 用变体表达“要么是这种，要么是那种”，编译器要求 match 覆盖每个变体，因此适合表达可空值和成功或失败。文章认为这些概念并非 Rust 独有，但 Rust 迫使作者把它们理清。适合从其他语言转向 Rust、想理解类型建模的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722382025471541299">https://juejin.cn/post/7722382025471541299</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722501072934141995">9B 参数干到第一？又一个模型记忆团队火了</a></td>
+<td>cxuanAI</td>
+<td>赞1&#x2F;藏3&#x2F;阅238</td>
+<td>文章解读基于 Qwen3.5-9B 的专用记忆写入模型 MemoraX W1，它有 Quality Writer 和 Efficient Writer 两个独立 checkpoint。普通摘要容易丢掉提醒时间、请求状态、文件版本和接收对象，因此写入协议用 bucket_type、subject_key、predicate_key、text、source_ids 五个字段保留分类、主体、关系、事实和来源。适合做 Agent 长期记忆的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722501072934141995">https://juejin.cn/post/7722501072934141995</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722333134641807387">通了个宵，终于把 Agent Sandbox 玩明白了</a></td>
+<td>cxuanAI</td>
+<td>赞1&#x2F;藏3&#x2F;阅230</td>
+<td>文章讨论 Agent 调用工具和执行代码时，安全边界应由沙箱运行时强制执行。为每次工具调用启动完整容器或 MicroVM 隔离较好，但冷启动可能到数百毫秒甚至秒级。Akamai 在收购 Fermyon 后推出基于 Wasmtime 的 Agent Sandbox，采用全球分布式 WebAssembly 函数和双层隔离。适合评估 Agent 执行环境的工程师。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722333134641807387">https://juejin.cn/post/7722333134641807387</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722328608325156898">2 人维护 20+ 租户多机集群（上篇）：为什么我们放弃 K8s，用 Go + WireGuard + Portainer 搭了一套底座</a></td>
+<td>chigusa</td>
+<td>赞3&#x2F;藏4&#x2F;阅179</td>
+<td>上篇介绍 2 人团队支撑 20 多个租户时的基础设施底座 pwc。作者认为重型 K8s 的控制面成本偏高，手工 SSH 又撑不住频繁发布，因此用单个 Go 二进制配合 WireGuard、Portainer 和轻量观测栈处理多机组网、网关、私有镜像仓和监控。文章也复盘了凭据管理和运维短板。适合小团队评估轻量部署方案。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722328608325156898">https://juejin.cn/post/7722328608325156898</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>6</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722742431653740570">团队用上 AI 半年，加班时长没降反升！</a></td>
+<td>ErpanOmer</td>
+<td>赞8&#x2F;藏8&#x2F;阅660</td>
+<td>作者对比 8 人前端组接入 AI 前后各半年的考勤、需求、合并请求和提测数据。交付需求从 186 增至 294，增长 58%；人均每月晚于 21:00 下班从 5.2 天增至 7.6 天，MR 平均评审从 26 分钟增至 51 分钟，提测打回率从 11% 升至 18%。文章认为排期压缩和需求扩张吃掉了效率收益。适合关注 AI 编码落地效果的团队负责人。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722742431653740570">https://juejin.cn/post/7722742431653740570</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722340985146228799">别在每个组件里 <code>new WebSocket</code> 了：多标签页共享连接、断线重连、消息不丢的完整方案</a></td>
+<td>涛涛ing</td>
+<td>赞4&#x2F;藏6&#x2F;阅220</td>
+<td>文章建议先定义消息协议，包括消息 id、类型、序号、时间戳、载荷和 ack，再由全局连接管理器负责心跳、重连、订阅和多标签页选主。组件只订阅和发送，不直接创建连接。需要可靠投递的消息进入待确认队列，超时或重连后重发，服务端按 id 去重。适合做聊天、通知或协作页面的前端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722340985146228799">https://juejin.cn/post/7722340985146228799</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721676198662455305">DocumentFragment：为什么先装碎片，再一次性插进去？</a></td>
+<td>程序员蜡笔熊</td>
+<td>赞2&#x2F;藏1&#x2F;阅236</td>
+<td>DocumentFragment 是暂不显示在页面上的节点容器。循环中逐项 append 会让父节点产生多次变更记录；先把节点放进 fragment 再一次插入，父节点只收到一次插入记录。文章还比较它与 template、ShadowRoot 的区别，并说明框架中的用法和不宜使用的场景。适合需要批量更新 DOM 的前端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721676198662455305">https://juejin.cn/post/7721676198662455305</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649901452820516">第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载</a></td>
+<td>小鹿小陆</td>
+<td>赞3&#x2F;藏5&#x2F;阅208</td>
+<td>3D Tiles 把城市白膜、倾斜摄影、BIM 和点云切成空间瓦片层级树。运行时用包围体和视锥裁剪排除不可见瓦片，再按屏幕空间误差决定是否加载更精细的子瓦片，离屏瓦片可以卸载。精度阈值越小越精细，但显存和网络压力越大。适合做三维 GIS 前端的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649901452820516">https://juejin.cn/post/7721649901452820516</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722381974254452787">2026 年度大事件复盘</a></td>
+<td>怕浪猫</td>
+<td>赞6&#x2F;藏6&#x2F;阅701</td>
+<td>文章逐条核实一张年度大事件图中的 22 件事，包括 OpenClaw 诞生、Seedance 2.0、Claude Code 源码泄露、Artemis II 载人绕月和 GPT-6 Astra 发布。作者对部分口径做了校正，例如泄露规模是 51 万行而不是图中的 5.1 万行，Artemis II 是绕月而不是登月。适合回顾 2026 年 AI 与科技事件的读者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722381974254452787">https://juejin.cn/post/7722381974254452787</a></td>
+</tr>
+<tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720654631596294179">手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看</a></td>
+<td>师夷长技以自愈</td>
+<td>赞6&#x2F;藏5&#x2F;阅403</td>
+<td>作者把上一篇手写的 RoPE、RMSNorm、SwiGLU、带 GQA 的多头注意力和 KV Cache 拼成 MiniGPT，并在 4090 上训练。Transformer block 采用 pre-norm、残差连接和 Dropout。文章对常见训练技巧做消融，区分真正带来收益的做法和拖后腿的做法，并讨论过拟合与扩充数据。适合想亲手训练小型 GPT 的学习者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720654631596294179">https://juejin.cn/post/7720654631596294179</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721582591594446867">我用 Seedance 2.6 拍了条30秒地铁动作戏，AI 视频终于能“打”了！</a></td>
+<td>大模型真好玩</td>
+<td>赞3&#x2F;藏2&#x2F;阅486</td>
+<td>作者用一段提示词生成 30 秒地铁动作戏，观察动作顿挫、跟拍镜头和原生声音同步。文章归纳 Seedance 2.6 在高动态表现、画面美感和指令遵循上的升级，并提到起步分辨率从 480P 提到 720P、上一代样片模式取消，试错成本因此上升。适合关注 AI 视频动作表现的创作者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721582591594446867">https://juejin.cn/post/7721582591594446867</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597180280866">腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）</a></td>
+<td>苍何</td>
+<td>赞0&#x2F;藏5&#x2F;阅532</td>
+<td>文章记录腾讯 CodeBuddy 更名为 WorkBuddy Code，并同步 5.0。作者称 5.0 调整了安全策略、任务执行、对话协作、效果验证和多项目推进：可以设定目标并持续执行到验收，执行中可以插入新想法或从当前对话分出分支。作者随后用它阅读一个语音控制电脑的开源项目并做实测。适合关注国内 AI 编程工具的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597180280866">https://juejin.cn/post/7720565597180280866</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>5</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722797226708107327">别再为看 Diff 开 1GB 编辑器了：开源 21MB 原生 macOS 代码审阅器 Loffo</a></td>
+<td>tech_zjf</td>
+<td>赞1&#x2F;藏0&#x2F;阅83</td>
+<td>Loffo 用 Swift 6 编写，下载包约 6.2 MiB，解压后约 21.3 MiB。它不编辑代码，也不替代主力编辑器，只负责读源码、审实时 Git 变更、查提交历史和预览 Markdown。变更审阅支持相对 HEAD、已暂存和未暂存三种范围，以及并排和统一视图；已审标记绑定当前内容快照，文件再被修改后会自动清除。适合配合终端 Agent 审阅代码的 macOS 用户。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722797226708107327">https://juejin.cn/post/7722797226708107327</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：13</li>
+<li>因 <code>seen_urls</code> 跳过：97</li>
+<li>同文多标签&#x2F;双榜出现：本轮 13 条新 URL 均只出现在一个文章热榜槽位，没有跨榜重复</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-26（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>写了 4 年 Rust，我感觉回不去了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722382025471541299">https://juejin.cn/post/7722382025471541299</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>9B 参数干到第一？又一个模型记忆团队火了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722501072934141995">https://juejin.cn/post/7722501072934141995</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>通了个宵，终于把 Agent Sandbox 玩明白了</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722333134641807387">https://juejin.cn/post/7722333134641807387</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>2 人维护 20+ 租户多机集群（上篇）：为什么我们放弃 K8s，用 Go + WireGuard + Portainer 搭了一套底座</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722328608325156898">https://juejin.cn/post/7722328608325156898</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>团队用上 AI 半年，加班时长没降反升！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722742431653740570">https://juejin.cn/post/7722742431653740570</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>别在每个组件里 <code>new WebSocket</code> 了：多标签页共享连接、断线重连、消息不丢的完整方案</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722340985146228799">https://juejin.cn/post/7722340985146228799</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>DocumentFragment：为什么先装碎片，再一次性插进去？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721676198662455305">https://juejin.cn/post/7721676198662455305</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>第 9 期：3D Tiles 瓦片集结构与 LOD 按需加载</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721649901452820516">https://juejin.cn/post/7721649901452820516</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>2026 年度大事件复盘</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722381974254452787">https://juejin.cn/post/7722381974254452787</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720654631596294179">https://juejin.cn/post/7720654631596294179</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>我用 Seedance 2.6 拍了条30秒地铁动作戏，AI 视频终于能“打”了！</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721582591594446867">https://juejin.cn/post/7721582591594446867</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7720565597180280866">https://juejin.cn/post/7720565597180280866</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>别再为看 Diff 开 1GB 编辑器了：开源 21MB 原生 macOS 代码审阅器 Loffo</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722797226708107327">https://juejin.cn/post/7722797226708107327</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
