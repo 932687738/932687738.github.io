@@ -2,6 +2,107 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-26
+
+### 今日总览
+
+**一句话结论**：12-26（周六）固定来源的新增仍以掘金和阿里云开发者社区为主，主线集中在 Agent harness 的自动改进与多 Agent 协调：掘金解读 Google 的 Harness² 如何在模型权重冻结时递归改进 harness，拆解 Orca 如何在外部管控多个编码 Agent，并讨论以人类注意力为约束的常驻 Agent 协调层；阿里云开发者社区则从 DeepSeek Harness 源码出发给出 Agent 测试的 8 个断言位置，并继续解读 MemoraX W1 中写入条件缺失导致检索命中却答错的问题。工程侧还有 MCP 调用状态、Function Calling 参数校验、Shell 管道退出码等偏实践的排障文章。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) harness 自动改进：Harness² 解读指出，同一模型只更换周围的提示词、工具说明、脚本与子代理，分数就能明显变化，GLM-5 配原始 harness 在 WorkBuddy-Bench 上平均 64.2 分，一次自动改进后为 75.7 分；2) 多 Agent 管控：Orca 为每次派发单独分配执行号，迟到的旧执行完成消息会被标记为 inactive_dispatch 退回，避免把重新派发后的任务误标为完成；3) 过程断言：DeepSeek Harness 把执行过程写入会话日志，只断言最终回复会漏掉工具失败、调用顺序错误和结果未落盘；4) 记忆写入质量：MemoraX W1 解读用「预发布超时改为 60 秒、生产仍为 10 秒」的例子说明，写入时漏掉适用条件会让检索命中却答错 |
+| 可直接关注 | Harness² 的两层递归改进；Orca 的 Task/Dispatch 分表；DeepSeek Harness 的 8 个测试断言位置；MCP 工具失败但 HTTP 200 的状态设计；Function Calling arguments 的四层校验 |
+| 专项检索结论 | Langfuse：固定来源 12-26 未发现以 Langfuse 为主题的新文。LangChain/LangGraph：固定来源 12-26 未发现以 LangChain/LangGraph 为主题的新文；掘金有 Spring AI 1.1.2 的 ChatModel 与 ChatClient 教程及提示词模板教程，属于 Spring AI 而非 Spring Alibaba AI。Code Graph：掘金《PHP 注释对 YASA 调用图的影响》（12-26 15:05）讨论静态分析调用图，插入一行注释后 YASA 导出的调用图多出一条边，与代码知识图谱相关但不是 Code Graph 工具本身的更新。Spring Alibaba AI：固定来源 12-26 未发现 spring-ai-alibaba 新发布或专题文章。Loop Engineering：掘金《从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop》（12-26 16:19）讨论模型自行决定、循环上限与流式输出；Harness² 与 MiniMax Bunny 协调层文章也属于 harness/loop 工程的相邻主题，未见以 Loop Engineering 为题的专题新文 |
+| 未发现更新 | 美团技术团队首页最新一篇仍为 12-10；有赞最新仍为 2022 年；滴滴开源页未见 12-26 新文；凹凸实验室未见 12-26 新文；字节技术博客与阿里技术门户页面未能打开；百度 FEX/EFE、京东、网易、360 当日未发现可确认的新长文。阿里云开发者社区 12-26 有大量服务器价格、套餐与营销类文章，已过滤 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Harness 自动改进 | [模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现](https://juejin.cn/post/7723152609389903914) | 2026-12-26 | 掘金 | 解读 Google 的 Harness²：冻结模型权重，通过任务级与 harnessing 级两层递归改进 Agent harness |
+| 多 Agent 管控 | [管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线](https://juejin.cn/post/7723125947235385380) | 2026-12-26 | 掘金 | 用执行号区分同一任务的多次派发，讨论跨 Agent 交接预算与未知状态处理 |
+| Harness 协调层 | [面向人类注意力的 Harness 工程：MiniMax Bunny 常驻 Agent 的协调层设计原理](https://juejin.cn/post/7723152609389756458) | 2026-12-26 | 掘金 | 把人类注意力当作一等工程资源，拆解事件账本、双水位压缩等协调层设计 |
+| Agent 循环 | [从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出](https://juejin.cn/post/7723390070061170738) | 2026-12-26 | 掘金 | 说明循环的多种结束条件：不再调用工具、额度用完、用户中断、回复被截断 |
+| Agent 测试 | [DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置](https://developer.aliyun.com/article/1806262) | 2026-12-26 | 阿里云开发者社区 | 基于会话日志对请求重建、崩溃恢复、工具关卡等 8 个位置做过程断言，附 pytest 示例 |
+| 记忆 | [检索命中了，Agent 为什么还会答错？读 MemoraX W1](https://developer.aliyun.com/article/1806286) | 2026-12-26 | 阿里云开发者社区 | 写入时漏掉适用条件会让检索命中却答错，并给出两条回归测试定位问题 |
+| 会话存储 | [Agent 的聊天记录，为什么不是 jsonl 就是 sqlite](https://developer.aliyun.com/article/1805893) | 2026-12-26 | 阿里云开发者社区 | 对比 Codex、Claude Code、WorkBuddy、Trae 的本地会话存储，归纳 jsonl 存事件流水、SQLite 存元数据与用量 |
+| MCP | [HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？](https://juejin.cn/post/7723182502992117786) | 2026-12-26 | 掘金 | 工具抛错时接口仍返回 HTTP 200，前端需要读取 status 与 is_error 字段 |
+| MCP | [Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题](https://juejin.cn/post/7723236085778726954) | 2026-12-26 | 掘金 | 用 Agent Doctor 排查脚本路径、环境变量与配置冲突导致的 MCP 启动失败 |
+| 工具调用 | [Function Calling 参数校验：别把模型返回的 arguments 直接执行](https://developer.aliyun.com/article/1805922) | 2026-12-26 | 阿里云开发者社区 | 分 JSON 解析、Schema 结构、业务权限、执行回传四层校验，并限制重试次数 |
+| 结构化输出 | [LLM 返回了合法 JSON，为什么程序还是接不住？](https://juejin.cn/post/7723160305732632616) | 2026-12-26 | 掘金 | 区分语法、结构、业务三层校验，合法 JSON 不等于字段可用或内容有依据 |
+| AI Coding | [从 Spec 到 Ontology：本体驱动的 AI Coding 实践](https://developer.aliyun.com/article/1806026) | 2026-12-26 | 阿里云开发者社区 | 探讨把供 Agent 阅读的文档和 Skill 演进为可查询、可执行、可持续积累的运行时系统 |
+| 编码 Agent 排障 | [「No tool output found」不是输出丢了：一次 Codex 会话卡死的复盘](https://juejin.cn/post/7723142026287939611) | 2026-12-26 | 掘金 | 复盘 Codex 会话反复报错的原因，工具输出并未丢失 |
+| 客户端安全 | [AI Agent 客户端静态审计实战：从安装包拆解看供应链治理缺口](https://developer.aliyun.com/article/1806029) | 2026-12-26 | 阿里云开发者社区 | 对高权限 Agent 桌面客户端做拆包、签名与哈希校验，提出供应链治理建议 |
+| 前端 Agent | [还在让 agent 抄 polyfill？Modern Web Guidance 把 277 条平台特性塞进上下文](https://developer.aliyun.com/article/1806317) | 2026-12-26 | 阿里云开发者社区 | 把现代 Web 平台用法与 Baseline 兼容数据做成技能包，按需注入编码 Agent 上下文 |
+| Spring AI | [01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI / DeepSeek / Ollama / 通义千问](https://juejin.cn/post/7723236085778055210) | 2026-12-26 | 掘金 | 基于 Spring Boot 3.5.8 与 Spring AI 1.1.2 演示统一的模型接入方式 |
+| 调用图 | [PHP 注释对 YASA 调用图的影响](https://juejin.cn/post/7723178707302465587) | 2026-12-26 | 掘金 | 插入注释后静态分析调用图多出一条边，提示代码图谱工具对语法节点位置敏感 |
+| 运维脚本 | [脚本中间那步失败了，定时任务却显示成功：Shell 管道的退出码听谁的](https://developer.aliyun.com/article/1806012) | 2026-12-26 | 阿里云开发者社区 | 管道退出码默认只取最后一条命令，可用 pipefail 或 PIPESTATUS 发现中间失败 |
+| Harness 落地 | [AI 应用开发工程化实战｜Harness 智能体企业级落地](https://cloud.tencent.com/developer/article/2821856) | 2026-12-26 | 腾讯云开发者社区 | 从架构、工具编排、上下文、可观测性到安全合规梳理企业级 Agent 落地路径 |
+| 资讯汇总 | [AI一日热点（20261226）](https://cloud.tencent.com/developer/article/2821773) | 2026-12-26 | 腾讯云开发者社区 | 当日 AI 资讯汇总，含 Hugging Face 本地大模型排行榜与 MiniCPM-o 5.5 等条目 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 测试 | [DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置](https://developer.aliyun.com/article/1806262) | 会话日志、过程断言、pytest | 为 Agent 编写自动化测试的工程师 |
+| 工具调用安全 | [Function Calling 参数校验](https://developer.aliyun.com/article/1805922) | JSON Schema、业务权限校验、重试上限 | 把模型接入业务函数的后端开发者 |
+| MCP 可观测性 | [HTTP 200，工具却失败了](https://juejin.cn/post/7723182502992117786) | 调用状态字段、is_error、前端提示 | 开发 MCP 平台或客户端的工程师 |
+| 会话存储 | [Agent 的聊天记录，为什么不是 jsonl 就是 sqlite](https://developer.aliyun.com/article/1805893) | 追加写事件流水、SQLite 投影 | 设计本地 Agent 存储的开发者 |
+| Kubernetes | [别只会 kubectl apply：从 CRD 到 Operator，手写一个 Redis 备份控制器](https://developer.aliyun.com/article/1806296) | CRD、kubebuilder 调和循环 | 需要把运维流程自动化进集群的工程师 |
+
+### 工程实践归纳
+
+**总体判断**：12-26 的工程实践集中在 harness 与多 Agent 协调、Agent 过程测试和工具调用的状态与参数校验；Langfuse、LangChain/LangGraph、Spring Alibaba AI 在固定来源中未发现可核验的新专题，Code Graph 只有一篇相关的调用图分析。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Harness | Harness² 在模型不变的情况下自动改进 harness，并尝试学习如何更好地改进 | 评估 Agent 时应固定并记录 harness 版本，harness 本身可以作为优化对象 |
+| 多 Agent 协调 | Orca 用执行号识别每次派发，拒绝旧执行的迟到消息 | 任务 ID 之外需要执行 ID，才能处理重派与失联 |
+| Agent 测试 | DeepSeek Harness 的会话日志支持对执行过程做断言 | 不要只断言最终回复，要核对工具是否真正执行成功 |
+| 记忆 | MemoraX W1 解读指出写入时丢失适用条件会导致答错 | 记忆写入要保留条件与适用范围，并用回归测试验证 |
+| 工具状态 | MCP 工具失败可能仍返回 HTTP 200 | 调用方要读取协议层状态，而不是只看 HTTP 状态码 |
+| 参数校验 | Function Calling arguments 需要语法、结构、业务多层校验 | 模型输出属于不可信输入，执行前必须校验 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现](https://juejin.cn/post/7723152609389903914) | 系统说明 harness 自动改进的方法、实验数字与工程取舍 |
+| 推荐 | [DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置](https://developer.aliyun.com/article/1806262) | 给出可落地的 Agent 过程断言位置 |
+| 推荐 | [管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线](https://juejin.cn/post/7723125947235385380) | 总结多编码 Agent 管控中的工程不变量 |
+| 延伸 | [检索命中了，Agent 为什么还会答错？读 MemoraX W1](https://developer.aliyun.com/article/1806286) | 用具体案例说明记忆写入质量对回答的影响 |
+
+### 来源清单
+
+- 检索范围：2026-12-26 00:00:00 到 2026-12-26 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里（阿里云开发者社区）、腾讯（腾讯云开发者社区）、字节（掘金）、美团、有赞、滴滴、京东（凹凸实验室）；百度、网易、360 未发现可确认新增
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现 | 2026-12-26 | https://juejin.cn/post/7723152609389903914 |
+| 字节跳动 | 掘金 | 技术文章 | 管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线 | 2026-12-26 | https://juejin.cn/post/7723125947235385380 |
+| 字节跳动 | 掘金 | 技术文章 | 面向人类注意力的 Harness 工程：MiniMax Bunny 常驻 Agent 的协调层设计原理 | 2026-12-26 | https://juejin.cn/post/7723152609389756458 |
+| 字节跳动 | 掘金 | 技术文章 | 从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出 | 2026-12-26 | https://juejin.cn/post/7723390070061170738 |
+| 字节跳动 | 掘金 | 技术文章 | HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？ | 2026-12-26 | https://juejin.cn/post/7723182502992117786 |
+| 字节跳动 | 掘金 | 技术文章 | Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题 | 2026-12-26 | https://juejin.cn/post/7723236085778726954 |
+| 字节跳动 | 掘金 | 技术文章 | LLM 返回了合法 JSON，为什么程序还是接不住？ | 2026-12-26 | https://juejin.cn/post/7723160305732632616 |
+| 字节跳动 | 掘金 | 技术文章 | 「No tool output found」不是输出丢了：一次 Codex 会话卡死的复盘 | 2026-12-26 | https://juejin.cn/post/7723142026287939611 |
+| 字节跳动 | 掘金 | 技术文章 | 01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI / DeepSeek / Ollama / 通义千问 | 2026-12-26 | https://juejin.cn/post/7723236085778055210 |
+| 字节跳动 | 掘金 | 技术文章 | PHP 注释对 YASA 调用图的影响 | 2026-12-26 | https://juejin.cn/post/7723178707302465587 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置 | 2026-12-26 | https://developer.aliyun.com/article/1806262 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 检索命中了，Agent 为什么还会答错？读 MemoraX W1 | 2026-12-26 | https://developer.aliyun.com/article/1806286 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Agent 的聊天记录，为什么不是 jsonl 就是 sqlite | 2026-12-26 | https://developer.aliyun.com/article/1805893 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | Function Calling 参数校验：别把模型返回的 arguments 直接执行 | 2026-12-26 | https://developer.aliyun.com/article/1805922 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 从 Spec 到 Ontology：本体驱动的 AI Coding 实践 | 2026-12-26 | https://developer.aliyun.com/article/1806026 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | AI Agent 客户端静态审计实战：从安装包拆解看供应链治理缺口 | 2026-12-26 | https://developer.aliyun.com/article/1806029 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 还在让 agent 抄 polyfill？Modern Web Guidance 把 277 条平台特性塞进上下文 | 2026-12-26 | https://developer.aliyun.com/article/1806317 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 脚本中间那步失败了，定时任务却显示成功：Shell 管道的退出码听谁的 | 2026-12-26 | https://developer.aliyun.com/article/1806012 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 别只会 kubectl apply：从 CRD 到 Operator，手写一个 Redis 备份控制器 | 2026-12-26 | https://developer.aliyun.com/article/1806296 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | AI 应用开发工程化实战｜Harness 智能体企业级落地 | 2026-12-26 | https://cloud.tencent.com/developer/article/2821856 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | AI一日热点（20261226） | 2026-12-26 | https://cloud.tencent.com/developer/article/2821773 |
+
 ## 2026-12-25
 
 ### 今日总览
