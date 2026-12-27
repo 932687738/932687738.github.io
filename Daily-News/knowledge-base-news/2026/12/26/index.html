@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-26 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-26</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-26</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-26（周六）固定来源的新增仍以掘金和阿里云开发者社区为主，主线集中在 Agent harness 的自动改进与多 Agent 协调：掘金解读 Google 的 Harness² 如何在模型权重冻结时递归改进 harness，拆解 Orca 如何在外部管控多个编码 Agent，并讨论以人类注意力为约束的常驻 Agent 协调层；阿里云开发者社区则从 DeepSeek Harness 源码出发给出 Agent 测试的 8 个断言位置，并继续解读 MemoraX W1 中写入条件缺失导致检索命中却答错的问题。工程侧还有 MCP 调用状态、Function Calling 参数校验、Shell 管道退出码等偏实践的排障文章。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) harness 自动改进：Harness² 解读指出，同一模型只更换周围的提示词、工具说明、脚本与子代理，分数就能明显变化，GLM-5 配原始 harness 在 WorkBuddy-Bench 上平均 64.2 分，一次自动改进后为 75.7 分；2) 多 Agent 管控：Orca 为每次派发单独分配执行号，迟到的旧执行完成消息会被标记为 inactive_dispatch 退回，避免把重新派发后的任务误标为完成；3) 过程断言：DeepSeek Harness 把执行过程写入会话日志，只断言最终回复会漏掉工具失败、调用顺序错误和结果未落盘；4) 记忆写入质量：MemoraX W1 解读用「预发布超时改为 60 秒、生产仍为 10 秒」的例子说明，写入时漏掉适用条件会让检索命中却答错</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Harness² 的两层递归改进；Orca 的 Task&#x2F;Dispatch 分表；DeepSeek Harness 的 8 个测试断言位置；MCP 工具失败但 HTTP 200 的状态设计；Function Calling arguments 的四层校验</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：固定来源 12-26 未发现以 Langfuse 为主题的新文。LangChain&#x2F;LangGraph：固定来源 12-26 未发现以 LangChain&#x2F;LangGraph 为主题的新文；掘金有 Spring AI 1.1.2 的 ChatModel 与 ChatClient 教程及提示词模板教程，属于 Spring AI 而非 Spring Alibaba AI。Code Graph：掘金《PHP 注释对 YASA 调用图的影响》（12-26 15:05）讨论静态分析调用图，插入一行注释后 YASA 导出的调用图多出一条边，与代码知识图谱相关但不是 Code Graph 工具本身的更新。Spring Alibaba AI：固定来源 12-26 未发现 spring-ai-alibaba 新发布或专题文章。Loop Engineering：掘金《从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop》（12-26 16:19）讨论模型自行决定、循环上限与流式输出；Harness² 与 MiniMax Bunny 协调层文章也属于 harness&#x2F;loop 工程的相邻主题，未见以 Loop Engineering 为题的专题新文</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队首页最新一篇仍为 12-10；有赞最新仍为 2022 年；滴滴开源页未见 12-26 新文；凹凸实验室未见 12-26 新文；字节技术博客与阿里技术门户页面未能打开；百度 FEX&#x2F;EFE、京东、网易、360 当日未发现可确认的新长文。阿里云开发者社区 12-26 有大量服务器价格、套餐与营销类文章，已过滤</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Harness 自动改进</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723152609389903914">模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>解读 Google 的 Harness²：冻结模型权重，通过任务级与 harnessing 级两层递归改进 Agent harness</td>
+</tr>
+<tr>
+<td>多 Agent 管控</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723125947235385380">管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>用执行号区分同一任务的多次派发，讨论跨 Agent 交接预算与未知状态处理</td>
+</tr>
+<tr>
+<td>Harness 协调层</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723152609389756458">面向人类注意力的 Harness 工程：MiniMax Bunny 常驻 Agent 的协调层设计原理</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>把人类注意力当作一等工程资源，拆解事件账本、双水位压缩等协调层设计</td>
+</tr>
+<tr>
+<td>Agent 循环</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723390070061170738">从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>说明循环的多种结束条件：不再调用工具、额度用完、用户中断、回复被截断</td>
+</tr>
+<tr>
+<td>Agent 测试</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806262">DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>基于会话日志对请求重建、崩溃恢复、工具关卡等 8 个位置做过程断言，附 pytest 示例</td>
+</tr>
+<tr>
+<td>记忆</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806286">检索命中了，Agent 为什么还会答错？读 MemoraX W1</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>写入时漏掉适用条件会让检索命中却答错，并给出两条回归测试定位问题</td>
+</tr>
+<tr>
+<td>会话存储</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805893">Agent 的聊天记录，为什么不是 jsonl 就是 sqlite</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>对比 Codex、Claude Code、WorkBuddy、Trae 的本地会话存储，归纳 jsonl 存事件流水、SQLite 存元数据与用量</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723182502992117786">HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>工具抛错时接口仍返回 HTTP 200，前端需要读取 status 与 is_error 字段</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723236085778726954">Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>用 Agent Doctor 排查脚本路径、环境变量与配置冲突导致的 MCP 启动失败</td>
+</tr>
+<tr>
+<td>工具调用</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805922">Function Calling 参数校验：别把模型返回的 arguments 直接执行</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>分 JSON 解析、Schema 结构、业务权限、执行回传四层校验，并限制重试次数</td>
+</tr>
+<tr>
+<td>结构化输出</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723160305732632616">LLM 返回了合法 JSON，为什么程序还是接不住？</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>区分语法、结构、业务三层校验，合法 JSON 不等于字段可用或内容有依据</td>
+</tr>
+<tr>
+<td>AI Coding</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806026">从 Spec 到 Ontology：本体驱动的 AI Coding 实践</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>探讨把供 Agent 阅读的文档和 Skill 演进为可查询、可执行、可持续积累的运行时系统</td>
+</tr>
+<tr>
+<td>编码 Agent 排障</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723142026287939611">「No tool output found」不是输出丢了：一次 Codex 会话卡死的复盘</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>复盘 Codex 会话反复报错的原因，工具输出并未丢失</td>
+</tr>
+<tr>
+<td>客户端安全</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806029">AI Agent 客户端静态审计实战：从安装包拆解看供应链治理缺口</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>对高权限 Agent 桌面客户端做拆包、签名与哈希校验，提出供应链治理建议</td>
+</tr>
+<tr>
+<td>前端 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806317">还在让 agent 抄 polyfill？Modern Web Guidance 把 277 条平台特性塞进上下文</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>把现代 Web 平台用法与 Baseline 兼容数据做成技能包，按需注入编码 Agent 上下文</td>
+</tr>
+<tr>
+<td>Spring AI</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723236085778055210">01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI &#x2F; DeepSeek &#x2F; Ollama &#x2F; 通义千问</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>基于 Spring Boot 3.5.8 与 Spring AI 1.1.2 演示统一的模型接入方式</td>
+</tr>
+<tr>
+<td>调用图</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723178707302465587">PHP 注释对 YASA 调用图的影响</a></td>
+<td>2026-12-26</td>
+<td>掘金</td>
+<td>插入注释后静态分析调用图多出一条边，提示代码图谱工具对语法节点位置敏感</td>
+</tr>
+<tr>
+<td>运维脚本</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806012">脚本中间那步失败了，定时任务却显示成功：Shell 管道的退出码听谁的</a></td>
+<td>2026-12-26</td>
+<td>阿里云开发者社区</td>
+<td>管道退出码默认只取最后一条命令，可用 pipefail 或 PIPESTATUS 发现中间失败</td>
+</tr>
+<tr>
+<td>Harness 落地</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2821856">AI 应用开发工程化实战｜Harness 智能体企业级落地</a></td>
+<td>2026-12-26</td>
+<td>腾讯云开发者社区</td>
+<td>从架构、工具编排、上下文、可观测性到安全合规梳理企业级 Agent 落地路径</td>
+</tr>
+<tr>
+<td>资讯汇总</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2821773">AI一日热点（20261226）</a></td>
+<td>2026-12-26</td>
+<td>腾讯云开发者社区</td>
+<td>当日 AI 资讯汇总，含 Hugging Face 本地大模型排行榜与 MiniCPM-o 5.5 等条目</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 测试</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806262">DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置</a></td>
+<td>会话日志、过程断言、pytest</td>
+<td>为 Agent 编写自动化测试的工程师</td>
+</tr>
+<tr>
+<td>工具调用安全</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805922">Function Calling 参数校验</a></td>
+<td>JSON Schema、业务权限校验、重试上限</td>
+<td>把模型接入业务函数的后端开发者</td>
+</tr>
+<tr>
+<td>MCP 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723182502992117786">HTTP 200，工具却失败了</a></td>
+<td>调用状态字段、is_error、前端提示</td>
+<td>开发 MCP 平台或客户端的工程师</td>
+</tr>
+<tr>
+<td>会话存储</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805893">Agent 的聊天记录，为什么不是 jsonl 就是 sqlite</a></td>
+<td>追加写事件流水、SQLite 投影</td>
+<td>设计本地 Agent 存储的开发者</td>
+</tr>
+<tr>
+<td>Kubernetes</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806296">别只会 kubectl apply：从 CRD 到 Operator，手写一个 Redis 备份控制器</a></td>
+<td>CRD、kubebuilder 调和循环</td>
+<td>需要把运维流程自动化进集群的工程师</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：12-26 的工程实践集中在 harness 与多 Agent 协调、Agent 过程测试和工具调用的状态与参数校验；Langfuse、LangChain&#x2F;LangGraph、Spring Alibaba AI 在固定来源中未发现可核验的新专题，Code Graph 只有一篇相关的调用图分析。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Harness</td>
+<td>Harness² 在模型不变的情况下自动改进 harness，并尝试学习如何更好地改进</td>
+<td>评估 Agent 时应固定并记录 harness 版本，harness 本身可以作为优化对象</td>
+</tr>
+<tr>
+<td>多 Agent 协调</td>
+<td>Orca 用执行号识别每次派发，拒绝旧执行的迟到消息</td>
+<td>任务 ID 之外需要执行 ID，才能处理重派与失联</td>
+</tr>
+<tr>
+<td>Agent 测试</td>
+<td>DeepSeek Harness 的会话日志支持对执行过程做断言</td>
+<td>不要只断言最终回复，要核对工具是否真正执行成功</td>
+</tr>
+<tr>
+<td>记忆</td>
+<td>MemoraX W1 解读指出写入时丢失适用条件会导致答错</td>
+<td>记忆写入要保留条件与适用范围，并用回归测试验证</td>
+</tr>
+<tr>
+<td>工具状态</td>
+<td>MCP 工具失败可能仍返回 HTTP 200</td>
+<td>调用方要读取协议层状态，而不是只看 HTTP 状态码</td>
+</tr>
+<tr>
+<td>参数校验</td>
+<td>Function Calling arguments 需要语法、结构、业务多层校验</td>
+<td>模型输出属于不可信输入，执行前必须校验</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723152609389903914">模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现</a></td>
+<td>系统说明 harness 自动改进的方法、实验数字与工程取舍</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806262">DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置</a></td>
+<td>给出可落地的 Agent 过程断言位置</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723125947235385380">管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线</a></td>
+<td>总结多编码 Agent 管控中的工程不变量</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806286">检索命中了，Agent 为什么还会答错？读 MemoraX W1</a></td>
+<td>用具体案例说明记忆写入质量对回答的影响</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-26 00:00:00 到 2026-12-26 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里（阿里云开发者社区）、腾讯（腾讯云开发者社区）、字节（掘金）、美团、有赞、滴滴、京东（凹凸实验室）；百度、网易、360 未发现可确认新增</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>模型不动，改 Harness：Harness² 的两层递归、对比式改进与工程实现</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723152609389903914">https://juejin.cn/post/7723152609389903914</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>管住别人的 Agent：Orca 的架构拆解、五个工程不变量与 ADE 的两条路线</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723125947235385380">https://juejin.cn/post/7723125947235385380</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>面向人类注意力的 Harness 工程：MiniMax Bunny 常驻 Agent 的协调层设计原理</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723152609389756458">https://juejin.cn/post/7723152609389756458</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723390070061170738">https://juejin.cn/post/7723390070061170738</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723182502992117786">https://juejin.cn/post/7723182502992117786</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Node 能运行，MCP 却启动不了？用开源 CLI 排查三个常见配置问题</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723236085778726954">https://juejin.cn/post/7723236085778726954</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>LLM 返回了合法 JSON，为什么程序还是接不住？</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723160305732632616">https://juejin.cn/post/7723160305732632616</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>「No tool output found」不是输出丢了：一次 Codex 会话卡死的复盘</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723142026287939611">https://juejin.cn/post/7723142026287939611</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI &#x2F; DeepSeek &#x2F; Ollama &#x2F; 通义千问</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723236085778055210">https://juejin.cn/post/7723236085778055210</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>PHP 注释对 YASA 调用图的影响</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723178707302465587">https://juejin.cn/post/7723178707302465587</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>DeepSeek Harness 源码拆解：Agent 测试该断在哪 8 个位置</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806262">https://developer.aliyun.com/article/1806262</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>检索命中了，Agent 为什么还会答错？读 MemoraX W1</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806286">https://developer.aliyun.com/article/1806286</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>Agent 的聊天记录，为什么不是 jsonl 就是 sqlite</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805893">https://developer.aliyun.com/article/1805893</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>Function Calling 参数校验：别把模型返回的 arguments 直接执行</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1805922">https://developer.aliyun.com/article/1805922</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>从 Spec 到 Ontology：本体驱动的 AI Coding 实践</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806026">https://developer.aliyun.com/article/1806026</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>AI Agent 客户端静态审计实战：从安装包拆解看供应链治理缺口</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806029">https://developer.aliyun.com/article/1806029</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>还在让 agent 抄 polyfill？Modern Web Guidance 把 277 条平台特性塞进上下文</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806317">https://developer.aliyun.com/article/1806317</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>脚本中间那步失败了，定时任务却显示成功：Shell 管道的退出码听谁的</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806012">https://developer.aliyun.com/article/1806012</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>别只会 kubectl apply：从 CRD 到 Operator，手写一个 Redis 备份控制器</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806296">https://developer.aliyun.com/article/1806296</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>AI 应用开发工程化实战｜Harness 智能体企业级落地</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2821856">https://cloud.tencent.com/developer/article/2821856</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>AI一日热点（20261226）</td>
+<td>2026-12-26</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2821773">https://cloud.tencent.com/developer/article/2821773</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
