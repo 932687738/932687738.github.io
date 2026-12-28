@@ -2,6 +2,92 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-27
+
+### 今日总览
+
+**一句话结论**：12-27（周日）固定来源的新增仍以掘金和阿里云开发者社区为主，主线集中在 Agent harness 的版本重构、自进化验收与生产底座：掘金梳理 DeepSeek Harness dsh 0.4.0-rc.1 在 3 天多内累计 1125 个提交、28 份升级指南，重点是收紧 Agent 生命周期与压缩相关接口；另有文章把「自改 Harness」拆成归属、训练、留出三道门，指出训练涨分不等于留出涨分。阿里云开发者社区则给出 DeepSeek Harness 的 Cordis 插件内核说明、基于 pgvector 的企业级 RAG 报价助手，以及基于 AgentScope 2.0 的生产级 AI 底座实践。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) harness 版本重构：dsh 0.4.0-rc.1 于北京时间 12-27 00:14 发布，70 条顶层变更中约 17 条涉及插件或配置迁移，移除了 workflow、Ralph 等工具及部分导出；2) 自进化验收：自改 Harness 三道门要求按 Git diff 判断改动归属、训练题提升且已解题无明显回归、留出集终评不低于初始版本；3) 生产底座：AgentScope 2.0 实践强调模型循环统一收口、参考型 SOP 代替硬状态机、交互与后台双道排队以及会话隔离；4) RAG 工程化：企业报价场景把版本互斥、部门权限前置过滤、表格整行切片和未命中时转人工作为防幻觉手段，掘金另有 CrossEncoder 事实支撑校验与 Spring AI 集成 |
+| 可直接关注 | dsh 0.4.0 系列的升级指南；自改 Harness 的留出门；AgentScope 生产底座的双道排队；pgvector 知识库的版本与权限字段；LangGraph 的 Routing、Loop、Interrupt 流程控制 |
+| 专项检索结论 | Langfuse：固定来源 12-27 未发现以 Langfuse 为主题的新文。LangChain/LangGraph：掘金《LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制》（12-27 09:41）讨论 LangGraph 流程控制。Code Graph：固定来源 12-27 未发现代码知识图谱工具的新文。Spring Alibaba AI：固定来源 12-27 未发现 spring-ai-alibaba 新发布或专题文章；掘金《RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案》（12-27 22:14）属于 Spring AI，不是 Spring Alibaba AI。Loop Engineering：掘金《Agent 心跳循环机制的设计原理与工程实践》（12-27 16:15）和《智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复》（12-27 16:38）属于 Agent 循环与人工介入的相邻主题；自改 Harness 三道门也与循环改进的验收有关，未见以 Loop Engineering 为题的专题新文 |
+| 未发现更新 | 美团技术团队 RSS 最新一篇仍为 12-10；有赞 RSS 最新仍为 2022 年；滴滴、凹凸实验室、阿里中间件博客的订阅地址本次返回 404；字节技术博客返回 404；阿里技术门户域名无法解析。阿里云开发者社区文章页在本次后段请求中返回验证页，后续条目改用公开页面抓取核验，未能完整枚举当日全部文章。百度、京东、网易、360 当日未发现可确认的新长文 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent harness | [DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写](https://juejin.cn/post/7723536529415094313) | 2026-12-27 | 掘金 | 按版本时间线梳理 0.4.0 系列的迁移指南，指出改动集中在 workspace、Cordis、agent/subagent 与 session search |
+| Harness 自进化 | [自改 Harness 三道门：训练涨了 held-out 却跌（附代码）](https://juejin.cn/post/7723536529414570025) | 2026-12-27 | 掘金 | 用归属门、训练门、留出门约束 Agent 自行修改 harness，避免把训练涨分当成泛化 |
+| Harness 架构 | [阿里云 DeepSeek Harness 技术详解｜Cordis 插件内核、智能体运行框架与部署流程](https://developer.aliyun.com/article/1806687) | 2026-12-27 | 阿里云开发者社区 | 说明 dsh 的一切皆插件设计、Cordis 热插拔与预设运行模式 |
+| Harness 架构 | [拆解 DeepSeek Harness：当 Agent 运行时把“内核”也做成了插件](https://cloud.tencent.com/developer/article/2822759) | 2026-12-27（同题文章亦见于掘金 20:25） | 腾讯云开发者社区 | 解释插件依赖通过 inject 声明、注册即副作用，以及 Cordis 的五种事件分发模式 |
+| 生产底座 | [基于 AgentScope 的生产级 AI 底座实践：参考型 SOP、双道排队与会话隔离](https://developer.aliyun.com/article/1806818) | 2026-12-27 | 阿里云开发者社区 | 基于阿里 AgentScope 2.0 的契约收口、参考型 SOP、双道排队防饿死与三类会话隔离 |
+| RAG | [企业级 RAG 知识库与非标报价助手落地实践：pgvector 文档分段、Excel 表格解析与防幻觉护栏设计](https://developer.aliyun.com/article/1806786) | 2026-12-27 | 阿里云开发者社区 | 版本互斥、权限前置过滤、混合检索与未命中转人工 |
+| RAG / Spring AI | [RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案](https://juejin.cn/post/7723582310914474034) | 2026-12-27 | 掘金 | 用 CrossEncoder 校验回答是否被检索内容支撑 |
+| LangGraph | [LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制](https://juejin.cn/post/7723448123800338447) | 2026-12-27 | 掘金 | 汇总 LangGraph 常见流程控制机制 |
+| Agent 循环 | [Agent 心跳循环机制的设计原理与工程实践](https://juejin.cn/post/7723582310913703986) | 2026-12-27 | 掘金 | 讨论 Agent 心跳循环的设计 |
+| 人工介入 | [智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复](https://juejin.cn/post/7723440001141735439) | 2026-12-27 | 掘金 | 工具调用前的人工审批与恢复流程 |
+| 编码 Agent 规则 | [Claude Code规则失效：限200行并退出码2硬拦](https://juejin.cn/post/7723204101513986089) | 2026-12-27 | 掘金 | 讨论用硬性拦截约束编码 Agent 行为 |
+| Skills | [你的 Codex Skill，是时候整理了！我扫了 291 份 SKILL.md](https://juejin.cn/post/7723498154347872282) | 2026-12-27 | 掘金 | 对大量 SKILL.md 的整理观察 |
+| 资讯汇总 | [AI一日热点（20261227）](https://cloud.tencent.com/developer/article/2822388) | 2026-12-27 08:10 | 腾讯云开发者社区 | 当日 AI 资讯汇编，可作为线索，技术结论仍需回到原始来源 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent harness 升级 | [DeepSeek Harness dsh 0.4.0-rc.1](https://juejin.cn/post/7723536529415094313) | 28 份升级指南；移除 workflow、Ralph 工具与部分导出 | 正在使用或评估 dsh 插件的开发者 |
+| 插件内核 | [拆解 DeepSeek Harness](https://cloud.tencent.com/developer/article/2822759) | inject 依赖、effect 注册与卸载撤销、waterfall 中间件 | 需要扩展 Agent 运行时的工程师 |
+| 企业 RAG | [企业级 RAG 知识库与非标报价助手](https://developer.aliyun.com/article/1806786) | pgvector 表结构中的版本、生效状态与角色字段 | 落地私有知识库的后端工程师 |
+| 生产 Agent 平台 | [基于 AgentScope 的生产级 AI 底座实践](https://developer.aliyun.com/article/1806818) | 业务层禁止手写模型循环；交互与后台请求分道排队 | 建设团队级 Agent 平台的架构师 |
+
+### 工程实践归纳
+
+**总体判断**：12-27 固定来源的工程讨论集中在 harness 的接口收敛与自我修改的验收，以及 RAG 和生产 Agent 底座的治理；LangGraph 有流程控制教程，Langfuse、Code Graph 与 Spring Alibaba AI 未发现固定来源内的专题新文。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| DeepSeek Harness | 0.4.0-rc.1 带来大量迁移指南，插件与配置接口被收紧 | 升级前按迁移指南逐项核对插件，而不是只看桌面端功能变化 |
+| Harness 自进化 | 三道门把改动归属、训练提升和留出终评分开记账 | 自改循环的结果不能由修改者自己证明，留出评测要独立收口 |
+| AgentScope 底座 | 统一执行层、参考型 SOP、双道排队与会话隔离 | 批量后台任务不应挤占交互请求的模型并发 |
+| RAG | 版本互斥、权限前置、表格整行切片、未命中转人工、CrossEncoder 支撑校验 | 防幻觉应放在检索过滤和结果校验环节，而不是只靠提示词 |
+| LangChain/LangGraph | LangGraph 流程控制机制教程 | 循环、路由与中断需要显式建模 |
+| Loop Engineering | 心跳循环与 HITL 审批文章提供相邻实践 | 循环需要终止条件，高风险工具调用需要人工确认点 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写](https://juejin.cn/post/7723536529415094313) | 对一次大规模 harness 接口重构的量化梳理 |
+| 必读 | [自改 Harness 三道门：训练涨了 held-out 却跌（附代码）](https://juejin.cn/post/7723536529414570025) | 给出可执行的自改验收标准 |
+| 推荐 | [基于 AgentScope 的生产级 AI 底座实践](https://developer.aliyun.com/article/1806818) | 生产环境中 Agent 底座的具体约束 |
+| 推荐 | [企业级 RAG 知识库与非标报价助手落地实践](https://developer.aliyun.com/article/1806786) | 表格类知识库的切分与防幻觉设计 |
+| 延伸 | [LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制](https://juejin.cn/post/7723448123800338447) | 流程控制机制速览 |
+
+### 来源清单
+
+- 检索范围：2026-12-27 00:00:00 到 2026-12-27 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云开发者社区、掘金；其余固定来源已检索或尝试访问，未见可确认的当日新长文
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写 | 2026-12-27 | https://juejin.cn/post/7723536529415094313 |
+| 字节跳动 | 掘金 | 技术文章 | 自改 Harness 三道门：训练涨了 held-out 却跌（附代码） | 2026-12-27 | https://juejin.cn/post/7723536529414570025 |
+| 字节跳动 | 掘金 | 技术文章 | LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制 | 2026-12-27 | https://juejin.cn/post/7723448123800338447 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 心跳循环机制的设计原理与工程实践 | 2026-12-27 | https://juejin.cn/post/7723582310913703986 |
+| 字节跳动 | 掘金 | 技术文章 | 智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复 | 2026-12-27 | https://juejin.cn/post/7723440001141735439 |
+| 字节跳动 | 掘金 | 技术文章 | Claude Code规则失效：限200行并退出码2硬拦 | 2026-12-27 | https://juejin.cn/post/7723204101513986089 |
+| 字节跳动 | 掘金 | 技术文章 | 你的 Codex Skill，是时候整理了！我扫了 291 份 SKILL.md | 2026-12-27 | https://juejin.cn/post/7723498154347872282 |
+| 字节跳动 | 掘金 | 技术文章 | RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案 | 2026-12-27 | https://juejin.cn/post/7723582310914474034 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里云 DeepSeek Harness 技术详解｜Cordis 插件内核、智能体运行框架与部署流程 | 2026-12-27 | https://developer.aliyun.com/article/1806687 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 基于 AgentScope 的生产级 AI 底座实践：参考型 SOP、双道排队与会话隔离 | 2026-12-27 | https://developer.aliyun.com/article/1806818 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 企业级 RAG 知识库与非标报价助手落地实践：pgvector 文档分段、Excel 表格解析与防幻觉护栏设计 | 2026-12-27 | https://developer.aliyun.com/article/1806786 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 拆解 DeepSeek Harness：当 Agent 运行时把“内核”也做成了插件 | 2026-12-27 | https://cloud.tencent.com/developer/article/2822759 |
+| 腾讯 | 腾讯云开发者社区 | 资讯汇编 | AI一日热点（20261227） | 2026-12-27 | https://cloud.tencent.com/developer/article/2822388 |
+
 ## 2026-12-26
 
 ### 今日总览

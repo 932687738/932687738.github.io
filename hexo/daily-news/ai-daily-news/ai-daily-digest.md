@@ -2,6 +2,97 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-27
+
+### 今日总览
+
+**一句话结论**：12-27（周日）的主线是「AI 数学推理与模型安全边界同时被推到台前」——OpenAI 于北京时间 12-27 15:10 合并 openai/math 的 PR #11，新增 8 篇标注 12-25 的手稿及 Lean 形式化，声称证明了完整的 Birch–Swinnerton-Dyer 公式（含首项系数），成果尚未经独立核验；Google DeepMind 同日宣布在最新 Gemini 模型（目前为 Carbon 与 Neon）上开始部署针对密码分析的防护，并将在生成式 AI 禁止使用政策中明确禁止用其模型削弱广泛使用的密码体系。工程侧，OpenClaw 于北京时间 18:40 发布稳定版 v2026.12.22、17:37 发布 v2026.12.24-beta.2，但 release 页面没有变更说明；Langfuse v4.106.0 继续推进会话级规则匹配与 Topics 管理；langchain-core 1.9.7 在北京时间 06:43 发布。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP、Spring AI/Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) AI 数学：openai/math PR #11 由 dr-openai 创建并于 2026-12-27T07:10Z 合并，主定理给出数域上阿贝尔簇的完整 BSD 公式；The Decoder 引述伦敦数学教授 Abhishek Saha，称从 12-19 的弱形式到强形式只用了六天，两份证明都仍需独立审查；2) 密码分析防护：DeepMind 将防护与 12-02 NSA、CISA、国家网络主任办公室关于加速迁移后量子加密的建议联系起来，防御性工作、后量子迁移与教学研究仍被允许，并承认可能出现不必要的拒答；3) 开源 Agent 版本推进但说明缺失：OpenClaw v2026.12.22 与 v2026.12.24-beta.2 的 release 正文只有标题，官方 release notes 页面最新仍列到 v2026.12.21；4) 训练数据投毒研究：「Poisonless Poisoning」研究显示，只在部分用户问题前加上 “hey” 这类普通词、不改任何回答，就能在微调阶段植入后门 |
+| 可直接关注 | openai/math 完整 BSD 手稿与 Lean 形式化的外部核验进展；Gemini 密码分析防护对安全研究请求的误拒情况；Langfuse v4.106.0 的会话规则匹配与空闲会话派发；Microsoft Boundary 把 Agent 权限检查放到模型之外的思路；编码 Agent 在资深工程师级真实任务上的质量评分差距 |
+| 专项检索结论 | Claude Code：GitHub 最新 release 仍为 v2.1.358（2026-12-24T03:55Z），12-27 无新版本。Codex：北京时间 12-27 09:07 至 22:15 连续发布 0.181.0-alpha.24 至 alpha.30 预发布，说明只有版本标题；alpha.31（北京时间 12-28 02:40）不计入本日；稳定版仍为 12-23 的 0.180.0。OpenClaw：v2026.12.22（北京时间 18:40）与 v2026.12.24-beta.2（北京时间 17:37）发布，均无变更说明。Hermes：canary.20261227T064431Z-v1.1.1（北京时间 15:23）为压缩、Web 与缓存相关的改进和修复。Spring AI：最新仍为 v2.1.1 / v2.0.4（12-17），无 12-27 新版本。Spring Alibaba AI：最新 release 仍为 v2.1.0.1（11-29），未发现 12-27 新发布。Langfuse：v4.106.0（北京时间 15:14）与 v3.227.3（北京时间 18:42）。LangChain/LangGraph：langchain-core 1.9.7（2026-12-26T22:43Z，北京时间 12-27 06:43）修复 BaseTool.args 默认空属性；LangGraph 最新仍为 1.3.6（12-22）。Code Graph：colbymchenry/codegraph 最新仍为 v1.6.7（11-30），未发现 12-27 可核验更新。Loop Engineering：cobusgreyling/loop-engineering 最新 release 仍为 8 月的 loop-v0.2.0；量子位 12-27 刊出 Boris Cherny 访谈整理，其中提到模型变强后 harness 会越做越薄，属于 harness/loop 工程的观点讨论，未见 Loop Engineering 专题新发布。skills：Gemini Gems 转 Skills 已在 12-26 报道，12-27 未发现新的 Agent Skills 官方发布 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| AI 数学 | [Add December 25 mathematics manuscripts and Lean formalizations（openai/math PR #11）](https://github.com/openai/math/pull/11) | 2026-12-27（北京时间 15:10 合并；手稿标注 12-25） | 官方发布 | 新增 8 篇手稿及 Lean 形式化，声称给出数域上阿贝尔簇的完整 BSD 公式；尚未独立核验 |
+| AI 数学 | [OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/) | 2026-12-27 | 技术媒体 | 补充外部学者对推进速度的评价，并明确两份证明仍待审查 |
+| AI 安全 | [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 2026-12-27 | 官方发布 | 在 Gemini Carbon、Neon 上部署密码分析防护，并更新禁止使用政策；防御、迁移与教学用途保留 |
+| AI 安全 | [Google says it's adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) | 2026-12-27 | 技术媒体 | 对 DeepMind 公告的媒体报道，可作交叉印证 |
+| 个人 Agent | [OpenClaw v2026.12.22](https://github.com/openclaw/openclaw/releases/tag/v2026.12.22) | 2026-12-27（北京时间 18:40） | 开源发布 | 稳定版，release 正文只有标题，具体变更未能核验 |
+| 个人 Agent | [OpenClaw v2026.12.24-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2) | 2026-12-27（北京时间 17:37） | 开源发布 | 预发布，release 正文只有标题 |
+| LLM 可观测性 | [Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0) | 2026-12-27（北京时间 15:14） | 开源发布 | 入库时匹配会话规则并缓冲会话活动，空闲会话作为 session job 派发；Topics 内置 facet 更新改为一键按钮 |
+| LLM 可观测性 | [Langfuse v3.227.3](https://github.com/langfuse/langfuse/releases/tag/v3.227.3) | 2026-12-27（北京时间 18:42） | 开源发布 | v3 维护线修复空闲 S3 连接回收，并调整发布流程 |
+| Agent 框架 | [langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) | 2026-12-27（北京时间 06:43，UTC 为 12-26） | 开源发布 | BaseTool.args 默认改为空 properties，避免工具参数 schema 缺失 |
+| Agent 工程 | [Hermes Agent canary.20261227T064431Z-v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1) | 2026-12-27（北京时间 15:23） | 开源发布 | 每日 canary：压缩交接整理、收件箱批量查询、旧会话压缩恢复等修复 |
+| 编码 Agent | [Codex 0.181.0-alpha.24 至 alpha.30](https://github.com/openai/codex/releases) | 2026-12-27（北京时间） | 开源发布 | 均为预发布，说明只有版本标题 |
+| 3D 生成 | [Tencent's Hy World 3 turns text or images into editable 3D worlds](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/) | 2026-12-27 | 技术媒体 | 用编码 Agent 把生成的 3D 世界中的物体变成可移动、可替换的模型，面向游戏、VR 与机器人仿真 |
+| AI 安全研究 | ["Poisonless Poisoning" lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/) | 2026-12-27 | 技术媒体 | 不加入有害内容，仅微调部分用户问题的措辞即可植入后门，提示微调数据审查不能只看回答内容 |
+| Agent 权限 | [Microsoft researchers propose Boundary, a system that checks AI agent permissions outside the model](https://cryptobriefing.com/microsoft-boundary-ai-agent-permission-checks/) | 2026-12-27 | 技术媒体 | 权限规则存放在模型之外，变更需人工批准；报道称模拟银行攻击中外部检查拦截了全部攻击。预印本尚未直接核验 |
+| 政策 | [Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/) | 2026-12-27 | 政策标准 | 芯片出口立法争议，影响 AI 芯片供应链预期 |
+| 中文来源 | [暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness](https://www.qbitai.com/2026/12/519770.html) | 2026-12-27 | 技术媒体 | 量子位整理 Boris Cherny 与 Katelyn Lesse 的访谈：Claude Code 自身代码近一年 100% 由 AI 编写，多 Agent 的收益主要来自更多有效 Token 与隔离上下文 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| LLM 可观测性 | [Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0) | 会话规则在入库阶段匹配；原生接口返回 OTel session ID；仪表盘过滤改用 Tracing 字段名 | 需要按会话做评估与追踪的团队 |
+| Agent 框架 | [langchain-core 1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) | BaseTool.args 缺省为空 properties | 自定义工具的 LangChain 开发者 |
+| 形式化数学 | [openai/math PR #11](https://github.com/openai/math/pull/11) | 8 篇手稿、11 个 Comparator 陈述；对 12-19 有限性论文 Proposition 18.3 的一处修正，定理陈述不变 | 关注 AI 辅助证明与 Lean 形式化的读者 |
+| Agent 工程观点 | [量子位：Claude Code 之父访谈整理](https://www.qbitai.com/2026/12/519770.html) | harness 随模型变强而变薄；多 Agent 不等于涌现 | 设计编码 Agent 工作流的工程师 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：12-27 的工程侧以维护性版本为主，Langfuse 的会话级处理、langchain-core 的工具 schema 默认值和 Hermes canary 的压缩恢复，都是围绕长会话与工具调用的稳定性改进；OpenClaw 虽有稳定版发布，但缺少可核验的变更说明。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| Langfuse | v4.106.0 在入库时匹配会话规则、缓冲会话活动，并把空闲会话派发为 session job；补充 MCP、Topics、evals 的跨项目拒绝测试 | 会话级评估可以放到入库与空闲检测之后异步执行，减少对写入路径的阻塞 |
+| LangChain | langchain-core 1.9.7 让 BaseTool.args 默认返回空 properties | 工具参数 schema 为空时应有明确默认值，避免下游绑定报错 |
+| OpenClaw | 稳定版 v2026.12.22 与 beta.2 发布，说明缺失 | 升级前应等待 release notes 或比对源码，不宜只凭版本号判断变更 |
+| Hermes | canary 保留对旧版本轮转会话的读取侧恢复 | 会话压缩格式变更时需要兼容旧数据的读取路径 |
+| Agent 权限 | Boundary 把权限规则放在模型之外，规则变更需人工批准 | 高风险操作的授权判断不应交给可能被诱导的模型本身 |
+| Loop Engineering / harness | 访谈观点认为 harness 会随基模变强而变薄 | 自建 harness 时应区分短期补丁与长期会被模型能力取代的部分 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) | 官方说明防护范围、保留用途与误拒风险 |
+| 必读 | [openai/math PR #11](https://github.com/openai/math/pull/11) | 一手列出主定理、手稿与 Lean 对应关系，以及对早期论文的修正 |
+| 推荐 | [Langfuse v4.106.0](https://github.com/langfuse/langfuse/releases/tag/v4.106.0) | 会话级规则与派发的实现线索 |
+| 推荐 | [Microsoft Boundary 报道](https://cryptobriefing.com/microsoft-boundary-ai-agent-permission-checks/) | 企业 Agent 外部授权的设计思路，数据来自报道，需对照预印本 |
+| 延伸 | [量子位：Claude Code 之父访谈整理](https://www.qbitai.com/2026/12/519770.html) | 一线团队对 harness、多 Agent 与 RAG 的判断 |
+
+### 来源清单
+
+- 检索范围：2026-12-27 00:00:00 到 2026-12-27 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, deepmind.google, the-decoder.com, techcrunch.com, cryptobriefing.com, qbitai.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | openai/math PR #11 | 2026-12-27（北京时间 15:10 合并；手稿标注 12-25，相邻日期） | https://github.com/openai/math/pull/11 |
+| 技术媒体 | OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem | 2026-12-27 | https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/ |
+| 官方发布 | Dedicated cryptanalysis safeguards for Gemini | 2026-12-27 | https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ |
+| 技术媒体 | Google says it's adding guardrails to prevent Gemini from weakening cryptography | 2026-12-27 | https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/ |
+| 开源发布 | OpenClaw v2026.12.22 | 2026-12-27（北京时间 18:40） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.22 |
+| 开源发布 | OpenClaw v2026.12.24-beta.2 | 2026-12-27（北京时间 17:37） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.2 |
+| 开源发布 | Langfuse v4.106.0 | 2026-12-27（北京时间 15:14） | https://github.com/langfuse/langfuse/releases/tag/v4.106.0 |
+| 开源发布 | Langfuse v3.227.3 | 2026-12-27（北京时间 18:42） | https://github.com/langfuse/langfuse/releases/tag/v3.227.3 |
+| 开源发布 | langchain-core 1.9.7 | 2026-12-27（北京时间 06:43，中国时间窗口） | https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7 |
+| 开源发布 | Hermes Agent canary.20261227T064431Z-v1.1.1 | 2026-12-27（北京时间 15:23） | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1 |
+| 开源发布 | Codex 0.181.0-alpha.24 至 alpha.30 | 2026-12-27（北京时间） | https://github.com/openai/codex/releases |
+| 技术媒体 | Tencent's Hy World 3 turns text or images into editable 3D worlds | 2026-12-27 | https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/ |
+| 技术媒体 | "Poisonless Poisoning" lets researchers plant backdoors in AI models | 2026-12-27 | https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/ |
+| 技术媒体 | Microsoft researchers propose Boundary | 2026-12-27 | https://cryptobriefing.com/microsoft-boundary-ai-agent-permission-checks/ |
+| 政策标准 | Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable' | 2026-12-27 | https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/ |
+| 技术媒体 | 暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness | 2026-12-27 | https://www.qbitai.com/2026/12/519770.html |
+
 ## 2026-12-26
 
 ### 今日总览
