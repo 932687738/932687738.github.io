@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-27 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-27</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-27</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-27（周日）固定来源的新增仍以掘金和阿里云开发者社区为主，主线集中在 Agent harness 的版本重构、自进化验收与生产底座：掘金梳理 DeepSeek Harness dsh 0.4.0-rc.1 在 3 天多内累计 1125 个提交、28 份升级指南，重点是收紧 Agent 生命周期与压缩相关接口；另有文章把「自改 Harness」拆成归属、训练、留出三道门，指出训练涨分不等于留出涨分。阿里云开发者社区则给出 DeepSeek Harness 的 Cordis 插件内核说明、基于 pgvector 的企业级 RAG 报价助手，以及基于 AgentScope 2.0 的生产级 AI 底座实践。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（掘金）、百度、美团、京东、滴滴、网易、360、有赞等固定来源；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) harness 版本重构：dsh 0.4.0-rc.1 于北京时间 12-27 00:14 发布，70 条顶层变更中约 17 条涉及插件或配置迁移，移除了 workflow、Ralph 等工具及部分导出；2) 自进化验收：自改 Harness 三道门要求按 Git diff 判断改动归属、训练题提升且已解题无明显回归、留出集终评不低于初始版本；3) 生产底座：AgentScope 2.0 实践强调模型循环统一收口、参考型 SOP 代替硬状态机、交互与后台双道排队以及会话隔离；4) RAG 工程化：企业报价场景把版本互斥、部门权限前置过滤、表格整行切片和未命中时转人工作为防幻觉手段，掘金另有 CrossEncoder 事实支撑校验与 Spring AI 集成</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>dsh 0.4.0 系列的升级指南；自改 Harness 的留出门；AgentScope 生产底座的双道排队；pgvector 知识库的版本与权限字段；LangGraph 的 Routing、Loop、Interrupt 流程控制</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：固定来源 12-27 未发现以 Langfuse 为主题的新文。LangChain&#x2F;LangGraph：掘金《LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制》（12-27 09:41）讨论 LangGraph 流程控制。Code Graph：固定来源 12-27 未发现代码知识图谱工具的新文。Spring Alibaba AI：固定来源 12-27 未发现 spring-ai-alibaba 新发布或专题文章；掘金《RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案》（12-27 22:14）属于 Spring AI，不是 Spring Alibaba AI。Loop Engineering：掘金《Agent 心跳循环机制的设计原理与工程实践》（12-27 16:15）和《智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复》（12-27 16:38）属于 Agent 循环与人工介入的相邻主题；自改 Harness 三道门也与循环改进的验收有关，未见以 Loop Engineering 为题的专题新文</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>美团技术团队 RSS 最新一篇仍为 12-10；有赞 RSS 最新仍为 2022 年；滴滴、凹凸实验室、阿里中间件博客的订阅地址本次返回 404；字节技术博客返回 404；阿里技术门户域名无法解析。阿里云开发者社区文章页在本次后段请求中返回验证页，后续条目改用公开页面抓取核验，未能完整枚举当日全部文章。百度、京东、网易、360 当日未发现可确认的新长文</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent harness</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529415094313">DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>按版本时间线梳理 0.4.0 系列的迁移指南，指出改动集中在 workspace、Cordis、agent&#x2F;subagent 与 session search</td>
+</tr>
+<tr>
+<td>Harness 自进化</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529414570025">自改 Harness 三道门：训练涨了 held-out 却跌（附代码）</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>用归属门、训练门、留出门约束 Agent 自行修改 harness，避免把训练涨分当成泛化</td>
+</tr>
+<tr>
+<td>Harness 架构</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806687">阿里云 DeepSeek Harness 技术详解｜Cordis 插件内核、智能体运行框架与部署流程</a></td>
+<td>2026-12-27</td>
+<td>阿里云开发者社区</td>
+<td>说明 dsh 的一切皆插件设计、Cordis 热插拔与预设运行模式</td>
+</tr>
+<tr>
+<td>Harness 架构</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2822759">拆解 DeepSeek Harness：当 Agent 运行时把“内核”也做成了插件</a></td>
+<td>2026-12-27（同题文章亦见于掘金 20:25）</td>
+<td>腾讯云开发者社区</td>
+<td>解释插件依赖通过 inject 声明、注册即副作用，以及 Cordis 的五种事件分发模式</td>
+</tr>
+<tr>
+<td>生产底座</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806818">基于 AgentScope 的生产级 AI 底座实践：参考型 SOP、双道排队与会话隔离</a></td>
+<td>2026-12-27</td>
+<td>阿里云开发者社区</td>
+<td>基于阿里 AgentScope 2.0 的契约收口、参考型 SOP、双道排队防饿死与三类会话隔离</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806786">企业级 RAG 知识库与非标报价助手落地实践：pgvector 文档分段、Excel 表格解析与防幻觉护栏设计</a></td>
+<td>2026-12-27</td>
+<td>阿里云开发者社区</td>
+<td>版本互斥、权限前置过滤、混合检索与未命中转人工</td>
+</tr>
+<tr>
+<td>RAG &#x2F; Spring AI</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723582310914474034">RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>用 CrossEncoder 校验回答是否被检索内容支撑</td>
+</tr>
+<tr>
+<td>LangGraph</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723448123800338447">LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>汇总 LangGraph 常见流程控制机制</td>
+</tr>
+<tr>
+<td>Agent 循环</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723582310913703986">Agent 心跳循环机制的设计原理与工程实践</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>讨论 Agent 心跳循环的设计</td>
+</tr>
+<tr>
+<td>人工介入</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723440001141735439">智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>工具调用前的人工审批与恢复流程</td>
+</tr>
+<tr>
+<td>编码 Agent 规则</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723204101513986089">Claude Code规则失效：限200行并退出码2硬拦</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>讨论用硬性拦截约束编码 Agent 行为</td>
+</tr>
+<tr>
+<td>Skills</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723498154347872282">你的 Codex Skill，是时候整理了！我扫了 291 份 SKILL.md</a></td>
+<td>2026-12-27</td>
+<td>掘金</td>
+<td>对大量 SKILL.md 的整理观察</td>
+</tr>
+<tr>
+<td>资讯汇总</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2822388">AI一日热点（20261227）</a></td>
+<td>2026-12-27 08:10</td>
+<td>腾讯云开发者社区</td>
+<td>当日 AI 资讯汇编，可作为线索，技术结论仍需回到原始来源</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent harness 升级</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529415094313">DeepSeek Harness dsh 0.4.0-rc.1</a></td>
+<td>28 份升级指南；移除 workflow、Ralph 工具与部分导出</td>
+<td>正在使用或评估 dsh 插件的开发者</td>
+</tr>
+<tr>
+<td>插件内核</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2822759">拆解 DeepSeek Harness</a></td>
+<td>inject 依赖、effect 注册与卸载撤销、waterfall 中间件</td>
+<td>需要扩展 Agent 运行时的工程师</td>
+</tr>
+<tr>
+<td>企业 RAG</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806786">企业级 RAG 知识库与非标报价助手</a></td>
+<td>pgvector 表结构中的版本、生效状态与角色字段</td>
+<td>落地私有知识库的后端工程师</td>
+</tr>
+<tr>
+<td>生产 Agent 平台</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806818">基于 AgentScope 的生产级 AI 底座实践</a></td>
+<td>业务层禁止手写模型循环；交互与后台请求分道排队</td>
+<td>建设团队级 Agent 平台的架构师</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：12-27 固定来源的工程讨论集中在 harness 的接口收敛与自我修改的验收，以及 RAG 和生产 Agent 底座的治理；LangGraph 有流程控制教程，Langfuse、Code Graph 与 Spring Alibaba AI 未发现固定来源内的专题新文。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DeepSeek Harness</td>
+<td>0.4.0-rc.1 带来大量迁移指南，插件与配置接口被收紧</td>
+<td>升级前按迁移指南逐项核对插件，而不是只看桌面端功能变化</td>
+</tr>
+<tr>
+<td>Harness 自进化</td>
+<td>三道门把改动归属、训练提升和留出终评分开记账</td>
+<td>自改循环的结果不能由修改者自己证明，留出评测要独立收口</td>
+</tr>
+<tr>
+<td>AgentScope 底座</td>
+<td>统一执行层、参考型 SOP、双道排队与会话隔离</td>
+<td>批量后台任务不应挤占交互请求的模型并发</td>
+</tr>
+<tr>
+<td>RAG</td>
+<td>版本互斥、权限前置、表格整行切片、未命中转人工、CrossEncoder 支撑校验</td>
+<td>防幻觉应放在检索过滤和结果校验环节，而不是只靠提示词</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph</td>
+<td>LangGraph 流程控制机制教程</td>
+<td>循环、路由与中断需要显式建模</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>心跳循环与 HITL 审批文章提供相邻实践</td>
+<td>循环需要终止条件，高风险工具调用需要人工确认点</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529415094313">DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写</a></td>
+<td>对一次大规模 harness 接口重构的量化梳理</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529414570025">自改 Harness 三道门：训练涨了 held-out 却跌（附代码）</a></td>
+<td>给出可执行的自改验收标准</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806818">基于 AgentScope 的生产级 AI 底座实践</a></td>
+<td>生产环境中 Agent 底座的具体约束</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806786">企业级 RAG 知识库与非标报价助手落地实践</a></td>
+<td>表格类知识库的切分与防幻觉设计</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723448123800338447">LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制</a></td>
+<td>流程控制机制速览</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-27 00:00:00 到 2026-12-27 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里云开发者社区、腾讯云开发者社区、掘金；其余固定来源已检索或尝试访问，未见可确认的当日新长文</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>DeepSeek Harness dsh 0.4.0-rc.1：1125 个提交，Agent 生命周期和压缩线重写</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529415094313">https://juejin.cn/post/7723536529415094313</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>自改 Harness 三道门：训练涨了 held-out 却跌（附代码）</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723536529414570025">https://juejin.cn/post/7723536529414570025</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>LangGraph Agent 流程控制：Routing、Loop、Interrupt 等 8 种常见机制</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723448123800338447">https://juejin.cn/post/7723448123800338447</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Agent 心跳循环机制的设计原理与工程实践</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723582310913703986">https://juejin.cn/post/7723582310913703986</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>智能体教程：Human-in-the-Loop（HITL）工具调用审批与恢复</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723440001141735439">https://juejin.cn/post/7723440001141735439</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>Claude Code规则失效：限200行并退出码2硬拦</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723204101513986089">https://juejin.cn/post/7723204101513986089</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>你的 Codex Skill，是时候整理了！我扫了 291 份 SKILL.md</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723498154347872282">https://juejin.cn/post/7723498154347872282</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>RAG 事实支撑校验：CrossEncoder 微服务 + Spring AI 集成方案</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723582310914474034">https://juejin.cn/post/7723582310914474034</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>阿里云 DeepSeek Harness 技术详解｜Cordis 插件内核、智能体运行框架与部署流程</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806687">https://developer.aliyun.com/article/1806687</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>基于 AgentScope 的生产级 AI 底座实践：参考型 SOP、双道排队与会话隔离</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806818">https://developer.aliyun.com/article/1806818</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>企业级 RAG 知识库与非标报价助手落地实践：pgvector 文档分段、Excel 表格解析与防幻觉护栏设计</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1806786">https://developer.aliyun.com/article/1806786</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>拆解 DeepSeek Harness：当 Agent 运行时把“内核”也做成了插件</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2822759">https://cloud.tencent.com/developer/article/2822759</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>资讯汇编</td>
+<td>AI一日热点（20261227）</td>
+<td>2026-12-27</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2822388">https://cloud.tencent.com/developer/article/2822388</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

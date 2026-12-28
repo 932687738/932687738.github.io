@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        掘金热榜 2026-12-28 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">掘金热榜 2026-12-28</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/">掘金热榜</a>
+          <a class="post-tag" href="/Daily-News/juejin-hot-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-28</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：本轮四个文章热榜共出现 11 条未见 URL，四个收藏热榜本轮均无新增。后端关注 JDK 28 结构化并发转正后如何约束一组子任务的生命周期、Go channel 的入门讲解，以及给 AI Agent 访问数据库加五层只读防护的 SQL MCP 网关；前端有 Cesium 用 Worker 渲染 3 万个轨道碎片，以及浏览器从右向左匹配 CSS 选择器的性能解释；AI 侧有把 MCP 工具先检索到 6 个再交给模型的路由器、Opus 5.6 四类请求转给旧模型的自测整理，以及基于 OpenViking 的 IM 内 AI 同事；开发工具侧有 Jenkins Docker 插件删节点卡住队列的排查、Windows 构建 WeKnora Lite 桌面版，以及 IDEA 中英文切换。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>文章热榜 + 收藏热榜 × 后端&#x2F;前端&#x2F;人工智能&#x2F;开发工具</td>
+</tr>
+<tr>
+<td>榜单规模</td>
+<td>每槽最多 15 条；列表总条数 115；去重后新 URL 11；跳过已见 104；详情失败 0</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 并发正确性：结构化并发把相关子任务纳入统一生命周期，补的是 CompletableFuture 超时或取消后子任务仍继续执行的问题；2) Agent 接入安全与上下文成本：只读数据库账号不能防止敏感字段进入上下文或全表扫描拖垮实例，工具定义过多也会挤占上下文并增加选错工具的概率；3) 前端性能从浏览器实现细节解释：选择器从关键选择器向上匹配，大规模可视化把轨道计算放到 Worker 并分批加载；4) 工具链排障：Jenkins 在持有队列锁时同步停止 Docker 容器，导致整个队列停顿约 15 秒</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>JDK 28 结构化并发的生命周期模型；只读 SQL MCP 网关的分层防护；MCP 工具路由器的召回与上下文占比；Jenkins 插件在全局锁内做网络 IO 的问题</td>
+</tr>
+</tbody></table>
+<h3 id="后端"><a href="#后端" class="headerlink" title="后端"></a>后端</h3><h4 id="文章热榜"><a href="#文章热榜" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722831957390950441">JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？</a></td>
+<td>Rain的Java大神之路</td>
+<td>赞1&#x2F;藏3&#x2F;阅289</td>
+<td>文章从订单详情页超时返回后，查询用户和订单的子任务仍在访问数据库的事故讲起，指出 cancel(true) 和 orTimeout() 可能只改变 Future 状态。作者说明 JDK 28 中结构化并发已转正、不再需要预览参数，并区分 CompletableFuture 负责组合结果、StructuredTaskScope 负责约束一组子任务何时结束。文章还涉及 Joiner 策略、上下文传递、版本迁移和生产落地问题，适合做 Java 高并发服务的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722831957390950441">https://juejin.cn/post/7722831957390950441</a></td>
+</tr>
+<tr>
+<td>12</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722795138578169906">很多人学了 Go 这么久，还是没真正搞懂管道</a></td>
+<td>云浪</td>
+<td>赞3&#x2F;藏4&#x2F;阅271</td>
+<td>文章把 Go channel 比作传送带，说明它用于在 goroutine 之间安全传递数据：没有数据时接收方等待，缓冲区满时发送方等待。作者从创建、发送和接收讲起，并联系「不要通过共享内存来通信，而要通过通信来共享内存」的设计思路，解释为什么不建议多个 goroutine 直接争抢同一变量。适合刚接触 goroutine 和 channel 的 Go 初学者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722795138578169906">https://juejin.cn/post/7722795138578169906</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721669814129967119">别让 AI Agent 裸连生产数据库：手把手拆解 5 层只读安全 SQLite&#x2F;SQL MCP 网关设计与对抗边界</a></td>
+<td>星点AI落地实录</td>
+<td>赞2&#x2F;藏3&#x2F;阅180</td>
+<td>文章指出只读数据库账号并不能防止敏感字段进入模型上下文，也不能防止无 LIMIT 的全表扫描或恶意 SQL 绕过。作者用 Python 标准库实现只读 SQLite&#x2F;SQL MCP 网关，只暴露 list_tables、describe_table 和 safe_select，并叠加词法校验、连接只读锁、LIMIT 与 fetchmany 截断、默认脱敏和审计。适合要把数据库接入 Claude Code、Cursor 或自研 Agent 的后端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721669814129967119">https://juejin.cn/post/7721669814129967119</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜"><a href="#收藏热榜" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="前端"><a href="#前端" class="headerlink" title="前端"></a>前端</h3><h4 id="文章热榜-1"><a href="#文章热榜-1" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>13</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858853414">Cesium启动：模拟3万个碎片在地球上空漂浮的效果</a></td>
+<td>亲亲小宝宝鸭</td>
+<td>赞1&#x2F;藏2&#x2F;阅366</td>
+<td>文章用 Cesium 模拟 3 万个卫星碎片在地球上空运动。碎片的轨道参数和颜色在 Worker 中生成，每条记录用固定步长的 Float64 数组保存，避免阻塞主线程；轨道高度按分段概率分布，让低轨更密集，并通过分批加载改善首屏。适合做三维地球可视化的前端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858853414">https://juejin.cn/post/7722687608858853414</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721407048084799514">🔍 CSS 选择器匹配的秘密：浏览器其实是从右往左读的</a></td>
+<td>PineappleCoder</td>
+<td>赞0&#x2F;藏0&#x2F;阅315</td>
+<td>文章解释浏览器匹配后代选择器时从最右侧的关键选择器开始，先找出候选元素，再沿父级链向上检查祖先是否满足条件。相比从左向右遍历大量子孙节点，这种方式能更早放弃不匹配的分支。文章用节点检查次数的对比说明差异，适合关注样式计算成本的前端开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721407048084799514">https://juejin.cn/post/7721407048084799514</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-1"><a href="#收藏热榜-1" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="人工智能"><a href="#人工智能" class="headerlink" title="人工智能"></a>人工智能</h3><h4 id="文章热榜-2"><a href="#文章热榜-2" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>11</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722767952168484900">几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%</a></td>
+<td>海螺_AIHCC</td>
+<td>赞6&#x2F;藏3&#x2F;阅453</td>
+<td>文章指出接入多个 MCP server 后，每次请求都会带上全部工具的名称、描述和参数 schema，既增加 token 和首 token 延迟，也更容易选错名称相近的工具。作者把工具描述当作文档、把用户输入当作查询，先检索出 6 个候选再交给模型。在 40 个工具上，作者称正确工具进入候选的召回为 96%，保留的工具定义约为原来的 13%。适合接入大量 MCP 工具的 Agent 开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722767952168484900">https://juejin.cn/post/7722767952168484900</a></td>
+</tr>
+<tr>
+<td>14</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721664752874979362">Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表</a></td>
+<td>afumu</td>
+<td>赞1&#x2F;藏0&#x2F;阅558</td>
+<td>文章整理 Opus 5.6 与 Sonnet 5.6 发布后的讨论，重点是生物、网络安全、密码分析和 LLM 预训练这 4 类请求可能被转给更早的模型，并称官方给出的自测触发率都不到 0.5%。作者汇总了公开基准分数和价格，并给出可以自行检查的项目。适合需要判断模型路由是否影响特定任务的使用者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721664752874979362">https://juejin.cn/post/7721664752874979362</a></td>
+</tr>
+<tr>
+<td>15</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858116134">基于 OpenViking 搭建的 AI 同事都可以做什么？</a></td>
+<td>字节跳动开源</td>
+<td>赞5&#x2F;藏2&#x2F;阅429</td>
+<td>文章介绍开源的 OpenViking SuperAgent：把本机 Coding Agent 接入飞书、微信、Slack、钉钉等 IM，并用 OpenViking 作为长期记忆。前台 Router 负责接话和派活，后台相互隔离的 Worker 并行处理读代码、跑测试等任务，以减少长任务占住会话和多件事互相稀释上下文的问题。适合希望在群聊中调度多个编码 Agent 的团队。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858116134">https://juejin.cn/post/7722687608858116134</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-2"><a href="#收藏热榜-2" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="开发工具"><a href="#开发工具" class="headerlink" title="开发工具"></a>开发工具</h3><h4 id="文章热榜-3"><a href="#文章热榜-3" class="headerlink" title="文章热榜"></a>文章热榜</h4><table>
+<thead>
+<tr>
+<th>排名</th>
+<th>标题</th>
+<th>作者</th>
+<th>热度&#x2F;互动</th>
+<th>内容摘要</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>8</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723504576897105958">idea中英文语言切换</a></td>
+<td>考虑考虑</td>
+<td>赞0&#x2F;藏0&#x2F;阅59</td>
+<td>文章用截图说明在 IntelliJ IDEA 中切换界面语言的路径：File → Settings → Appearance &amp; Behavior → System Settings → Language and Region，再选择 Language。内容是操作步骤，适合需要切换 IDEA 中英文界面的用户。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723504576897105958">https://juejin.cn/post/7723504576897105958</a></td>
+</tr>
+<tr>
+<td>9</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723473633914011686">删除一个 Jenkins 节点，整个队列卡了 15 秒？一次 Docker 插件异步化排查实录</a></td>
+<td>我真是泰库辣</td>
+<td>赞0&#x2F;藏0&#x2F;阅44</td>
+<td>文章记录 yet-another-docker-plugin 在回收或删除节点时，整个 Jenkins 队列停顿约 15 秒的问题。作者在 WSL 中复现，定位到保留策略在持有队列锁时同步停止容器，默认停止超时为 10 秒。文章还记录了参考 docker-plugin 和 kubernetes-plugin 做异步化，以及 PR 被维护者要求重写的过程。适合维护 Jenkins 插件或排查调度停顿的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723473633914011686">https://juejin.cn/post/7723473633914011686</a></td>
+</tr>
+<tr>
+<td>10</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723440096289144847">在 Windows 上构建 WeKnora Lite 桌面版并本地运行 DocReader</a></td>
+<td>沈二到不行</td>
+<td>赞0&#x2F;藏0&#x2F;阅44</td>
+<td>文章记录在 Windows 上用 Wails 和 NSIS 从源码构建 WeKnora Lite 桌面安装包，并在不依赖 Docker 的情况下本地运行 DocReader 文档解析服务。作者列出 Go、Node.js、GCC 版本要求，以及 EDITION&#x3D;lite、GOTOOLCHAIN&#x3D;local 等构建注意点，也记录了 gcc 缺失和工具链缓存损坏等问题，部分问题仍有残留。适合需要在 Windows 上自行构建该桌面版的开发者。</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723440096289144847">https://juejin.cn/post/7723440096289144847</a></td>
+</tr>
+</tbody></table>
+<h4 id="收藏热榜-3"><a href="#收藏热榜-3" class="headerlink" title="收藏热榜"></a>收藏热榜</h4><p>本槽无新增。</p>
+<h3 id="跨榜重复与去重说明"><a href="#跨榜重复与去重说明" class="headerlink" title="跨榜重复与去重说明"></a>跨榜重复与去重说明</h3><ul>
+<li>本轮新摘要 URL 数：11</li>
+<li>因 <code>seen_urls</code> 跳过：104</li>
+<li>同文多标签&#x2F;双榜出现：本轮 11 条新 URL 均只出现在一个文章热榜槽位，没有跨榜重复</li>
+</ul>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>快照日：2026-12-28（Asia&#x2F;Shanghai）</li>
+<li>页面：<a target="_blank" rel="noopener" href="https://juejin.cn/hot/articles">https://juejin.cn/hot/articles</a> 、 <a target="_blank" rel="noopener" href="https://juejin.cn/hot/collected-articles">https://juejin.cn/hot/collected-articles</a></li>
+<li>抓取：<code>tools/juejin_hot_fetch.py</code> → <code>_staging_latest.json</code></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th>榜单</th>
+<th>标题</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>JDK 28 结构化并发转正：它到底补齐了 CompletableFuture 的哪块短板？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722831957390950441">https://juejin.cn/post/7722831957390950441</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>很多人学了 Go 这么久，还是没真正搞懂管道</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722795138578169906">https://juejin.cn/post/7722795138578169906</a></td>
+</tr>
+<tr>
+<td>后端</td>
+<td>文章热榜</td>
+<td>别让 AI Agent 裸连生产数据库：手把手拆解 5 层只读安全 SQLite&#x2F;SQL MCP 网关设计与对抗边界</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721669814129967119">https://juejin.cn/post/7721669814129967119</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>Cesium启动：模拟3万个碎片在地球上空漂浮的效果</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858853414">https://juejin.cn/post/7722687608858853414</a></td>
+</tr>
+<tr>
+<td>前端</td>
+<td>文章热榜</td>
+<td>🔍 CSS 选择器匹配的秘密：浏览器其实是从右往左读的</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721407048084799514">https://juejin.cn/post/7721407048084799514</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722767952168484900">https://juejin.cn/post/7722767952168484900</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>Claude 又开始拒答了？Opus 5.6 有 4 类请求会被转给旧模型，我整理成了能自测的一张表</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7721664752874979362">https://juejin.cn/post/7721664752874979362</a></td>
+</tr>
+<tr>
+<td>人工智能</td>
+<td>文章热榜</td>
+<td>基于 OpenViking 搭建的 AI 同事都可以做什么？</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7722687608858116134">https://juejin.cn/post/7722687608858116134</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>idea中英文语言切换</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723504576897105958">https://juejin.cn/post/7723504576897105958</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>删除一个 Jenkins 节点，整个队列卡了 15 秒？一次 Docker 插件异步化排查实录</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723473633914011686">https://juejin.cn/post/7723473633914011686</a></td>
+</tr>
+<tr>
+<td>开发工具</td>
+<td>文章热榜</td>
+<td>在 Windows 上构建 WeKnora Lite 桌面版并本地运行 DocReader</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723440096289144847">https://juejin.cn/post/7723440096289144847</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
