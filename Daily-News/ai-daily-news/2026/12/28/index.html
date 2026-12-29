@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-28 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-28</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-28</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-28（周一）的主线是「长期运行的个人 Agent 走向稳定版与分层验收」和「AI 客户端采集数据引发隐私争议」：Hermes Agent v1.1.2 成为全渠道稳定版，OpenClaw v2026.12.22 的发布记录更新并补齐变更说明，MiniMax 工程师分享了 Bunny 多任务协调架构；Anthropic 关闭了 Claude Desktop 中未充分披露的设备检测试验。企业侧则集中讨论 Token 成本治理与模型路由。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP&#x2F;向量数据库、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、skills、论文、GitHub release、技术媒体、政策监管、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) Agent 可靠性：Hermes 与 OpenClaw 的稳定版聚焦任务恢复、记忆变更审查和定时任务；2) 多 Agent 治理：Bunny 将协调、执行与分阶段验收拆开，高风险操作等待用户授权；3) 隐私与平台边界：Claude Desktop 设备检测事件受到关注，Google 广告平台限制自主浏览器访问的消息继续传播；4) 成本与算力：腾讯云 Token 治理思路和 openJiuwen 模型路由强调按任务控制成本，美国先进 AI 芯片出口限制法案也成为焦点</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Hermes v1.1.2 的记忆变更审查与定时重复任务试用；OpenClaw 安装插件和 skills 时校验精确 commit 的变化；Bunny 的事件队列与两步验收；企业按任务归因 Token 消耗；AI 桌面客户端的数据采集透明度</td>
+</tr>
+</tbody></table>
+<p>未发现可核验重大更新：模型&#x2F;产品方向未确认当天有主要厂商发布新的基础模型；Agent 框架、Java AI 等专项见下表。OpenAI、DeepMind、Hugging Face 等官方 RSS 在北京时间 12-28 内没有新条目。AWS 的 Amazon Bedrock Managed Agents for OpenAI 页面标注 12-28，但 RSS 时间为北京时间 12-29 01:08，留待次日；Codex Cloud 的 iPhone 预览同样主要发生在北京时间 12-29 凌晨，本日不收录。</p>
+<table>
+<thead>
+<tr>
+<th>专项</th>
+<th>专项检索结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>GitHub 最新 release 仍为 v2.1.358（北京时间 12-24）；Claude Desktop 设备检测报道提及 Claude Code 会单独收集包括 Git 数据在内的信息</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>北京时间 02:40、04:21、14:53 分别发布 0.181.0-alpha.31、alpha.32、alpha.33，release 正文只有版本标题</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>GitHub 当前将 v2026.12.22 的发布时间记为北京时间 12-28 13:32（昨日记录曾显示更早时间，以当前记录为准）；现有说明包含 259 个 PR、82 位贡献者</td>
+</tr>
+<tr>
+<td>Hermes</td>
+<td>v1.1.2 稳定版于北京时间 10:40 发布，发布说明内标注日期为 12-27；同日还有两个 canary 版本</td>
+</tr>
+<tr>
+<td>Spring AI</td>
+<td>最新仍为 v2.1.1（北京时间 12-18），未发现可核验重大更新</td>
+</tr>
+<tr>
+<td>Spring Alibaba AI</td>
+<td>最新仍为 v2.1.0.1（2026-11-29），未发现可核验重大更新</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>无新 release，最新仍为 v4.106.0；北京时间 21:15 至约 21:25，云端仪表盘因错误部署出现错误率上升，回滚后恢复</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph</td>
+<td>LangChain 最新为 langchain-core 1.9.7，LangGraph 最新为 1.3.6，均无 12-28 新 release；未发现可核验重大更新</td>
+</tr>
+<tr>
+<td>Code Graph</td>
+<td>colbymchenry&#x2F;codegraph 最新 v1.6.7（11-30），codegraph-ai&#x2F;codegraph 最新 v0.21.0（10-06），未发现可核验重大更新</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>社区有关于 Agent loop 的讨论；MiniMax Bunny 展示了触发、执行、独立复核的工程闭环。cobusgreyling&#x2F;loop-engineering 的 GitHub releases 未见当日新版本</td>
+</tr>
+<tr>
+<td>skills</td>
+<td>InfoQ 北京时间 03:00 报道 Google Android CLI 与 Android skills 扩展；未发现 Claude Skills、Codex Skills、Cursor Skills 当日官方新发布</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2">Hermes Agent v1.1.2</a></td>
+<td>2026-12-28（北京时间 10:40；说明内标注 12-27）</td>
+<td>开源发布</td>
+<td>汇总 v1.1.1 之后合并的 343 个 PR；新增桌面文件版本历史、待处理记忆变更审查，并小范围试用将已完成任务转为定时任务</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2">Hermes Agent canary.20261228T065539Z-v1.1.2</a></td>
+<td>2026-12-28（北京时间 15:33）</td>
+<td>开源发布</td>
+<td>预发布版本，包含新增插件目录条目；测试风险高于稳定版</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.22">OpenClaw v2026.12.22</a></td>
+<td>2026-12-28（当前记录为北京时间 13:32）</td>
+<td>开源发布</td>
+<td>改进中断后的聊天恢复、线程回复、定时任务和 Gateway 更新</td>
+</tr>
+<tr>
+<td>AI 编程</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33">Codex 0.181.0-alpha.33</a></td>
+<td>2026-12-28（北京时间 14:53）</td>
+<td>开源发布</td>
+<td>当日第三个预发布版本，无法从 release 正文获知具体变更</td>
+</tr>
+<tr>
+<td>本地推理</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13758">llama.cpp b13758</a></td>
+<td>2026-12-28（北京时间 23:04）</td>
+<td>开源发布</td>
+<td>为 MoE 缓存增加基于磁盘的主机缓存，可供内存受限的本地部署参考</td>
+</tr>
+<tr>
+<td>隐私与安全</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">Anthropic faces criticism over hidden data collection in Claude apps</a></td>
+<td>2026-12-28（北京时间 23:38）</td>
+<td>技术媒体</td>
+<td>Claude Desktop 的 Umber Finch 试验已关闭；据报道 Anthropic 的 Addy Osmani 表示该功能用于识别账号农场和转售，不读取聊天</td>
+</tr>
+<tr>
+<td>多 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519897.html">MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务</a></td>
+<td>2026-12-28（北京时间 13:51）</td>
+<td>技术媒体</td>
+<td>单一长期主对话最多并行推进 20 项独立任务；代码合并、对外发送、部署等操作默认等待授权</td>
+</tr>
+<tr>
+<td>模型路由</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519915.html">openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本</a></td>
+<td>2026-12-28（北京时间 15:02）</td>
+<td>技术媒体</td>
+<td>报道称在 LLMRouterBench 上节省 66.54% 成本且平均分不低于最强单模型；偏推广性质，数据需自行复测</td>
+</tr>
+<tr>
+<td>企业 AI</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519889.html">20%任务吃掉80%Token预算！大模型算账指南来了</a></td>
+<td>2026-12-28（北京时间 10:58）</td>
+<td>技术媒体</td>
+<td>区分业务增长与无效重试造成的 Token 增长，主张按任务归因成本</td>
+</tr>
+<tr>
+<td>Agent Skills</td>
+<td><a target="_blank" rel="noopener" href="https://www.infoq.com/news/2026/12/android-cli-skills-updates/">Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</a></td>
+<td>2026-12-28（北京时间 03:00；UTC 为 12-27）</td>
+<td>技术媒体</td>
+<td>Android CLI 可在无 IDE 情况下渲染 Compose 预览、获取崩溃信息，Android skills 覆盖安全和性能等场景</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ">Langfuse：Elevated error rates around dashboards</a></td>
+<td>2026-12-28（北京时间 21:15–21:25）</td>
+<td>官方发布</td>
+<td>错误部署影响 EU、US、JP 云端 UI，回滚后恢复</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/fastapi/fastapi/releases/tag/0.169.0">FastAPI 0.169.0</a></td>
+<td>2026-12-27（北京时间 20:53；相邻日期&#x2F;中国时间窗口传播，12-28 20:43 在 Hacker News 传播）</td>
+<td>开源发布</td>
+<td>通过 FastMCP 增加 app.mcp()，便于把现有 API 暴露给 Agent</td>
+</tr>
+<tr>
+<td>论文</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.32252">Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data</a></td>
+<td>2026-12-19（相邻日期&#x2F;中国时间窗口传播，12-28 09:49 在 Hacker News 传播）</td>
+<td>论文原文</td>
+<td>Lai Wei 等从 Lean 形式化中提取 8,058 条经验证的训练样本；Qwen3.8-27B 在 miniF2F 上 pass@4 从 39.34% 升至 70.49%</td>
+</tr>
+<tr>
+<td>政策</td>
+<td><a target="_blank" rel="noopener" href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">Trump refuses to sign tougher AI export control bill — but will let it become law</a></td>
+<td>2026-12-28（北京时间 23:13）</td>
+<td>技术媒体</td>
+<td>报道称美国总统不签署但允许限制先进 AI 芯片对华出口的法案成为法律；法案涉及出口前的芯片位置核验</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 升级</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.22">OpenClaw 2026.12.22 变更日志</a></td>
+<td>从 Git 安装插件、skills 或市场内容时，无法验证所请求的精确 commit 会拒绝安装</td>
+<td>OpenClaw 使用者、插件维护者</td>
+</tr>
+<tr>
+<td>Agent 升级</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2">Hermes Agent v1.1.2</a></td>
+<td>定时重复任务的提示仅对部分新安装用户试用，用户允许后才会保存</td>
+<td>使用 Hermes 构建定时 Agent 的开发者</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://fastapi.tiangolo.com/tutorial/mcp/">FastAPI MCP 教程</a></td>
+<td>将 FastAPI 应用与 MCP 连接</td>
+<td>Python 后端开发者</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：LangChain、LangGraph 当日未发现新版本；可复用的进展来自长期运行 Agent 的事件调度、分层验收和成本归因。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多 Agent 协调</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519897.html">Bunny</a> 将消息、定时任务和外部通知写入统一 Inbox；同一会话串行，不同会话并行</td>
+<td>持久化事件队列和状态账本，空闲时让模型休眠</td>
+</tr>
+<tr>
+<td>任务验收</td>
+<td>Bunny 先用本地代码检查文件，再由协调模型对照原始需求验收，复杂任务可交给只读 Agent</td>
+<td>把低成本确定性检查放在模型复核之前，执行与验收分离</td>
+</tr>
+<tr>
+<td>记忆与审批</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2">Hermes v1.1.2</a> 增加记忆变更审查对话框，并在受保护文件写入审批时显示变更</td>
+<td>让用户在持久化记忆或文件前看到具体差异</td>
+</tr>
+<tr>
+<td>成本治理</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519889.html">腾讯云 Token 治理报道</a> 指出失败重试会制造无效 Token 消耗</td>
+<td>为 Agent 循环设置重试和预算上限，并按任务记录消耗</td>
+</tr>
+<tr>
+<td>可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ">Langfuse 故障记录</a> 记录了错误部署后的快速回滚</td>
+<td>监控系统自身也需要发布后检查和回滚预案</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519897.html">MiniMax Bunny 架构报道</a></td>
+<td>给出了多任务 Agent 的调度、验收、上下文压缩和打断用户的具体设计及踩坑经验</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">Claude Desktop 设备检测报道</a></td>
+<td>与 <a target="_blank" rel="noopener" href="https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826">Quartz 报道</a> 对照阅读，可了解 AI 客户端遥测边界</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519889.html">腾讯云企业 Token 治理报道</a></td>
+<td>适合正在规划企业 AI 预算的团队</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.32252">Riemann-8K</a></td>
+<td>了解如何用形式化验证生成高质量训练数据</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-28 00:00:00 到 2026-12-28 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：github.com, the-decoder.com, qz.com, qbitai.com, infoq.com, status.langfuse.com, arxiv.org, theverge.com, docs.openclaw.ai, fastapi.tiangolo.com</li>
+<li>核验说明：未找到 Anthropic 关于此次 Claude Desktop 事件的独立官方博客；The Decoder 与 Quartz 均转述了 Addy Osmani 的回应。美国出口法案尚未直接核验国会原文的最新状态。Hacker News 仅用于确认传播时间。</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开源发布</td>
+<td>Hermes Agent v1.1.2</td>
+<td>2026-12-28（说明内标注 12-27）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2">https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes Agent canary.20261228T065539Z-v1.1.2</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2">https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.22</td>
+<td>2026-12-28（GitHub 当前发布时间）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.22">https://github.com/openclaw/openclaw/releases/tag/v2026.12.22</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Codex 0.181.0-alpha.33</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>llama.cpp b13758</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13758">https://github.com/ggml-org/llama.cpp/releases/tag/b13758</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Anthropic faces criticism over hidden data collection in Claude apps</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/">https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Anthropic shuts off a hidden Claude test</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826">https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>MiniMax公开AI管家Bunny底层架构</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519897.html">https://www.qbitai.com/2026/12/519897.html</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>openJiuwen JiuwenRouter拿下模型路由双榜第一</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519915.html">https://www.qbitai.com/2026/12/519915.html</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>20%任务吃掉80%Token预算</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://www.qbitai.com/2026/12/519889.html">https://www.qbitai.com/2026/12/519889.html</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates</td>
+<td>2026-12-28（UTC 为 12-27）</td>
+<td><a target="_blank" rel="noopener" href="https://www.infoq.com/news/2026/12/android-cli-skills-updates/">https://www.infoq.com/news/2026/12/android-cli-skills-updates/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Langfuse：Elevated error rates around dashboards</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ">https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>FastAPI 0.169.0</td>
+<td>2026-12-27（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/fastapi/fastapi/releases/tag/0.169.0">https://github.com/fastapi/fastapi/releases/tag/0.169.0</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>Riemann-8K</td>
+<td>2026-12-19（相邻日期&#x2F;中国时间窗口传播）</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.32252">https://arxiv.org/abs/2612.32252</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Trump refuses to sign tougher AI export control bill</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act">https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act</a></td>
+</tr>
+<tr>
+<td>技术文档</td>
+<td>OpenClaw 2026.12.22 变更日志</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://docs.openclaw.ai/releases/2026.12.22">https://docs.openclaw.ai/releases/2026.12.22</a></td>
+</tr>
+<tr>
+<td>技术文档</td>
+<td>FastAPI MCP 教程</td>
+<td>相邻日期&#x2F;中国时间窗口传播（文档本身未标日期，对应 12-27 发布的功能）</td>
+<td><a target="_blank" rel="noopener" href="https://fastapi.tiangolo.com/tutorial/mcp/">https://fastapi.tiangolo.com/tutorial/mcp/</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>

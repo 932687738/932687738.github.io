@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        知识库 2026-12-28 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">知识库 2026-12-28</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/">知识库</a>
+          <a class="post-tag" href="/Daily-News/knowledge-base-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-28</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-28（周一）固定来源中可核验的技术文章主要来自掘金、阿里云开发者社区和腾讯云开发者社区，主线是让 Agent 的写入、记忆和验收都有明确边界，同时继续讨论重试、依赖冲突和大数据导出等传统后端可靠性问题。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞；专项 Langfuse &#x2F; LangChain·LangGraph &#x2F; Code Graph &#x2F; Spring Alibaba AI &#x2F; Loop Engineering</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) Agent 权限与验收：写操作需要人工审批并绑定具体参数，测试结论需要绑定源码版本和证据；2) 上下文分层：会话状态、任务进度、检索资料和长期偏好分别保存；3) 多 Agent 协作：讨论将 Worker 设为独立会话，并用契约描述协作关系；4) 后端稳定性：控制重试放大、清理不兼容依赖、用游标和断点完成大批量导出</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>LangGraph 人工审批与幂等执行；Checkpointer 与 Store 的存储边界；前端 Harness 的证据化验收；腾讯云上下文四层设计；Dubbo 异常丢失排查</td>
+</tr>
+<tr>
+<td>专项检索结论</td>
+<td>Langfuse：固定来源内检索未发现 12-28 可核验的专题新文。LangChain&#x2F;LangGraph：掘金有 LangGraph 执行模型、持久化边界和人工审批实战。Code Graph：未发现当日可核验的代码知识图谱新文。Spring Alibaba AI：未发现当日可核验的 Spring Alibaba AI 新文。Loop Engineering：未发现当日以 Loop Engineering 为题的新文；掘金两篇 Harness 实践分别讨论证据化验收和自动化闸门，属于相邻主题</td>
+</tr>
+<tr>
+<td>未发现更新</td>
+<td>百度、美团、京东、滴滴、网易、360、有赞未发现可确认的 12-28 文章；美团 RSS 最新一篇为 12-24，有赞 RSS 最新仍为 2022 年。阿里技术、阿里中间件、语雀、腾讯 AlloyTeam、腾讯大讲堂、字节技术博客、百度 EFE、网易知乎主页等页面抓取失败，相关覆盖依赖搜索结果；未能完整枚举各社区当日全部文章</td>
+</tr>
+</tbody></table>
+<h3 id="重要文章与更新"><a href="#重要文章与更新" class="headerlink" title="重要文章与更新"></a>重要文章与更新</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>来源</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Agent 安全</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723916565041020991">AI Agent调用工具安全吗？LangGraph人工审批、HMAC签名与幂等执行实战</a></td>
+<td>2026-12-28 10:54</td>
+<td>掘金</td>
+<td>分离读写 MCP 工具，用人工审批、审批参数绑定和幂等执行约束 Agent 的写操作</td>
+</tr>
+<tr>
+<td>LangGraph</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723749196335808552">对话历史放Checkpointer还是Store？LangGraph持久化的存储边界一次说清</a></td>
+<td>2026-12-28 09:02</td>
+<td>掘金</td>
+<td>以更换 thread_id 后数据是否仍需可见，区分会话状态与跨会话长期数据</td>
+</tr>
+<tr>
+<td>LangGraph</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724099510977134601">深入浅出LangGraph ——第2章 图节点边与执行模型</a></td>
+<td>2026-12-28 15:26</td>
+<td>掘金</td>
+<td>通过三节点文本处理图解释节点、固定边、共享状态和超步执行模型</td>
+</tr>
+<tr>
+<td>前端 Harness</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724144925864247350">AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践</a></td>
+<td>2026-12-28 14:25</td>
+<td>掘金</td>
+<td>验证结论绑定验收标准、源码版本和证据哈希，不采信 Agent 自述</td>
+</tr>
+<tr>
+<td>研发效能</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724151885204078607">8人团队的AI编码落地-轻量Harness的分层设计与成本账</a></td>
+<td>2026-12-28 13:40</td>
+<td>掘金</td>
+<td>用规则文件、自动化闸门和任务模板减少返工，并估算小团队的成本</td>
+</tr>
+<tr>
+<td>上下文工程</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2823363">AI Agent 上下文工程的四个层次：会话、检索、任务状态与长期偏好</a></td>
+<td>2026-12-28 14:01</td>
+<td>腾讯云开发者社区</td>
+<td>将会话、检索、任务状态和长期偏好分开存储，调用模型前统一组装</td>
+</tr>
+<tr>
+<td>多 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2823815">SuperAgent 架构的进一步思考与探索：当 Agent 不再只是执行者，而是一个协作组织</a></td>
+<td>2026-12-28 20:45</td>
+<td>腾讯云开发者社区</td>
+<td>讨论独立 Worker 会话、多种介入方式及 Agent 之间的长期协作契约；直接获取的页面仅含目录</td>
+</tr>
+<tr>
+<td>Agent 数据库</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723821661200760832">火山引擎发布 Agent-Native 数据库系列升级，让 Agent 高效、可信地使用数据</a></td>
+<td>2026-12-28 11:32</td>
+<td>掘金</td>
+<td>介绍面向 Agent 的后端、知识检索、记忆与数据库权限能力；属于厂商社区内容</td>
+</tr>
+<tr>
+<td>后端稳定性</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724249675557044251">接口一超时就重试，把数据库打挂了，我加了三个刹车</a></td>
+<td>2026-12-28 21:18</td>
+<td>掘金</td>
+<td>区分可重试错误，使用带随机抖动的退避，并将补偿移出同步请求链路</td>
+</tr>
+<tr>
+<td>中间件</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724151885205209103">后端明明抛出了业务异常，为什么前端只显示“系统繁忙”？——记一次dubbo过滤器导致的异常</a></td>
+<td>2026-12-28 16:12</td>
+<td>掘金</td>
+<td>通过 Trace ID、字节码和 Maven 依赖树定位旧版 Dubbo 过滤器吞掉业务异常的原因</td>
+</tr>
+<tr>
+<td>后端性能</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807651">微信小程序大批量数据导出怎么避免内存溢出：分片读取、流式写入与断点续跑</a></td>
+<td>2026-12-28 22:03</td>
+<td>阿里云开发者社区</td>
+<td>按主键游标分片读取、流式写入临时文件，校验后替换正式文件</td>
+</tr>
+<tr>
+<td>嵌入式</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807662">LVGL 跑 23 种流畅表情不用 GIF：公式光栅化 + 脏区域合并，如何省下 90% 内存？</a></td>
+<td>2026-12-28 22:29</td>
+<td>阿里云开发者社区</td>
+<td>用几何参数实时绘制表情并局部刷新，降低 ESP32 设备的存储和内存占用</td>
+</tr>
+<tr>
+<td>IM 架构</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807640">从百人群到万人群，IM群聊消息的“已读”到底该怎么实现？</a></td>
+<td>2026-12-28 21:28</td>
+<td>阿里云开发者社区</td>
+<td>摘要讨论群消息已读的扇出、存储与一致性问题，以及分规模削峰、双表拆分和监控；直接获取的页面仅显示摘要</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与实践"><a href="#技术文档与实践" class="headerlink" title="技术文档与实践"></a>技术文档与实践</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>工具调用安全</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723916565041020991">AI Agent调用工具安全吗？LangGraph人工审批、HMAC签名与幂等执行实战</a></td>
+<td>LangGraph interrupt() 人工审批、HMAC-SHA256 参数绑定、一次性 Nonce、operation_id 幂等和乐观锁</td>
+<td>让 Agent 操作生产数据的开发者</td>
+</tr>
+<tr>
+<td>Agent 记忆</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723749196335808552">对话历史放Checkpointer还是Store？LangGraph持久化的存储边界一次说清</a></td>
+<td>Checkpointer 按 thread 保存图状态；Store 按 namespace 保存跨 thread 数据</td>
+<td>LangGraph 开发者</td>
+</tr>
+<tr>
+<td>自动化验证</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724144925864247350">AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践</a></td>
+<td>项目事实写入配置，使用隔离浏览器运行 E2E，源码变化后原验证结论失效</td>
+<td>前端团队、编码 Agent 平台开发者</td>
+</tr>
+<tr>
+<td>数据导出</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807651">微信小程序大批量数据导出怎么避免内存溢出：分片读取、流式写入与断点续跑</a></td>
+<td>主键游标、进度表、临时文件与行数校验</td>
+<td>Python 后端开发者</td>
+</tr>
+</tbody></table>
+<h3 id="工程实践归纳"><a href="#工程实践归纳" class="headerlink" title="工程实践归纳"></a>工程实践归纳</h3><p><strong>总体判断</strong>：当日最明确的框架实践集中在 LangGraph 和两类 Harness 方案；Langfuse、Code Graph、Spring Alibaba AI 未发现可核验更新。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LangGraph</td>
+<td>持久化边界讨论与安全审批实战</td>
+<td>用户偏好等跨会话数据不要混入单个会话的消息状态；审批结果应绑定将要执行的具体参数</td>
+</tr>
+<tr>
+<td>Harness &#x2F; Loop Engineering</td>
+<td>前端 Harness 以独立证据判定通过；小团队把相同检查放入 pre-commit 与 GitLab CI</td>
+<td>循环是否结束应由外部证据决定，本地提交和 CI 使用同一套检查</td>
+</tr>
+<tr>
+<td>上下文工程</td>
+<td>任务状态保存在业务数据库，检索结果先做权限过滤</td>
+<td>扩大上下文窗口不能替代状态管理和权限控制</td>
+</tr>
+<tr>
+<td>后端可靠性</td>
+<td>重试风暴、Dubbo 旧依赖和批量导出问题</td>
+<td>为每次重试明确次数与去向，检查传递依赖，长时间任务支持恢复</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723916565041020991">AI Agent调用工具安全吗？LangGraph人工审批、HMAC签名与幂等执行实战</a></td>
+<td>用模拟案例说明审批、执行和重放之间的多个安全缺口，并给出完整防护链路</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724144925864247350">AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践</a></td>
+<td>给出可核验的 Agent 完成标准</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2823363">AI Agent 上下文工程的四个层次：会话、检索、任务状态与长期偏好</a></td>
+<td>适合作为企业 Agent 上下文设计的清单</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724151885205209103">后端明明抛出了业务异常，为什么前端只显示“系统繁忙”？——记一次dubbo过滤器导致的异常</a></td>
+<td>展示了从用户可见错误追溯到传递依赖的完整排查过程</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807662">LVGL 跑 23 种流畅表情不用 GIF：公式光栅化 + 脏区域合并，如何省下 90% 内存？</a></td>
+<td>资源受限设备上的渲染优化案例</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-28 00:00:00 到 2026-12-28 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>固定来源覆盖：阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>公司&#x2F;组织</th>
+<th>来源</th>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>AI Agent调用工具安全吗？LangGraph人工审批、HMAC签名与幂等执行实战</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723916565041020991">https://juejin.cn/post/7723916565041020991</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>对话历史放Checkpointer还是Store？LangGraph持久化的存储边界一次说清</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723749196335808552">https://juejin.cn/post/7723749196335808552</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>深入浅出LangGraph ——第2章 图节点边与执行模型</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724099510977134601">https://juejin.cn/post/7724099510977134601</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>AI 说“测试通过”，我凭什么信？前端 Harness 的工程实践</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724144925864247350">https://juejin.cn/post/7724144925864247350</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>8人团队的AI编码落地-轻量Harness的分层设计与成本账</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724151885204078607">https://juejin.cn/post/7724151885204078607</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>AI Agent 上下文工程的四个层次：会话、检索、任务状态与长期偏好</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2823363">https://cloud.tencent.com/developer/article/2823363</a></td>
+</tr>
+<tr>
+<td>腾讯</td>
+<td>腾讯云开发者社区</td>
+<td>技术文章</td>
+<td>SuperAgent 架构的进一步思考与探索：当 Agent 不再只是执行者，而是一个协作组织</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://cloud.tencent.com/developer/article/2823815">https://cloud.tencent.com/developer/article/2823815</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>火山引擎发布 Agent-Native 数据库系列升级，让 Agent 高效、可信地使用数据</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7723821661200760832">https://juejin.cn/post/7723821661200760832</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>接口一超时就重试，把数据库打挂了，我加了三个刹车</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724249675557044251">https://juejin.cn/post/7724249675557044251</a></td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td>掘金</td>
+<td>技术文章</td>
+<td>后端明明抛出了业务异常，为什么前端只显示“系统繁忙”？——记一次dubbo过滤器导致的异常</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://juejin.cn/post/7724151885205209103">https://juejin.cn/post/7724151885205209103</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>微信小程序大批量数据导出怎么避免内存溢出：分片读取、流式写入与断点续跑</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807651">https://developer.aliyun.com/article/1807651</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>LVGL 跑 23 种流畅表情不用 GIF：公式光栅化 + 脏区域合并，如何省下 90% 内存？</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807662">https://developer.aliyun.com/article/1807662</a></td>
+</tr>
+<tr>
+<td>阿里巴巴</td>
+<td>阿里云开发者社区</td>
+<td>技术文章</td>
+<td>从百人群到万人群，IM群聊消息的“已读”到底该怎么实现？</td>
+<td>2026-12-28</td>
+<td><a target="_blank" rel="noopener" href="https://developer.aliyun.com/article/1807640">https://developer.aliyun.com/article/1807640</a></td>
+</tr>
+<tr>
+<td>百度</td>
+<td>百度开发者中心、FEX、EFE</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>美团</td>
+<td>美团技术团队</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>京东</td>
+<td>京东科技开发者、凹凸实验室</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>滴滴</td>
+<td>滴滴技术博客</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>网易</td>
+<td>网易传媒技术团队</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>360</td>
+<td>360 核心安全技术博客</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+<tr>
+<td>有赞</td>
+<td>有赞技术团队</td>
+<td>无新增</td>
+<td>未发现可核验更新</td>
+<td>-</td>
+<td>-</td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
