@@ -2,6 +2,109 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-28
+
+### 今日总览
+
+**一句话结论**：12-28（周一）的主线是「长期运行的个人 Agent 走向稳定版与分层验收」和「AI 客户端采集数据引发隐私争议」：Hermes Agent v1.1.2 成为全渠道稳定版，OpenClaw v2026.12.22 的发布记录更新并补齐变更说明，MiniMax 工程师分享了 Bunny 多任务协调架构；Anthropic 关闭了 Claude Desktop 中未充分披露的设备检测试验。企业侧则集中讨论 Token 成本治理与模型路由。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP/向量数据库、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) Agent 可靠性：Hermes 与 OpenClaw 的稳定版聚焦任务恢复、记忆变更审查和定时任务；2) 多 Agent 治理：Bunny 将协调、执行与分阶段验收拆开，高风险操作等待用户授权；3) 隐私与平台边界：Claude Desktop 设备检测事件受到关注，Google 广告平台限制自主浏览器访问的消息继续传播；4) 成本与算力：腾讯云 Token 治理思路和 openJiuwen 模型路由强调按任务控制成本，美国先进 AI 芯片出口限制法案也成为焦点 |
+| 可直接关注 | Hermes v1.1.2 的记忆变更审查与定时重复任务试用；OpenClaw 安装插件和 skills 时校验精确 commit 的变化；Bunny 的事件队列与两步验收；企业按任务归因 Token 消耗；AI 桌面客户端的数据采集透明度 |
+
+未发现可核验重大更新：模型/产品方向未确认当天有主要厂商发布新的基础模型；Agent 框架、Java AI 等专项见下表。OpenAI、DeepMind、Hugging Face 等官方 RSS 在北京时间 12-28 内没有新条目。AWS 的 Amazon Bedrock Managed Agents for OpenAI 页面标注 12-28，但 RSS 时间为北京时间 12-29 01:08，留待次日；Codex Cloud 的 iPhone 预览同样主要发生在北京时间 12-29 凌晨，本日不收录。
+
+| 专项 | 专项检索结论 |
+| --- | --- |
+| Claude Code | GitHub 最新 release 仍为 v2.1.358（北京时间 12-24）；Claude Desktop 设备检测报道提及 Claude Code 会单独收集包括 Git 数据在内的信息 |
+| Codex | 北京时间 02:40、04:21、14:53 分别发布 0.181.0-alpha.31、alpha.32、alpha.33，release 正文只有版本标题 |
+| OpenClaw | GitHub 当前将 v2026.12.22 的发布时间记为北京时间 12-28 13:32（昨日记录曾显示更早时间，以当前记录为准）；现有说明包含 259 个 PR、82 位贡献者 |
+| Hermes | v1.1.2 稳定版于北京时间 10:40 发布，发布说明内标注日期为 12-27；同日还有两个 canary 版本 |
+| Spring AI | 最新仍为 v2.1.1（北京时间 12-18），未发现可核验重大更新 |
+| Spring Alibaba AI | 最新仍为 v2.1.0.1（2026-11-29），未发现可核验重大更新 |
+| Langfuse | 无新 release，最新仍为 v4.106.0；北京时间 21:15 至约 21:25，云端仪表盘因错误部署出现错误率上升，回滚后恢复 |
+| LangChain/LangGraph | LangChain 最新为 langchain-core 1.9.7，LangGraph 最新为 1.3.6，均无 12-28 新 release；未发现可核验重大更新 |
+| Code Graph | colbymchenry/codegraph 最新 v1.6.7（11-30），codegraph-ai/codegraph 最新 v0.21.0（10-06），未发现可核验重大更新 |
+| Loop Engineering | 社区有关于 Agent loop 的讨论；MiniMax Bunny 展示了触发、执行、独立复核的工程闭环。cobusgreyling/loop-engineering 的 GitHub releases 未见当日新版本 |
+| skills | InfoQ 北京时间 03:00 报道 Google Android CLI 与 Android skills 扩展；未发现 Claude Skills、Codex Skills、Cursor Skills 当日官方新发布 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 个人 Agent | [Hermes Agent v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) | 2026-12-28（北京时间 10:40；说明内标注 12-27） | 开源发布 | 汇总 v1.1.1 之后合并的 343 个 PR；新增桌面文件版本历史、待处理记忆变更审查，并小范围试用将已完成任务转为定时任务 |
+| 个人 Agent | [Hermes Agent canary.20261228T065539Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2) | 2026-12-28（北京时间 15:33） | 开源发布 | 预发布版本，包含新增插件目录条目；测试风险高于稳定版 |
+| 个人 Agent | [OpenClaw v2026.12.22](https://github.com/openclaw/openclaw/releases/tag/v2026.12.22) | 2026-12-28（当前记录为北京时间 13:32） | 开源发布 | 改进中断后的聊天恢复、线程回复、定时任务和 Gateway 更新 |
+| AI 编程 | [Codex 0.181.0-alpha.33](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33) | 2026-12-28（北京时间 14:53） | 开源发布 | 当日第三个预发布版本，无法从 release 正文获知具体变更 |
+| 本地推理 | [llama.cpp b13758](https://github.com/ggml-org/llama.cpp/releases/tag/b13758) | 2026-12-28（北京时间 23:04） | 开源发布 | 为 MoE 缓存增加基于磁盘的主机缓存，可供内存受限的本地部署参考 |
+| 隐私与安全 | [Anthropic faces criticism over hidden data collection in Claude apps](https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/) | 2026-12-28（北京时间 23:38） | 技术媒体 | Claude Desktop 的 Umber Finch 试验已关闭；据报道 Anthropic 的 Addy Osmani 表示该功能用于识别账号农场和转售，不读取聊天 |
+| 多 Agent | [MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务](https://www.qbitai.com/2026/12/519897.html) | 2026-12-28（北京时间 13:51） | 技术媒体 | 单一长期主对话最多并行推进 20 项独立任务；代码合并、对外发送、部署等操作默认等待授权 |
+| 模型路由 | [openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本](https://www.qbitai.com/2026/12/519915.html) | 2026-12-28（北京时间 15:02） | 技术媒体 | 报道称在 LLMRouterBench 上节省 66.54% 成本且平均分不低于最强单模型；偏推广性质，数据需自行复测 |
+| 企业 AI | [20%任务吃掉80%Token预算！大模型算账指南来了](https://www.qbitai.com/2026/12/519889.html) | 2026-12-28（北京时间 10:58） | 技术媒体 | 区分业务增长与无效重试造成的 Token 增长，主张按任务归因成本 |
+| Agent Skills | [Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates](https://www.infoq.com/news/2026/12/android-cli-skills-updates/) | 2026-12-28（北京时间 03:00；UTC 为 12-27） | 技术媒体 | Android CLI 可在无 IDE 情况下渲染 Compose 预览、获取崩溃信息，Android skills 覆盖安全和性能等场景 |
+| LLM 可观测性 | [Langfuse：Elevated error rates around dashboards](https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ) | 2026-12-28（北京时间 21:15–21:25） | 官方发布 | 错误部署影响 EU、US、JP 云端 UI，回滚后恢复 |
+| MCP | [FastAPI 0.169.0](https://github.com/fastapi/fastapi/releases/tag/0.169.0) | 2026-12-27（北京时间 20:53；相邻日期/中国时间窗口传播，12-28 20:43 在 Hacker News 传播） | 开源发布 | 通过 FastMCP 增加 app.mcp()，便于把现有 API 暴露给 Agent |
+| 论文 | [Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data](https://arxiv.org/abs/2612.32252) | 2026-12-19（相邻日期/中国时间窗口传播，12-28 09:49 在 Hacker News 传播） | 论文原文 | Lai Wei 等从 Lean 形式化中提取 8,058 条经验证的训练样本；Qwen3.8-27B 在 miniF2F 上 pass@4 从 39.34% 升至 70.49% |
+| 政策 | [Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act) | 2026-12-28（北京时间 23:13） | 技术媒体 | 报道称美国总统不签署但允许限制先进 AI 芯片对华出口的法案成为法律；法案涉及出口前的芯片位置核验 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 升级 | [OpenClaw 2026.12.22 变更日志](https://docs.openclaw.ai/releases/2026.12.22) | 从 Git 安装插件、skills 或市场内容时，无法验证所请求的精确 commit 会拒绝安装 | OpenClaw 使用者、插件维护者 |
+| Agent 升级 | [Hermes Agent v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) | 定时重复任务的提示仅对部分新安装用户试用，用户允许后才会保存 | 使用 Hermes 构建定时 Agent 的开发者 |
+| MCP | [FastAPI MCP 教程](https://fastapi.tiangolo.com/tutorial/mcp/) | 将 FastAPI 应用与 MCP 连接 | Python 后端开发者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：LangChain、LangGraph 当日未发现新版本；可复用的进展来自长期运行 Agent 的事件调度、分层验收和成本归因。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 多 Agent 协调 | [Bunny](https://www.qbitai.com/2026/12/519897.html) 将消息、定时任务和外部通知写入统一 Inbox；同一会话串行，不同会话并行 | 持久化事件队列和状态账本，空闲时让模型休眠 |
+| 任务验收 | Bunny 先用本地代码检查文件，再由协调模型对照原始需求验收，复杂任务可交给只读 Agent | 把低成本确定性检查放在模型复核之前，执行与验收分离 |
+| 记忆与审批 | [Hermes v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) 增加记忆变更审查对话框，并在受保护文件写入审批时显示变更 | 让用户在持久化记忆或文件前看到具体差异 |
+| 成本治理 | [腾讯云 Token 治理报道](https://www.qbitai.com/2026/12/519889.html) 指出失败重试会制造无效 Token 消耗 | 为 Agent 循环设置重试和预算上限，并按任务记录消耗 |
+| 可观测性 | [Langfuse 故障记录](https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ) 记录了错误部署后的快速回滚 | 监控系统自身也需要发布后检查和回滚预案 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [MiniMax Bunny 架构报道](https://www.qbitai.com/2026/12/519897.html) | 给出了多任务 Agent 的调度、验收、上下文压缩和打断用户的具体设计及踩坑经验 |
+| 推荐 | [Claude Desktop 设备检测报道](https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/) | 与 [Quartz 报道](https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826) 对照阅读，可了解 AI 客户端遥测边界 |
+| 推荐 | [腾讯云企业 Token 治理报道](https://www.qbitai.com/2026/12/519889.html) | 适合正在规划企业 AI 预算的团队 |
+| 延伸 | [Riemann-8K](https://arxiv.org/abs/2612.32252) | 了解如何用形式化验证生成高质量训练数据 |
+
+### 来源清单
+
+- 检索范围：2026-12-28 00:00:00 到 2026-12-28 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, the-decoder.com, qz.com, qbitai.com, infoq.com, status.langfuse.com, arxiv.org, theverge.com, docs.openclaw.ai, fastapi.tiangolo.com
+- 核验说明：未找到 Anthropic 关于此次 Claude Desktop 事件的独立官方博客；The Decoder 与 Quartz 均转述了 Addy Osmani 的回应。美国出口法案尚未直接核验国会原文的最新状态。Hacker News 仅用于确认传播时间。
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | Hermes Agent v1.1.2 | 2026-12-28（说明内标注 12-27） | https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2 |
+| 开源发布 | Hermes Agent canary.20261228T065539Z-v1.1.2 | 2026-12-28 | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2 |
+| 开源发布 | OpenClaw v2026.12.22 | 2026-12-28（GitHub 当前发布时间） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.22 |
+| 开源发布 | Codex 0.181.0-alpha.33 | 2026-12-28 | https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33 |
+| 开源发布 | llama.cpp b13758 | 2026-12-28 | https://github.com/ggml-org/llama.cpp/releases/tag/b13758 |
+| 技术媒体 | Anthropic faces criticism over hidden data collection in Claude apps | 2026-12-28 | https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/ |
+| 技术媒体 | Anthropic shuts off a hidden Claude test | 2026-12-28 | https://qz.com/anthropic-claude-desktop-hidden-check-resellers-122826 |
+| 技术媒体 | MiniMax公开AI管家Bunny底层架构 | 2026-12-28 | https://www.qbitai.com/2026/12/519897.html |
+| 技术媒体 | openJiuwen JiuwenRouter拿下模型路由双榜第一 | 2026-12-28 | https://www.qbitai.com/2026/12/519915.html |
+| 技术媒体 | 20%任务吃掉80%Token预算 | 2026-12-28 | https://www.qbitai.com/2026/12/519889.html |
+| 技术媒体 | Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates | 2026-12-28（UTC 为 12-27） | https://www.infoq.com/news/2026/12/android-cli-skills-updates/ |
+| 官方发布 | Langfuse：Elevated error rates around dashboards | 2026-12-28 | https://status.langfuse.com/incidents/01MAYDFD8TE94M0Q36S1E02ZVZ |
+| 开源发布 | FastAPI 0.169.0 | 2026-12-27（相邻日期/中国时间窗口传播） | https://github.com/fastapi/fastapi/releases/tag/0.169.0 |
+| 论文原文 | Riemann-8K | 2026-12-19（相邻日期/中国时间窗口传播） | https://arxiv.org/abs/2612.32252 |
+| 技术媒体 | Trump refuses to sign tougher AI export control bill | 2026-12-28 | https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act |
+| 技术文档 | OpenClaw 2026.12.22 变更日志 | 2026-12-28 | https://docs.openclaw.ai/releases/2026.12.22 |
+| 技术文档 | FastAPI MCP 教程 | 相邻日期/中国时间窗口传播（文档本身未标日期，对应 12-27 发布的功能） | https://fastapi.tiangolo.com/tutorial/mcp/ |
+
 ## 2026-12-27
 
 ### 今日总览
