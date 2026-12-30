@@ -2,6 +2,113 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-29
+
+### 今日总览
+
+**一句话结论**：12-29（周二）的主线是「前沿模型代码与 AI 编程环境成为攻击目标」和「Agent 运行环境继续托管化」：Google 官方披露测试环境遭入侵、Gemini 4 Hydrogen 与 Gemini 4 Carbon 的代码副本被取走；Anthropic 发布帮助中心说明，确认移除 Claude Desktop 的防欺诈检测试验并删除已收集数据；AWS 在北京时间凌晨发布 Bedrock Managed Agents for OpenAI 预览版，Codex Cloud 的 iPhone/iPad 应用实时预览在中国时间窗口内继续传播。开源侧 OpenClaw 发布 v2026.12.23 补丁版，LangChain 发布 langchain-core 1.9.8。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP/向量数据库、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、skills、论文、GitHub release、技术媒体、政策监管、中文来源 |
+| 核心趋势 | 1) 模型与开发环境安全：Google 确认 Gemini 4 两个版本的代码被复制，Mistral 披露 Vibe 沙箱遭入侵的报道继续传播；2) 客户端遥测透明度：Anthropic 官方说明试验覆盖不到 10% 的 Free/Pro/Max/Ultra 账号，未在 Team/Enterprise 运行，且未读取聊天内容；3) Agent 托管与身份：AWS 托管 Codex harness，WEX 用 Okta 身份贯穿共享 MCP 网关；4) 开源模型与算力：Sand.ai 开源 MAGI-2 视频模型权重与推理代码，OpenBMB 开放 MiniCPM-o 5.5，摩尔线程发布 S6000/T1000 |
+| 可直接关注 | Bedrock Managed Agents for OpenAI 的会话状态与工具执行边界；WEX 共享 MCP 网关的身份传递；OpenClaw 2026.12.23 对繁忙会话、重连补回复和插件更新的修复；langchain-core 1.9.8 的消息字段保留修复；Langfuse Python SDK 5.4.0 对 Anthropic 缓存写入 Token 重复计数的修复 |
+
+| 专项 | 专项检索结论 |
+| --- | --- |
+| Claude Code | GitHub 最新 release 仍为 v2.1.358（北京时间 12-24），changelog 同样停在 2.1.358；Claude Desktop 事件的官方说明发布于帮助中心，未发现 Claude Code 当日新版本 |
+| Codex | 北京时间 01:39 发布 0.181.0-alpha.34，release 正文只有版本标题；Codex Cloud 支持在 iPhone 上构建并实时预览 iPhone/iPad 应用，社区帖时间为 12-28 20:16（页面未标时区），量子位北京时间 12-29 12:56 报道 |
+| OpenClaw | 稳定版 v2026.12.23 于北京时间 14:20 发布（183 个 PR、69 位贡献者）；北京时间 03:23、04:38 发布 2026.12.24-beta.2、beta.3；北京时间 04:28 发布 extended-stable 的 v2026.11.35 |
+| Hermes | 北京时间 15:44 发布 canary.20261229T064713Z-v1.1.2，说明内标注 12-29；稳定版仍为 v1.1.2 |
+| Spring AI | 最新仍为 v2.1.1（北京时间 12-18），spring.io 博客未见 12-29 新文章 |
+| Spring Alibaba AI | 最新仍为 v2.1.0.1（2026-11-29），未发现可核验重大更新 |
+| Langfuse | 主仓库 v4.107.0 发布于 2026-12-29T16:04:48Z，即北京时间 12-30 00:04，留待次日；Python SDK v5.4.0 于北京时间 19:06 发布 |
+| LangChain/LangGraph | langchain-core 1.9.8 于北京时间 10:04 发布；langgraph-checkpoint-postgres 3.3.1 于北京时间 13:17 发布；LangGraph 主版本仍为 1.3.6 |
+| Code Graph | colbymchenry/codegraph 最新 v1.6.7（11-30），codegraph-ai/codegraph 最新 v0.21.0（10-06），未发现可核验重大更新 |
+| Loop Engineering | KodeKloud 有一篇标注 12-29 的 Loop Engineering 入门说明，属于概念介绍而非新工具发布；cobusgreyling/loop-engineering 最新 release 仍为 v1.6.0（07-21） |
+| skills | 未发现 Claude Skills、Codex Skills、Cursor Skills 当日官方新发布；Cursor changelog 最新仍为 12-07 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型安全 | [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | 2026-12-29 | 官方发布 | Google 称 12-24、12-25 独立云测试环境遭入侵，攻击者利用涉及员工凭证的漏洞取得 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分版本的代码副本；未发现模型被篡改，也未发现客户、用户或训练数据被访问 |
+| 隐私与安全 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | 2026-12-29（页面标注 Updated today） | 官方发布 | 官方确认试验已对所有用户关闭，将删除收集的信息，并要求更新 Claude Desktop 以移除未启用代码；12-28 已报道试验关闭，本日补充官方说明 |
+| Agent 托管 | [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) | 2026-12-28（页面日期；RSS 为北京时间 12-29 01:08，昨日留待本日） | 官方发布 | 在 Bedrock 上托管 OpenAI Codex harness 的 Agent 循环，推理与会话状态留在 Bedrock，工具执行留在用户控制的计算环境 |
+| MCP 与身份 | [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) | 2026-12-29（北京时间 02:05） | 官方发布 | 约 6,500 名员工与 AI Agent 共用一个 MCP 服务，请求携带 Okta 身份，代表个人执行的调用使用该用户自己的权限 |
+| AI 编程 | [用iPhone直接开发App，OpenAI新功能把Mac省了](https://www.qbitai.com/2026/12/520014.html) | 2026-12-29（北京时间 12:56；相邻日期/中国时间窗口传播） | 技术媒体 | Codex Cloud 可在聊天旁实时预览 iPhone/iPad 应用；报道指出原生编译、签名和真机安装仍需要装有 Xcode 的 Mac，面向 Plus、Pro、Business |
+| 个人 Agent | [OpenClaw v2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23) | 2026-12-29（北京时间 14:20） | 开源发布 | 补丁版聚焦繁忙会话中的后续消息、重连后找回遗漏回复、插件更新和模型切换 |
+| 个人 Agent | [Hermes Agent canary.20261229T064713Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2) | 2026-12-29（北京时间 15:44） | 开源发布 | 预发布版本，包含桌面端对旧后端缺失子 Agent 控件的说明，以及 ChatGPT 登录的 Codex 请求复用同一 WebSocket |
+| AI 编程 | [Codex 0.181.0-alpha.34](https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34) | 2026-12-29（北京时间 01:39） | 开源发布 | 预发布版本，release 正文只有版本标题，无法据此判断具体变更 |
+| Agent 框架 | [langchain-core==1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) | 2026-12-29（北京时间 10:04） | 开源发布 | 修复消息字典转换时丢失已声明消息字段的问题 |
+| Agent 框架 | [langgraph-checkpoint-postgres==3.3.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) | 2026-12-29（北京时间 13:17） | 开源发布 | 支持清理使用 DeltaChannel 的 thread，便于控制 checkpoint 存储增长 |
+| LLM 可观测性 | [langfuse-python v5.4.0](https://github.com/langfuse/langfuse-python/releases/tag/v5.4.0) | 2026-12-29（北京时间 19:06） | 开源发布 | 新增游标分页的 v3 prompts 列表接口，修复 LangChain 集成中 Anthropic 缓存创建 Token 被重复计数，并允许 Google ADK 的 OTel instrumentation scope |
+| 视频生成 | [视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重](https://www.qbitai.com/2026/12/520025.html) | 2026-12-29（北京时间 14:47） | 技术媒体 | 开放 4820 亿参数视频模型的权重与推理代码；参考配置生成 540P、25FPS 有声视频使用 8 张约 288GB 显存的 GPU，本地部署门槛高 |
+| 多模态模型 | [MiniCPM-o 5.5](https://huggingface.co/openbmb/MiniCPM-o-5_5) | 2026-12-29（多家当日汇总收录） | 开源发布 | OpenBMB 开放 35B-A3B 全双工全模态模型，可在说话、推理和调用工具时继续接收音频与视频 |
+| 基础设施 | [Moore Threads unveils S6000 and T1000 AI chips](https://superobserver.ai/digest/digest-2026-12-29/) | 2026-12-29 | 技术媒体 | 摩尔线程在北京开发者大会发布面向训练与推理的 S6000 和数据中心推理芯片 T1000；此为汇总站转述，芯片性能说法需以公司披露为准 |
+| 本地推理 | [llama.cpp b13789](https://github.com/ggml-org/llama.cpp/releases/tag/b13789) | 2026-12-29（北京时间 07:31） | 开源发布 | 修复 K-shift 时重复施加 RoPE 幅度因子的问题，避免缓存 Key 被多次缩放 |
+| 政策 | [Pallone Announces February 9 Hearing with AI CEOs](https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos) | 2026-12-29 | 政策标准 | 美国众议院能源和商业委员会宣布 2027-02-09 举行听证会，拟邀请 Anthropic、Google、Meta、OpenAI、SpaceX 负责人 |
+| 政策 | [China urges the U.S. to stop politicizing tech issues](https://www.ecns.cn/cns-wire/2026-12-29/detail-ihfpfxpq1893340.shtml) | 2026-12-29 | 政策标准 | 中方回应美国进一步限制先进芯片出口的法案；与 12-28 已收录的法案进展相衔接 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| Agent 升级 | [OpenClaw 2026.12.23 变更日志](https://docs.openclaw.ai/releases/2026.12.23) | 修复双击发送取消回复、离线消息重连后排队重试、退出登录后清理预加载会话 | OpenClaw 使用者与 Gateway 维护者 |
+| Agent 托管 | [Bedrock Managed Agents for OpenAI](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) | 托管循环、会话、上下文裁剪、中断恢复与鉴权审计，业务侧保留指令、Skills、MCP 工具和 IAM 边界 | 计划把长流程 Agent 放到云上托管的团队 |
+| MCP 治理 | [WEX identity-aware MCP Gateway](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) | 用企业身份提供方签发的身份贯穿工具调用，避免共享服务账号 | 需要审计 Agent 调用身份的平台团队 |
+| 模型生命周期 | [Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/) | 为模型下线设计迁移与兼容策略 | 在 Bedrock 上维护生产模型调用的团队 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：框架侧是小版本修复；更值得复用的是托管 Agent 循环、按身份调用 MCP，以及把工具定义和缓存成本算进上下文预算。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 消息转换 | [langchain-core 1.9.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8) 在转换消息字典时保留已声明字段 | 跨序列化边界时核对自定义字段是否被丢弃 |
+| Checkpoint 清理 | [checkpoint-postgres 3.3.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) 可清理使用 DeltaChannel 的 thread | 为长期会话设计 checkpoint 保留与清理策略 |
+| 可观测性计量 | [Langfuse Python SDK 5.4.0](https://github.com/langfuse/langfuse-python/releases/tag/v5.4.0) 避免 Anthropic 缓存创建 Token 重复计数 | 成本看板要核对缓存 Token 是否被重复统计 |
+| 托管循环 | [Bedrock Managed Agents for OpenAI](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) 把循环、会话和恢复交给云服务 | 区分托管的运行时职责与仍由业务控制的工具和权限 |
+| 会话恢复 | [OpenClaw 2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23) 处理繁忙会话中的后续消息和重连后的遗漏回复 | 消息投递要能在重连后补齐，而不是把失败直接暴露给用户 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [Google 测试环境入侵说明](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) | 官方一手说明事件范围、未受影响的数据和后续防护方向 |
+| 推荐 | [Anthropic 移除防欺诈试验说明](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) | 官方界定试验范围、未读取的内容和删除安排 |
+| 推荐 | [WEX 共享 MCP 网关](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) | 展示人和 Agent 共用工具网关时如何保留调用者身份 |
+| 延伸 | [Codex Cloud iPhone 应用预览报道](https://www.qbitai.com/2026/12/520014.html) | 说明移动端预览能省掉什么，以及签名和真机安装仍依赖 Mac 的限制 |
+
+### 来源清单
+
+- 检索范围：2026-12-29 00:00:00 到 2026-12-29 23:59:59（Asia/Shanghai）
+- 引用域名：blog.google, support.claude.com, aws.amazon.com, qbitai.com, github.com, huggingface.co, docs.openclaw.ai, democrats-energycommerce.house.gov, ecns.cn, superobserver.ai
+- 核验说明：Google、Anthropic、AWS、国会新闻稿和 GitHub release 已打开原文或 API 核对时间。MiniCPM-o 5.5 与摩尔线程芯片主要依据当日汇总站，未逐一打开模型卡发布时间或公司公告原文。Mistral Vibe 沙箱入侵的报道日期显示为 12-28，本日未作为新事件单列。Hugging Face 博客 RSS 超时，Microsoft 官方博客返回 403，LangChain 博客 RSS 返回网页而非订阅源。AWS 的 Reuse Layer 与 Bedrock AgentCore 托管模型访问两篇文章 RSS 时间为北京时间 12-30 00:52 和 00:50，不计入本日。
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Unauthorized exfiltration from a testing environment | 2026-12-29 | https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ |
+| 官方发布 | Removing a fraud prevention test from Claude | 2026-12-29 | https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude |
+| 官方发布 | Introducing Amazon Bedrock Managed Agents for OpenAI (preview) | 2026-12-28（RSS 北京时间 12-29 01:08） | https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/ |
+| 官方发布 | WEX identity-aware MCP Gateway | 2026-12-29 | https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/ |
+| 官方发布 | Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock | 2026-12-29（北京时间 00:30） | https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/ |
+| 技术媒体 | 用iPhone直接开发App，OpenAI新功能把Mac省了 | 2026-12-29（相邻日期/中国时间窗口传播） | https://www.qbitai.com/2026/12/520014.html |
+| 开源发布 | OpenClaw v2026.12.23 | 2026-12-29 | https://github.com/openclaw/openclaw/releases/tag/v2026.12.23 |
+| 开源发布 | Hermes Agent canary.20261229T064713Z-v1.1.2 | 2026-12-29 | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2 |
+| 开源发布 | Codex 0.181.0-alpha.34 | 2026-12-29 | https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34 |
+| 开源发布 | langchain-core 1.9.8 | 2026-12-29 | https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8 |
+| 开源发布 | langgraph-checkpoint-postgres 3.3.1 | 2026-12-29 | https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1 |
+| 开源发布 | langfuse-python v5.4.0 | 2026-12-29 | https://github.com/langfuse/langfuse-python/releases/tag/v5.4.0 |
+| 技术媒体 | Sand.ai 开源 MAGI-2 | 2026-12-29 | https://www.qbitai.com/2026/12/520025.html |
+| 开源发布 | MiniCPM-o 5.5 | 2026-12-29 | https://huggingface.co/openbmb/MiniCPM-o-5_5 |
+| 技术媒体 | Moore Threads S6000 and T1000 | 2026-12-29 | https://superobserver.ai/digest/digest-2026-12-29/ |
+| 开源发布 | llama.cpp b13789 | 2026-12-29 | https://github.com/ggml-org/llama.cpp/releases/tag/b13789 |
+| 政策标准 | Pallone Announces February 9 Hearing with AI CEOs | 2026-12-29 | https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos |
+| 政策标准 | China urges the U.S. to stop politicizing tech issues | 2026-12-29 | https://www.ecns.cn/cns-wire/2026-12-29/detail-ihfpfxpq1893340.shtml |
+| 技术文档 | OpenClaw 2026.12.23 变更日志 | 2026-12-29 | https://docs.openclaw.ai/releases/2026.12.23 |
+
 ## 2026-12-28
 
 ### 今日总览

@@ -2,6 +2,100 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-29
+
+### 今日总览
+
+**一句话结论**：12-29（周二）固定来源中可核验的技术文章主要来自掘金、阿里云开发者社区和腾讯云开发者社区，主线是把 Agent 的权限、验收和运行时状态从模型判断里拆出来：写操作要有可撤销的业务授权，完成结论要能经受复跑和证据检查，流式工具参数、会话记忆和多副本停止则交给确定性代码处理。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 授权与越权：跨系统经营动作需要单独的授权层，任务规约限定允许的操作；2) 验收与循环：全绿结果仍可能包含复跑才通过的门禁，多轮修改要区分“应当改变”和“应当保持”；3) 运行时可靠性：流式工具参数需要按调用拼接，短期记忆需要过期和跨实例共享，停止与取消要能跨副本生效；4) 上下文成本：MCP 工具定义会在首轮占用大量上下文，朴素截断可能破坏缓存并抬高费用 |
+| 可直接关注 | LangChain4j 接入业务系统的权限、流式取消和 Redis 会话锁；腾讯云可撤销经营授权协议；A-Lang 对游戏 Agent 冻结记录的循环体检；Coding Agent 的 MCP 上下文与 KV 缓存实测；阿里云 Ling-Harness 源码拆解 |
+| 专项检索结论 | Langfuse：固定来源内未发现 12-29 可核验的专题新文。LangChain/LangGraph：腾讯云有 create_agent 内部机制拆解，掘金有 Redis + LangChain 短期记忆、LangChain4j 业务接入，以及从 Agent Loop 到 Agent Runtime 的讨论。Code Graph：未发现以代码知识图谱为题的新文；掘金有文档知识图谱 k-graph-saas 的介绍，属于相邻的 GraphRAG/证据链主题。Spring Alibaba AI：未发现当日可核验的 Spring Alibaba AI 新文；掘金有一篇用 AgentScope 2.0、A2A、MCP 与 Nacos 做纯 Java 多智能体中台的实践。Loop Engineering：未发现以 Loop Engineering 为题的新文；掘金和阿里云有 Harness、Agent Loop 与循环体检文章，属于相邻主题 |
+| 未发现更新 | 美团技术团队 RSS 最新一篇仍为 12-24。百度、京东、滴滴、网易、360、有赞未发现可确认的 12-29 文章。有赞、滴滴、凹凸实验室、阿里中间件、字节技术博客、AlloyTeam、FEX 的订阅源不可用或返回非订阅内容，相关覆盖依赖搜索和站点列表，未能完整枚举各社区当日全部文章 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 接入业务 | [业务系统接入大模型Agent的七道关-LangChain4j流式取消、登录态跨线程传递与Redis会话锁实战](https://juejin.cn/post/7724452236231393295) | 2026-12-29 13:06 | 掘金 | 从会话记忆、工具、权限、流式停止、多副本到可运维，说明演示 Agent 进入多副本生产要补的环节 |
+| Agent 记忆 | [Redis + LangChain：给 AI Agent 做一个会过期、可共享的短期记忆](https://juejin.cn/post/7724273091388309531) | 2026-12-29 09:44 | 掘金 | 用 Redis 保存会话近期消息并设置过期，配合摘要压缩，解决跨实例读取和上下文无限增长 |
+| 交易 Agent | [用 Spring AI + Vue3 做一个 12306 售票 Agent：让大模型动嘴，但绝不让它碰账本](https://juejin.cn/post/7724248634124517395) | 2026-12-29 09:14 | 掘金 | 模型只负责意图、参数和工具选择，余票与区间库存扣减由 Redis Lua 和数据库保证 |
+| 上下文成本 | [25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测](https://juejin.cn/post/7724586589321773099) | 2026-12-29 20:42 | 掘金 | 说明 MCP 工具 Schema 会进入首轮上下文，滑动窗口截断可能破坏前缀缓存 |
+| 多轮任务 | [我做 Agent 开发时，如何设计多轮任务的执行流程？](https://juejin.cn/post/7724523252157005858) | 2026-12-29 16:25 | 掘金 | 区分用户要求改变的内容和明确要求保留的内容，避免把“结果没变”一律判成失败 |
+| 工具调用 | [流式工具调用少了一半参数，锅不在模型](https://juejin.cn/post/7724246744180506658) | 2026-12-29 10:27 | 掘金 | 流式 arguments 是按 token 切开的字符串碎片，需要按调用索引拼接后再解析 |
+| Agent 框架 | [Claude 的思考块被静默丢弃：openai-agents #7050 的 4/12 → 12/12 离线复盘](https://juejin.cn/post/7724257739605934143) | 2026-12-29 09:48 | 掘金 | 复盘 LitellmModel 在未设置 reasoning.effort 时丢弃 Claude 思考块的问题 |
+| Agent 基础设施 | [下一代存算分离 Agent Sandbox Infra：从空转账单到两把尺子](https://juejin.cn/post/7724577847118020646) | 2026-12-29 21:35 | 掘金 | 讨论把文件系统作为可独立读写的状态，把计算按工具调用附着，减少空转实例成本 |
+| 供应链安全 | [Ansible Galaxy 被攻破：12 月 7 日以后装过的 collection，得重新核对一遍](https://juejin.cn/post/7724594225337745449) | 2026-12-29 23:14 | 掘金 | 梳理 Galaxy 被入侵的时间线和需要复核的 collection/role 安装范围 |
+| 知识图谱 | [K-Graph SaaS：图谱结论逐跳回到原文行号](https://juejin.cn/post/7724273091388801051) | 2026-12-29 10:09 | 掘金 | 用图谱路径和原文行号组成可核对的证据链，而不是只返回相似文本 |
+| Harness | [扒完蚂蚁开源 Ling-Harness 源码：长程 Agent 为何不能靠 Prompt 祈祷？](https://developer.aliyun.com/article/1808365) | 2026-12-29 | 阿里云开发者社区 | 拆解确定性插件、防脏史、跨轮熔断和压缩策略，并指出项目尚无公开基准跑分 |
+| Agent 工程 | [阿里云开源 Agent 工程难题库，随查随调](https://juejin.cn/post/7724552126190059560) | 2026-12-29 16:19 | 掘金 | 围绕无限循环、记忆接入后效果变差、上线条件等具体问题整理工程资料 |
+| 前端修复闭环 | [基于 STAROps 与云监控 2.0 构建前端异常持久化自动修复闭环](https://juejin.cn/post/7724523252157530146) | 2026-12-29 17:35 | 掘金 | 把前端报错变成可持续追踪的问题，并要求复现、验证和发布后确认 |
+| Agent 授权 | [给智能体一把跨ERP的钥匙之前，先设计一份可撤销的经营授权协议](https://cloud.tencent.com/developer/article/2825061) | 2026-12-29 21:03 | 腾讯云开发者社区 | 权限应授给业务动作而不是单个 API，承诺交付需要经过可撤销的业务授权 |
+| Agent 验收 | [四套验收全过，为什么 A-Lang 还拦下这次冻结？——游戏 Agent 的循环体检 gamedev 实测](https://cloud.tencent.com/developer/article/2825001) | 2026-12-29 18:36 | 腾讯云开发者社区 | 首跑失败、复跑才通过的门禁不能记成稳定通过 |
+| LangChain | [LangChain 之 Agent 原理：拆解 create_agent 的内部机制](https://cloud.tencent.com/developer/article/2824829) | 2026-12-29 17:25 | 腾讯云开发者社区 | 对比固定链与由模型选择分支的 Agent；页面正文较短，细节需以原文为准 |
+| Agent 权限 | [AI Agent越权操作怎么管？任务规约加执行可控](https://cloud.tencent.com/developer/article/2824719) | 2026-12-29 16:18 | 腾讯云开发者社区 | 用任务规约限定允许操作，并由执行引擎拦截未写入规约的动作 |
+| Agent Loop | [从 Agent Loop 到 Agent Runtime：我在 LangChainRust 中做了哪些探索？](https://juejin.cn/post/7724289318785892362) | 2026-12-29 11:12 | 掘金 | 以退款超时为例，说明工具结果不足以判断是否该重试时，需要运行时保存执行状态 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 业务接入 | [LangChain4j 业务系统接入七道关](https://juejin.cn/post/7724452236231393295) | 登录态跨线程传递、流式取消、Redis 会话锁和多副本停止 | 把 Agent 接入有权限体系的 Java 业务系统的开发者 |
+| 短期记忆 | [Redis + LangChain 短期记忆](https://juejin.cn/post/7724273091388309531) | 会话消息共享存储、TTL 清理、摘要压缩 | 需要跨实例保留对话的 Agent 开发者 |
+| 流式工具 | [流式工具调用参数拼接](https://juejin.cn/post/7724246744180506658) | 按 tool call 索引拼接 arguments 字符串碎片 | 接入流式 tool_calls 的后端开发者 |
+| Harness | [Ling-Harness 源码拆解](https://developer.aliyun.com/article/1808365) | 防止故障输出写入历史、识别零信息循环、保留失败日志尾部 | 做长程 Coding Agent 的工程师 |
+
+### 工程实践归纳
+
+**总体判断**：当日固定来源的工程讨论集中在授权边界、验收证据和运行时状态；Langfuse 与 Spring Alibaba AI 未发现可核验新文，Loop Engineering 只有相邻的 Harness 与 Agent Loop 文章。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 授权 | [经营授权协议](https://cloud.tencent.com/developer/article/2825061) 区分查询、建议报价和锁定库存并签发承诺 | 会改变业务承诺的动作要单独授权，并且可以撤销 |
+| 验收 | [A-Lang 循环体检](https://cloud.tencent.com/developer/article/2825001) 把复跑才通过的门禁标为不稳定 | 冻结或发布前检查门禁是否一次通过，而不是只看最终绿色 |
+| 多轮修改 | [多轮任务执行流程](https://juejin.cn/post/7724523252157005858) 指出有些追问本来就不该改变日程 | 评测要同时检查“该改的改了”和“该留的留下了” |
+| 运行时 | [Agent Loop 到 Agent Runtime](https://juejin.cn/post/7724289318785892362) 讨论超时后无法判断支付是否已经成功 | 对有副作用的工具记录执行状态，避免盲目重试 |
+| 上下文 | [MCP 上下文与 KV 缓存实测](https://juejin.cn/post/7724586589321773099) 指出工具定义和截断都会影响费用 | 控制接入的 MCP 数量，截断前评估缓存失效 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [LangChain4j 业务系统接入七道关](https://juejin.cn/post/7724452236231393295) | 覆盖身份、取消、多副本和运维，适合对照现有 Agent 接入缺口 |
+| 推荐 | [可撤销的经营授权协议](https://cloud.tencent.com/developer/article/2825061) | 把跨系统 Agent 的权限问题落到业务动作 |
+| 推荐 | [Ling-Harness 源码拆解](https://developer.aliyun.com/article/1808365) | 长程编码 Agent 的失败模式和确定性防护较具体 |
+| 延伸 | [Ansible Galaxy 被攻破](https://juejin.cn/post/7724594225337745449) | 提醒复核一段时间内自动安装的 collection 与 role |
+
+### 来源清单
+
+- 检索范围：2026-12-29 00:00:00 到 2026-12-29 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里云开发者社区、腾讯云开发者社区、掘金；美团 RSS 已检查，最新为 12-24；其余固定来源通过搜索补充，部分订阅源失败
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 业务系统接入大模型Agent的七道关 | 2026-12-29 13:06 | https://juejin.cn/post/7724452236231393295 |
+| 字节跳动 | 掘金 | 技术文章 | Redis + LangChain 短期记忆 | 2026-12-29 09:44 | https://juejin.cn/post/7724273091388309531 |
+| 字节跳动 | 掘金 | 技术文章 | Spring AI + Vue3 12306 售票 Agent | 2026-12-29 09:14 | https://juejin.cn/post/7724248634124517395 |
+| 字节跳动 | 掘金 | 技术文章 | Coding Agent 上下文与 KV 缓存避坑实测 | 2026-12-29 20:42 | https://juejin.cn/post/7724586589321773099 |
+| 字节跳动 | 掘金 | 技术文章 | 多轮任务的执行流程 | 2026-12-29 16:25 | https://juejin.cn/post/7724523252157005858 |
+| 字节跳动 | 掘金 | 技术文章 | 流式工具调用少了一半参数 | 2026-12-29 10:27 | https://juejin.cn/post/7724246744180506658 |
+| 字节跳动 | 掘金 | 技术文章 | openai-agents #7050 离线复盘 | 2026-12-29 09:48 | https://juejin.cn/post/7724257739605934143 |
+| 字节跳动 | 掘金 | 技术文章 | 存算分离 Agent Sandbox Infra | 2026-12-29 21:35 | https://juejin.cn/post/7724577847118020646 |
+| 字节跳动 | 掘金 | 技术文章 | Ansible Galaxy 被攻破 | 2026-12-29 23:14 | https://juejin.cn/post/7724594225337745449 |
+| 字节跳动 | 掘金 | 技术文章 | K-Graph SaaS 图谱证据链 | 2026-12-29 10:09 | https://juejin.cn/post/7724273091388801051 |
+| 字节跳动 | 掘金 | 技术文章 | 阿里云开源 Agent 工程难题库 | 2026-12-29 16:19 | https://juejin.cn/post/7724552126190059560 |
+| 字节跳动 | 掘金 | 技术文章 | STAROps 前端异常自动修复闭环 | 2026-12-29 17:35 | https://juejin.cn/post/7724523252157530146 |
+| 字节跳动 | 掘金 | 技术文章 | 从 Agent Loop 到 Agent Runtime | 2026-12-29 11:12 | https://juejin.cn/post/7724289318785892362 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 扒完蚂蚁开源 Ling-Harness 源码 | 2026-12-29 | https://developer.aliyun.com/article/1808365 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 可撤销的经营授权协议 | 2026-12-29 21:03 | https://cloud.tencent.com/developer/article/2825061 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | 游戏 Agent 的循环体检 | 2026-12-29 18:36 | https://cloud.tencent.com/developer/article/2825001 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | LangChain create_agent 内部机制 | 2026-12-29 17:25 | https://cloud.tencent.com/developer/article/2824829 |
+| 腾讯 | 腾讯云开发者社区 | 技术文章 | AI Agent 越权操作怎么管 | 2026-12-29 16:18 | https://cloud.tencent.com/developer/article/2824719 |
+
 ## 2026-12-28
 
 ### 今日总览
