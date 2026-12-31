@@ -2,6 +2,100 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-30
+
+### 今日总览
+
+**一句话结论**：12-30（周三）的主线是多模态与具身模型扩展到语音交互、图像编辑和真实机器人任务，同时 Agent 工程继续加强无人值守身份治理、可观测性和升级恢复能力。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP/向量数据库、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、skills、论文、GitHub release、技术媒体、政策监管、企业落地、中文来源 |
+| 核心趋势 | 1) 多模态与具身：阿里云上架 Qwen-Audio-4 系列和 Qwen-Image-3.5，小米发布 Xiaomi-Robotics-2；2) 企业 Agent 治理：AWS 介绍无人值守 Agent 的独立机器身份，以及带安全审查元数据的可复用资产目录；3) 个人 Agent 安全与恢复：OpenClaw 增加插件和技能安装前确认，并改进升级失败回滚；4) 观测与评测：Langfuse 便于追踪会话和分享仪表盘过滤条件，Vercel eve 增强问题归因 |
+| 可直接关注 | Qwen-Audio-4-Live 的全双工语音与任务执行；Xiaomi-Robotics-2 的真实场景泛化；Bedrock AgentCore 无人值守 Agent 的 OAuth 身份设计；OpenClaw sessions_create 的不兼容变更；Langfuse 会话级评测 |
+
+| 专项 | 专项检索结论 |
+| --- | --- |
+| Claude Code | 未发现可核验重大更新；最新 release 仍为 v2.1.358（北京时间 12-24） |
+| Codex | 未发现可核验重大更新；最新 release 仍为 0.181.0-alpha.34（北京时间 12-29） |
+| OpenClaw | v2026.12.24 于北京时间 10:39 发布，包含升级回滚、知识页版本恢复、插件和技能安装确认 |
+| Hermes | 北京时间 15:24 发布 canary.20261230T064714Z-v1.1.2；稳定版仍为 v1.1.2 |
+| Spring AI | 未发现可核验重大更新；最新 release 仍为 v2.1.1 与 v2.0.4（北京时间 12-18） |
+| Spring Alibaba AI | 未发现可核验重大更新；最新 release 仍为 v2.1.0.1（2026-11-29），当日可见 studio 相关 PR 活动 |
+| Langfuse | v4.107.0 于北京时间 00:04 发布（昨日报告已注明留待本日）；langfuse-java 未见新 release |
+| LangChain/LangGraph | 未发现可核验重大更新；langchain-core 最新 1.9.8，LangGraph 主版本最新 1.3.6，deepagents 最新 0.7.58 |
+| Code Graph | colbymchenry/codegraph 与 codegraph-ai/codegraph 均未发现当日新 release；媒体当日提及的 Google SpannerCG 官方博客实际发布于 12-19，不作为当日新发布，未发现可核验重大更新 |
+| Loop Engineering | Vercel eve 的 self-improvement 0.10.0 增加逐轮纠错归因和自动化分诊流程；cobusgreyling/loop-engineering 当日仅有自动化例行提交，未见新 release |
+| skills | OpenClaw 在用户请求安装插件或技能时显示安装确认卡片；未发现 Codex Skills、Claude Skills、Cursor Skills 当日独立的官方重大更新 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型与产品 | [Alibaba Cloud Model Studio：Qwen-Audio-4 与 Qwen-Image-3.5 上架](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md) | 2026-12-30 | 官方发布 | 新增带说话人分离的离线与流式识别、语音合成、全双工 Qwen-Audio-4-Live，以及支持最多 10 张参考图和透明 RGBA 输出的 Qwen-Image-3.5 |
+| 具身智能 | [Xiaomi-Robotics-2](https://robotics.xiaomi.com/) | 2026-12-30 | 官方发布 | 小米称同一模型权重可直接处理 200 多个未见场景中的开放任务，新任务平均适配数据少于 2 小时，并在工厂工位连续运行 20 小时 |
+| Agent 基础设施 | [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) | 2026-12-30（北京时间 00:50；AWS 页面时间为 12-29 08:50 -08:00） | 官方发布 | 无人值守 Agent 使用 OAuth 2.0 client credentials 获取短期 JWT，以独立机器身份访问模型网关 |
+| 企业落地与知识检索 | [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/) | 2026-12-30（北京时间 00:52；AWS 页面时间为 12-29 08:52 -08:00） | 官方发布 | 受治理的资产目录记录安全审查状态、摘要和使用历史，按意图向工程师和 AI Agent 推荐可复用组件 |
+| LLM 可观测性 | [Langfuse v4.107.0](https://github.com/langfuse/langfuse/releases/tag/v4.107.0) | 2026-12-30（北京时间 00:04） | 开源发布 | 支持复制单条 trace 为 JSON、通过 URL 分享仪表盘过滤条件、保存默认时间范围，并在事件分发中保存会话转写和加入会话评测队列 |
+| 个人 Agent | [OpenClaw v2026.12.24](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24) | 2026-12-30（北京时间 10:39） | 开源发布 | 升级失败回滚时保留聊天并恢复 HEARTBEAT.md；知识页支持比较和恢复旧版本；插件或技能安装前展示确认卡片 |
+| 个人 Agent | [Hermes Agent canary.20261230T064714Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2) | 2026-12-30（北京时间 15:24） | 开源发布 | 预发布版本，桌面端可从新对话选择、创建或打开项目；不建议直接作为生产稳定版 |
+| Agent 框架 | [eve@1.31.0](https://github.com/vercel/eve/releases/tag/eve%401.31.0) | 2026-12-30（北京时间 09:50） | 开源发布 | 统一多种 Agent 委派方式为可恢复的委派工具，并为滚动升级期间仍在运行的工作流保留兼容逻辑 |
+| Loop Engineering | [@eve/self-improvement@0.10.0](https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0) | 2026-12-30（北京时间 09:50） | 开源发布 | 将纠错归因到具体轮次，按受影响调用方数量排序最多 10 个问题，并把重复出现的工具失败归并为独立问题 |
+| 论文 | [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893v2) | 2026-12-30（v2 修订于北京时间 02:57；v1 提交于 2026-12-25 北京时间） | 论文原文 | 面向真实服务的多模态 Agent，输入文本、图像、视频和音频并输出文本或工具调用；作者认为仅在提示词中写入策略不足以可靠约束模型 |
+| 政策监管 | [国家互联网信息办公室关于发布第二十批深度合成服务算法备案信息的公告](https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm) | 2026-12-30（北京时间 18:45） | 政策标准 | 公布第二十批境内深度合成服务算法备案信息，并要求尚未备案的深度合成服务提供者和技术支持者尽快申请备案 |
+| RAG / MCP / 向量数据库 | 未发现可核验重大更新 | 2026-12-30 | - | 已检索 RAG、MCP 与向量数据库；MCP TypeScript SDK、Python SDK 和 Qdrant 均未见当日新 release |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 多模态 API | [Alibaba Cloud Model Studio 模型发布与更新](https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md) | 各模型的部署区域、语音识别、合成和图像编辑能力 | 语音与多模态应用开发者 |
+| Agent 身份 | [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) | OAuth M2M、短期 JWT、网关 IAM 角色 | 平台与安全工程师 |
+| 企业知识复用 | [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/) | 资产入库、信任元数据、按意图推荐 | 企业架构师与知识库开发者 |
+| 升级迁移 | [OpenClaw CHANGELOG 2026.12.24](https://github.com/openclaw/openclaw/blob/v2026.12.24/CHANGELOG/2026.12.24.md) | sessions_create 使用 projectId，继续传 cwd 会被拒绝 | OpenClaw 维护者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：LangChain/LangGraph 当日没有新的已核验版本；其他 Agent 项目的进展集中在会话级观测、可恢复委派和从失败轨迹中发现系统性问题。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| LLM 可观测性 | [Langfuse v4.107.0](https://github.com/langfuse/langfuse/releases/tag/v4.107.0) 增加 trace JSON 复制和分享仪表盘过滤条件 | 将诊断上下文做成可复制、可分享的链接，便于团队复现问题 |
+| 多 Agent | [eve@1.31.0](https://github.com/vercel/eve/releases/tag/eve%401.31.0) 统一可恢复委派工具 | 长任务编排升级时需要兼容正在运行的工作流 |
+| 反馈闭环 | [@eve/self-improvement@0.10.0](https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0) 建立逐轮纠错归因 | 把用户纠正记录映射回具体轮次和工具失败，优先处理影响面广的问题 |
+| 安全控制 | [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893v2) 将控制策略放入运行系统和 harness | 关键约束不应只依赖系统提示词 |
+| LangChain/LangGraph、Spring AI、Spring Alibaba AI、Code Graph | 未发现可核验重大更新 | 沿用已有版本，升级前继续查看官方 release |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/) | 提供无人值守 Agent 访问模型的身份、权限和审计设计 |
+| 推荐 | [OpenClaw v2026.12.24](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24) | 涉及安装确认和会话创建接口的不兼容变更 |
+| 推荐 | [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/) | 说明企业如何沉淀并复用经过验证的 AI 组件 |
+| 延伸 | [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893v2) | 讨论真实服务中多模态 Agent 的成本、策略遵循和评测局限 |
+
+### 来源清单
+
+- 检索范围：2026-12-30 00:00:00 到 2026-12-30 23:59:59（Asia/Shanghai）
+- 引用域名：docs.modelstudio.console.alibabacloud.com, robotics.xiaomi.com, aws.amazon.com, github.com, arxiv.org, www.cac.gov.cn
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 官方发布 | Alibaba Cloud Model Studio：Qwen-Audio-4 与 Qwen-Image-3.5 上架 | 2026-12-30 | https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md |
+| 官方发布 | Xiaomi-Robotics-2 | 2026-12-30 | https://robotics.xiaomi.com/ |
+| 官方发布 | No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore | 2026-12-30（北京时间 00:50；AWS 页面时间为 12-29 08:50 -08:00） | https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/ |
+| 官方发布 | Reuse Layer: What compounds when AI engineers leave the room | 2026-12-30（北京时间 00:52；AWS 页面时间为 12-29 08:52 -08:00） | https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/ |
+| 开源发布 | Langfuse v4.107.0 | 2026-12-30（北京时间 00:04） | https://github.com/langfuse/langfuse/releases/tag/v4.107.0 |
+| 开源发布 | OpenClaw v2026.12.24 | 2026-12-30（北京时间 10:39） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.24 |
+| 开源发布 | OpenClaw CHANGELOG 2026.12.24 | 2026-12-30 | https://github.com/openclaw/openclaw/blob/v2026.12.24/CHANGELOG/2026.12.24.md |
+| 开源发布 | Hermes Agent canary.20261230T064714Z-v1.1.2 | 2026-12-30（北京时间 15:24） | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2 |
+| 开源发布 | eve@1.31.0 | 2026-12-30（北京时间 09:50） | https://github.com/vercel/eve/releases/tag/eve%401.31.0 |
+| 开源发布 | @eve/self-improvement@0.10.0 | 2026-12-30（北京时间 09:50） | https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0 |
+| 论文原文 | HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services | 2026-12-30（v2 修订于北京时间 02:57；v1 提交于 2026-12-25 北京时间） | https://arxiv.org/abs/2612.43893v2 |
+| 政策标准 | 国家互联网信息办公室关于发布第二十批深度合成服务算法备案信息的公告 | 2026-12-30（北京时间 18:45） | https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm |
+
 ## 2026-12-29
 
 ### 今日总览

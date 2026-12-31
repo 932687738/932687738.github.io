@@ -2,6 +2,81 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-30
+
+### 今日总览
+
+**一句话结论**：12-30（周三）固定来源中可核验的文章集中讨论如何把 Agent 的状态、权限和确定性执行交给外围系统，同时通过保留原始数据和分层加载记忆来降低大规模数据与上下文成本。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 运行时状态分离：K8s 工作池与会话快照分开，多模态长任务状态写入持久化账本；2) 企业集成与权限：MCP 之外仍可能需要独立的数据对接和对象级授权；3) Agent 与确定性流程结合：模型理解意图，固定工作流执行规则明确的步骤；4) 成本控制：Skill 按需加载，训练数据直接引用对象存储中的视频 |
+| 可直接关注 | K8s Agent 跨节点恢复验证；企业 MCP 数据对接层；校园智能体混合架构；LangGraph 分层记忆；火山引擎 EMR 具身数据训练链路 |
+| 专项检索结论 | Langfuse：固定来源内未发现 12-30 可核验的专题新文。LangChain/LangGraph：掘金有 LangGraph 记忆层、Skill 与 SSE 流式输出的复盘。Code Graph：未发现 12-30 可核验的代码知识图谱新文。Spring Alibaba AI：未发现 12-30 可核验新文。Loop Engineering：未发现以 Loop Engineering 为题的可核验新文；掘金有 Harness 与 Agent Runtime 执行循环文章，属于相邻主题 |
+| 未发现更新 | 阿里技术、阿里中间件、语雀、腾讯技术工程、腾讯 AlloyTeam、腾讯大讲堂、字节跳动技术团队原站未发现可确认的当日文章（字节侧收录掘金文章）。美团技术团队首页最新文章仍为 12-24。百度、京东、滴滴、网易、360、有赞未发现可确认属于 12-30 的固定来源技术文章。搜索未能完整枚举各站当日全部内容 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 运行时 | [AI代理的K8s状态边界：从Pod编排到运行态分层](https://developer.aliyun.com/article/1808593) | 2026-12-30 10:02 | 阿里云开发者社区 | 区分工作池容量与会话快照，建议分别测试有无本地副本时的跨节点恢复 |
+| MCP 与权限 | [企业 AI 接入架构实践：有了 MCP，为什么还需要一层数据对接服务？](https://cloud.tencent.com/developer/article/2825950) | 2026-12-30 16:51 | 腾讯云+社区 | 比较四种企业接入架构，分析独立数据对接服务的适用条件及跨系统查询的对象级权限 |
+| 企业落地 | [校园智能体平台落地实录：57位教师试点，AI入口承载88%请求，单月模型成本仅277元](https://cloud.tencent.com/developer/article/2825576) | 2026-12-30 12:30 | 腾讯云+社区 | Agent 负责理解多轮需求，确定性工作流负责组卷、核分和生成文档；文中含平台推广内容 |
+| 多模态自动化 | [Cursor/Codex + n8n + ComfyUI 工程实践：多模态视频与生图 MCP 自动化编排架构](https://cloud.tencent.com/developer/article/2825905) | 2026-12-30 16:26 | 腾讯云+社区 | 统一异步任务契约，隔离凭据，并用持久化幂等账本记录长耗时任务 |
+| Agent 架构 | [Agent-Inside：AI Agent 系统工程全景指南（6）-智能体架构总览](https://juejin.cn/post/7724917923962028074) | 2026-12-30 17:05 | 掘金 | 以 Agent = LLM + Harness 为主线，讨论长链路可靠性、上下文、权限、多智能体和评测 |
+| Agent Runtime | [Agent 执行机制解析：一次用户请求究竟经历了什么？](https://juejin.cn/post/7724904108818448411) | 2026-12-30 17:51 | 掘金 | 把用户请求拆成接入、Agent 定位、会话准备、上下文构建、循环执行、状态更新和持久化等阶段 |
+| LangGraph | [LangGraph记忆层+Skill+SSE流式输出，Agent工程化避坑复盘](https://juejin.cn/post/7724909124698144806) | 2026-12-30 17:34 | 掘金 | 区分 Skill 渐进式披露、LangGraph 短期 Checkpointer 与长期 Store，并讨论 SSE 和安全护栏 |
+| 大数据与具身训练 | [地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路](https://juejin.cn/post/7724904108817514523) | 2026-12-30 15:38 | 掘金（字节跳动数据平台） | 通过 ve-lerobot 引用对象存储中的原始视频，避免大规模重编码，并混训内部与开源数据 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 云原生运行时 | [K8s Agent 状态边界](https://developer.aliyun.com/article/1808593) | WorkerPool、Actor 状态、检查点与对象存储快照 | 在 Kubernetes 上部署 Agent 的平台工程师 |
+| 企业数据接入 | [MCP 与企业数据对接服务](https://cloud.tencent.com/developer/article/2825950) | 接口适配、跨应用复用、对象级授权 | 企业架构师与后端开发者 |
+| LangGraph | [LangGraph 记忆层与流式输出](https://juejin.cn/post/7724909124698144806) | Checkpointer、Store、Skill 分层加载、SSE | Agent 应用开发者 |
+| 数据工程 | [PB 级具身数据训练链路](https://juejin.cn/post/7724904108817514523) | LeRobot Reference 模式、缓存、并行解码、时间轴一致性 | 大数据与模型训练工程师 |
+
+### 工程实践归纳
+
+**总体判断**：当日文章强调用外围确定性系统管理 Agent 的状态和执行边界；五个专项中 LangChain/LangGraph 有相关内容，Loop Engineering 仅有相邻的 Harness 文章，Langfuse、Code Graph、Spring Alibaba AI 未发现可核验更新。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 状态恢复 | [K8s Agent 状态边界](https://developer.aliyun.com/article/1808593) 指出工作 Pod 就绪不代表用户数据已恢复 | 验收时检查实际工作进度，并覆盖丢失本地副本的情况 |
+| 权限 | [企业 MCP 数据对接服务](https://cloud.tencent.com/developer/article/2825950) 从复用和授权角度决定是否建设适配层 | 根据跨系统查询和对象级权限需求决定集成方式 |
+| 工作流 | [校园智能体平台](https://cloud.tencent.com/developer/article/2825576) 用 Agent 理解改题要求，用工作流执行固定计算 | 将开放式对话与必须稳定执行的业务规则分开 |
+| 异步任务 | [多模态自动化编排](https://cloud.tencent.com/developer/article/2825905) 统一异步任务契约并持久化任务映射 | 长任务重试前先查幂等账本，避免重复生成和计费 |
+| 记忆 | [LangGraph 工程化避坑](https://juejin.cn/post/7724909124698144806) 区分短期与长期记忆 | 跨会话信息不要只放在单次会话状态中 |
+| 数据读取 | [具身数据训练链路](https://juejin.cn/post/7724904108817514523) 保留原始视频并在训练时按需读取 | 大规模数据接入前评估复制成本，同时校验时间轴和字段对齐 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [K8s Agent 状态边界](https://developer.aliyun.com/article/1808593) | 给出了可直接用于恢复测试的检查方法 |
+| 推荐 | [具身数据训练链路](https://juejin.cn/post/7724904108817514523) | 包含大规模多模态数据接入的架构取舍 |
+| 推荐 | [校园智能体平台](https://cloud.tencent.com/developer/article/2825576) | 提供有统计数据的落地案例和架构演进过程 |
+| 延伸 | [Agent 执行机制解析](https://juejin.cn/post/7724904108818448411) | 适合梳理不同 Agent 框架共有的请求执行链路 |
+
+### 来源清单
+
+- 检索范围：2026-12-30 00:00:00 到 2026-12-30 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：已检索阿里、腾讯、字节、百度、美团、京东、滴滴、网易、360、有赞；实际收录阿里云开发者社区、腾讯云+社区、掘金
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | AI代理的K8s状态边界：从Pod编排到运行态分层 | 2026-12-30 10:02 | https://developer.aliyun.com/article/1808593 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 企业 AI 接入架构实践：有了 MCP，为什么还需要一层数据对接服务？ | 2026-12-30 16:51 | https://cloud.tencent.com/developer/article/2825950 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 校园智能体平台落地实录：57位教师试点，AI入口承载88%请求，单月模型成本仅277元 | 2026-12-30 12:30 | https://cloud.tencent.com/developer/article/2825576 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | Cursor/Codex + n8n + ComfyUI 工程实践：多模态视频与生图 MCP 自动化编排架构 | 2026-12-30 16:26 | https://cloud.tencent.com/developer/article/2825905 |
+| 字节跳动 | 掘金 | 技术文章 | Agent-Inside：AI Agent 系统工程全景指南（6）-智能体架构总览 | 2026-12-30 17:05 | https://juejin.cn/post/7724917923962028074 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 执行机制解析：一次用户请求究竟经历了什么？ | 2026-12-30 17:51 | https://juejin.cn/post/7724904108818448411 |
+| 字节跳动 | 掘金 | 技术文章 | LangGraph记忆层+Skill+SSE流式输出，Agent工程化避坑复盘 | 2026-12-30 17:34 | https://juejin.cn/post/7724909124698144806 |
+| 字节跳动 | 掘金（字节跳动数据平台） | 技术文章 | 地瓜机器人 × 火山引擎 EMR：基于 LeRobot Reference 模式探索 PB 级具身数据高效训练之路 | 2026-12-30 15:38 | https://juejin.cn/post/7724904108817514523 |
+
 ## 2026-12-29
 
 ### 今日总览

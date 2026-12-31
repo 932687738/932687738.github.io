@@ -1,6 +1,6 @@
 {
-  "last_end_date": "2026-12-30",
-  "last_sync_ymd": "2026-12-30",
+  "last_end_date": "2026-12-31",
+  "last_sync_ymd": "2026-12-31",
   "processed_dates": [
     "2026-08-12",
     "2026-08-13",
@@ -106,7 +106,8 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "seen_urls": [
     "https://juejin.cn/post/7638806086187565082",
@@ -2153,6 +2154,7 @@
     "https://juejin.cn/post/7722382025471541299",
     "https://juejin.cn/post/7722404239179726898",
     "https://juejin.cn/post/7722404239180300338",
+    "https://juejin.cn/post/7722428410299301929",
     "https://juejin.cn/post/7722428624025042979",
     "https://juejin.cn/post/7722478165332066314",
     "https://juejin.cn/post/7722501072934141995",
@@ -2166,9 +2168,11 @@
     "https://juejin.cn/post/7722698530830549030",
     "https://juejin.cn/post/7722741374047502351",
     "https://juejin.cn/post/7722742431653740570",
+    "https://juejin.cn/post/7722742431655034906",
     "https://juejin.cn/post/7722748406465298473",
     "https://juejin.cn/post/7722767952168484900",
     "https://juejin.cn/post/7722774343709769754",
+    "https://juejin.cn/post/7722778028346998799",
     "https://juejin.cn/post/7722795138578169906",
     "https://juejin.cn/post/7722797226708107327",
     "https://juejin.cn/post/7722800244233355264",
@@ -2182,6 +2186,7 @@
     "https://juejin.cn/post/7723180993548533796",
     "https://juejin.cn/post/7723180993548812324",
     "https://juejin.cn/post/7723231933267083279",
+    "https://juejin.cn/post/7723405418576314418",
     "https://juejin.cn/post/7723440096289144847",
     "https://juejin.cn/post/7723473633914011686",
     "https://juejin.cn/post/7723487755476549672",
@@ -2190,27 +2195,32 @@
     "https://juejin.cn/post/7723550381817610240",
     "https://juejin.cn/post/7723569355498176538",
     "https://juejin.cn/post/7723573279244206080",
+    "https://juejin.cn/post/7723616866183626815",
     "https://juejin.cn/post/7723619048781463594",
     "https://juejin.cn/post/7723621169450631222",
     "https://juejin.cn/post/7723621169451810870",
     "https://juejin.cn/post/7723749196336119848",
     "https://juejin.cn/post/7723804410741014554",
     "https://juejin.cn/post/7723916565041283135",
+    "https://juejin.cn/post/7723947199840321587",
+    "https://juejin.cn/post/7724012861504323624",
     "https://juejin.cn/post/7724192591835594806",
     "https://juejin.cn/post/7724193024435306536",
     "https://juejin.cn/post/7724248634124517395",
     "https://juejin.cn/post/7724349798190661675",
     "https://juejin.cn/post/7724356810828562468",
-    "https://juejin.cn/post/7724560484246618112"
+    "https://juejin.cn/post/7724560484246618112",
+    "https://juejin.cn/post/7724631263613403163",
+    "https://juejin.cn/post/7724894876807086106"
   ],
   "last_stats": {
     "listing_slots": 120,
-    "unique_new_urls": 14,
-    "skipped_seen_urls": 106,
-    "detail_ok": 14,
+    "unique_new_urls": 9,
+    "skipped_seen_urls": 111,
+    "detail_ok": 9,
     "detail_fail": 0,
-    "seen_urls_in_state": 2093,
-    "snapshot_date": "2026-12-30",
-    "written_at": "2026-12-30T08:23:54+0800"
+    "seen_urls_in_state": 2102,
+    "snapshot_date": "2026-12-31",
+    "written_at": "2026-12-31T08:17:21+0800"
   }
 }
