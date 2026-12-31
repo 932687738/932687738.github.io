@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-30 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-30</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-30</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-30（周三）的主线是多模态与具身模型扩展到语音交互、图像编辑和真实机器人任务，同时 Agent 工程继续加强无人值守身份治理、可观测性和升级恢复能力。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP&#x2F;向量数据库、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、skills、论文、GitHub release、技术媒体、政策监管、企业落地、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 多模态与具身：阿里云上架 Qwen-Audio-4 系列和 Qwen-Image-3.5，小米发布 Xiaomi-Robotics-2；2) 企业 Agent 治理：AWS 介绍无人值守 Agent 的独立机器身份，以及带安全审查元数据的可复用资产目录；3) 个人 Agent 安全与恢复：OpenClaw 增加插件和技能安装前确认，并改进升级失败回滚；4) 观测与评测：Langfuse 便于追踪会话和分享仪表盘过滤条件，Vercel eve 增强问题归因</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Qwen-Audio-4-Live 的全双工语音与任务执行；Xiaomi-Robotics-2 的真实场景泛化；Bedrock AgentCore 无人值守 Agent 的 OAuth 身份设计；OpenClaw sessions_create 的不兼容变更；Langfuse 会话级评测</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>专项</th>
+<th>专项检索结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.358（北京时间 12-24）</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>未发现可核验重大更新；最新 release 仍为 0.181.0-alpha.34（北京时间 12-29）</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>v2026.12.24 于北京时间 10:39 发布，包含升级回滚、知识页版本恢复、插件和技能安装确认</td>
+</tr>
+<tr>
+<td>Hermes</td>
+<td>北京时间 15:24 发布 canary.20261230T064714Z-v1.1.2；稳定版仍为 v1.1.2</td>
+</tr>
+<tr>
+<td>Spring AI</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.1 与 v2.0.4（北京时间 12-18）</td>
+</tr>
+<tr>
+<td>Spring Alibaba AI</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.0.1（2026-11-29），当日可见 studio 相关 PR 活动</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>v4.107.0 于北京时间 00:04 发布（昨日报告已注明留待本日）；langfuse-java 未见新 release</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph</td>
+<td>未发现可核验重大更新；langchain-core 最新 1.9.8，LangGraph 主版本最新 1.3.6，deepagents 最新 0.7.58</td>
+</tr>
+<tr>
+<td>Code Graph</td>
+<td>colbymchenry&#x2F;codegraph 与 codegraph-ai&#x2F;codegraph 均未发现当日新 release；媒体当日提及的 Google SpannerCG 官方博客实际发布于 12-19，不作为当日新发布，未发现可核验重大更新</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>Vercel eve 的 self-improvement 0.10.0 增加逐轮纠错归因和自动化分诊流程；cobusgreyling&#x2F;loop-engineering 当日仅有自动化例行提交，未见新 release</td>
+</tr>
+<tr>
+<td>skills</td>
+<td>OpenClaw 在用户请求安装插件或技能时显示安装确认卡片；未发现 Codex Skills、Claude Skills、Cursor Skills 当日独立的官方重大更新</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型与产品</td>
+<td><a target="_blank" rel="noopener" href="https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md">Alibaba Cloud Model Studio：Qwen-Audio-4 与 Qwen-Image-3.5 上架</a></td>
+<td>2026-12-30</td>
+<td>官方发布</td>
+<td>新增带说话人分离的离线与流式识别、语音合成、全双工 Qwen-Audio-4-Live，以及支持最多 10 张参考图和透明 RGBA 输出的 Qwen-Image-3.5</td>
+</tr>
+<tr>
+<td>具身智能</td>
+<td><a target="_blank" rel="noopener" href="https://robotics.xiaomi.com/">Xiaomi-Robotics-2</a></td>
+<td>2026-12-30</td>
+<td>官方发布</td>
+<td>小米称同一模型权重可直接处理 200 多个未见场景中的开放任务，新任务平均适配数据少于 2 小时，并在工厂工位连续运行 20 小时</td>
+</tr>
+<tr>
+<td>Agent 基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></td>
+<td>2026-12-30（北京时间 00:50；AWS 页面时间为 12-29 08:50 -08:00）</td>
+<td>官方发布</td>
+<td>无人值守 Agent 使用 OAuth 2.0 client credentials 获取短期 JWT，以独立机器身份访问模型网关</td>
+</tr>
+<tr>
+<td>企业落地与知识检索</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">Reuse Layer: What compounds when AI engineers leave the room</a></td>
+<td>2026-12-30（北京时间 00:52；AWS 页面时间为 12-29 08:52 -08:00）</td>
+<td>官方发布</td>
+<td>受治理的资产目录记录安全审查状态、摘要和使用历史，按意图向工程师和 AI Agent 推荐可复用组件</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.107.0">Langfuse v4.107.0</a></td>
+<td>2026-12-30（北京时间 00:04）</td>
+<td>开源发布</td>
+<td>支持复制单条 trace 为 JSON、通过 URL 分享仪表盘过滤条件、保存默认时间范围，并在事件分发中保存会话转写和加入会话评测队列</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.24">OpenClaw v2026.12.24</a></td>
+<td>2026-12-30（北京时间 10:39）</td>
+<td>开源发布</td>
+<td>升级失败回滚时保留聊天并恢复 HEARTBEAT.md；知识页支持比较和恢复旧版本；插件或技能安装前展示确认卡片</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">Hermes Agent canary.20261230T064714Z-v1.1.2</a></td>
+<td>2026-12-30（北京时间 15:24）</td>
+<td>开源发布</td>
+<td>预发布版本，桌面端可从新对话选择、创建或打开项目；不建议直接作为生产稳定版</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.31.0">eve@1.31.0</a></td>
+<td>2026-12-30（北京时间 09:50）</td>
+<td>开源发布</td>
+<td>统一多种 Agent 委派方式为可恢复的委派工具，并为滚动升级期间仍在运行的工作流保留兼容逻辑</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0">@eve&#x2F;self-improvement@0.10.0</a></td>
+<td>2026-12-30（北京时间 09:50）</td>
+<td>开源发布</td>
+<td>将纠错归因到具体轮次，按受影响调用方数量排序最多 10 个问题，并把重复出现的工具失败归并为独立问题</td>
+</tr>
+<tr>
+<td>论文</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.43893v2">HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</a></td>
+<td>2026-12-30（v2 修订于北京时间 02:57；v1 提交于 2026-12-25 北京时间）</td>
+<td>论文原文</td>
+<td>面向真实服务的多模态 Agent，输入文本、图像、视频和音频并输出文本或工具调用；作者认为仅在提示词中写入策略不足以可靠约束模型</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm">国家互联网信息办公室关于发布第二十批深度合成服务算法备案信息的公告</a></td>
+<td>2026-12-30（北京时间 18:45）</td>
+<td>政策标准</td>
+<td>公布第二十批境内深度合成服务算法备案信息，并要求尚未备案的深度合成服务提供者和技术支持者尽快申请备案</td>
+</tr>
+<tr>
+<td>RAG &#x2F; MCP &#x2F; 向量数据库</td>
+<td>未发现可核验重大更新</td>
+<td>2026-12-30</td>
+<td>-</td>
+<td>已检索 RAG、MCP 与向量数据库；MCP TypeScript SDK、Python SDK 和 Qdrant 均未见当日新 release</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多模态 API</td>
+<td><a target="_blank" rel="noopener" href="https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md">Alibaba Cloud Model Studio 模型发布与更新</a></td>
+<td>各模型的部署区域、语音识别、合成和图像编辑能力</td>
+<td>语音与多模态应用开发者</td>
+</tr>
+<tr>
+<td>Agent 身份</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></td>
+<td>OAuth M2M、短期 JWT、网关 IAM 角色</td>
+<td>平台与安全工程师</td>
+</tr>
+<tr>
+<td>企业知识复用</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">Reuse Layer: What compounds when AI engineers leave the room</a></td>
+<td>资产入库、信任元数据、按意图推荐</td>
+<td>企业架构师与知识库开发者</td>
+</tr>
+<tr>
+<td>升级迁移</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/blob/v2026.12.24/CHANGELOG/2026.12.24.md">OpenClaw CHANGELOG 2026.12.24</a></td>
+<td>sessions_create 使用 projectId，继续传 cwd 会被拒绝</td>
+<td>OpenClaw 维护者</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：LangChain&#x2F;LangGraph 当日没有新的已核验版本；其他 Agent 项目的进展集中在会话级观测、可恢复委派和从失败轨迹中发现系统性问题。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.107.0">Langfuse v4.107.0</a> 增加 trace JSON 复制和分享仪表盘过滤条件</td>
+<td>将诊断上下文做成可复制、可分享的链接，便于团队复现问题</td>
+</tr>
+<tr>
+<td>多 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.31.0">eve@1.31.0</a> 统一可恢复委派工具</td>
+<td>长任务编排升级时需要兼容正在运行的工作流</td>
+</tr>
+<tr>
+<td>反馈闭环</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0">@eve&#x2F;self-improvement@0.10.0</a> 建立逐轮纠错归因</td>
+<td>把用户纠正记录映射回具体轮次和工具失败，优先处理影响面广的问题</td>
+</tr>
+<tr>
+<td>安全控制</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.43893v2">HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</a> 将控制策略放入运行系统和 harness</td>
+<td>关键约束不应只依赖系统提示词</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph、Spring AI、Spring Alibaba AI、Code Graph</td>
+<td>未发现可核验重大更新</td>
+<td>沿用已有版本，升级前继续查看官方 release</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></td>
+<td>提供无人值守 Agent 访问模型的身份、权限和审计设计</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.24">OpenClaw v2026.12.24</a></td>
+<td>涉及安装确认和会话创建接口的不兼容变更</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">Reuse Layer: What compounds when AI engineers leave the room</a></td>
+<td>说明企业如何沉淀并复用经过验证的 AI 组件</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.43893v2">HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</a></td>
+<td>讨论真实服务中多模态 Agent 的成本、策略遵循和评测局限</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-30 00:00:00 到 2026-12-30 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：docs.modelstudio.console.alibabacloud.com, robotics.xiaomi.com, aws.amazon.com, github.com, arxiv.org, <a target="_blank" rel="noopener" href="http://www.cac.gov.cn/">www.cac.gov.cn</a></li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Alibaba Cloud Model Studio：Qwen-Audio-4 与 Qwen-Image-3.5 上架</td>
+<td>2026-12-30</td>
+<td><a target="_blank" rel="noopener" href="https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md">https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models.md</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Xiaomi-Robotics-2</td>
+<td>2026-12-30</td>
+<td><a target="_blank" rel="noopener" href="https://robotics.xiaomi.com/">https://robotics.xiaomi.com/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</td>
+<td>2026-12-30（北京时间 00:50；AWS 页面时间为 12-29 08:50 -08:00）</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/">https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Reuse Layer: What compounds when AI engineers leave the room</td>
+<td>2026-12-30（北京时间 00:52；AWS 页面时间为 12-29 08:52 -08:00）</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/">https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.107.0</td>
+<td>2026-12-30（北京时间 00:04）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.107.0">https://github.com/langfuse/langfuse/releases/tag/v4.107.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.24</td>
+<td>2026-12-30（北京时间 10:39）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.24">https://github.com/openclaw/openclaw/releases/tag/v2026.12.24</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw CHANGELOG 2026.12.24</td>
+<td>2026-12-30</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/blob/v2026.12.24/CHANGELOG/2026.12.24.md">https://github.com/openclaw/openclaw/blob/v2026.12.24/CHANGELOG/2026.12.24.md</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes Agent canary.20261230T064714Z-v1.1.2</td>
+<td>2026-12-30（北京时间 15:24）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2">https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td><a href="mailto:&#x65;&#x76;&#101;&#64;&#x31;&#46;&#51;&#49;&#x2e;&#x30;">&#x65;&#x76;&#101;&#64;&#x31;&#46;&#51;&#49;&#x2e;&#x30;</a></td>
+<td>2026-12-30（北京时间 09:50）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.31.0">https://github.com/vercel/eve/releases/tag/eve%401.31.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>@eve&#x2F;<a href="mailto:&#115;&#101;&#108;&#102;&#x2d;&#x69;&#x6d;&#x70;&#114;&#111;&#x76;&#101;&#109;&#x65;&#110;&#x74;&#64;&#48;&#x2e;&#x31;&#48;&#46;&#48;">&#115;&#101;&#108;&#102;&#x2d;&#x69;&#x6d;&#x70;&#114;&#111;&#x76;&#101;&#109;&#x65;&#110;&#x74;&#64;&#48;&#x2e;&#x31;&#48;&#46;&#48;</a></td>
+<td>2026-12-30（北京时间 09:50）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0">https://github.com/vercel/eve/releases/tag/%40eve%2Fself-improvement%400.10.0</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</td>
+<td>2026-12-30（v2 修订于北京时间 02:57；v1 提交于 2026-12-25 北京时间）</td>
+<td><a target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.43893v2">https://arxiv.org/abs/2612.43893v2</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>国家互联网信息办公室关于发布第二十批深度合成服务算法备案信息的公告</td>
+<td>2026-12-30（北京时间 18:45）</td>
+<td><a target="_blank" rel="noopener" href="https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm">https://www.cac.gov.cn/2026-12/30/c_1800390043368913.htm</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
