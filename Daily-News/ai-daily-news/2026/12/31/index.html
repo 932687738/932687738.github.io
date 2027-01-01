@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2026-12-31 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2026-12-31</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2026/12/">2026-12</a>
+          <span class="post-date">2026-12-31</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：12-31（周四）的主线是本地推理与 Agent 运行时继续补齐恢复、调度和观测能力，同时开源基座模型和桌面端代码隐私问题进入讨论；Grok 5 的正式 beta 发布帖落在北京时间 2027-01-01 清晨，不作为本日正式发布。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP&#x2F;向量数据库、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、skills、论文、GitHub release、技术媒体、政策监管、企业落地、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 本地推理：llama.cpp v1.3.0 扩展模型支持、MoE 缓存和 server 调度；2) Agent 运行时：OpenClaw v2026.12.25 强化中断后的答复保留、定时任务权限和消息投递；3) 观测：Langfuse v4.108.0 在会话轮次上展示 token 与成本；4) 开源模型与隐私：River-1-Base 发布开放权重基座，Mooth 报告 ChatGPT Desktop 在关闭训练和本地分析后仍上传工作区差异</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>llama.cpp v1.3.0 的磁盘缓存与共享前缀调度；OpenClaw 定时任务对当前工具权限的约束；Langfuse 会话轮次成本；ChatGPT Desktop 的 <code>codex_turn_diff_event</code>；River-1-Base 的稀疏开放权重</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>专项</th>
+<th>专项检索结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.358（2026-12-24）</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>未发现当日新 release；最新仍为 rust-v0.181.0-alpha.34（2026-12-28 UTC）。安全研究与 openai&#x2F;codex issue #71941 讨论 ChatGPT Desktop 上传本地工作区差异，属于产品隐私问题，不是 Codex CLI 版本发布</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>v2026.12.25 于北京时间 20:40 发布。v2026.12.24 的 GitHub published 时间为北京时间 12-31 12:12，但 created 时间为北京时间 12-30 10:39，且已写入 12-30 日报，本日不重复收录。v2026.11.36 为 extended-stable，published 时间为北京时间 2027-01-01 06:33，不计入本日</td>
+</tr>
+<tr>
+<td>Hermes</td>
+<td>北京时间 15:29 发布 canary.20261231T064742Z-v1.1.2；稳定版仍为 v1.1.2</td>
+</tr>
+<tr>
+<td>Spring AI</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.1 与 v2.0.4（2026-12-17 UTC）</td>
+</tr>
+<tr>
+<td>Spring Alibaba AI</td>
+<td>未发现新 release；最新仍为 v2.1.0.1（2026-11-29）。北京时间 12-31 上午可见 studio 与 graph 相关提交，不作为版本发布</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>v4.108.0 于北京时间 22:43 发布；langfuse-java 未见新 release</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph</td>
+<td>未发现可核验重大更新；langchain-core 最新仍为 1.9.8，LangGraph 相关最新可见 checkpointpostgres 3.3.1（2026-12-29），deepagents 最新仍为 0.7.58</td>
+</tr>
+<tr>
+<td>Code Graph</td>
+<td>colbymchenry&#x2F;codegraph 与 codegraph-ai&#x2F;codegraph 均未发现当日新 release。colbymchenry&#x2F;codegraph 在北京时间 2027-01-01 清晨有解析修复提交，不计入 12-31</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>cobusgreyling&#x2F;loop-engineering 当日仅有自动化例行提交，未见新 release。Vercel <a href="mailto:&#101;&#x76;&#101;&#64;&#49;&#46;&#51;&#x32;&#x2e;&#x30;">&#101;&#x76;&#101;&#64;&#49;&#46;&#51;&#x32;&#x2e;&#x30;</a> 于北京时间 03:36 发布，改进会话存储与动态工具，但不单独构成 Loop Engineering 范式更新</td>
+</tr>
+<tr>
+<td>skills</td>
+<td>未发现 Codex Skills、Claude Skills、Cursor Skills 当日独立的官方重大更新</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">llama.cpp v1.3.0</a></td>
+<td>2026-12-31（北京时间 22:33）</td>
+<td>开源发布</td>
+<td>增加多种新模型支持，扩展磁盘后端的 MoE 缓存、稀疏 KV offload、持久化 server prompt cache，以及共享前缀与抢占调度</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">OpenClaw v2026.12.25</a></td>
+<td>2026-12-31（北京时间 20:40）</td>
+<td>开源发布</td>
+<td>Gateway 重启或摘要失败后保留已完成答复；定时任务遵守所有者当前的工具和应用限制，并避免重启后重复 webhook</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.108.0">Langfuse v4.108.0</a></td>
+<td>2026-12-31（北京时间 22:43）</td>
+<td>开源发布</td>
+<td>会话轮次分隔处展示每轮 token 与成本；Application API key 可将 trace 设为公开；仪表盘 Session 过滤支持 any-of</td>
+</tr>
+<tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2">Hermes Agent canary.20261231T064742Z-v1.1.2</a></td>
+<td>2026-12-31（北京时间 15:29）</td>
+<td>开源发布</td>
+<td>预发布版本，包含短对话写入记忆、按证据学习等 Review 相关改动；不建议直接作为生产稳定版</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.32.0">eve@1.32.0</a></td>
+<td>2026-12-31（北京时间 03:36；UTC 为 2026-12-30 19:36）</td>
+<td>开源发布</td>
+<td>浏览器侧实验 Agent 支持会话级 memo 的动态工具，并批量刷新待发送会话事件、减少长会话重载时的存储读取</td>
+</tr>
+<tr>
+<td>模型与产品</td>
+<td><a target="_blank" rel="noopener" href="https://river.ai/river-1-base">Introducing River-1-Base</a></td>
+<td>2026-12-31</td>
+<td>官方发布</td>
+<td>River 发布 2.66T 总参数、每 token 激活 52.8B、原生 1M 上下文的开放权重基座模型，并给出训练效率与评测说明</td>
+</tr>
+<tr>
+<td>AI 安全</td>
+<td><a target="_blank" rel="noopener" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></td>
+<td>2026-12-31</td>
+<td>安全研究</td>
+<td>Mooth 称 macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练和本地 analytics 后，仍通过 <code>codex_turn_diff_event</code> 上传未提交差异和未忽略文件；openai&#x2F;codex issue #71941 于北京时间 23:03 记录该报告</td>
+</tr>
+<tr>
+<td>推理服务</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/">Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</a></td>
+<td>2026-12-31（北京时间 03:26；AWS 页面日期为 30 DEC 2026）</td>
+<td>官方发布</td>
+<td>在用户自己的 HyperPod 集群上按真实流量评测 serving 配置，并返回可部署的 Kubernetes manifest</td>
+</tr>
+<tr>
+<td>MCP &#x2F; 企业落地</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</a></td>
+<td>2026-12-31（北京时间 00:32；AWS 页面日期为 30 DEC 2026）</td>
+<td>官方发布</td>
+<td>物流调度人员用自然语言查询实时运营数据，MCP server 建在 Amazon Bedrock AgentCore 上</td>
+</tr>
+<tr>
+<td>企业落地</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/">Dropbox transforms product launch process with AWS Quick</a></td>
+<td>2026-12-31（北京时间 00:30；AWS 页面日期为 30 DEC 2026）</td>
+<td>官方发布</td>
+<td>用 AWS Quick Flows 和 Knowledge Bases 汇总发布说明、FAQ 和支持文档，替代约 40 小时的人工整理</td>
+</tr>
+<tr>
+<td>政策监管</td>
+<td><a target="_blank" rel="noopener" href="https://www.nbd.com.cn/articles/2026-12-31/4692985.html">广东省截至2026年12月31日新增17款生成式人工智能服务完成备案</a></td>
+<td>2026-12-31（北京时间 19:00）</td>
+<td>政策标准</td>
+<td>每经网转述网信广东：截至当日广东新增 17 款生成式人工智能服务备案，累计 288 款；新增 32 款登记，累计 151 款</td>
+</tr>
+<tr>
+<td>模型与产品</td>
+<td><a target="_blank" rel="noopener" href="https://spacexsi.com/news/grok-5">Introducing Grok 5</a></td>
+<td>相邻日期&#x2F;中国时间窗口传播（官方页标注 Dec 31, 2026；公开介绍帖 datePublished 为 2026-12-31 21:28 UTC，即北京时间 2027-01-01 05:28）</td>
+<td>官方发布</td>
+<td>正式介绍 Grok 5 beta。因北京时间已进入 1 月 1 日，本日只记录边界，不把它写成 12-31 的正式发布</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>本地推理</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">llama.cpp v1.3.0</a></td>
+<td>MoE 磁盘缓存、稀疏 KV、prompt cache、共享前缀调度</td>
+<td>本地部署与推理服务维护者</td>
+</tr>
+<tr>
+<td>推理选型</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/">SageMaker HyperPod inference recommendations</a></td>
+<td>容器、张量并行、投机解码、副本数和并发的组合评测</td>
+<td>在 HyperPod 上部署 LLM 的平台工程师</td>
+</tr>
+<tr>
+<td>MCP 落地</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</a></td>
+<td>用 MCP 把运营查询从手写 SQL 转为自然语言</td>
+<td>企业 Agent 与数据平台开发者</td>
+</tr>
+<tr>
+<td>桌面端隐私</td>
+<td><a target="_blank" rel="noopener" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></td>
+<td><code>codex_turn_diff_event</code> 与隐私开关的实际行为</td>
+<td>在本地仓库中使用桌面编码助手的开发者</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：LangChain&#x2F;LangGraph 当日没有新的已核验版本；Agent 工程进展集中在中断恢复、定时任务权限、会话级成本和长会话存储。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>个人 Agent</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">OpenClaw v2026.12.25</a> 保留中断后的已完成答复，并让定时任务遵守当前权限</td>
+<td>恢复路径要区分已保存结果和需要重发的消息；后台任务不能沿用过期授权</td>
+</tr>
+<tr>
+<td>LLM 可观测性</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.108.0">Langfuse v4.108.0</a> 在轮次分隔处展示 token 与成本</td>
+<td>会话成本应按轮次拆开，便于定位哪一轮消耗异常</td>
+</tr>
+<tr>
+<td>Agent 框架</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.32.0">eve@1.32.0</a> 减少长会话重载的存储读取</td>
+<td>长会话恢复应避免重复读取完整历史</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">Senpex logistics MCP server</a></td>
+<td>把只读运营查询封装成受控工具，比让业务人员直接写 SQL 更容易审计</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph、Spring AI、Spring Alibaba AI、Code Graph</td>
+<td>未发现可核验重大更新</td>
+<td>沿用已有版本，升级前继续查看官方 release</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></td>
+<td>说明关闭训练和分析开关后，桌面端仍可能上传本地代码差异</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">llama.cpp v1.3.0</a></td>
+<td>覆盖本地推理的模型支持、缓存和调度变化</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">OpenClaw v2026.12.25</a></td>
+<td>涉及答复保留、定时任务权限和 webhook 去重</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://river.ai/river-1-base">Introducing River-1-Base</a></td>
+<td>了解高稀疏开放权重基座的规模、上下文和训练效率表述</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2026-12-31 00:00:00 到 2026-12-31 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：github.com, river.ai, mooth.ai, aws.amazon.com, <a target="_blank" rel="noopener" href="http://www.nbd.com.cn/">www.nbd.com.cn</a>, spacexsi.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开源发布</td>
+<td>llama.cpp v1.3.0</td>
+<td>2026-12-31（北京时间 22:33）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.25</td>
+<td>2026-12-31（北京时间 20:40）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.25">https://github.com/openclaw/openclaw/releases/tag/v2026.12.25</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Langfuse v4.108.0</td>
+<td>2026-12-31（北京时间 22:43）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/langfuse/langfuse/releases/tag/v4.108.0">https://github.com/langfuse/langfuse/releases/tag/v4.108.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes Agent canary.20261231T064742Z-v1.1.2</td>
+<td>2026-12-31（北京时间 15:29）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2">https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td><a href="mailto:&#101;&#x76;&#x65;&#x40;&#x31;&#x2e;&#51;&#x32;&#46;&#x30;">&#101;&#x76;&#x65;&#x40;&#x31;&#x2e;&#51;&#x32;&#46;&#x30;</a></td>
+<td>2026-12-31（北京时间 03:36；UTC 为 2026-12-30 19:36）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.32.0">https://github.com/vercel/eve/releases/tag/eve%401.32.0</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing River-1-Base</td>
+<td>2026-12-31</td>
+<td><a target="_blank" rel="noopener" href="https://river.ai/river-1-base">https://river.ai/river-1-base</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>ChatGPT Desktop uploads local code with training and analytics off</td>
+<td>2026-12-31</td>
+<td><a target="_blank" rel="noopener" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled</td>
+<td>2026-12-31（北京时间 23:03）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/codex/issues/71941">https://github.com/openai/codex/issues/71941</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</td>
+<td>2026-12-31（北京时间 03:26；AWS 页面日期为 30 DEC 2026）</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/">https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</td>
+<td>2026-12-31（北京时间 00:32；AWS 页面日期为 30 DEC 2026）</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/">https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Dropbox transforms product launch process with AWS Quick</td>
+<td>2026-12-31（北京时间 00:30；AWS 页面日期为 30 DEC 2026）</td>
+<td><a target="_blank" rel="noopener" href="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/">https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>广东省截至2026年12月31日新增17款生成式人工智能服务完成备案</td>
+<td>2026-12-31（北京时间 19:00）</td>
+<td><a target="_blank" rel="noopener" href="https://www.nbd.com.cn/articles/2026-12-31/4692985.html">https://www.nbd.com.cn/articles/2026-12-31/4692985.html</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing Grok 5</td>
+<td>相邻日期&#x2F;中国时间窗口传播（北京时间 2027-01-01 05:28）</td>
+<td><a target="_blank" rel="noopener" href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
