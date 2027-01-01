@@ -2,6 +2,101 @@
 
 按 Asia/Shanghai 时区增量汇总 AI/人工智能相关每日资讯。
 
+## 2026-12-31
+
+### 今日总览
+
+**一句话结论**：12-31（周四）的主线是本地推理与 Agent 运行时继续补齐恢复、调度和观测能力，同时开源基座模型和桌面端代码隐私问题进入讨论；Grok 5 的正式 beta 发布帖落在北京时间 2027-01-01 清晨，不作为本日正式发布。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 官方厂商、模型/产品、开发者工具、Agent 框架、RAG/MCP/向量数据库、Spring AI/Java AI、Spring Alibaba AI、Langfuse、LangChain/LangGraph、Code Graph、Loop Engineering、Claude Code/Codex/OpenClaw/Hermes、skills、论文、GitHub release、技术媒体、政策监管、企业落地、中文来源 |
+| 核心趋势 | 1) 本地推理：llama.cpp v1.3.0 扩展模型支持、MoE 缓存和 server 调度；2) Agent 运行时：OpenClaw v2026.12.25 强化中断后的答复保留、定时任务权限和消息投递；3) 观测：Langfuse v4.108.0 在会话轮次上展示 token 与成本；4) 开源模型与隐私：River-1-Base 发布开放权重基座，Mooth 报告 ChatGPT Desktop 在关闭训练和本地分析后仍上传工作区差异 |
+| 可直接关注 | llama.cpp v1.3.0 的磁盘缓存与共享前缀调度；OpenClaw 定时任务对当前工具权限的约束；Langfuse 会话轮次成本；ChatGPT Desktop 的 `codex_turn_diff_event`；River-1-Base 的稀疏开放权重 |
+
+| 专项 | 专项检索结论 |
+| --- | --- |
+| Claude Code | 未发现可核验重大更新；最新 release 仍为 v2.1.358（2026-12-24） |
+| Codex | 未发现当日新 release；最新仍为 rust-v0.181.0-alpha.34（2026-12-28 UTC）。安全研究与 openai/codex issue #71941 讨论 ChatGPT Desktop 上传本地工作区差异，属于产品隐私问题，不是 Codex CLI 版本发布 |
+| OpenClaw | v2026.12.25 于北京时间 20:40 发布。v2026.12.24 的 GitHub published 时间为北京时间 12-31 12:12，但 created 时间为北京时间 12-30 10:39，且已写入 12-30 日报，本日不重复收录。v2026.11.36 为 extended-stable，published 时间为北京时间 2027-01-01 06:33，不计入本日 |
+| Hermes | 北京时间 15:29 发布 canary.20261231T064742Z-v1.1.2；稳定版仍为 v1.1.2 |
+| Spring AI | 未发现可核验重大更新；最新 release 仍为 v2.1.1 与 v2.0.4（2026-12-17 UTC） |
+| Spring Alibaba AI | 未发现新 release；最新仍为 v2.1.0.1（2026-11-29）。北京时间 12-31 上午可见 studio 与 graph 相关提交，不作为版本发布 |
+| Langfuse | v4.108.0 于北京时间 22:43 发布；langfuse-java 未见新 release |
+| LangChain/LangGraph | 未发现可核验重大更新；langchain-core 最新仍为 1.9.8，LangGraph 相关最新可见 checkpointpostgres 3.3.1（2026-12-29），deepagents 最新仍为 0.7.58 |
+| Code Graph | colbymchenry/codegraph 与 codegraph-ai/codegraph 均未发现当日新 release。colbymchenry/codegraph 在北京时间 2027-01-01 清晨有解析修复提交，不计入 12-31 |
+| Loop Engineering | cobusgreyling/loop-engineering 当日仅有自动化例行提交，未见新 release。Vercel eve@1.32.0 于北京时间 03:36 发布，改进会话存储与动态工具，但不单独构成 Loop Engineering 范式更新 |
+| skills | 未发现 Codex Skills、Claude Skills、Cursor Skills 当日独立的官方重大更新 |
+
+### 重要事件与发布
+
+| 主题 | 标题 | 日期 | 类型 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| 模型基础设施 | [llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) | 2026-12-31（北京时间 22:33） | 开源发布 | 增加多种新模型支持，扩展磁盘后端的 MoE 缓存、稀疏 KV offload、持久化 server prompt cache，以及共享前缀与抢占调度 |
+| 个人 Agent | [OpenClaw v2026.12.25](https://github.com/openclaw/openclaw/releases/tag/v2026.12.25) | 2026-12-31（北京时间 20:40） | 开源发布 | Gateway 重启或摘要失败后保留已完成答复；定时任务遵守所有者当前的工具和应用限制，并避免重启后重复 webhook |
+| LLM 可观测性 | [Langfuse v4.108.0](https://github.com/langfuse/langfuse/releases/tag/v4.108.0) | 2026-12-31（北京时间 22:43） | 开源发布 | 会话轮次分隔处展示每轮 token 与成本；Application API key 可将 trace 设为公开；仪表盘 Session 过滤支持 any-of |
+| 个人 Agent | [Hermes Agent canary.20261231T064742Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2) | 2026-12-31（北京时间 15:29） | 开源发布 | 预发布版本，包含短对话写入记忆、按证据学习等 Review 相关改动；不建议直接作为生产稳定版 |
+| Agent 框架 | [eve@1.32.0](https://github.com/vercel/eve/releases/tag/eve%401.32.0) | 2026-12-31（北京时间 03:36；UTC 为 2026-12-30 19:36） | 开源发布 | 浏览器侧实验 Agent 支持会话级 memo 的动态工具，并批量刷新待发送会话事件、减少长会话重载时的存储读取 |
+| 模型与产品 | [Introducing River-1-Base](https://river.ai/river-1-base) | 2026-12-31 | 官方发布 | River 发布 2.66T 总参数、每 token 激活 52.8B、原生 1M 上下文的开放权重基座模型，并给出训练效率与评测说明 |
+| AI 安全 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 2026-12-31 | 安全研究 | Mooth 称 macOS 版 ChatGPT Desktop 26.1218.102019 在关闭模型训练和本地 analytics 后，仍通过 `codex_turn_diff_event` 上传未提交差异和未忽略文件；openai/codex issue #71941 于北京时间 23:03 记录该报告 |
+| 推理服务 | [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) | 2026-12-31（北京时间 03:26；AWS 页面日期为 30 DEC 2026） | 官方发布 | 在用户自己的 HyperPod 集群上按真实流量评测 serving 配置，并返回可部署的 Kubernetes manifest |
+| MCP / 企业落地 | [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) | 2026-12-31（北京时间 00:32；AWS 页面日期为 30 DEC 2026） | 官方发布 | 物流调度人员用自然语言查询实时运营数据，MCP server 建在 Amazon Bedrock AgentCore 上 |
+| 企业落地 | [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/) | 2026-12-31（北京时间 00:30；AWS 页面日期为 30 DEC 2026） | 官方发布 | 用 AWS Quick Flows 和 Knowledge Bases 汇总发布说明、FAQ 和支持文档，替代约 40 小时的人工整理 |
+| 政策监管 | [广东省截至2026年12月31日新增17款生成式人工智能服务完成备案](https://www.nbd.com.cn/articles/2026-12-31/4692985.html) | 2026-12-31（北京时间 19:00） | 政策标准 | 每经网转述网信广东：截至当日广东新增 17 款生成式人工智能服务备案，累计 288 款；新增 32 款登记，累计 151 款 |
+| 模型与产品 | [Introducing Grok 5](https://spacexsi.com/news/grok-5) | 相邻日期/中国时间窗口传播（官方页标注 Dec 31, 2026；公开介绍帖 datePublished 为 2026-12-31 21:28 UTC，即北京时间 2027-01-01 05:28） | 官方发布 | 正式介绍 Grok 5 beta。因北京时间已进入 1 月 1 日，本日只记录边界，不把它写成 12-31 的正式发布 |
+
+### 技术文档与教程
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 本地推理 | [llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) | MoE 磁盘缓存、稀疏 KV、prompt cache、共享前缀调度 | 本地部署与推理服务维护者 |
+| 推理选型 | [SageMaker HyperPod inference recommendations](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) | 容器、张量并行、投机解码、副本数和并发的组合评测 | 在 HyperPod 上部署 LLM 的平台工程师 |
+| MCP 落地 | [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) | 用 MCP 把运营查询从手写 SQL 转为自然语言 | 企业 Agent 与数据平台开发者 |
+| 桌面端隐私 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | `codex_turn_diff_event` 与隐私开关的实际行为 | 在本地仓库中使用桌面编码助手的开发者 |
+
+### LangChain / Agent / LLM 工程相关进展
+
+**总体判断**：LangChain/LangGraph 当日没有新的已核验版本；Agent 工程进展集中在中断恢复、定时任务权限、会话级成本和长会话存储。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 个人 Agent | [OpenClaw v2026.12.25](https://github.com/openclaw/openclaw/releases/tag/v2026.12.25) 保留中断后的已完成答复，并让定时任务遵守当前权限 | 恢复路径要区分已保存结果和需要重发的消息；后台任务不能沿用过期授权 |
+| LLM 可观测性 | [Langfuse v4.108.0](https://github.com/langfuse/langfuse/releases/tag/v4.108.0) 在轮次分隔处展示 token 与成本 | 会话成本应按轮次拆开，便于定位哪一轮消耗异常 |
+| Agent 框架 | [eve@1.32.0](https://github.com/vercel/eve/releases/tag/eve%401.32.0) 减少长会话重载的存储读取 | 长会话恢复应避免重复读取完整历史 |
+| MCP | [Senpex logistics MCP server](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) | 把只读运营查询封装成受控工具，比让业务人员直接写 SQL 更容易审计 |
+| LangChain/LangGraph、Spring AI、Spring Alibaba AI、Code Graph | 未发现可核验重大更新 | 沿用已有版本，升级前继续查看官方 release |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 说明关闭训练和分析开关后，桌面端仍可能上传本地代码差异 |
+| 推荐 | [llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) | 覆盖本地推理的模型支持、缓存和调度变化 |
+| 推荐 | [OpenClaw v2026.12.25](https://github.com/openclaw/openclaw/releases/tag/v2026.12.25) | 涉及答复保留、定时任务权限和 webhook 去重 |
+| 延伸 | [Introducing River-1-Base](https://river.ai/river-1-base) | 了解高稀疏开放权重基座的规模、上下文和训练效率表述 |
+
+### 来源清单
+
+- 检索范围：2026-12-31 00:00:00 到 2026-12-31 23:59:59（Asia/Shanghai）
+- 引用域名：github.com, river.ai, mooth.ai, aws.amazon.com, www.nbd.com.cn, spacexsi.com
+- 来源清单表格：
+
+| 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- |
+| 开源发布 | llama.cpp v1.3.0 | 2026-12-31（北京时间 22:33） | https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0 |
+| 开源发布 | OpenClaw v2026.12.25 | 2026-12-31（北京时间 20:40） | https://github.com/openclaw/openclaw/releases/tag/v2026.12.25 |
+| 开源发布 | Langfuse v4.108.0 | 2026-12-31（北京时间 22:43） | https://github.com/langfuse/langfuse/releases/tag/v4.108.0 |
+| 开源发布 | Hermes Agent canary.20261231T064742Z-v1.1.2 | 2026-12-31（北京时间 15:29） | https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2 |
+| 开源发布 | eve@1.32.0 | 2026-12-31（北京时间 03:36；UTC 为 2026-12-30 19:36） | https://github.com/vercel/eve/releases/tag/eve%401.32.0 |
+| 官方发布 | Introducing River-1-Base | 2026-12-31 | https://river.ai/river-1-base |
+| 技术媒体 | ChatGPT Desktop uploads local code with training and analytics off | 2026-12-31 | https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass |
+| 开源发布 | ChatGPT Desktop uploads local workspace diffs despite privacy settings being disabled | 2026-12-31（北京时间 23:03） | https://github.com/openai/codex/issues/71941 |
+| 官方发布 | Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters | 2026-12-31（北京时间 03:26；AWS 页面日期为 30 DEC 2026） | https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/ |
+| 官方发布 | How Senpex built a logistics MCP server on Amazon Bedrock AgentCore | 2026-12-31（北京时间 00:32；AWS 页面日期为 30 DEC 2026） | https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/ |
+| 官方发布 | Dropbox transforms product launch process with AWS Quick | 2026-12-31（北京时间 00:30；AWS 页面日期为 30 DEC 2026） | https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/ |
+| 政策标准 | 广东省截至2026年12月31日新增17款生成式人工智能服务完成备案 | 2026-12-31（北京时间 19:00） | https://www.nbd.com.cn/articles/2026-12-31/4692985.html |
+| 官方发布 | Introducing Grok 5 | 相邻日期/中国时间窗口传播（北京时间 2027-01-01 05:28） | https://spacexsi.com/news/grok-5 |
+
 ## 2026-12-30
 
 ### 今日总览

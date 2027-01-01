@@ -1,6 +1,6 @@
 ---
 title: GitHub 今日热榜
-date: 2026-12-31 08:11:33
+date: 2027-01-01 08:12:15
 categories: GitHub
 tags:
   - 快照
@@ -8,7 +8,7 @@ tags:
 timeline: GitHub
 ---
 
-2026-12-31 抓取的 GitHub Trending 今日榜。仓库下的 Star 与 Fork 是累计值，「今日」一列才是当天新增。
+2027-01-01 抓取的 GitHub Trending 今日榜。仓库下的 Star 与 Fork 是累计值，「今日」一列才是当天新增。
 
 <!-- more -->
 
@@ -16,21 +16,16 @@ timeline: GitHub
 
 | # | 仓库 | 今日 | 简介 |
 | ---: | --- | ---: | --- |
-| 1 | [`cursor/plugins`](https://github.com/cursor/plugins)<small>TypeScript<br>32628 stars · 3446 forks</small>| 2,574 | Cursor 插件规范和官方插件 |
-| 2 | [`0x0funky/agent-sprite-forge`](https://github.com/0x0funky/agent-sprite-forge)<small>Python<br>14750 stars · 1188 forks</small>| 2,326 | Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。 |
-| 3 | [`mattpocock/skills`](https://github.com/mattpocock/skills)<small>Shell<br>362364 stars · 30640 forks</small>| 1,689 | 真正工程师的技能。直接来自我的.agents目录。 |
-| 4 | [`OpenBMB/VoxCPM`](https://github.com/OpenBMB/VoxCPM)<small>Python<br>46685 stars · 5283 forks</small>| 495 | VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器TTS |
-| 5 | [`pbakaus/impeccable`](https://github.com/pbakaus/impeccable)<small>Rust<br>133988 stars · 8203 forks</small>| 1,065 | 适用于您的编码代理的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。 |
-| 6 | [`BitterSecurity/Decepticon`](https://github.com/BitterSecurity/Decepticon)<small>Python<br>32072 stars · 5640 forks</small>| 2,052 | 用于红队的自主黑客代理 |
-| 7 | [`infiniflow/ragflow`](https://github.com/infiniflow/ragflow)<small>Go<br>97201 stars · 11915 forks</small>| 635 | RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。 |
-| 8 | [`thisnick/agent-wechat`](https://github.com/thisnick/agent-wechat)<small>HTML<br>5775 stars · 2331 forks</small>| 1,024 | 已暂停。最新消息：thisnick.me/updates |
-| 9 | [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills)<small>JavaScript<br>69912 stars · 10481 forks</small>| 313 | 适用于 Claude Code 和 AI 代理的营销技能。转化率优化 (CRO)、文案撰写、搜索引擎优化 (SEO)、分析和增长工程。 |
-| 10 | [`opendatalab/MinerU`](https://github.com/opendatalab/MinerU)<small>Python<br>89698 stars · 7228 forks</small>| 403 | 将 PDF 和 Office 文档等复杂文档转换为 LLM 适用的 Markdown/JSON 格式，供您的 Agentic 工作流使用。 |
-| 11 | [`firecrawl/firecrawl`](https://github.com/firecrawl/firecrawl)<small>TypeScript<br>226373 stars · 11803 forks</small>| 515 | Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的万物图书馆Alexandria。 |
-| 12 | [`obra/superpowers`](https://github.com/obra/superpowers)<small>Shell<br>346113 stars · 30663 forks</small>| 541 | 一个行之有效的代理技能框架和软件开发方法。 |
-| 13 | [`physicsdolphin/nv-uefi-unlocker`](https://github.com/physicsdolphin/nv-uefi-unlocker)<small>Rust<br>5840 stars · 452 forks</small>| 1,170 | 适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 上验证…… |
-| 14 | [`yushui2022/Moltskin-Browser`](https://github.com/yushui2022/Moltskin-Browser)<small>Python<br>2801 stars · 425 forks</small>| 520 | 基于已修补的Chromium构建的开源反检测指纹浏览器——为AI代理（Claude、GPT/Codex、Antigravity和MCP）提供隔离的配置文件、代理和本地运行时。 |
-| 15 | [`NousResearch/hermes-agent`](https://github.com/NousResearch/hermes-agent)<small>Python<br>278210 stars · 63948 forks</small>| 776 | 与您共同成长的代理商 |
-| 16 | [`togg53192-cmd/jailbreaks`](https://github.com/togg53192-cmd/jailbreaks)<small>32927 stars<br>6807 forks</small>| 1,164 | 我的所有越狱列表 |
+| 1 | [`0x0funky/agent-sprite-forge`](https://github.com/0x0funky/agent-sprite-forge)<small>Python<br>15927 stars · 1289 forks</small>| 1,260 | Agent 的技能可以将请求转化为 2D 游戏画面：角色、动作、地图，现在还可以转化为您可以在浏览器中游玩的完整游戏。 |
+| 2 | [`mattpocock/skills`](https://github.com/mattpocock/skills)<small>Shell<br>363587 stars · 30739 forks</small>| 1,489 | 真正工程师的技能。直接来自我的.agents目录。 |
+| 3 | [`KeygraphHQ/shannon`](https://github.com/KeygraphHQ/shannon)<small>TypeScript<br>55994 stars · 6610 forks</small>| 207 | Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。 |
+| 4 | [`opendatalab/MinerU`](https://github.com/opendatalab/MinerU)<small>Python<br>90570 stars · 7270 forks</small>| 968 | 将 PDF 和 Office 文档等复杂文档转换为 LLM 就绪的 Markdown/JSON 格式，供您的 Agentic 工作流使用。 |
+| 5 | [`soxoj/maigret`](https://github.com/soxoj/maigret)<small>Python<br>42925 stars · 3573 forks</small>| 152 | 🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案 |
+| 6 | [`firecrawl/firecrawl`](https://github.com/firecrawl/firecrawl)<small>TypeScript<br>227347 stars · 11851 forks</small>| 1,189 | Firecrawl是让您的代理更智能的知识基础设施。它将您的代理连接到网络，并连接到我们的全方位图书馆Alexandria。 |
+| 7 | [`shinyobjectz/raea`](https://github.com/shinyobjectz/raea)<small>TypeScript<br>9553 stars · 684 forks</small>| 318 | Render Anything引擎：告诉您的AI要制作什么。使用 TypeScript、Solid 和 Three.js 创建视频、动态图形、3D 和游戏，并在您自己的 GPU 上进行渲染。支持 macOS、Linux 和 Windows。 |
+| 8 | [`hatchet-dev/hatchet`](https://github.com/hatchet-dev/hatchet)<small>Go<br>8750 stars · 597 forks</small>| 35 | 🪓 用于后台任务、AI 代理和持久工作流的编排引擎 |
+| 9 | [`bytedance/deer-flow`](https://github.com/bytedance/deer-flow)<small>Python<br>88271 stars · 12642 forks</small>| 376 | 一款开源的远景SuperAgent工具，可用于研究、编码和创作。在沙盒、记忆、工具、技能、子代理和消息网关的帮助下，它可以处理不同级别的任务，这些任务可能需要几分钟到几小时的时间。 |
+| 10 | [`physicsdolphin/nv-uefi-unlocker`](https://github.com/physicsdolphin/nv-uefi-unlocker)<small>Rust<br>7758 stars · 554 forks</small>| 1,774 | 适用于 Windows、Linux、Hackintosh 和所有 EFI 可引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清理器 -> FWSEC/WPR2 -> 签名引导程序 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 上验证…… |
+| 11 | [`OpenBMB/MiniCPM-o`](https://github.com/OpenBMB/MiniCPM-o)<small>Python<br>28033 stars · 2207 forks</small>| 213 | 在思考和行动的同时，看、听和说。 |
 
-同日还有 [全局 Star 榜](/2026/12/31/github/stars-snapshot/)、[本周热榜](/2026/12/31/github/trending-weekly/) 和 [本月热榜](/2026/12/31/github/trending-monthly/)。
+同日还有 [全局 Star 榜](/2027/01/01/github/stars-snapshot/)、[本周热榜](/2027/01/01/github/trending-weekly/) 和 [本月热榜](/2027/01/01/github/trending-monthly/)。

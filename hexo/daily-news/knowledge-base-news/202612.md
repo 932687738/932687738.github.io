@@ -2,6 +2,97 @@
 
 按 Asia/Shanghai 时区增量汇总固定中文技术知识库来源。
 
+## 2026-12-31
+
+### 今日总览
+
+**一句话结论**：12-31（周四）固定来源中可核验的文章，主要讨论长程 Agent 的运行时成本、上下文组织，以及 MCP、Skill 与 CLI 在工具接入上的分工。
+
+| 维度 | 本日结论 |
+| --- | --- |
+| 检索范围 | 阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞；专项 Langfuse / LangChain·LangGraph / Code Graph / Spring Alibaba AI / Loop Engineering |
+| 核心趋势 | 1) 长程运行时：历史分页、目录页和检查点读取成为性能瓶颈；2) 上下文底座：OpenViking 把资源、记忆、技能和规则放进统一上下文空间；3) 工具接入：MCP、Skill 与 CLI 的差别被放到 Agent Harness 的上下文开销里讨论；4) 业务 Agent：Coding Agent 与专用 Agent 的适用边界，以及快照回滚和 KV-Cache 前缀稳定性 |
+| 可直接关注 | 长程 Agent 的 6 个运行时瓶颈；OpenViking 上下文数据库；MCP、Skill 与 CLI 的上下文开销；KV-Cache 驱动的 Agent 架构；青藤云安全基于 Doris 的数据底座 |
+| 专项检索结论 | Langfuse：未发现以 Langfuse 为题的 12-31 固定来源新文；掘金有面向 LLM 应用观测的 TraceSlice 发布文，属于相邻的可观测性主题。LangChain/LangGraph：掘金有从 ReAct 循环到 create_agent 的 LangChain Agent 介绍。Code Graph：未发现 12-31 可核验的代码知识图谱新文。Spring Alibaba AI：未发现 12-31 可核验新文。Loop Engineering：未发现以 Loop Engineering 为题的可核验新文；腾讯云开发者社区的年度回顾讨论从 OpenClaw 到 Harness，属于相邻主题 |
+| 未发现更新 | 阿里技术、阿里中间件、语雀、腾讯技术工程、腾讯 AlloyTeam、腾讯大讲堂、字节跳动技术团队原站未发现可确认的当日文章（字节侧收录掘金文章）。美团技术团队最新文章仍为 12-24。百度、京东、滴滴、网易、360、有赞未发现可确认属于 12-31 的固定来源技术文章。搜索未能完整枚举各站当日全部内容 |
+
+### 重要文章与更新
+
+| 主题 | 标题 | 日期 | 来源 | 研发/学习价值 |
+| --- | --- | --- | --- | --- |
+| Agent 运行时 | [长程 Agent 的性能设计：6 个底层运行时瓶颈实测](https://juejin.cn/post/7725286089095675944) | 2026-12-31 | 掘金 | 说明长对话如果整段重写，累计写入会随步数近似平方增长；显示历史分页后，轮次目录本身也可能成为读取瓶颈 |
+| Agent 上下文 | [字节开源 AI Agent 上下文数据库，为 Agent 建立统一上下文底座](https://juejin.cn/post/7725029096926052406) | 2026-12-31 | 掘金 | 介绍 OpenViking 作为 Context Database，统一管理资源、记忆、技能和规则，并按 viking:// URI 组织与按需读取 |
+| Agent Harness | [MCP、Skill 与 CLI 的区别：从 Agent Harness 看工具架构与上下文开销](https://juejin.cn/post/7725299862879600678) | 2026-12-31 | 掘金 | 区分“能力如何交给 Agent”和“模型何时需要知道用法”，说明工具接口数量不等于每次都要进入上下文的说明数量 |
+| Agent 架构 | [KV-Cache 驱动的 Agent 架构设计](https://juejin.cn/post/7725062651550105650) | 2026-12-31 | 掘金 | 解释前缀缓存只在完整前缀不变时复用；Agent 循环中改动前缀会导致后续缓存失效 |
+| Agent 产品 | [从私有投研到开源：当我们把 Agent 产品重做一遍](https://juejin.cn/post/7725355185446469659) | 2026-12-31 | 掘金 | 讨论把依赖作者经验的私有 Agent 改成别人能独立运行和核验的开源实现时，应保留哪些交付契约 |
+| Agent 架构 | [Agent 架构设计的两大难题：不确定性与复杂性](https://juejin.cn/post/7725299278420164635) | 2026-12-31 | 掘金 | 强调权限、确认范围和已发生操作应有独立判断依据，不能只依赖模型下一步是否可预测 |
+| Coding Agent | [开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？](https://juejin.cn/post/7725286089095184424) | 2026-12-31 | 掘金 | 转述对 Codex 与专用 Agent 在 20 个非编程基准上的比较，讨论何时扩展现有 Coding Agent |
+| Agent 恢复 | [快照回滚 让 agent 敢动手改](https://juejin.cn/post/7725096100131143715) | 2026-12-31 | 掘金 | 回滚需要同时恢复代码和环境，并尽量做成一条很快完成的动作 |
+| 移动端测试 | [TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试](https://juejin.cn/post/7725032982894411810) | 2026-12-31 | 掘金 | 把确定性步骤交给持久脚本运行时，把现场变化交回模型，并用 Markdown 图谱沉淀应用结构 |
+| RAG / MCP | [从 SSE 到 RAG 再到 MCP：BookHub AI 阅读助手的全链路实践](https://juejin.cn/post/7724997962058285096) | 2026-12-31 | 掘金 | 按流式协议、章节级 RAG 和 MCP 工具调用拆解阅读助手，检索失败时降级并避免编造 |
+| LangChain | [LangChain 之 Agent 智能体介绍：从 ReAct 循环到 create_agent](https://juejin.cn/post/7724992412464660522) | 2026-12-31 | 掘金 | 说明 ReAct 循环，以及 create_agent 如何把工具调用循环包装成带状态和中间件的执行图 |
+| 可观测性 | [你好，TraceSlice：一款好用的工具，帮助开发者持续优化 AI 智能体](https://juejin.cn/post/7725342908622225462) | 2026-12-31 | 掘金 | 介绍面向 LLM 应用的 TraceSlice，关注链路、Token 成本、体验和滥用问题；属于 Langfuse 相邻主题 |
+| 数据底座 | [面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践](https://cloud.tencent.com/developer/article/2827135) | 2026-12-31 17:58 | 腾讯云+社区 | 用 Apache Doris 构建安全数据底座，文中给出写入吞吐、资源占用和入库延迟的对比 |
+| Harness | [年度回顾：从「养龙虾」到 Harness，2026只是一个起步？2027十倍速的发展又会如何？](https://cloud.tencent.com/developer/article/2827222) | 2026-12-31 20:03 | 腾讯云+社区 | 回顾 2026 年从 OpenClaw 到 Harness 的变化，讨论权限、评测和可靠执行环境 |
+| Harness / MCP | [周会开完了，哪些事还要跟进？用 DeepSeek Harness MCP 插件整理项目待办](https://cloud.tencent.com/developer/article/2827153) | 2026-12-31 18:16 | 腾讯云+社区 | 用 DeepSeek Harness MCP 插件接入文件系统，对照纪要和任务表判断待办能否关闭 |
+| 模型与产品 | [阿里云 Qwen-Audio-4 语音模型发布：实时交互、语种识别、TTS 复刻介绍](https://developer.aliyun.com/article/1809927) | 2026-12-31 | 阿里云开发者社区 | 社区文章介绍 Qwen-Audio-4 的 Live、TTS 和 ASR；模型上架信息已在 12-30 的 AI 日报出现，此处按社区文章日期收录 |
+
+### 技术文档与实践
+
+| 方向 | 推荐资料 | 核心技术点 | 适合谁看 |
+| --- | --- | --- | --- |
+| 长程运行时 | [长程 Agent 的性能设计：6 个底层运行时瓶颈实测](https://juejin.cn/post/7725286089095675944) | 不可变历史页、目录分页、检查点与显示历史分离 | 做 Agent 运行时和会话存储的工程师 |
+| 上下文管理 | [字节开源 AI Agent 上下文数据库，为 Agent 建立统一上下文底座](https://juejin.cn/post/7725029096926052406) | 上下文 URI、目录组织、语义检索和按需读取 | 设计 Agent 记忆和知识接入的开发者 |
+| 工具架构 | [MCP、Skill 与 CLI 的区别：从 Agent Harness 看工具架构与上下文开销](https://juejin.cn/post/7725299862879600678) | 工具暴露方式与上下文加载时机 | 给 Agent 封装内部工具的工程师 |
+| 缓存友好架构 | [KV-Cache 驱动的 Agent 架构设计](https://juejin.cn/post/7725062651550105650) | 前缀稳定、Prompt Caching | 关注 Agent 延迟和 token 成本的开发者 |
+
+### 工程实践归纳
+
+**总体判断**：当日固定来源的工程讨论集中在运行时存储、上下文生命周期和工具接入成本；Langfuse、Code Graph、Spring Alibaba AI 未发现可核验专题新文，Loop Engineering 只有相邻的 Harness 回顾。
+
+| 主题 | 进展 | 工程启发 |
+| --- | --- | --- |
+| 长程 Agent | [长程 Agent 的性能设计：6 个底层运行时瓶颈实测](https://juejin.cn/post/7725286089095675944) | 模型上下文可以压缩，但运行时仍要保存可翻阅、可恢复的完整历史 |
+| 上下文数据库 | [OpenViking](https://juejin.cn/post/7725029096926052406) | 上下文不只是向量片段，还要记录来源、归属、范围和更新方式 |
+| MCP / Skill / CLI | [MCP、Skill 与 CLI 的区别](https://juejin.cn/post/7725299862879600678) | 已有 CLI 不必为了接入 Agent 就复制全部接口说明到上下文 |
+| LangChain | [从 ReAct 循环到 create_agent](https://juejin.cn/post/7724992412464660522) | 入门材料，适合对照手写工具循环和框架封装 |
+| Langfuse 相邻 | [TraceSlice](https://juejin.cn/post/7725342908622225462) | 生产 Agent 需要按链路看模型、Skill、Tool 的延迟和成本 |
+| Code Graph、Spring Alibaba AI | 未发现可核验更新 | 继续以官方仓库和固定来源后续文章为准 |
+
+### 值得深入阅读的资料
+
+| 推荐级别 | 资料 | 为什么值得读 |
+| --- | --- | --- |
+| 必读 | [长程 Agent 的性能设计：6 个底层运行时瓶颈实测](https://juejin.cn/post/7725286089095675944) | 有具体的历史分页和目录读取测量，能直接对照运行时设计 |
+| 推荐 | [MCP、Skill 与 CLI 的区别：从 Agent Harness 看工具架构与上下文开销](https://juejin.cn/post/7725299862879600678) | 帮助判断工具该以哪种形式暴露给 Agent |
+| 推荐 | [字节开源 AI Agent 上下文数据库，为 Agent 建立统一上下文底座](https://juejin.cn/post/7725029096926052406) | 给出 Agent 上下文从写入到检索的系统边界 |
+| 延伸 | [KV-Cache 驱动的 Agent 架构设计](https://juejin.cn/post/7725062651550105650) | 说明 Agent 循环为什么要保持提示前缀稳定 |
+
+### 来源清单
+
+- 检索范围：2026-12-31 00:00:00 到 2026-12-31 23:59:59（Asia/Shanghai）
+- 固定来源覆盖：阿里、腾讯、字节（含掘金）、百度、美团、京东、滴滴、网易、360、有赞
+- 来源清单表格：
+
+| 公司/组织 | 来源 | 类型 | 标题 | 日期 | 链接 |
+| --- | --- | --- | --- | --- | --- |
+| 字节跳动 | 掘金 | 技术文章 | 长程 Agent 的性能设计：6 个底层运行时瓶颈实测 | 2026-12-31 | https://juejin.cn/post/7725286089095675944 |
+| 字节跳动 | 掘金 | 技术文章 | 字节开源 AI Agent 上下文数据库，为 Agent 建立统一上下文底座 | 2026-12-31 | https://juejin.cn/post/7725029096926052406 |
+| 字节跳动 | 掘金 | 技术文章 | MCP、Skill 与 CLI 的区别：从 Agent Harness 看工具架构与上下文开销 | 2026-12-31 | https://juejin.cn/post/7725299862879600678 |
+| 字节跳动 | 掘金 | 技术文章 | KV-Cache 驱动的 Agent 架构设计 | 2026-12-31 | https://juejin.cn/post/7725062651550105650 |
+| 字节跳动 | 掘金 | 技术文章 | 从私有投研到开源：当我们把 Agent 产品重做一遍 | 2026-12-31 | https://juejin.cn/post/7725355185446469659 |
+| 字节跳动 | 掘金 | 技术文章 | Agent 架构设计的两大难题：不确定性与复杂性 | 2026-12-31 | https://juejin.cn/post/7725299278420164635 |
+| 字节跳动 | 掘金 | 技术文章 | 开发业务 Agent，是自己搭一套，还是在 Coding Agent 上扩展？ | 2026-12-31 | https://juejin.cn/post/7725286089095184424 |
+| 字节跳动 | 掘金 | 技术文章 | 快照回滚 让 agent 敢动手改 | 2026-12-31 | https://juejin.cn/post/7725096100131143715 |
+| 字节跳动 | 掘金 | 技术文章 | TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试 | 2026-12-31 | https://juejin.cn/post/7725032982894411810 |
+| 字节跳动 | 掘金 | 技术文章 | 从 SSE 到 RAG 再到 MCP：BookHub AI 阅读助手的全链路实践 | 2026-12-31 | https://juejin.cn/post/7724997962058285096 |
+| 字节跳动 | 掘金 | 技术文章 | LangChain 之 Agent 智能体介绍：从 ReAct 循环到 create_agent | 2026-12-31 | https://juejin.cn/post/7724992412464660522 |
+| 字节跳动 | 掘金 | 技术文章 | 你好，TraceSlice：一款好用的工具，帮助开发者持续优化 AI 智能体 | 2026-12-31 | https://juejin.cn/post/7725342908622225462 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 面向 AI Agent 的千亿级数据底座：青藤云安全基于 Apache Doris 的架构演进实践 | 2026-12-31 17:58 | https://cloud.tencent.com/developer/article/2827135 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 年度回顾：从「养龙虾」到 Harness，2026只是一个起步？2027十倍速的发展又会如何？ | 2026-12-31 20:03 | https://cloud.tencent.com/developer/article/2827222 |
+| 腾讯 | 腾讯云+社区 | 技术文章 | 周会开完了，哪些事还要跟进？用 DeepSeek Harness MCP 插件整理项目待办 | 2026-12-31 18:16 | https://cloud.tencent.com/developer/article/2827153 |
+| 阿里巴巴 | 阿里云开发者社区 | 技术文章 | 阿里云 Qwen-Audio-4 语音模型发布：实时交互、语种识别、TTS 复刻介绍 | 2026-12-31 | https://developer.aliyun.com/article/1809927 |
+
 ## 2026-12-30
 
 ### 今日总览
