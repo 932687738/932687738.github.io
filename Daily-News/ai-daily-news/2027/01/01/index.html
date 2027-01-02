@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+  <head>
+    <meta charset="utf8"/>
+    <meta name="viewport" content="initial-scale=1.0, width=device-width"/>
+    <title>
+      
+        AI 日报 2027-01-01 | 烟火与诗
+      
+    </title>
+    <meta name="description" content="生命不息，运动不止"/>
+    <meta name="keywords" content=""/>
+    
+      <link rel="apple-touch-icon"
+            sizes="180x180"
+            href="/images/apple-touch-icon.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="/images/favicon-32x32.png"/>
+    
+    
+      <link rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="/images/favicon-16x16.png"/>
+    
+    
+    
+    
+      
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/regular.ttf);
+        font-weight: regular;
+    }
+  </style>
+
+  <style>
+    @font-face {
+        font-family:sourceHanSerif;
+        src: url(/font/bold.ttf);
+        font-weight: bold;
+    }
+  </style>
+
+
+    
+    <link rel="stylesheet"
+          type="text/css"
+          href='/css/layout.css'/>
+    
+    
+  <link rel="stylesheet" type="text/css" href="/css/post.css" />
+
+  <meta name="generator" content="Hexo 6.3.0"></head>
+  <body>
+    <div class="head">
+      <div class="nav">
+        <a href='/' class="nav-logo">
+          <img alt="logo" src="/images/logo.png"/>
+        </a>
+        <input id="navBtn" type="checkbox"/>
+        <div class="nav-menu">
+          
+            
+              <a class="nav-menu-item" href="/Jottings">随笔</a>
+            
+              <a class="nav-menu-item" href="/Stories">故事</a>
+            
+              <a class="nav-menu-item" href="/Daily-News">每日新闻</a>
+            
+              <a class="nav-menu-item" href="/GitHub">GitHub</a>
+            
+              <a class="nav-menu-item" href="/Java">Java</a>
+            
+              <a class="nav-menu-item" href="/React">React</a>
+            
+              <a class="nav-menu-item" href="/Vue">Vue</a>
+            
+              <a class="nav-menu-item" href="/AI">AI</a>
+            
+              <a class="nav-menu-item" href="/AI-Agent">AI Agent</a>
+            
+          
+          
+            <a class="nav-menu-item" href='/cv/'>简历</a>
+          
+        </div>
+        <label class="nav-btn" for="navBtn"></label>
+      </div>
+    </div>
+    <div class="body">
+      
+  <article class="post-content post-content--digest">
+    <div class="post-inner">
+      <div class="post-content__head">
+        <div class="post-title">AI 日报 2027-01-01</div>
+        <div class="post-info">
+          <a class="post-tag" href="/Daily-News/">每日新闻</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/">AI 日报</a>
+          <a class="post-tag" href="/Daily-News/ai-daily-news/2027/01/">2027-01</a>
+          <span class="post-date">2027-01-01</span>
+        </div>
+      </div>
+      <div class="post-content__body">
+        <h3 id="今日总览"><a href="#今日总览" class="headerlink" title="今日总览"></a>今日总览</h3><p><strong>一句话结论</strong>：01-01（周五，元旦）的主线是 Grok 5 测试版进入北京时间当天的正式讨论窗口，Arcee 放出第二代开放权重基座，OpenClaw 在一天内连续发布补丁、extended-stable 和 2027.1.1 beta；同时纽约 RAISE Act、科罗拉多自动化决策规则和 Gemini Flash API 调价在元旦生效。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>本日结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>检索范围</td>
+<td>官方厂商、模型&#x2F;产品、开发者工具、Agent 框架、RAG&#x2F;MCP&#x2F;向量数据库、Spring AI&#x2F;Java AI、Spring Alibaba AI、Langfuse、LangChain&#x2F;LangGraph、Code Graph、Loop Engineering、Claude Code&#x2F;Codex&#x2F;OpenClaw&#x2F;Hermes、skills、论文、GitHub release、技术媒体、政策监管、企业落地、中文来源</td>
+</tr>
+<tr>
+<td>核心趋势</td>
+<td>1) 模型：Grok 5 Beta 的官方帖日期写为 2026-12-31，但北京时间落在 01-01 清晨，12-31 日报已注明不计入当日；Arcee 于 1 月 1 日发布 Neo-Flash-Base 与 Neo-Lite-Base；2) Agent 运行时：OpenClaw 发布 v2026.11.36、v2026.12.26、v2026.12.27 和 v2027.1.1-beta.1；Vercel <a href="mailto:&#x65;&#118;&#x65;&#64;&#49;&#x2e;&#x33;&#51;&#46;&#x30;">&#x65;&#118;&#x65;&#64;&#49;&#x2e;&#x33;&#51;&#46;&#x30;</a> 增加工具调用调度；3) 研究：OpenAI 数学稿件合入时间换算为北京时间 01-01 06:34，Hugging Face 当日论文覆盖世界模型、Agent 环境和编码 Agent 评测；4) 治理与价格：纽约 RAISE Act 生效，科罗拉多自动化决策规则被报道于 1 月 1 日生效，Gemini Flash API 价格自 1 月 1 日起上调</td>
+</tr>
+<tr>
+<td>可直接关注</td>
+<td>Grok 5 Beta 的工程基准与访问限制；Arcee 的循环稀疏 MoE 与长上下文预训练；OpenClaw 配对设备默认托管会话、免费 OpenRouter 起步和离线聊天；eve 的 <code>scheduleToolCalls</code>；纽约 RAISE Act 的 72 小时重大事件报告</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>专项</th>
+<th>专项检索结论</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Claude Code</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.358（2026-12-24）</td>
+</tr>
+<tr>
+<td>Codex</td>
+<td>未发现当日新 release；最新仍为 rust-v0.181.0-alpha.34（2026-12-28 UTC）。桌面端在关闭分析后仍上传本地代码改动的讨论在 01-01 继续传播，属于 12-31 已记录问题的后续报道，不作为新的 CLI 版本发布</td>
+</tr>
+<tr>
+<td>OpenClaw</td>
+<td>北京时间 01-01 06:33 发布 extended-stable v2026.11.36；13:54 发布 v2026.12.26；20:19 发布 v2027.1.1-beta.1；23:43 发布 v2026.12.27</td>
+</tr>
+<tr>
+<td>Hermes</td>
+<td>北京时间 15:21 发布 canary.20270101T064715Z-v1.1.2。稳定版 v1.1.3 的 published 时间为北京时间 2027-01-02 03:26，不计入本日</td>
+</tr>
+<tr>
+<td>Spring AI</td>
+<td>未发现可核验重大更新；最新 release 仍为 v2.1.1 与 v2.0.4（2026-12-17 UTC）</td>
+</tr>
+<tr>
+<td>Spring Alibaba AI</td>
+<td>未发现新 release；最新仍为 v2.1.0.1（2026-11-29）</td>
+</tr>
+<tr>
+<td>Langfuse</td>
+<td>未发现 01-01 新 release；最新仍为 v4.108.0（北京时间 2026-12-31 22:43）。changelog 最近可见条目为约 3 天前的 User API keys，不能确认属于本日</td>
+</tr>
+<tr>
+<td>LangChain&#x2F;LangGraph</td>
+<td>未发现可核验重大更新；langchain-core 最新仍为 1.9.8，LangGraph 相关最新可见 checkpointpostgres 3.3.1（2026-12-29），deepagents 最新仍为 0.7.58</td>
+</tr>
+<tr>
+<td>Code Graph</td>
+<td>colbymchenry&#x2F;codegraph 最新仍为 v1.6.7（2026-11-30），codegraph-ai&#x2F;codegraph 最新仍为 v0.21.0（2026-10-06），未发现当日新 release</td>
+</tr>
+<tr>
+<td>Loop Engineering</td>
+<td>cobusgreyling&#x2F;loop-engineering 最新 release 仍为 v1.6.0（2026-07-20），未发现当日新 release。<a href="mailto:&#101;&#x76;&#101;&#x40;&#x31;&#46;&#51;&#51;&#x2e;&#x30;">&#101;&#x76;&#101;&#x40;&#x31;&#46;&#51;&#51;&#x2e;&#x30;</a> 的 <code>scheduleToolCalls</code> 属于 harness 工具调度，不单独构成 Loop Engineering 范式更新</td>
+</tr>
+<tr>
+<td>skills</td>
+<td><a href="mailto:&#x65;&#x76;&#x65;&#64;&#x31;&#x2e;&#x33;&#51;&#46;&#x30;">&#x65;&#x76;&#x65;&#64;&#x31;&#x2e;&#x33;&#51;&#46;&#x30;</a> 把 eve coding agent skill 放进 npm 包，便于 pnpm 在批准后链接。未发现 Codex Skills、Claude Skills、Cursor Skills 当日独立的官方重大更新</td>
+</tr>
+</tbody></table>
+<h3 id="重要事件与发布"><a href="#重要事件与发布" class="headerlink" title="重要事件与发布"></a>重要事件与发布</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>标题</th>
+<th>日期</th>
+<th>类型</th>
+<th>研发&#x2F;学习价值</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型与产品</td>
+<td><a target="_blank" rel="noopener" href="https://spacexsi.com/news/grok-5">Introducing Grok 5</a></td>
+<td>相邻日期&#x2F;中国时间窗口传播（官方页面日期 2026-12-31；北京时间 2027-01-01 清晨）</td>
+<td>官方发布</td>
+<td>Grok 5 以 beta 形式开放，面向编码、工程和知识工作。官方表格给出 AA Intelligence Index 60，并列出 TeslaBench 85.3% 等工程基准；beta 期间 API 仅对部分企业团队开放</td>
+</tr>
+<tr>
+<td>开源模型</td>
+<td><a target="_blank" rel="noopener" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">Introducing Neo-Flash-Base &amp; Neo-Lite-Base</a></td>
+<td>2027-01-01</td>
+<td>官方发布</td>
+<td>Neo-Lite-Base 为 206B 总参数、每 token 激活 4.07B；Neo-Flash-Base 为 426B 总参数的循环 Transformer。两者都是高稀疏 MoE，并面向原生长上下文</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.27">OpenClaw v2026.12.27</a></td>
+<td>2027-01-01（北京时间 23:43）</td>
+<td>开源发布</td>
+<td>补丁版本加入无需绑卡的 OpenRouter 免费起步，并修复漏回复、语音通话和自动化延迟</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.26">OpenClaw v2026.12.26</a></td>
+<td>2027-01-01（北京时间 13:54）</td>
+<td>开源发布</td>
+<td>补丁聚焦回复落到正确会话、更新流程、按所选模型运行，以及自动化按时执行</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1">OpenClaw v2027.1.1-beta.1</a></td>
+<td>2027-01-01（北京时间 20:19）</td>
+<td>开源发布</td>
+<td>已配对的 Mac 和 Linux 默认托管聊天；补充断网后续跑、iPhone 离线聊天、聊天自动化和跨会话消息状态。直接调用 <code>sessions_create</code> 的客户端升级前需检查 <code>gateway.tools.allow</code></td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.36">OpenClaw v2026.11.36</a></td>
+<td>2027-01-01（北京时间 06:33）</td>
+<td>开源发布</td>
+<td>gateway-only 的 extended-stable，相当于当前 LTS；12-31 日报已注明该 published 时间落在北京时间 01-01，本日收录</td>
+</tr>
+<tr>
+<td>Agent 工程</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.33.0">eve@1.33.0</a></td>
+<td>2027-01-01（北京时间 09:26）</td>
+<td>开源发布</td>
+<td><code>defineHarness()</code> 可用 <code>scheduleToolCalls</code> 串行化共享资源的工具调用，或推迟到模型流结束；npm 包内包含 eve coding agent skill</td>
+</tr>
+<tr>
+<td>研究</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/math/pull/12">OpenAI mathematics manuscripts</a></td>
+<td>2027-01-01（北京时间 06:34；UTC 为 2026-12-31 22:34）</td>
+<td>开源发布</td>
+<td>合入 12 月 31 日数学稿件及 Lean 形式化。公开报道称这批为 55 篇由未发布内部模型撰写的数学稿</td>
+</tr>
+<tr>
+<td>隐私与安全</td>
+<td><a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Chat titles and location data erroneously shared with our fraud prevention provider</a></td>
+<td>2027-01-01（帮助中心更新，媒体于当日报道）</td>
+<td>官方发布</td>
+<td>Anthropic 说明曾把聊天、项目和 artifact 标题发给欺诈检测供应商 Sift，少数情况下还包括移动位置；完整对话、API 请求响应未包含在这次说明的共享范围内</td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td><a target="_blank" rel="noopener" href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect">Governor Hochul Holds AI Developers Accountable as New York’s Nation-Leading RAISE Act Now in Effect</a></td>
+<td>2027-01-01</td>
+<td>政策标准</td>
+<td>在纽约运营的前沿 AI 开发者须向州登记，并遵守安全、透明和报告要求，包括通过 RAISE Portal 在 72 小时内报告重大安全事件</td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td><a target="_blank" rel="noopener" href="https://www.theaidrift.com/day/2027-01-01/">Colorado law makes companies say when software helps turn you down</a></td>
+<td>2027-01-01</td>
+<td>政策标准</td>
+<td>报道称科罗拉多 AI 相关法律于 1 月 1 日生效，涉及自动化决策的说明与质疑权利。具体条文以州立法文本为准</td>
+</tr>
+<tr>
+<td>模型价格</td>
+<td><a target="_blank" rel="noopener" href="https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027">Google Doubles Gemini Flash API Prices Starting January 1, 2027</a></td>
+<td>2027-01-01</td>
+<td>技术媒体</td>
+<td>报道称 Gemini Flash API 价格自 1 月 1 日起上调，Batch&#x2F;Flex 与 Priority 档均有翻倍描述。价格以官方定价页为准</td>
+</tr>
+<tr>
+<td>模型基础设施</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13879">llama.cpp b13879</a></td>
+<td>2027-01-01（北京时间 11:09）</td>
+<td>开源发布</td>
+<td>按拓扑划分 graph arena，并让 scheduler 共享计算缓冲。同日还有 Vulkan MoE cache 内部算子、CUDA K-quant 缩放改用 FP32 等构建，未见新的稳定版本号</td>
+</tr>
+</tbody></table>
+<h3 id="技术文档与教程"><a href="#技术文档与教程" class="headerlink" title="技术文档与教程"></a>技术文档与教程</h3><table>
+<thead>
+<tr>
+<th>方向</th>
+<th>推荐资料</th>
+<th>核心技术点</th>
+<th>适合谁看</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>开放权重模型</td>
+<td><a target="_blank" rel="noopener" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">Introducing Neo-Flash-Base &amp; Neo-Lite-Base</a></td>
+<td>循环层、128×&#x2F;144× 专家稀疏、64K 预训练与 512K 中期训练</td>
+<td>关注开源基座架构和长上下文训练的工程师</td>
+</tr>
+<tr>
+<td>Agent harness</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.33.0">eve@1.33.0</a></td>
+<td>工具调用串行化、skill 随包分发、Slack thread facade</td>
+<td>做 Agent 工具调度和渠道集成的开发者</td>
+</tr>
+<tr>
+<td>Agent 运行时</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1">OpenClaw v2027.1.1-beta.1</a></td>
+<td>配对设备默认行为、工具允许列表、离线队列</td>
+<td>部署 OpenClaw 节点和 Gateway 客户端的工程师</td>
+</tr>
+<tr>
+<td>论文</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.44359">webProgramBench</a></td>
+<td>编码 Agent 能否仅通过黑盒交互从零重建在线应用</td>
+<td>做 Coding Agent 评测的研究者和工程师</td>
+</tr>
+</tbody></table>
+<h3 id="LangChain-Agent-LLM-工程相关进展"><a href="#LangChain-Agent-LLM-工程相关进展" class="headerlink" title="LangChain &#x2F; Agent &#x2F; LLM 工程相关进展"></a>LangChain &#x2F; Agent &#x2F; LLM 工程相关进展</h3><p><strong>总体判断</strong>：当日 Agent 工程信号主要来自 OpenClaw 的运行时与安装路径、eve 的工具调度，以及 Hermes 的 canary；LangChain、LangGraph、Langfuse、Code Graph 和 Spring 生态未见当日版本发布。</p>
+<table>
+<thead>
+<tr>
+<th>主题</th>
+<th>进展</th>
+<th>工程启发</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>OpenClaw</td>
+<td>一天内发布 extended-stable、两个补丁和 2027.1.1 beta</td>
+<td>升级前要区分稳定补丁、LTS 线和 beta；beta 改变了配对设备是否默认托管聊天</td>
+</tr>
+<tr>
+<td>eve</td>
+<td><code>scheduleToolCalls</code> 可串行化共享资源的工具调用，或不改变审批策略地把调用推迟到模型流结束</td>
+<td>并行工具调用需要显式的资源冲突和时序约束</td>
+</tr>
+<tr>
+<td>Hermes</td>
+<td>01-01 只有基于 v1.1.2 的 canary</td>
+<td>不要把次日凌晨的稳定版 v1.1.3 提前记入本日</td>
+</tr>
+<tr>
+<td>论文</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.51192">DreamOne</a>、<a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.39189">MetaEnv</a>、<a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.44359">webProgramBench</a></td>
+<td>世界模型、Agent 原生环境和编码 Agent 黑盒重建，是当日论文列表里更接近 Agent 工程的方向</td>
+</tr>
+<tr>
+<td>LangChain &#x2F; Langfuse &#x2F; Code Graph</td>
+<td>未发现当日可核验版本更新</td>
+<td>继续以官方 changelog 和 GitHub release 为准</td>
+</tr>
+</tbody></table>
+<h3 id="值得深入阅读的资料"><a href="#值得深入阅读的资料" class="headerlink" title="值得深入阅读的资料"></a>值得深入阅读的资料</h3><table>
+<thead>
+<tr>
+<th>推荐级别</th>
+<th>资料</th>
+<th>为什么值得读</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://spacexsi.com/news/grok-5">Introducing Grok 5</a></td>
+<td>官方基准表同时给出综合指数和工程、编码、知识工作分项，便于区分厂商主张和独立排名</td>
+</tr>
+<tr>
+<td>必读</td>
+<td><a target="_blank" rel="noopener" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">Introducing Neo-Flash-Base &amp; Neo-Lite-Base</a></td>
+<td>说明循环深度、专家稀疏和长上下文训练如何一起用于开放权重基座</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1">OpenClaw v2027.1.1-beta.1</a></td>
+<td>包含配对设备默认值变化和 Gateway 工具允许列表的升级注意点</td>
+</tr>
+<tr>
+<td>推荐</td>
+<td><a target="_blank" rel="noopener" href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect">纽约 RAISE Act 生效说明</a></td>
+<td>给出登记和 72 小时重大事件报告的生效口径</td>
+</tr>
+<tr>
+<td>延伸</td>
+<td><a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic 与 Sift 的数据共享说明</a></td>
+<td>列出受影响产品面和时间范围，便于判断 CLI、API 是否在说明范围内</td>
+</tr>
+</tbody></table>
+<h3 id="来源清单"><a href="#来源清单" class="headerlink" title="来源清单"></a>来源清单</h3><ul>
+<li>检索范围：2027-01-01 00:00:00 到 2027-01-01 23:59:59（Asia&#x2F;Shanghai）</li>
+<li>引用域名：spacexsi.com, arcee.ai, github.com, support.claude.com, governor.ny.gov, huggingface.co, aiweekly.co, theaidrift.com</li>
+<li>来源清单表格：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>标题</th>
+<th>日期</th>
+<th>链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>官方发布</td>
+<td>Introducing Grok 5</td>
+<td>相邻日期&#x2F;中国时间窗口传播（官方页面日期 2026-12-31；北京时间 2027-01-01 清晨）</td>
+<td><a target="_blank" rel="noopener" href="https://spacexsi.com/news/grok-5">https://spacexsi.com/news/grok-5</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Introducing Neo-Flash-Base &amp; Neo-Lite-Base</td>
+<td>2027-01-01</td>
+<td><a target="_blank" rel="noopener" href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.11.36</td>
+<td>2027-01-01（北京时间 06:33）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.11.36">https://github.com/openclaw/openclaw/releases/tag/v2026.11.36</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.26</td>
+<td>2027-01-01（北京时间 13:54）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.26">https://github.com/openclaw/openclaw/releases/tag/v2026.12.26</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2027.1.1-beta.1</td>
+<td>2027-01-01（北京时间 20:19）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1">https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>OpenClaw v2026.12.27</td>
+<td>2027-01-01（北京时间 23:43）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openclaw/openclaw/releases/tag/v2026.12.27">https://github.com/openclaw/openclaw/releases/tag/v2026.12.27</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td><a href="mailto:&#x65;&#118;&#101;&#64;&#49;&#46;&#51;&#x33;&#46;&#48;">&#x65;&#118;&#101;&#64;&#49;&#46;&#51;&#x33;&#46;&#48;</a></td>
+<td>2027-01-01（北京时间 09:26）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/vercel/eve/releases/tag/eve%401.33.0">https://github.com/vercel/eve/releases/tag/eve%401.33.0</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Hermes canary.20270101T064715Z-v1.1.2</td>
+<td>2027-01-01（北京时间 15:21）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2">https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>llama.cpp b13879</td>
+<td>2027-01-01（北京时间 11:09）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13879">https://github.com/ggml-org/llama.cpp/releases/tag/b13879</a></td>
+</tr>
+<tr>
+<td>开源发布</td>
+<td>Add December 31 mathematics manuscripts and Lean formalizations</td>
+<td>2027-01-01（北京时间 06:34；UTC 为 2026-12-31 22:34）</td>
+<td><a target="_blank" rel="noopener" href="https://github.com/openai/math/pull/12">https://github.com/openai/math/pull/12</a></td>
+</tr>
+<tr>
+<td>官方发布</td>
+<td>Chat titles and location data erroneously shared with our fraud prevention provider</td>
+<td>2027-01-01</td>
+<td><a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider</a></td>
+</tr>
+<tr>
+<td>政策标准</td>
+<td>New York RAISE Act now in effect</td>
+<td>2027-01-01</td>
+<td><a target="_blank" rel="noopener" href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect">https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Colorado law makes companies say when software helps turn you down</td>
+<td>2027-01-01</td>
+<td><a target="_blank" rel="noopener" href="https://www.theaidrift.com/day/2027-01-01/">https://www.theaidrift.com/day/2027-01-01/</a></td>
+</tr>
+<tr>
+<td>技术媒体</td>
+<td>Google Doubles Gemini Flash API Prices Starting January 1, 2027</td>
+<td>2027-01-01</td>
+<td><a target="_blank" rel="noopener" href="https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027">https://aiweekly.co/alerts/google-doubles-gemini-flash-api-prices-starting-january-1-2027</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</td>
+<td>2027-01-01（Hugging Face Daily Papers）</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.51192">https://huggingface.co/papers/2612.51192</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>MetaEnv: Learning to Build an Agent-Native World</td>
+<td>2027-01-01（Hugging Face Daily Papers）</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.39189">https://huggingface.co/papers/2612.39189</a></td>
+</tr>
+<tr>
+<td>论文原文</td>
+<td>webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</td>
+<td>2027-01-01（Hugging Face Daily Papers）</td>
+<td><a target="_blank" rel="noopener" href="https://huggingface.co/papers/2612.44359">https://huggingface.co/papers/2612.44359</a></td>
+</tr>
+</tbody></table>
+
+      </div>
+    </div>
+  </article>
+
+    </div>
+    <div class="foot">
+      <div class="foot-inner">
+        
+          <p class="foot-verse">长相知　不相疑</p>
+        
+        <div class="foot-meta">
+          
+            
+              
+                <a class="foot-link" target="_blank" rel="noopener" href="https://github.com/932687738">
+                  <img alt="" height="16" width="16" src="/images/logo-github.svg"/>
+                  GitHub
+                </a>
+              
+            
+          
+          
+            <a class="foot-link" href="mailto:932687738@qq.com">
+              <img alt="" height="16" width="16" src="/images/icon/icon-email.svg"/>
+              932687738@qq.com
+            </a>
+          
+        </div>
+        <div class="copyright">
+          <a href="https://932687738.github.io">烟火与诗</a>
+        </div>
+      </div>
+    </div>
+    
+    
+  </body>
+</html>
